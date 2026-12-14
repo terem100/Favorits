@@ -1,0 +1,70 @@
+name: 3ddd Favorites Daily
+
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/favorites-daily.yml"]
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'test проверяет источник без записи, scrape обновляет данные'
+        default: test
+        type: choice
+        options: [test, scrape]
+      section:
+        description: 'Раздел для проверки (id)'
+        default: furniture
+        type: string
+  pull_request:
+
+concurrency:
+  group: 3ddd-scraper-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test scraper/*.test.js
+  scrape:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Live source check (read only)
+        if: inputs.mode == 'test'
+        env:
+          SECTION: ${{ inputs.section }}
+        run: node scraper/scraper.js --smoke "$SECTION"
+      - name: Collect daily sample
+        if: inputs.mode != 'test'
+        run: node scraper/scraper.js
+      - name: Commit and publish
+        if: inputs.mode != 'test'
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "3ddd Bot"
+          git add -- dashboard/data/
+          if git diff --staged --quiet; then exit 0; fi
+          git commit -m "Update 3ddd favorites snapshots"
+          git pull --rebase origin main
+          git push origin HEAD:main
