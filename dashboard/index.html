@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>3ddd Tracker — Аналитика спроса</title>
 <script src="config.js"></script>
+<script src="growth.js"></script>
 <style>
 :root {
   --bg: #111318; --surface: #1a1d24; --card: #22262f; --border: #2e3340;
@@ -315,19 +316,8 @@ function periodMs() {
   return (d[state.period] || 30) * 24 * 60 * 60 * 1000;
 }
 
-function getFavoritesAtPeriodStart(model) {
-  if (!model.favoritesHistory?.length) return null;
-  const cutoff = Date.now() - periodMs();
-  // Берём последнее значение ДО начала периода
-  const before = model.favoritesHistory.filter(p => new Date(p.date).getTime() < cutoff);
-  return before.length ? before[before.length - 1].value : model.favoritesHistory[0].value;
-}
-
 function getGrowth(model) {
-  if (model.favorites == null) return null;
-  const start = getFavoritesAtPeriodStart(model);
-  if (start == null) return null;
-  return model.favorites - start;
+  return window.favoriteGrowth(model, state.period);
 }
 
 // ── Data loading ─────────────────────────────────────────────────────────────
@@ -363,7 +353,7 @@ function buildNav() {
   const container = document.getElementById('nav-sections');
   container.innerHTML = CFG.sections.map(s => `
     <div class="nav-item" data-view="${s.id}" onclick="setView('${s.id}')">
-      <span class="icon">${s.icon}</span> ${s.name}
+      <span class="icon">${s.icon}</span> ${escapeHtml(s.name)}
       <span class="badge" id="badge-${s.id}">—</span>
     </div>
   `).join('');
@@ -450,11 +440,13 @@ function getOrderedModels(sectionId) {
   const d = sectionId && sectionId !== 'all' ? state.data[sectionId] : null;
 
   if (state.mode === 'new') {
-    const slugs = d?.newSlugs || [];
-    return slugs.map(s => d?.models[s]).filter(Boolean);
+    const cutoff = Date.now() - periodMs();
+    return getAllModels(sectionId).filter(m => Date.parse(m.firstSeenAt) >= cutoff)
+      .sort((a, b) => Date.parse(b.firstSeenAt) - Date.parse(a.firstSeenAt));
   }
   if (state.mode === 'top') {
     if (d?.topByFavorites) return d.topByFavorites.map(s => d.models[s]).filter(Boolean);
+    return getAllModels(sectionId).filter(m => m.favorites != null);
   }
   // growth или all
   return getAllModels(sectionId);
@@ -470,6 +462,12 @@ function filterAndSort(models) {
     list = list.filter(m => m.name?.toLowerCase().includes(q) || m.slug?.includes(q));
   }
 
+  if (state.mode === 'growth') {
+    return list.map(m => ({ m, gain: getGrowth(m) })).filter(({ gain }) => gain != null)
+      .sort((a, b) => b.gain - a.gain).map(({ m }) => m);
+  }
+  if (state.mode === 'new') return list;
+
   // Сортировка
   const [field, dir] = state.sortOrder.split('-');
   list.sort((a, b) => {
@@ -481,11 +479,6 @@ function filterAndSort(models) {
     return dir === 'desc' ? bv - av : av - bv;
   });
 
-  // Если режим "прирост" — сортируем по приросту
-  if (state.mode === 'growth') {
-    list.sort((a, b) => (getGrowth(b) ?? -1) - (getGrowth(a) ?? -1));
-  }
-
   return list;
 }
 
@@ -493,14 +486,14 @@ function filterAndSort(models) {
 function updateStats(models) {
   const withFav = models.filter(m => m.favorites != null);
   const maxFav = withFav.length ? Math.max(...withFav.map(m => m.favorites)) : null;
-  const growths = models.map(m => getGrowth(m)).filter(g => g != null && g > 0);
+  const growths = models.map(m => getGrowth(m)).filter(g => g != null);
   const totalGrowth = growths.reduce((s, g) => s + g, 0);
   const avgGrowth = growths.length ? Math.round(totalGrowth / growths.length) : null;
 
   document.getElementById('s-total').textContent = models.length.toLocaleString('ru');
   document.getElementById('s-maxfav').textContent = maxFav != null ? maxFav.toLocaleString('ru') : '—';
-  document.getElementById('s-growth').textContent = totalGrowth ? '+' + totalGrowth.toLocaleString('ru') : '—';
-  document.getElementById('s-avggrowth').textContent = avgGrowth != null ? '+' + avgGrowth : '—';
+  document.getElementById('s-growth').textContent = growths.length ? signed(totalGrowth) : '—';
+  document.getElementById('s-avggrowth').textContent = avgGrowth != null ? signed(avgGrowth) : '—';
 }
 
 // ── Render ────────────────────────────────────────────────────────────────────
@@ -519,9 +512,9 @@ async function render() {
   if (sectionId && !state.data[sectionId]) { showLoading(); await loadSection(sectionId); }
 
   const ordered = getOrderedModels(sectionId);
-  const filtered = filterAndSort(ordered.length ? ordered : getAllModels(sectionId));
+  const filtered = filterAndSort(ordered);
 
-  updateStats(getAllModels(sectionId));
+  updateStats(filtered);
   updateBadges();
 
   const start = (state.page - 1) * state.perPage;
@@ -529,16 +522,20 @@ async function render() {
   const totalPages = Math.ceil(filtered.length / state.perPage);
 
   if (filtered.length === 0) {
-    document.getElementById('content').innerHTML = `<div class="state-box"><div class="big">🔍</div><h2>Ничего не найдено</h2><p>Попробуй изменить фильтры или запусти сканирование</p></div>`;
+    document.getElementById('content').innerHTML = `<div class="state-box"><div class="big">🔍</div><h2>Ничего не найдено</h2><p>${state.mode === 'growth' ? 'Для расчёта нужны минимум два замера.' : 'Попробуй изменить фильтры или запусти сканирование'}</p></div>`;
     return;
   }
 
   // Топ-10 чарт
-  const topForChart = [...getAllModels(sectionId)]
-    .filter(m => m.favorites != null).sort((a,b) => b.favorites - a.favorites).slice(0, 10);
+  const growthMode = state.mode === 'growth';
+  const topForChart = state.mode === 'new' ? [] : filtered
+    .map(model => ({ model, value: growthMode ? getGrowth(model) : model.favorites }))
+    .filter(({ value }) => value != null && value > 0)
+    .sort((a, b) => b.value - a.value).slice(0, 10);
 
   const html = `
-    ${topForChart.length ? renderChart(topForChart) : ''}
+    ${growthMode ? '<p class="section-divider">Прирост по замерам отслеживаемой выборки. Рейтинг не охватывает весь каталог 3ddd.</p>' : ''}
+    ${topForChart.length ? renderChart(topForChart, growthMode) : ''}
     <div class="models-grid">${pageItems.map((m, i) => renderCard(m, start + i + 1)).join('')}</div>
     ${renderPagination(state.page, totalPages, filtered.length)}
   `;
@@ -551,7 +548,7 @@ function renderRanking() {
     const d = state.data[s.id];
     const models = d?.models ? Object.values(d.models) : [];
     const totalFav = models.reduce((sum, m) => sum + (m.favorites || 0), 0);
-    const growths = models.map(m => getGrowth(m)).filter(g => g != null && g > 0);
+    const growths = models.map(m => getGrowth(m)).filter(g => g != null);
     const totalGrowth = growths.reduce((sum, g) => sum + g, 0);
     return { ...s, totalFav, totalGrowth, modelCount: models.length };
   });
@@ -567,20 +564,20 @@ function renderRanking() {
     <div class="ranking-grid">
       ${sorted.map((s, i) => {
         const val = state.mode === 'growth' ? s.totalGrowth : s.totalFav;
-        const pct = maxVal ? (val / maxVal * 100).toFixed(1) : 0;
+        const pct = maxVal > 0 ? Math.max(0, val / maxVal * 100).toFixed(1) : 0;
         const metaD = state.meta?.sections?.[s.id];
         return `
           <div class="rank-card" onclick="setView('${s.id}')">
             <div class="rank-card-header">
               <span class="rank-icon">${s.icon}</span>
-              <span class="rank-name">${s.name}</span>
+              <span class="rank-name">${escapeHtml(s.name)}</span>
               <span class="rank-pos">#${i+1}</span>
             </div>
             <div class="rank-bar-wrap"><div class="rank-bar-fill" style="width:${pct}%"></div></div>
             <div class="rank-meta">
               <div class="rank-meta-item">❤️ <span>${(val||0).toLocaleString('ru')}</span></div>
               <div class="rank-meta-item">📦 <span>${s.modelCount.toLocaleString('ru')}</span> моделей</div>
-              ${metaD?.topModel ? `<div class="rank-meta-item" style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">🏆 <span title="${metaD.topModel}">${metaD.topModel}</span></div>` : ''}
+              ${metaD?.topModel ? `<div class="rank-meta-item" style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">🏆 <span title="${escapeHtml(metaD.topModel)}">${escapeHtml(metaD.topModel)}</span></div>` : ''}
             </div>
           </div>`;
       }).join('')}
@@ -598,11 +595,8 @@ function renderSubcatRanking() {
       if (stat.modelCount === 0 && stat.totalFavorites === 0) continue;
 
       // Считаем прирост для подраздела
-      const subModels = Object.values(d.models || {}).filter(m => {
-        const found = d.subcats?.find(sc => sc.subcat === m.subcat || sc.id === m.subcat);
-        return found?.id === subId;
-      });
-      const totalGrowth = subModels.map(m => getGrowth(m)).filter(g => g != null && g > 0).reduce((s,g) => s+g, 0);
+      const subModels = Object.values(d.models || {}).filter(m => m.subcat === subId);
+      const totalGrowth = subModels.map(m => getGrowth(m)).filter(g => g != null).reduce((s,g) => s+g, 0);
 
       allSubcats.push({
         ...stat,
@@ -631,18 +625,18 @@ function renderSubcatRanking() {
       <tbody>
         ${sorted.slice(0, 100).map((s, i) => {
           const val = state.mode === 'growth' ? s.totalGrowth : s.totalFavorites;
-          const pct = maxVal ? (val / maxVal * 100).toFixed(1) : 0;
+          const pct = maxVal > 0 ? Math.max(0, val / maxVal * 100).toFixed(1) : 0;
           const topModel = s.topSlug ? (state.data[s.sectionId]?.models?.[s.topSlug]) : null;
           return `
             <tr onclick="setView('${s.sectionId}')">
               <td style="color:var(--warning);font-weight:700">#${i+1}</td>
-              <td style="font-weight:500">${s.name}</td>
+              <td style="font-weight:500">${escapeHtml(s.name)}</td>
               <td style="color:var(--muted)">${s.sectionIcon} ${s.sectionName}</td>
               <td>${(s.modelCount||0).toLocaleString('ru')}</td>
               <td style="color:var(--accent2);font-weight:600">❤️ ${(s.totalFavorites||0).toLocaleString('ru')}</td>
-              <td style="color:var(--success)">+${(s.totalGrowth||0).toLocaleString('ru')}</td>
-              <td style="color:var(--muted);font-size:12px;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="${topModel?.name||''}">
-                ${topModel ? `${topModel.name} (${topModel.favorites} ❤️)` : '—'}
+              <td style="color:var(--success)">${signed(s.totalGrowth)}</td>
+              <td style="color:var(--muted);font-size:12px;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="${escapeHtml(topModel?.name)}">
+                ${topModel ? `${escapeHtml(topModel.name)} (${topModel.favorites} ❤️)` : '—'}
               </td>
               <td><div class="subcat-bar"><div class="subcat-bar-fill" style="width:${pct}%"></div></div></td>
             </tr>`;
@@ -652,45 +646,54 @@ function renderSubcatRanking() {
   `;
 }
 
-function renderChart(models) {
-  const max = models[0]?.favorites || 1;
+function signed(n) { return (n > 0 ? '+' : '') + n.toLocaleString('ru'); }
+
+function escapeHtml(value) {
+  return String(value ?? '').replace(/[&<>"']/g, c => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  })[c]);
+}
+
+function renderChart(models, growthMode) {
+  const max = models[0]?.value || 1;
   return `
     <div class="chart-section">
-      <div class="chart-title">Топ-10 по избранному</div>
-      ${models.map(m => `
+      <div class="chart-title">${growthMode ? 'Топ-10 по приросту' : 'Топ-10 по избранному'}</div>
+      ${models.map(({ model: m, value }) => `
         <div class="bar-row">
-          <div class="bar-label" title="${m.name}">${m.name}</div>
-          <div class="bar-track"><div class="bar-fill" style="width:${(m.favorites/max*100).toFixed(1)}%"></div></div>
-          <div class="bar-val">❤️ ${m.favorites.toLocaleString('ru')}</div>
+          <div class="bar-label" title="${escapeHtml(m.name)}">${escapeHtml(m.name)}</div>
+          <div class="bar-track"><div class="bar-fill" style="width:${(value/max*100).toFixed(1)}%"></div></div>
+          <div class="bar-val">${growthMode ? '+' : '❤️ '}${value.toLocaleString('ru')}</div>
         </div>`).join('')}
     </div>`;
 }
 
 function renderCard(m, rank) {
   const src = imgSrc(m.preview);
+  const url = /^https:\/\/3ddd\.ru\/3dmodels\/show\/[a-z0-9_-]+$/i.test(m.url) ? m.url : null;
   const growth = getGrowth(m);
   const growthHtml = growth != null && growth > 0
     ? `<span class="trend-up${growth > 100 ? ' trend-hot' : ''}">+${growth.toLocaleString('ru')}</span>` : '';
 
   return `
-    <div class="model-card" onclick="window.open('${m.url}','_blank')">
+    <div class="model-card" ${url ? `onclick="window.open('${url}','_blank','noopener')"` : ''}>
       <div class="card-thumb">
-        ${src ? `<img data-src="${src}" alt="${m.name}">` : '<div class="no-img">📦</div>'}
+        ${src ? `<img data-src="${escapeHtml(src)}" alt="${escapeHtml(m.name)}">` : '<div class="no-img">📦</div>'}
         <span class="badge ${m.isPro?'pro':'free'}">${m.isPro?'PRO':'FREE'}</span>
         ${rank <= 10 ? `<span class="rank-num">#${rank}</span>` : ''}
         ${growthHtml}
       </div>
       <div class="card-body">
-        <div class="card-name">${m.name}</div>
+        <div class="card-name">${escapeHtml(m.name)}</div>
         <div class="card-meta">
           ${m.favorites != null ? `<span class="meta-chip hi">❤️ ${m.favorites.toLocaleString('ru')}</span>` : ''}
-          ${growth != null && growth > 0 ? `<span class="meta-chip growth">+${growth.toLocaleString('ru')}</span>` : ''}
+          ${growth != null ? `<span class="meta-chip${growth > 0 ? ' growth' : ''}">${signed(growth)}</span>` : ''}
           ${m.likes != null ? `<span class="meta-chip">👍 ${m.likes}</span>` : ''}
         </div>
       </div>
       <div class="card-footer">
         <span class="price ${!m.isPro||m.price===0?'free':''}">${m.price > 0 ? m.price.toLocaleString('ru') + ' ₽' : 'FREE'}</span>
-        <a class="open-link" href="${m.url}" target="_blank" onclick="event.stopPropagation()">Открыть →</a>
+        ${url ? `<a class="open-link" href="${url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Открыть →</a>` : ''}
       </div>
     </div>`;
 }

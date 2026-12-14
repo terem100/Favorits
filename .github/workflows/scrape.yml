@@ -6,72 +6,62 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'Режим: scrape (основной) или test (тест 5 моделей)'
-        required: false
-        default: 'scrape'
+        description: 'test проверяет источник без записи, scrape обновляет данные'
+        default: test
         type: choice
-        options:
-          - scrape
-          - test
-      group:
-        description: 'Номер группы (0-4), только для режима scrape'
-        required: false
-        default: ''
+        options: [test, scrape]
+      section:
+        description: 'Раздел для проверки (id)'
+        default: furniture
+        type: string
+  pull_request:
+
+concurrency:
+  group: 3ddd-scraper-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
 
 jobs:
-  scrape:
+  checks:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
-
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test scraper/*.test.js
+  scrape:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
     permissions:
       contents: write
-
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
         with:
-          node-version: '20'
-
-      - name: Установка puppeteer-core
-        run: npm install puppeteer-core
-        working-directory: scraper
-
-      - name: Путь к системному Chrome
-        run: |
-          CHROME=$(which google-chrome || which chromium-browser || which chromium || echo "")
-          if [ -z "$CHROME" ]; then echo "❌ Chrome не найден!"; exit 1; fi
-          echo "✓ Chrome найден: $CHROME"
-          echo "CHROME_PATH=$CHROME" >> $GITHUB_ENV
-
-      - name: Переопределить группу (если задана вручную)
-        if: ${{ github.event.inputs.group != '' && github.event.inputs.mode != 'test' }}
-        run: |
-          node -e "
-            const fs = require('fs');
-            const p = './dashboard/data/rotation-state.json';
-            const s = fs.existsSync(p) ? JSON.parse(fs.readFileSync(p)) : {};
-            s.currentGroup = parseInt('${{ github.event.inputs.group }}');
-            fs.mkdirSync('./dashboard/data', {recursive:true});
-            fs.writeFileSync(p, JSON.stringify(s, null, 2));
-          "
-
-      - name: Запуск теста (5 моделей)
-        if: ${{ github.event.inputs.mode == 'test' }}
-        run: node scraper/scraper-test.js
-
-      - name: Запуск основного сканера
-        if: ${{ github.event.inputs.mode != 'test' }}
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Live source check (read only)
+        if: inputs.mode == 'test'
+        env:
+          SECTION: ${{ inputs.section }}
+        run: node scraper/scraper.js --smoke "$SECTION"
+      - name: Collect daily sample
+        if: inputs.mode != 'test'
         run: node scraper/scraper.js
-
-      - name: Коммит данных
-        if: ${{ github.event.inputs.mode != 'test' }}
+      - name: Commit and publish
+        if: inputs.mode != 'test'
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "3ddd Bot"
+          git add -- dashboard/data/
+          if git diff --staged --quiet; then exit 0; fi
+          git commit -m "Update 3ddd favorites snapshots"
           git pull --rebase origin main
-          git add dashboard/data/
-          git diff --staged --quiet || git commit -m "📊 Обновление $(date '+%Y-%m-%d') — группа $(cat dashboard/data/rotation-state.json | node -e 'let d="";process.stdin.on("data",c=>d+=c).on("end",()=>console.log(JSON.parse(d).currentGroup||0))')"
-          git push
+          git push origin HEAD:main
