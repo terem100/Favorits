@@ -6,7 +6,7 @@ on:
     paths:
       - 'dashboard/**'
   workflow_run:
-    workflows: ["3ddd Scraper"]
+    workflows: ["3ddd Favorites Daily"]
     types: [completed]
   workflow_dispatch:
 

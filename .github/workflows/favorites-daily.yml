@@ -1,6 +1,9 @@
-name: 3ddd Scraper
+name: 3ddd Favorites Daily
 
 on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/favorites-daily.yml"]
   schedule:
     - cron: '0 3 * * *'
   workflow_dispatch:
