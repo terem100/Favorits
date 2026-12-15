@@ -2,22 +2,24 @@
   "id": "transport",
   "name": "Транспорт",
   "icon": "🚗",
-  "updatedAt": "2026-12-14T11:09:37.325Z",
-  "totalModels": 118,
-  "totalWithFavorites": 5,
+  "updatedAt": "2026-12-15T22:36:18.034Z",
+  "totalModels": 128,
+  "totalWithFavorites": 7,
   "topByFavorites": [
     "kamaz_54901_1",
+    "electrobus_kamaz_6282",
     "lions_coach_efficient_line_silver",
     "porsche_taycan_1",
     "iakhta_4_1",
+    "sinotruk-sitrak-c7h-max",
     "volkswagen-t-roc-r-2027"
   ],
   "subcatStats": {
     "ground-transport": {
       "id": "ground-transport",
       "name": "Наземный транспорт",
-      "totalFavorites": 844,
-      "modelCount": 106,
+      "totalFavorites": 1210,
+      "modelCount": 116,
       "topFavorites": 359,
       "topSlug": "kamaz_54901_1"
     },
@@ -51,10 +53,14 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 297,
-      "scannedAt": "2026-12-14T11:09:25.071Z",
+      "scannedAt": "2026-12-15T22:36:04.990Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:25.071Z",
+          "value": 297
+        },
+        {
+          "date": "2026-12-15T22:36:04.990Z",
           "value": 297
         }
       ]
@@ -71,10 +77,14 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 184,
-      "scannedAt": "2026-12-14T11:09:28.127Z",
+      "scannedAt": "2026-12-15T22:36:11.439Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:28.127Z",
+          "value": 184
+        },
+        {
+          "date": "2026-12-15T22:36:11.439Z",
           "value": 184
         }
       ]
@@ -91,10 +101,14 @@
       "subcatName": "Водный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 61,
-      "scannedAt": "2026-12-14T11:09:31.134Z",
+      "scannedAt": "2026-12-15T22:36:18.034Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:31.134Z",
+          "value": 61
+        },
+        {
+          "date": "2026-12-15T22:36:18.034Z",
           "value": 61
         }
       ]
@@ -149,7 +163,15 @@
       "isFree": false,
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
-      "firstSeenAt": "2026-12-14T11:09:21.920Z"
+      "firstSeenAt": "2026-12-14T11:09:21.920Z",
+      "favorites": 351,
+      "scannedAt": "2026-12-15T22:36:14.791Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-15T22:36:14.791Z",
+          "value": 351
+        }
+      ]
     },
     "rolls-royce-cullinan-mid-poly": {
       "slug": "rolls-royce-cullinan-mid-poly",
@@ -185,7 +207,15 @@
       "isFree": false,
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
-      "firstSeenAt": "2026-12-14T11:09:21.920Z"
+      "firstSeenAt": "2026-12-14T11:09:21.920Z",
+      "favorites": 15,
+      "scannedAt": "2026-12-15T22:36:08.202Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-15T22:36:08.202Z",
+          "value": 15
+        }
+      ]
     },
     "cat_forklift_manual_loader_and_warehouse_carts_kit": {
       "slug": "cat_forklift_manual_loader_and_warehouse_carts_kit",
@@ -1494,6 +1524,126 @@
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z"
+    },
+    "gac-aion-ut": {
+      "slug": "gac-aion-ut",
+      "url": "https://3ddd.ru/3dmodels/show/gac-aion-ut",
+      "name": "GAC Aion UT",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9208/9208909.6ac0f1f8186d5.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-15T22:36:01.335Z"
+    },
+    "nabor_nizkopoligonalnykh_avtomobilei_2": {
+      "slug": "nabor_nizkopoligonalnykh_avtomobilei_2",
+      "url": "https://3ddd.ru/3dmodels/show/nabor_nizkopoligonalnykh_avtomobilei_2",
+      "name": "Набор низкополигональных автомобилей 2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2729/2729080.5e58ff63bae7b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-15T22:36:01.335Z"
+    },
+    "mototsikl_izh_49": {
+      "slug": "mototsikl_izh_49",
+      "url": "https://3ddd.ru/3dmodels/show/mototsikl_izh_49",
+      "name": "Мотоцикл Иж-49",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/0108/108303.53b3c0c30c37a.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-15T22:36:01.335Z"
+    },
+    "mercedes_benz_sprinter_ref_2015": {
+      "slug": "mercedes_benz_sprinter_ref_2015",
+      "url": "https://3ddd.ru/3dmodels/show/mercedes_benz_sprinter_ref_2015",
+      "name": "Mercedes-Benz Sprinter Ref 2015",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3321/3321813.604e098d4b844.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-15T22:36:01.335Z"
+    },
+    "lamborghini_revuelto_2023_1": {
+      "slug": "lamborghini_revuelto_2023_1",
+      "url": "https://3ddd.ru/3dmodels/show/lamborghini_revuelto_2023_1",
+      "name": "Lamborghini Revuelto 2023",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5196/5196476.644b3a27363df.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-15T22:36:01.335Z"
+    },
+    "man_tgm": {
+      "slug": "man_tgm",
+      "url": "https://3ddd.ru/3dmodels/show/man_tgm",
+      "name": "MAN TGM",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6078/6078935.65a2c2732a0ad.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-15T22:36:01.335Z"
+    },
+    "jetour_t2": {
+      "slug": "jetour_t2",
+      "url": "https://3ddd.ru/3dmodels/show/jetour_t2",
+      "name": "Jetour T2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7773/7773458.684d9a637ee31.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-15T22:36:01.335Z"
+    },
+    "toyota-sequoia-2027": {
+      "slug": "toyota-sequoia-2027",
+      "url": "https://3ddd.ru/3dmodels/show/toyota-sequoia-2027",
+      "name": "Toyota Sequoia 2027",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9432/9432559.6b20bc2c53026.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-15T22:36:01.335Z"
+    },
+    "ford-escape-ecoboost-245-2020": {
+      "slug": "ford-escape-ecoboost-245-2020",
+      "url": "https://3ddd.ru/3dmodels/show/ford-escape-ecoboost-245-2020",
+      "name": "Ford Escape EcoBoost 245 2020",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9435/9435571.6b21a20301bb8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-15T22:36:01.335Z"
+    },
+    "mercedes-benz-cls-500-c218-palladium-silver": {
+      "slug": "mercedes-benz-cls-500-c218-palladium-silver",
+      "url": "https://3ddd.ru/3dmodels/show/mercedes-benz-cls-500-c218-palladium-silver",
+      "name": "Mercedes-Benz CLS 500 C218 | Palladium Silver",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9434/9434301.6b214ea122e69.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-15T22:36:01.335Z"
     }
   },
   "sampledToday": 5

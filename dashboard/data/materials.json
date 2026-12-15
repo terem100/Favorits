@@ -2,46 +2,47 @@
   "id": "materials",
   "name": "Материалы",
   "icon": "🎨",
-  "updatedAt": "2026-12-14T11:10:01.153Z",
-  "totalModels": 120,
-  "totalWithFavorites": 5,
+  "updatedAt": "2026-12-15T22:36:42.639Z",
+  "totalModels": 138,
+  "totalWithFavorites": 6,
   "topByFavorites": [
     "plitka_medina_kerama_maratstsi",
     "metlakhskaia-plitka-petergof-oktagon",
     "kollektsiia-plitki-mazhorel-ot-kerama-marazzi",
     "dub-kazella-egger",
+    "brushed-metal-materials-01",
     "egger-dub-kasella"
   ],
   "subcatStats": {
     "material-tile": {
       "id": "material-tile",
       "name": "Кафель, плитка",
-      "totalFavorites": 861,
-      "modelCount": 44,
-      "topFavorites": 343,
+      "totalFavorites": 862,
+      "modelCount": 49,
+      "topFavorites": 344,
       "topSlug": "plitka_medina_kerama_maratstsi"
     },
     "material-wood": {
       "id": "material-wood",
       "name": "Дерево",
-      "totalFavorites": 243,
-      "modelCount": 18,
-      "topFavorites": 141,
+      "totalFavorites": 246,
+      "modelCount": 20,
+      "topFavorites": 143,
       "topSlug": "dub-kazella-egger"
     },
     "material-metal": {
       "id": "material-metal",
       "name": "Металл",
-      "totalFavorites": 0,
-      "modelCount": 16,
-      "topFavorites": 0,
-      "topSlug": null
+      "totalFavorites": 109,
+      "modelCount": 23,
+      "topFavorites": 109,
+      "topSlug": "brushed-metal-materials-01"
     },
     "material-stone": {
       "id": "material-stone",
       "name": "Камень",
       "totalFavorites": 0,
-      "modelCount": 34,
+      "modelCount": 38,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -74,12 +75,16 @@
       "subcat": "material-tile",
       "subcatName": "Кафель, плитка",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
-      "favorites": 343,
-      "scannedAt": "2026-12-14T11:09:48.916Z",
+      "favorites": 344,
+      "scannedAt": "2026-12-15T22:36:29.992Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:48.916Z",
           "value": 343
+        },
+        {
+          "date": "2026-12-15T22:36:29.992Z",
+          "value": 344
         }
       ]
     },
@@ -94,12 +99,16 @@
       "subcat": "material-wood",
       "subcatName": "Дерево",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
-      "favorites": 141,
-      "scannedAt": "2026-12-14T11:09:52.109Z",
+      "favorites": 143,
+      "scannedAt": "2026-12-15T22:36:33.085Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:52.109Z",
           "value": 141
+        },
+        {
+          "date": "2026-12-15T22:36:33.085Z",
+          "value": 143
         }
       ]
     },
@@ -114,12 +123,16 @@
       "subcat": "material-wood",
       "subcatName": "Дерево",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
-      "favorites": 102,
-      "scannedAt": "2026-12-14T11:09:55.128Z",
+      "favorites": 103,
+      "scannedAt": "2026-12-15T22:36:36.296Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:55.128Z",
           "value": 102
+        },
+        {
+          "date": "2026-12-15T22:36:36.296Z",
+          "value": 103
         }
       ]
     },
@@ -135,10 +148,14 @@
       "subcatName": "Кафель, плитка",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
       "favorites": 233,
-      "scannedAt": "2026-12-14T11:09:58.141Z",
+      "scannedAt": "2026-12-15T22:36:42.639Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:58.141Z",
+          "value": 233
+        },
+        {
+          "date": "2026-12-15T22:36:42.639Z",
           "value": 233
         }
       ]
@@ -173,7 +190,15 @@
       "isFree": false,
       "subcat": "material-metal",
       "subcatName": "Металл",
-      "firstSeenAt": "2026-12-14T11:09:45.898Z"
+      "firstSeenAt": "2026-12-14T11:09:45.898Z",
+      "favorites": 109,
+      "scannedAt": "2026-12-15T22:36:39.504Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-15T22:36:39.504Z",
+          "value": 109
+        }
+      ]
     },
     "seamless-wood-materials-02-exotica-02": {
       "slug": "seamless-wood-materials-02-exotica-02",
@@ -1542,6 +1567,222 @@
       "subcat": "material-stone",
       "subcatName": "Камень",
       "firstSeenAt": "2026-12-14T11:09:45.898Z"
+    },
+    "dekorativnaia_shtukaturka_kameshkovaia_003": {
+      "slug": "dekorativnaia_shtukaturka_kameshkovaia_003",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnaia_shtukaturka_kameshkovaia_003",
+      "name": "Декоративная штукатурка \"Камешковая\" 003",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7260/7260651.676028610ed48.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "346-octagonal-tiles-by-sekelskifte": {
+      "slug": "346-octagonal-tiles-by-sekelskifte",
+      "url": "https://3ddd.ru/3dmodels/show/346-octagonal-tiles-by-sekelskifte",
+      "name": "346 Octagonal Tiles by Sekelskifte",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9097/9097387.6a8f2ad47f69f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "egger-duby": {
+      "slug": "egger-duby",
+      "url": "https://3ddd.ru/3dmodels/show/egger-duby",
+      "name": "Egger Дубы",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9152/9152507.6aa876896fd2a.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "perforirovannaia-panel": {
+      "slug": "perforirovannaia-panel",
+      "url": "https://3ddd.ru/3dmodels/show/perforirovannaia-panel",
+      "name": "Перфорированная панель",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8135/8135077.68ee4cf726177.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "plitka_kabanchik_udlinennyi_5kh41_sm": {
+      "slug": "plitka_kabanchik_udlinennyi_5kh41_sm",
+      "url": "https://3ddd.ru/3dmodels/show/plitka_kabanchik_udlinennyi_5kh41_sm",
+      "name": "Плитка Кабанчик Удлиненный 5х41 см",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7801/7801719.685acba7bbf48.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "3d_marble_mosaic_tiles": {
+      "slug": "3d_marble_mosaic_tiles",
+      "url": "https://3ddd.ru/3dmodels/show/3d_marble_mosaic_tiles",
+      "name": "3D marble mosaic tiles",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7172/7172503.6734d1e90cff9.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "besshovnyi_material_dekorativnaia_oblitsovochnaia_shtukaturka_venetsianka": {
+      "slug": "besshovnyi_material_dekorativnaia_oblitsovochnaia_shtukaturka_venetsianka",
+      "url": "https://3ddd.ru/3dmodels/show/besshovnyi_material_dekorativnaia_oblitsovochnaia_shtukaturka_venetsianka",
+      "name": "Бесшовный материал декоративная облицовочная штукатурка венецианка",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7107/7107148.671670af43b78.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "material-travertina-01-besshovnaia-tekstura": {
+      "slug": "material-travertina-01-besshovnaia-tekstura",
+      "url": "https://3ddd.ru/3dmodels/show/material-travertina-01-besshovnaia-tekstura",
+      "name": "Материал травертина 01. Бесшовная текстура",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8438/8438990.6976653755149.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "keramicheskaia-plitka-metlaha-diana": {
+      "slug": "keramicheskaia-plitka-metlaha-diana",
+      "url": "https://3ddd.ru/3dmodels/show/keramicheskaia-plitka-metlaha-diana",
+      "name": "керамическая плитка Metlaha Diana",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8818/8818837.6a15f1d6e074b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "besshovnyi-metallicheskii-kovannyi-riflenyi-volnoobraznyi-relefnyi-chekannyi-miatyi-rebristyi-listovoi-material-1": {
+      "slug": "besshovnyi-metallicheskii-kovannyi-riflenyi-volnoobraznyi-relefnyi-chekannyi-miatyi-rebristyi-listovoi-material-1",
+      "url": "https://3ddd.ru/3dmodels/show/besshovnyi-metallicheskii-kovannyi-riflenyi-volnoobraznyi-relefnyi-chekannyi-miatyi-rebristyi-listovoi-material-1",
+      "name": "Бесшовный металлический кованный рифленый волнообразный рельефный чеканный мятый ребристый листовой материал",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9435/9435889.6b21ba342cac2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "besshovnyi-metallicheskii-kovannyi-riflenyi-relefnyi-chekannyi-miatyi-rebristyi-listovoi-material-1": {
+      "slug": "besshovnyi-metallicheskii-kovannyi-riflenyi-relefnyi-chekannyi-miatyi-rebristyi-listovoi-material-1",
+      "url": "https://3ddd.ru/3dmodels/show/besshovnyi-metallicheskii-kovannyi-riflenyi-relefnyi-chekannyi-miatyi-rebristyi-listovoi-material-1",
+      "name": "Бесшовный металлический кованный рифленый рельефный чеканный мятый ребристый листовой материал",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9434/9434276.6b214c411ec1e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "material-metall-besshovnyi-60": {
+      "slug": "material-metall-besshovnyi-60",
+      "url": "https://3ddd.ru/3dmodels/show/material-metall-besshovnyi-60",
+      "name": "Материал металл бесшовный 60",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429303.6b1fbe21e027f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "material-metall-besshovnyi-59": {
+      "slug": "material-metall-besshovnyi-59",
+      "url": "https://3ddd.ru/3dmodels/show/material-metall-besshovnyi-59",
+      "name": "Материал металл бесшовный 59",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429271.6b1fbccb7deda.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "wood-texture-set-124": {
+      "slug": "wood-texture-set-124",
+      "url": "https://3ddd.ru/3dmodels/show/wood-texture-set-124",
+      "name": "Wood Texture Set 124",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433864.6b2128ebda259.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "plaster-material-252": {
+      "slug": "plaster-material-252",
+      "url": "https://3ddd.ru/3dmodels/show/plaster-material-252",
+      "name": "Plaster Material 252",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429042.6b1fa56366131.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "tile-material-169": {
+      "slug": "tile-material-169",
+      "url": "https://3ddd.ru/3dmodels/show/tile-material-169",
+      "name": "Tile Material 169",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9428/9428935.6b1f9c7e363cb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "material-metall-besshovnyi-56": {
+      "slug": "material-metall-besshovnyi-56",
+      "url": "https://3ddd.ru/3dmodels/show/material-metall-besshovnyi-56",
+      "name": "Материал металл бесшовный 56",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9426/9426478.6b1ea9c842be4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
+    },
+    "besshovnyi-metallicheskii-kovannyi-riflenyi-volnoobraznyi-relefnyi-chekannyi-miatyi-rebristyi-listovoi-material": {
+      "slug": "besshovnyi-metallicheskii-kovannyi-riflenyi-volnoobraznyi-relefnyi-chekannyi-miatyi-rebristyi-listovoi-material",
+      "url": "https://3ddd.ru/3dmodels/show/besshovnyi-metallicheskii-kovannyi-riflenyi-volnoobraznyi-relefnyi-chekannyi-miatyi-rebristyi-listovoi-material",
+      "name": "Бесшовный металлический кованный рифленый волнообразный рельефный чеканный мятый ребристый листовой материал",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429990.6b1feac603ea5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-15T22:36:26.612Z"
     }
   },
   "sampledToday": 5

@@ -2,10 +2,11 @@
   "id": "other",
   "name": "Другие модели",
   "icon": "📦",
-  "updatedAt": "2026-12-14T11:10:49.820Z",
-  "totalModels": 120,
-  "totalWithFavorites": 5,
+  "updatedAt": "2026-12-15T22:37:32.089Z",
+  "totalModels": 179,
+  "totalWithFavorites": 6,
   "topByFavorites": [
+    "mebelnye-ruchki-s-aliexpress",
     "panoramnye-okna",
     "stsena-sbornaia-s-oborudovaniem",
     "nabor-gladilnykh-dosok",
@@ -16,18 +17,18 @@
     "sports": {
       "id": "sports",
       "name": "Спорт",
-      "totalFavorites": 122,
-      "modelCount": 16,
-      "topFavorites": 70,
+      "totalFavorites": 126,
+      "modelCount": 19,
+      "topFavorites": 73,
       "topSlug": "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree"
     },
     "miscellaneous-objects": {
       "id": "miscellaneous-objects",
       "name": "Разное",
-      "totalFavorites": 410,
-      "modelCount": 19,
-      "topFavorites": 228,
-      "topSlug": "stsena-sbornaia-s-oborudovaniem"
+      "totalFavorites": 695,
+      "modelCount": 21,
+      "topFavorites": 280,
+      "topSlug": "mebelnye-ruchki-s-aliexpress"
     },
     "windows": {
       "id": "windows",
@@ -41,7 +42,7 @@
       "id": "restaurants",
       "name": "Ресторан",
       "totalFavorites": 0,
-      "modelCount": 6,
+      "modelCount": 8,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -49,7 +50,7 @@
       "id": "doors",
       "name": "Двери",
       "totalFavorites": 0,
-      "modelCount": 17,
+      "modelCount": 27,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -65,7 +66,7 @@
       "id": "beauty-salons",
       "name": "Салон красоты",
       "totalFavorites": 0,
-      "modelCount": 2,
+      "modelCount": 3,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -73,7 +74,7 @@
       "id": "fireplaces",
       "name": "Камин",
       "totalFavorites": 0,
-      "modelCount": 5,
+      "modelCount": 7,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -81,7 +82,7 @@
       "id": "shops",
       "name": "Магазин",
       "totalFavorites": 0,
-      "modelCount": 42,
+      "modelCount": 77,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -89,7 +90,7 @@
       "id": "staircases",
       "name": "Лестницы",
       "totalFavorites": 0,
-      "modelCount": 2,
+      "modelCount": 3,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -97,7 +98,7 @@
       "id": "creatures",
       "name": "Живые существа",
       "totalFavorites": 0,
-      "modelCount": 2,
+      "modelCount": 5,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -122,12 +123,16 @@
       "subcat": "sports",
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 52,
-      "scannedAt": "2026-12-14T11:10:37.680Z",
+      "favorites": 53,
+      "scannedAt": "2026-12-15T22:37:19.370Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:37.680Z",
           "value": 52
+        },
+        {
+          "date": "2026-12-15T22:37:19.370Z",
+          "value": 53
         }
       ]
     },
@@ -142,12 +147,16 @@
       "subcat": "sports",
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 70,
-      "scannedAt": "2026-12-14T11:10:40.703Z",
+      "favorites": 73,
+      "scannedAt": "2026-12-15T22:37:22.638Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:40.703Z",
           "value": 70
+        },
+        {
+          "date": "2026-12-15T22:37:22.638Z",
+          "value": 73
         }
       ]
     },
@@ -162,12 +171,16 @@
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 182,
-      "scannedAt": "2026-12-14T11:10:43.685Z",
+      "favorites": 183,
+      "scannedAt": "2026-12-15T22:37:25.888Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:43.685Z",
           "value": 182
+        },
+        {
+          "date": "2026-12-15T22:37:25.888Z",
+          "value": 183
         }
       ]
     },
@@ -182,12 +195,16 @@
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 228,
-      "scannedAt": "2026-12-14T11:10:46.777Z",
+      "favorites": 232,
+      "scannedAt": "2026-12-15T22:37:32.089Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:46.777Z",
           "value": 228
+        },
+        {
+          "date": "2026-12-15T22:37:32.089Z",
+          "value": 232
         }
       ]
     },
@@ -221,7 +238,15 @@
       "isFree": false,
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
-      "firstSeenAt": "2026-12-14T11:10:34.672Z"
+      "firstSeenAt": "2026-12-14T11:10:34.672Z",
+      "favorites": 280,
+      "scannedAt": "2026-12-15T22:37:28.975Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-15T22:37:28.975Z",
+          "value": 280
+        }
+      ]
     },
     "mramornye-mebelnye-ruchki-touchstone": {
       "slug": "mramornye-mebelnye-ruchki-touchstone",
@@ -1590,6 +1615,714 @@
       "subcat": "shops",
       "subcatName": "Магазин",
       "firstSeenAt": "2026-12-14T11:10:34.672Z"
+    },
+    "fireplace-jt-1522": {
+      "slug": "fireplace-jt-1522",
+      "url": "https://3ddd.ru/3dmodels/show/fireplace-jt-1522",
+      "name": "Fireplace jt 1522",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8822/8822180.6a17621b5cbaf.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fireplaces",
+      "subcatName": "Камин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "volhovec_rift_doors_1": {
+      "slug": "volhovec_rift_doors_1",
+      "url": "https://3ddd.ru/3dmodels/show/volhovec_rift_doors_1",
+      "name": "Volhovec Rift Doors",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6728/6728248.6684e0e49aec8.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "art-deco-sliding-door-glass-door": {
+      "slug": "art-deco-sliding-door-glass-door",
+      "url": "https://3ddd.ru/3dmodels/show/art-deco-sliding-door-glass-door",
+      "name": "Art deco sliding door- glass door",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8324/8324288.693f9679bf9a6.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "nohrd_wooden_fitness_equipment_set": {
+      "slug": "nohrd_wooden_fitness_equipment_set",
+      "url": "https://3ddd.ru/3dmodels/show/nohrd_wooden_fitness_equipment_set",
+      "name": "Nohrd Wooden Fitness Equipment Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8229/8229770.69171d0cb497b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "vkhodnaia_dver_staleks_modern_35": {
+      "slug": "vkhodnaia_dver_staleks_modern_35",
+      "url": "https://3ddd.ru/3dmodels/show/vkhodnaia_dver_staleks_modern_35",
+      "name": "Входная дверь staleks modern 35",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7562/7562472.67f16d4983196.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "neitralnoe-oborudovanie-dlia-restoranov-i-kafe-razdelochnyi-stol-1": {
+      "slug": "neitralnoe-oborudovanie-dlia-restoranov-i-kafe-razdelochnyi-stol-1",
+      "url": "https://3ddd.ru/3dmodels/show/neitralnoe-oborudovanie-dlia-restoranov-i-kafe-razdelochnyi-stol-1",
+      "name": "Нейтральное оборудование для ресторанов и кафе, разделочный стол",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8295/8295669.6932c1477c8b2.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "outdoor-food-4-1": {
+      "slug": "outdoor-food-4-1",
+      "url": "https://3ddd.ru/3dmodels/show/outdoor-food-4-1",
+      "name": "Outdoor food 4",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8622/8622278.69bd774df2b8a.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "sauna-s-pechiu-iki-monolith-s-mozhzhevelovym-panno": {
+      "slug": "sauna-s-pechiu-iki-monolith-s-mozhzhevelovym-panno",
+      "url": "https://3ddd.ru/3dmodels/show/sauna-s-pechiu-iki-monolith-s-mozhzhevelovym-panno",
+      "name": "Сауна с печью IKI Monolith, с можжевеловым панно",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8636/8636330.69c46d9b6b687.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "rimadesio-air-syncro-doors": {
+      "slug": "rimadesio-air-syncro-doors",
+      "url": "https://3ddd.ru/3dmodels/show/rimadesio-air-syncro-doors",
+      "name": "Rimadesio Air Syncro doors",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9306/9306605.6ae9f873421a3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "1507-dveri-024-marc": {
+      "slug": "1507-dveri-024-marc",
+      "url": "https://3ddd.ru/3dmodels/show/1507-dveri-024-marc",
+      "name": "1507.Двери 024 Marc",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9346/9346598.6afb6b1d13916.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "olympic_size_competition_swimming_pool_1": {
+      "slug": "olympic_size_competition_swimming_pool_1",
+      "url": "https://3ddd.ru/3dmodels/show/olympic_size_competition_swimming_pool_1",
+      "name": "Olympic-size competition swimming pool",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2696/2696562.5e372b821ba2d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "flower_shop_refrigerated_display": {
+      "slug": "flower_shop_refrigerated_display",
+      "url": "https://3ddd.ru/3dmodels/show/flower_shop_refrigerated_display",
+      "name": "Flower Shop-refrigerated display",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2547/2547734.5d7b56aed2dd7.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "begushchii-muzhchina-v-sportivnom-kostiume": {
+      "slug": "begushchii-muzhchina-v-sportivnom-kostiume",
+      "url": "https://3ddd.ru/3dmodels/show/begushchii-muzhchina-v-sportivnom-kostiume",
+      "name": "Бегущий мужчина в спортивном костюме",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9432/9432201.6b206bfd6bae2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "massazhnyi-stol-v1": {
+      "slug": "massazhnyi-stol-v1",
+      "url": "https://3ddd.ru/3dmodels/show/massazhnyi-stol-v1",
+      "name": "Массажный Стол V1",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9430/9430638.6b200baa4ec82.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "beauty-salons",
+      "subcatName": "Салон красоты",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "spiral-modern-stair": {
+      "slug": "spiral-modern-stair",
+      "url": "https://3ddd.ru/3dmodels/show/spiral-modern-stair",
+      "name": "Spiral Modern Stair",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9435/9435851.6b21b8ee0c4be.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "kassa-dlia-iuvelirnogo-butika-s-displeem-pokupatelia": {
+      "slug": "kassa-dlia-iuvelirnogo-butika-s-displeem-pokupatelia",
+      "url": "https://3ddd.ru/3dmodels/show/kassa-dlia-iuvelirnogo-butika-s-displeem-pokupatelia",
+      "name": "Касса для ювелирного бутика с дисплеем покупателя",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431693.6b203d071408e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "fireplace-no42": {
+      "slug": "fireplace-no42",
+      "url": "https://3ddd.ru/3dmodels/show/fireplace-no42",
+      "name": "Fireplace No42",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431278.6b203207d8b42.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fireplaces",
+      "subcatName": "Камин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "stend-dlia-dvenadtsati-kruglykh-obraztsov-keramiki": {
+      "slug": "stend-dlia-dvenadtsati-kruglykh-obraztsov-keramiki",
+      "url": "https://3ddd.ru/3dmodels/show/stend-dlia-dvenadtsati-kruglykh-obraztsov-keramiki",
+      "name": "Стенд для двенадцати круглых образцов керамики",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431157.6b202aa51456d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "kassa-dlia-tsvetochnogo-magazina-s-terminalom-oplaty": {
+      "slug": "kassa-dlia-tsvetochnogo-magazina-s-terminalom-oplaty",
+      "url": "https://3ddd.ru/3dmodels/show/kassa-dlia-tsvetochnogo-magazina-s-terminalom-oplaty",
+      "name": "Касса для цветочного магазина с терминалом оплаты",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429846.6b1fe08ae2269.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "kassa-dlia-kafe-morozhenogo-s-sensornym-terminalom": {
+      "slug": "kassa-dlia-kafe-morozhenogo-s-sensornym-terminalom",
+      "url": "https://3ddd.ru/3dmodels/show/kassa-dlia-kafe-morozhenogo-s-sensornym-terminalom",
+      "name": "Касса для кафе-мороженого с сенсорным терминалом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429502.6b1fc7f0873bf.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "mobilnyi-stend-dlia-plitki-na-chetyriokh-koliosakh": {
+      "slug": "mobilnyi-stend-dlia-plitki-na-chetyriokh-koliosakh",
+      "url": "https://3ddd.ru/3dmodels/show/mobilnyi-stend-dlia-plitki-na-chetyriokh-koliosakh",
+      "name": "Мобильный стенд для плитки на четырёх колёсах",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429419.6b1fc3e4284e0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "vystavochnyi-stend-s-nastennymi-kotlami": {
+      "slug": "vystavochnyi-stend-s-nastennymi-kotlami",
+      "url": "https://3ddd.ru/3dmodels/show/vystavochnyi-stend-s-nastennymi-kotlami",
+      "name": "Выставочный стенд с настенными котлами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429355.6b1fc11687a73.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "stend-s-tremia-paneliami-dekorativnoi-plitki": {
+      "slug": "stend-s-tremia-paneliami-dekorativnoi-plitki",
+      "url": "https://3ddd.ru/3dmodels/show/stend-s-tremia-paneliami-dekorativnoi-plitki",
+      "name": "Стенд с тремя панелями декоративной плитки",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429341.6b1fc097bc12b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "spiralnaia-stoika-dlia-18-obraztsov-plitki": {
+      "slug": "spiralnaia-stoika-dlia-18-obraztsov-plitki",
+      "url": "https://3ddd.ru/3dmodels/show/spiralnaia-stoika-dlia-18-obraztsov-plitki",
+      "name": "Спиральная стойка для 18 образцов плитки",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429112.6b1faba96134e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "veernyi-stend-dlia-deviati-obraztsov-keramogranita": {
+      "slug": "veernyi-stend-dlia-deviati-obraztsov-keramogranita",
+      "url": "https://3ddd.ru/3dmodels/show/veernyi-stend-dlia-deviati-obraztsov-keramogranita",
+      "name": "Веерный стенд для девяти образцов керамогранита",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429105.6b1faba3a4669.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "stend-dlia-plitki-s-rakovinoi-iz-keramogranita": {
+      "slug": "stend-dlia-plitki-s-rakovinoi-iz-keramogranita",
+      "url": "https://3ddd.ru/3dmodels/show/stend-dlia-plitki-s-rakovinoi-iz-keramogranita",
+      "name": "Стенд для плитки с раковиной из керамогранита",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429091.6b1fab8e19be9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "vystavochnyi-stend-vodianogo-tioplogo-pola": {
+      "slug": "vystavochnyi-stend-vodianogo-tioplogo-pola",
+      "url": "https://3ddd.ru/3dmodels/show/vystavochnyi-stend-vodianogo-tioplogo-pola",
+      "name": "Выставочный стенд водяного тёплого пола",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429021.6b1fa3d29007a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "diagonalnaia-stoika-dlia-deviati-kvadratnykh-plit": {
+      "slug": "diagonalnaia-stoika-dlia-deviati-kvadratnykh-plit",
+      "url": "https://3ddd.ru/3dmodels/show/diagonalnaia-stoika-dlia-deviati-kvadratnykh-plit",
+      "name": "Диагональная стойка для девяти квадратных плит",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9427/9427690.6b1ef183ae5ae.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "stend-dlia-plitki-v-forme-kruga": {
+      "slug": "stend-dlia-plitki-v-forme-kruga",
+      "url": "https://3ddd.ru/3dmodels/show/stend-dlia-plitki-v-forme-kruga",
+      "name": "Стенд для плитки в форме круга",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9427/9427343.6b1eddbce32fd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "stend-dlia-mozaiki-s-fragmentom-borta-basseina": {
+      "slug": "stend-dlia-mozaiki-s-fragmentom-borta-basseina",
+      "url": "https://3ddd.ru/3dmodels/show/stend-dlia-mozaiki-s-fragmentom-borta-basseina",
+      "name": "Стенд для мозаики с фрагментом борта бассейна",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431164.6b202ad2964f1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "povorotnyi-stend-s-obraztsami-kamnia-v-kruglom-proiome": {
+      "slug": "povorotnyi-stend-s-obraztsami-kamnia-v-kruglom-proiome",
+      "url": "https://3ddd.ru/3dmodels/show/povorotnyi-stend-s-obraztsami-kamnia-v-kruglom-proiome",
+      "name": "Поворотный стенд с образцами камня в круглом проёме",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429412.6b1fc3e3aae99.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "izognutyi-stend-dlia-mozaiki-s-volnoobraznym-uzorom": {
+      "slug": "izognutyi-stend-dlia-mozaiki-s-volnoobraznym-uzorom",
+      "url": "https://3ddd.ru/3dmodels/show/izognutyi-stend-dlia-mozaiki-s-volnoobraznym-uzorom",
+      "name": "Изогнутый стенд для мозаики с волнообразным узором",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429405.6b1fc3e1ce5f2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "woman-with-headphones-and-smartphone": {
+      "slug": "woman-with-headphones-and-smartphone",
+      "url": "https://3ddd.ru/3dmodels/show/woman-with-headphones-and-smartphone",
+      "name": "Woman with Headphones and Smartphone",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429243.6b1fbaec48ae8.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "stylish-woman-in-bermuda-shorts-with-smartphone": {
+      "slug": "stylish-woman-in-bermuda-shorts-with-smartphone",
+      "url": "https://3ddd.ru/3dmodels/show/stylish-woman-in-bermuda-shorts-with-smartphone",
+      "name": "Stylish Woman in Bermuda Shorts with Smartphone",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429196.6b1fb53818d70.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "dveri-academy-era-gf4-gf6": {
+      "slug": "dveri-academy-era-gf4-gf6",
+      "url": "https://3ddd.ru/3dmodels/show/dveri-academy-era-gf4-gf6",
+      "name": "Двери Academy Era GF4 & GF6",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429186.6b1fb4238867f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "nastennyi-stend-dlia-plitki-v-forme-rybei-cheshui": {
+      "slug": "nastennyi-stend-dlia-plitki-v-forme-rybei-cheshui",
+      "url": "https://3ddd.ru/3dmodels/show/nastennyi-stend-dlia-plitki-v-forme-rybei-cheshui",
+      "name": "Настенный стенд для плитки в форме рыбьей чешуи",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429100.6b1fab90af79a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "dveri-academy-era-pf3-i-sv3": {
+      "slug": "dveri-academy-era-pf3-i-sv3",
+      "url": "https://3ddd.ru/3dmodels/show/dveri-academy-era-pf3-i-sv3",
+      "name": "Двери Academy Era PF3 и SV3",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429070.6b1faa2c51bf4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "potolochnyi-podvesnoi-komplekt": {
+      "slug": "potolochnyi-podvesnoi-komplekt",
+      "url": "https://3ddd.ru/3dmodels/show/potolochnyi-podvesnoi-komplekt",
+      "name": "Потолочный подвесной комплект",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9428/9428312.6b1f1db342067.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "interior-door-08": {
+      "slug": "interior-door-08",
+      "url": "https://3ddd.ru/3dmodels/show/interior-door-08",
+      "name": "Interior Door 08",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9418/9418422.6b1ad4ffe81cc.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "stend-kaminnoi-oblitsovki-s-bordovoi-plitkoi": {
+      "slug": "stend-kaminnoi-oblitsovki-s-bordovoi-plitkoi",
+      "url": "https://3ddd.ru/3dmodels/show/stend-kaminnoi-oblitsovki-s-bordovoi-plitkoi",
+      "name": "Стенд каминной облицовки с бордовой плиткой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431149.6b202a452c53a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "stend-dlia-plitki-s-azhurnoi-peregorodkoi-iz-terrakoty": {
+      "slug": "stend-dlia-plitki-s-azhurnoi-peregorodkoi-iz-terrakoty",
+      "url": "https://3ddd.ru/3dmodels/show/stend-dlia-plitki-s-azhurnoi-peregorodkoi-iz-terrakoty",
+      "name": "Стенд для плитки с ажурной перегородкой из терракоты",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431141.6b202a26a0260.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "stend-dlia-oniksa-i-relefnoi-plitki-v-stile-ar-deko": {
+      "slug": "stend-dlia-oniksa-i-relefnoi-plitki-v-stile-ar-deko",
+      "url": "https://3ddd.ru/3dmodels/show/stend-dlia-oniksa-i-relefnoi-plitki-v-stile-ar-deko",
+      "name": "Стенд для оникса и рельефной плитки в стиле ар-деко",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431078.6b2026224cb39.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "stend-dlia-plitki-s-peizazhnym-panno-v-dubovoi-rame": {
+      "slug": "stend-dlia-plitki-s-peizazhnym-panno-v-dubovoi-rame",
+      "url": "https://3ddd.ru/3dmodels/show/stend-dlia-plitki-s-peizazhnym-panno-v-dubovoi-rame",
+      "name": "Стенд для плитки с пейзажным панно в дубовой раме",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429348.6b1fc09f8ae5a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "interior-door-05": {
+      "slug": "interior-door-05",
+      "url": "https://3ddd.ru/3dmodels/show/interior-door-05",
+      "name": "Interior Door 05",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9418/9418369.6b1ad18b9bfa3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "kassa-magazina-parfiumerii-s-sensornym-terminalom": {
+      "slug": "kassa-magazina-parfiumerii-s-sensornym-terminalom",
+      "url": "https://3ddd.ru/3dmodels/show/kassa-magazina-parfiumerii-s-sensornym-terminalom",
+      "name": "Касса магазина парфюмерии с сенсорным терминалом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429138.6b1fadd301479.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "stend-dlia-plitki-s-chetyrmia-povorotnymi-prizmami": {
+      "slug": "stend-dlia-plitki-s-chetyrmia-povorotnymi-prizmami",
+      "url": "https://3ddd.ru/3dmodels/show/stend-dlia-plitki-s-chetyrmia-povorotnymi-prizmami",
+      "name": "Стенд для плитки с четырьмя поворотными призмами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429078.6b1fab2ede04a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "door-10": {
+      "slug": "door-10",
+      "url": "https://3ddd.ru/3dmodels/show/door-10",
+      "name": "Door",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433533.6b21131ae80a1.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "stend-dlia-plitki-s-18-lotkami": {
+      "slug": "stend-dlia-plitki-s-18-lotkami",
+      "url": "https://3ddd.ru/3dmodels/show/stend-dlia-plitki-s-18-lotkami",
+      "name": "Стенд для плитки с 18 лотками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9427/9427676.6b1ef119568ea.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "svetlaia-kassa-s-terminalom-na-stoike": {
+      "slug": "svetlaia-kassa-s-terminalom-na-stoike",
+      "url": "https://3ddd.ru/3dmodels/show/svetlaia-kassa-s-terminalom-na-stoike",
+      "name": "Светлая касса с терминалом на стойке",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9427/9427665.6b1ef1019ad22.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "razdvizhnaia-vitrina-dlia-plitki-s-piatiu-paneliami": {
+      "slug": "razdvizhnaia-vitrina-dlia-plitki-s-piatiu-paneliami",
+      "url": "https://3ddd.ru/3dmodels/show/razdvizhnaia-vitrina-dlia-plitki-s-piatiu-paneliami",
+      "name": "Раздвижная витрина для плитки с пятью панелями",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9427/9427612.6b1eef1ee0197.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "kassa-dlia-produktovogo-magazina-s-vesami": {
+      "slug": "kassa-dlia-produktovogo-magazina-s-vesami",
+      "url": "https://3ddd.ru/3dmodels/show/kassa-dlia-produktovogo-magazina-s-vesami",
+      "name": "Касса для продуктового магазина с весами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9427/9427336.6b1eddb1d5dad.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "kassa-dlia-butika-s-ekranom-oplaty": {
+      "slug": "kassa-dlia-butika-s-ekranom-oplaty",
+      "url": "https://3ddd.ru/3dmodels/show/kassa-dlia-butika-s-ekranom-oplaty",
+      "name": "Касса для бутика с экраном оплаты",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9427/9427329.6b1edd74e34f0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "stend-lestnichnoi-plitki-s-ornamentom": {
+      "slug": "stend-lestnichnoi-plitki-s-ornamentom",
+      "url": "https://3ddd.ru/3dmodels/show/stend-lestnichnoi-plitki-s-ornamentom",
+      "name": "Стенд лестничной плитки с орнаментом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9427/9427322.6b1edd6783e1e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "vitrina-dlia-plitki-na-stalnykh-trosakh": {
+      "slug": "vitrina-dlia-plitki-na-stalnykh-trosakh",
+      "url": "https://3ddd.ru/3dmodels/show/vitrina-dlia-plitki-na-stalnykh-trosakh",
+      "name": "Витрина для плитки на стальных тросах",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9427/9427301.6b1edafd0cf6b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "kassa-s-platiozhnym-terminalom-na-stoike": {
+      "slug": "kassa-s-platiozhnym-terminalom-na-stoike",
+      "url": "https://3ddd.ru/3dmodels/show/kassa-s-platiozhnym-terminalom-na-stoike",
+      "name": "Касса с платёжным терминалом на стойке",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9425/9425081.6b1e1d7561615.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "pickleball": {
+      "slug": "pickleball",
+      "url": "https://3ddd.ru/3dmodels/show/pickleball",
+      "name": "Pickleball",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9432/9432302.6b208a785cd0f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "nastennyi-stend-dlia-shestigrannoi-plitki": {
+      "slug": "nastennyi-stend-dlia-shestigrannoi-plitki",
+      "url": "https://3ddd.ru/3dmodels/show/nastennyi-stend-dlia-shestigrannoi-plitki",
+      "name": "Настенный стенд для шестигранной плитки",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9425/9425158.6b1e254fc7299.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "kaskadnaia-stoika-dlia-mramora-i-oniksa": {
+      "slug": "kaskadnaia-stoika-dlia-mramora-i-oniksa",
+      "url": "https://3ddd.ru/3dmodels/show/kaskadnaia-stoika-dlia-mramora-i-oniksa",
+      "name": "Каскадная стойка для мрамора и оникса",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9425/9425107.6b1e2133e67da.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "nastennyi-stend-dlia-mozaiki-s-panno-iz-oniksa": {
+      "slug": "nastennyi-stend-dlia-mozaiki-s-panno-iz-oniksa",
+      "url": "https://3ddd.ru/3dmodels/show/nastennyi-stend-dlia-mozaiki-s-panno-iz-oniksa",
+      "name": "Настенный стенд для мозаики с панно из оникса",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9425/9425067.6b1e1ca492bf6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-15T22:37:16.247Z"
     }
   },
   "sampledToday": 5

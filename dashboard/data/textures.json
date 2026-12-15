@@ -2,10 +2,11 @@
   "id": "textures",
   "name": "Текстуры",
   "icon": "🖼️",
-  "updatedAt": "2026-12-14T11:10:26.033Z",
-  "totalModels": 120,
-  "totalWithFavorites": 5,
+  "updatedAt": "2026-12-15T22:37:07.312Z",
+  "totalModels": 170,
+  "totalWithFavorites": 6,
   "topByFavorites": [
+    "wow-nouvelle",
     "equipe-village",
     "equipe-octagon",
     "metlakhskaia-plitka-keramark",
@@ -16,16 +17,16 @@
     "texture-tile": {
       "id": "texture-tile",
       "name": "Кафель, Плитка",
-      "totalFavorites": 887,
-      "modelCount": 45,
-      "topFavorites": 387,
-      "topSlug": "equipe-village"
+      "totalFavorites": 1297,
+      "modelCount": 54,
+      "topFavorites": 405,
+      "topSlug": "wow-nouvelle"
     },
     "wall-covering": {
       "id": "wall-covering",
       "name": "Стены, обои",
       "totalFavorites": 0,
-      "modelCount": 26,
+      "modelCount": 47,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -33,7 +34,7 @@
       "id": "fabric",
       "name": "Ткань",
       "totalFavorites": 0,
-      "modelCount": 14,
+      "modelCount": 23,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -41,7 +42,7 @@
       "id": "floor-covering",
       "name": "Напольные покрытия",
       "totalFavorites": 0,
-      "modelCount": 17,
+      "modelCount": 23,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -49,7 +50,7 @@
       "id": "texture-stone",
       "name": "Камень",
       "totalFavorites": 0,
-      "modelCount": 6,
+      "modelCount": 7,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -57,7 +58,7 @@
       "id": "texture-wood",
       "name": "Дерево",
       "totalFavorites": 0,
-      "modelCount": 8,
+      "modelCount": 10,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -92,6 +93,22 @@
       "modelCount": 1,
       "topFavorites": 0,
       "topSlug": null
+    },
+    "brick": {
+      "id": "brick",
+      "name": "Кирпич",
+      "totalFavorites": 0,
+      "modelCount": 1,
+      "topFavorites": 0,
+      "topSlug": null
+    },
+    "natural-materials": {
+      "id": "natural-materials",
+      "name": "Органика",
+      "totalFavorites": 0,
+      "modelCount": 1,
+      "topFavorites": 0,
+      "topSlug": null
     }
   },
   "models": {
@@ -106,12 +123,16 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 288,
-      "scannedAt": "2026-12-14T11:10:13.275Z",
+      "favorites": 289,
+      "scannedAt": "2026-12-15T22:36:57.784Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:13.275Z",
           "value": 288
+        },
+        {
+          "date": "2026-12-15T22:36:57.784Z",
+          "value": 289
         }
       ]
     },
@@ -127,10 +148,14 @@
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
       "favorites": 161,
-      "scannedAt": "2026-12-14T11:10:16.306Z",
+      "scannedAt": "2026-12-15T22:37:00.938Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:16.306Z",
+          "value": 161
+        },
+        {
+          "date": "2026-12-15T22:37:00.938Z",
           "value": 161
         }
       ]
@@ -146,12 +171,16 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 387,
-      "scannedAt": "2026-12-14T11:10:19.764Z",
+      "favorites": 389,
+      "scannedAt": "2026-12-15T22:37:07.312Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:19.764Z",
           "value": 387
+        },
+        {
+          "date": "2026-12-15T22:37:07.312Z",
+          "value": 389
         }
       ]
     },
@@ -166,12 +195,16 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 27,
-      "scannedAt": "2026-12-14T11:10:22.888Z",
+      "favorites": 29,
+      "scannedAt": "2026-12-15T22:36:54.423Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:22.888Z",
           "value": 27
+        },
+        {
+          "date": "2026-12-15T22:36:54.423Z",
+          "value": 29
         }
       ]
     },
@@ -205,7 +238,15 @@
       "isFree": false,
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
-      "firstSeenAt": "2026-12-14T11:10:10.204Z"
+      "firstSeenAt": "2026-12-14T11:10:10.204Z",
+      "favorites": 405,
+      "scannedAt": "2026-12-15T22:37:04.135Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-15T22:37:04.135Z",
+          "value": 405
+        }
+      ]
     },
     "equipe-miyako": {
       "slug": "equipe-miyako",
@@ -1574,6 +1615,606 @@
       "subcat": "floor-covering",
       "subcatName": "Напольные покрытия",
       "firstSeenAt": "2026-12-14T11:10:10.204Z"
+    },
+    "wow-grace": {
+      "slug": "wow-grace",
+      "url": "https://3ddd.ru/3dmodels/show/wow-grace",
+      "name": "WOW Grace",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8993/8993065.6a60763c55cae.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "tiles-set-703-metlakhskaia-plitka": {
+      "slug": "tiles-set-703-metlakhskaia-plitka",
+      "url": "https://3ddd.ru/3dmodels/show/tiles-set-703-metlakhskaia-plitka",
+      "name": "Tiles Set 703 Метлахская плитка",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9246/9246979.6ad0653918d34.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "sant-agostino-astral": {
+      "slug": "sant-agostino-astral",
+      "url": "https://3ddd.ru/3dmodels/show/sant-agostino-astral",
+      "name": "Sant Agostino Astral",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9121/9121813.6a9a8b38c9a02.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "equipe_artisan_3": {
+      "slug": "equipe_artisan_3",
+      "url": "https://3ddd.ru/3dmodels/show/equipe_artisan_3",
+      "name": "Equipe Artisan",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6560/6560751.6647ba323a670.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "italon_stellaris_decor_fullpack": {
+      "slug": "italon_stellaris_decor_fullpack",
+      "url": "https://3ddd.ru/3dmodels/show/italon_stellaris_decor_fullpack",
+      "name": "Italon STELLARIS Decor FullPack",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6388/6388232.660e2008af78b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "imola_the_room_2023": {
+      "slug": "imola_the_room_2023",
+      "url": "https://3ddd.ru/3dmodels/show/imola_the_room_2023",
+      "name": "Imola THE ROOM 2023",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6331/6331735.65fb53b96a87e.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "victorian-octagon-tile": {
+      "slug": "victorian-octagon-tile",
+      "url": "https://3ddd.ru/3dmodels/show/victorian-octagon-tile",
+      "name": "Victorian Octagon Tile",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8804/8804751.6a10143ee90e2.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "wood-97-seamless-4k-texture": {
+      "slug": "wood-97-seamless-4k-texture",
+      "url": "https://3ddd.ru/3dmodels/show/wood-97-seamless-4k-texture",
+      "name": "Wood 97 - Seamless 4K Texture",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9428/9428023.6b1f04657b49a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "dekorativnaia-shtukaturka-0179-travertine": {
+      "slug": "dekorativnaia-shtukaturka-0179-travertine",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnaia-shtukaturka-0179-travertine",
+      "name": "Декоративная штукатурка 0179 ! Travertine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431710.6b203d9a5444f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "dekorativnaia-shtukaturka-0178-travertine": {
+      "slug": "dekorativnaia-shtukaturka-0178-travertine",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnaia-shtukaturka-0178-travertine",
+      "name": "Декоративная штукатурка 0178 ! Travertine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431687.6b203cdcc57ed.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "dekorativnaia-shtukaturka-0177-travertine": {
+      "slug": "dekorativnaia-shtukaturka-0177-travertine",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnaia-shtukaturka-0177-travertine",
+      "name": "Декоративная штукатурка 0177 ! Travertine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431664.6b203c0bdb00c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "dekorativnaia-shtukaturka-0176-travertine": {
+      "slug": "dekorativnaia-shtukaturka-0176-travertine",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnaia-shtukaturka-0176-travertine",
+      "name": "Декоративная штукатурка 0176 ! Travertine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431658.6b203bcc42ea1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "1558-dekorativnaia-shtukaturka-0173-travertine": {
+      "slug": "1558-dekorativnaia-shtukaturka-0173-travertine",
+      "url": "https://3ddd.ru/3dmodels/show/1558-dekorativnaia-shtukaturka-0173-travertine",
+      "name": "1558.Декоративная штукатурка 0173 ! Travertine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431582.6b203a49ec365.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "dekorativnaia-shtukaturka-0171-travertine": {
+      "slug": "dekorativnaia-shtukaturka-0171-travertine",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnaia-shtukaturka-0171-travertine",
+      "name": "Декоративная штукатурка 0171 ! Travertine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431536.6b20395635a76.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "dekorativnaia-shtukaturka-0170-travertine": {
+      "slug": "dekorativnaia-shtukaturka-0170-travertine",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnaia-shtukaturka-0170-travertine",
+      "name": "Декоративная штукатурка 0170 ! Travertine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431530.6b20390f63983.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "dekorativnaia-shtukaturka-0169-travertine": {
+      "slug": "dekorativnaia-shtukaturka-0169-travertine",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnaia-shtukaturka-0169-travertine",
+      "name": "Декоративная штукатурка 0169 ! Travertine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431517.6b2038d59e22b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "dekorativnaia-shtukaturka-0167-travertine": {
+      "slug": "dekorativnaia-shtukaturka-0167-travertine",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnaia-shtukaturka-0167-travertine",
+      "name": "Декоративная штукатурка 0167 ! Travertine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431354.6b2036351fcbe.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "fresc-022": {
+      "slug": "fresc-022",
+      "url": "https://3ddd.ru/3dmodels/show/fresc-022",
+      "name": "fresc 022",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9430/9430851.6b2016bd0ca71.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "fresc-018": {
+      "slug": "fresc-018",
+      "url": "https://3ddd.ru/3dmodels/show/fresc-018",
+      "name": "fresc 018",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9430/9430723.6b200ee375836.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "tile-textures-199": {
+      "slug": "tile-textures-199",
+      "url": "https://3ddd.ru/3dmodels/show/tile-textures-199",
+      "name": "Tile Textures _ 199",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9430/9430688.6b200debdf060.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "mrf-bricks-set28": {
+      "slug": "mrf-bricks-set28",
+      "url": "https://3ddd.ru/3dmodels/show/mrf-bricks-set28",
+      "name": "Mrf Bricks set28",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429970.6b1fe9f5f2664.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "brick",
+      "subcatName": "Кирпич",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "christmas-festive-pbr-fabric-fabric-collection-material-083": {
+      "slug": "christmas-festive-pbr-fabric-fabric-collection-material-083",
+      "url": "https://3ddd.ru/3dmodels/show/christmas-festive-pbr-fabric-fabric-collection-material-083",
+      "name": "Christmas Festive PBR Fabric || Fabric Collection || Material 083",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9428/9428767.6b1f867147688.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "christmas-festive-pbr-fabric-fabric-collection-material-081": {
+      "slug": "christmas-festive-pbr-fabric-fabric-collection-material-081",
+      "url": "https://3ddd.ru/3dmodels/show/christmas-festive-pbr-fabric-fabric-collection-material-081",
+      "name": "Christmas Festive PBR Fabric || Fabric Collection || Material 081",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9428/9428735.6b1f7fbda27a4.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "knitted-upholstery-fabric-pack": {
+      "slug": "knitted-upholstery-fabric-pack",
+      "url": "https://3ddd.ru/3dmodels/show/knitted-upholstery-fabric-pack",
+      "name": "Knitted Upholstery Fabric Pack",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9428/9428497.6b1f2b39e9a16.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "neodnorodnaia-trava-material-16k-besshovnyi-pbr": {
+      "slug": "neodnorodnaia-trava-material-16k-besshovnyi-pbr",
+      "url": "https://3ddd.ru/3dmodels/show/neodnorodnaia-trava-material-16k-besshovnyi-pbr",
+      "name": "Неоднородная трава Материал | 16k | Бесшовный | PBR",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431878.6b2048d9a61e8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "dekorativnaia-shtukaturka-0175-travertine": {
+      "slug": "dekorativnaia-shtukaturka-0175-travertine",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnaia-shtukaturka-0175-travertine",
+      "name": "Декоративная штукатурка 0175 ! Travertine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431636.6b203b6b897c0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "dekorativnaia-shtukaturka-0174-travertine": {
+      "slug": "dekorativnaia-shtukaturka-0174-travertine",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnaia-shtukaturka-0174-travertine",
+      "name": "Декоративная штукатурка 0174 ! Travertine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431602.6b203ac94ec01.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "dekorativnaia-shtukaturka-0168-travertine": {
+      "slug": "dekorativnaia-shtukaturka-0168-travertine",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnaia-shtukaturka-0168-travertine",
+      "name": "Декоративная штукатурка 0168 ! Travertine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431487.6b203817e158a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "dekorativnaia-shtukaturka-0167-travertine-1": {
+      "slug": "dekorativnaia-shtukaturka-0167-travertine-1",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnaia-shtukaturka-0167-travertine-1",
+      "name": "Декоративная штукатурка 0167 ! Travertine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431398.6b2036c4797d3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "fresc-023": {
+      "slug": "fresc-023",
+      "url": "https://3ddd.ru/3dmodels/show/fresc-023",
+      "name": "fresc 023",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9430/9430868.6b201743bd1fd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "fresc-021": {
+      "slug": "fresc-021",
+      "url": "https://3ddd.ru/3dmodels/show/fresc-021",
+      "name": "fresc 021",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9430/9430838.6b201626a10a1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "fabric-pattern-18": {
+      "slug": "fabric-pattern-18",
+      "url": "https://3ddd.ru/3dmodels/show/fabric-pattern-18",
+      "name": "Fabric-Pattern-18",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9430/9430545.6b200460b337c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "5-textures-4k-in-wall-covering-349-seamless": {
+      "slug": "5-textures-4k-in-wall-covering-349-seamless",
+      "url": "https://3ddd.ru/3dmodels/show/5-textures-4k-in-wall-covering-349-seamless",
+      "name": "5 textures 4k in wall covering 349 seamless",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429061.6b1fa839de1f7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "fabric-pattern-16": {
+      "slug": "fabric-pattern-16",
+      "url": "https://3ddd.ru/3dmodels/show/fabric-pattern-16",
+      "name": "Fabric-Pattern-16",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429028.6b1fa4467f7b1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "parket-iz-svetlo-serogo-viaza": {
+      "slug": "parket-iz-svetlo-serogo-viaza",
+      "url": "https://3ddd.ru/3dmodels/show/parket-iz-svetlo-serogo-viaza",
+      "name": "Паркет из светло серого вяза",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9428/9428911.6b1f98658a489.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "parket-iz-dymchato-serogo-iasenia": {
+      "slug": "parket-iz-dymchato-serogo-iasenia",
+      "url": "https://3ddd.ru/3dmodels/show/parket-iz-dymchato-serogo-iasenia",
+      "name": "Паркет из дымчато серого ясеня",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9428/9428903.6b1f979175dc5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "parket-iz-serogo-dereva-s-geometricheskim-risunkom": {
+      "slug": "parket-iz-serogo-dereva-s-geometricheskim-risunkom",
+      "url": "https://3ddd.ru/3dmodels/show/parket-iz-serogo-dereva-s-geometricheskim-risunkom",
+      "name": "Паркет из серого дерева с геометрическим рисунком",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9428/9428883.6b1f9656ad296.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "parket-iz-kholodnogo-serogo-duba": {
+      "slug": "parket-iz-kholodnogo-serogo-duba",
+      "url": "https://3ddd.ru/3dmodels/show/parket-iz-kholodnogo-serogo-duba",
+      "name": "Паркет из холодного серого дуба",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9428/9428868.6b1f940b6a9a7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "parket-iz-svetlogo-pesochnogo-duba": {
+      "slug": "parket-iz-svetlogo-pesochnogo-duba",
+      "url": "https://3ddd.ru/3dmodels/show/parket-iz-svetlogo-pesochnogo-duba",
+      "name": "Паркет из светлого песочного дуба",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9428/9428859.6b1f92e0f2d32.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "parket-iz-teplogo-olivkovogo-dereva": {
+      "slug": "parket-iz-teplogo-olivkovogo-dereva",
+      "url": "https://3ddd.ru/3dmodels/show/parket-iz-teplogo-olivkovogo-dereva",
+      "name": "Паркет из теплого оливкового дерева",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9428/9428810.6b1f8d3d3136c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "tile-textures-196": {
+      "slug": "tile-textures-196",
+      "url": "https://3ddd.ru/3dmodels/show/tile-textures-196",
+      "name": "Tile Textures 196",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9427/9427250.6b1ed89bb5eee.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "stone23-8k-1": {
+      "slug": "stone23-8k-1",
+      "url": "https://3ddd.ru/3dmodels/show/stone23-8k-1",
+      "name": "stone23(8k)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9426/9426398.6b1ea305b32ff.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "tkan-besshovnaia-068": {
+      "slug": "tkan-besshovnaia-068",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-besshovnaia-068",
+      "name": "Ткань бесшовная 068",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9430/9430339.6b1ff711b6204.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "tkan-besshovnaia-067": {
+      "slug": "tkan-besshovnaia-067",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-besshovnaia-067",
+      "name": "Ткань бесшовная 067",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9430/9430320.6b1ff5e034249.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "tkan-besshovnaia-066": {
+      "slug": "tkan-besshovnaia-066",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-besshovnaia-066",
+      "name": "Ткань бесшовная 066",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9430/9430290.6b1ff4f259341.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "tkan-besshovnaia-065": {
+      "slug": "tkan-besshovnaia-065",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-besshovnaia-065",
+      "name": "Ткань бесшовная 065",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9430/9430258.6b1ff3ca9696e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "wood-texture-set-123": {
+      "slug": "wood-texture-set-123",
+      "url": "https://3ddd.ru/3dmodels/show/wood-texture-set-123",
+      "name": "Wood Texture Set 123",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429875.6b1fe2ea57fe0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "5-textures-4k-in-wall-covering-348-seamless": {
+      "slug": "5-textures-4k-in-wall-covering-348-seamless",
+      "url": "https://3ddd.ru/3dmodels/show/5-textures-4k-in-wall-covering-348-seamless",
+      "name": "5 textures 4k in wall covering 348  seamless",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9425/9425465.6b1e4e4a52360.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "fresc-017": {
+      "slug": "fresc-017",
+      "url": "https://3ddd.ru/3dmodels/show/fresc-017",
+      "name": "fresc 017",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9425/9425241.6b1e35b1edda9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
+    },
+    "fresc-014": {
+      "slug": "fresc-014",
+      "url": "https://3ddd.ru/3dmodels/show/fresc-014",
+      "name": "fresc 014",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9425/9425201.6b1e2a5205601.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-15T22:36:51.265Z"
     }
   },
   "sampledToday": 5

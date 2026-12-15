@@ -2,14 +2,16 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2026-12-14T11:08:25.687Z",
-  "totalModels": 180,
-  "totalWithFavorites": 5,
+  "updatedAt": "2026-12-15T22:35:03.291Z",
+  "totalModels": 190,
+  "totalWithFavorites": 7,
   "topByFavorites": [
     "televizor_samsung_qled_the_frame_4k_ls03b",
     "rozetki_i_vykliuchateli_voltum_seriia_s70",
+    "kotelnaia-polnyi-komplekt",
     "nabor-pylesosov-dreame",
     "stiralnaia-sushilnaia-mashina-i-sushilnyi-shkaf-miele-01",
+    "nabor-pylesosov-6",
     "nabor-pylesosov-dreame-2"
   ],
   "subcatStats": {
@@ -256,8 +258,8 @@
     "household-appliances": {
       "id": "household-appliances",
       "name": "Бытовая техника",
-      "totalFavorites": 359,
-      "modelCount": 59,
+      "totalFavorites": 487,
+      "modelCount": 61,
       "topFavorites": 179,
       "topSlug": "nabor-pylesosov-dreame"
     },
@@ -265,15 +267,15 @@
       "id": "tvs",
       "name": "Телевизоры",
       "totalFavorites": 457,
-      "modelCount": 7,
+      "modelCount": 9,
       "topFavorites": 457,
       "topSlug": "televizor_samsung_qled_the_frame_4k_ls03b"
     },
     "miscellaneous-technology": {
       "id": "miscellaneous-technology",
       "name": "Разное",
-      "totalFavorites": 278,
-      "modelCount": 31,
+      "totalFavorites": 491,
+      "modelCount": 34,
       "topFavorites": 278,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
@@ -281,7 +283,7 @@
       "id": "pcs-and-electronics",
       "name": "Компьютеры, электроника",
       "totalFavorites": 0,
-      "modelCount": 15,
+      "modelCount": 18,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -1154,12 +1156,16 @@
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 161,
-      "scannedAt": "2026-12-14T11:08:13.358Z",
+      "favorites": 162,
+      "scannedAt": "2026-12-15T22:34:50.131Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:13.358Z",
           "value": 161
+        },
+        {
+          "date": "2026-12-15T22:34:50.131Z",
+          "value": 162
         }
       ]
     },
@@ -1175,10 +1181,14 @@
       "subcatName": "Телевизоры",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 457,
-      "scannedAt": "2026-12-14T11:08:16.406Z",
+      "scannedAt": "2026-12-15T22:34:56.701Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:16.406Z",
+          "value": 457
+        },
+        {
+          "date": "2026-12-15T22:34:56.701Z",
           "value": 457
         }
       ]
@@ -1195,10 +1205,14 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 19,
-      "scannedAt": "2026-12-14T11:08:19.658Z",
+      "scannedAt": "2026-12-15T22:35:03.291Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:19.658Z",
+          "value": 19
+        },
+        {
+          "date": "2026-12-15T22:35:03.291Z",
           "value": 19
         }
       ]
@@ -1253,7 +1267,15 @@
       "isFree": false,
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 213,
+      "scannedAt": "2026-12-15T22:34:59.985Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-15T22:34:59.985Z",
+          "value": 213
+        }
+      ]
     },
     "ochistitel_vozdukha_pritochnyi_ballu_oneair_asp_100_1": {
       "slug": "ochistitel_vozdukha_pritochnyi_ballu_oneair_asp_100_1",
@@ -1301,7 +1323,15 @@
       "isFree": false,
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 127,
+      "scannedAt": "2026-12-15T22:34:53.402Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-15T22:34:53.402Z",
+          "value": 127
+        }
+      ]
     },
     "proektory-epson-1": {
       "slug": "proektory-epson-1",
@@ -2622,6 +2652,126 @@
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z"
+    },
+    "samsung-washing-and-drying-machine-set": {
+      "slug": "samsung-washing-and-drying-machine-set",
+      "url": "https://3ddd.ru/3dmodels/show/samsung-washing-and-drying-machine-set",
+      "name": "Samsung washing and drying machine set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8228/8228325.691629cb29ad8.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-15T22:34:46.792Z"
+    },
+    "nabor_printerov_epson_1": {
+      "slug": "nabor_printerov_epson_1",
+      "url": "https://3ddd.ru/3dmodels/show/nabor_printerov_epson_1",
+      "name": "Набор принтеров Epson.",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6966/6966903.66d2407b55979.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-15T22:34:46.792Z"
+    },
+    "brizery-ot-tion": {
+      "slug": "brizery-ot-tion",
+      "url": "https://3ddd.ru/3dmodels/show/brizery-ot-tion",
+      "name": "Бризеры от Tion",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8082/8082378.68d9201f61aac.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-15T22:34:46.792Z"
+    },
+    "servernaia-komnata-2": {
+      "slug": "servernaia-komnata-2",
+      "url": "https://3ddd.ru/3dmodels/show/servernaia-komnata-2",
+      "name": "Серверная комната 2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8242/8242477.691cb062e04e7.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-15T22:34:46.792Z"
+    },
+    "rozetki_i_vykliuchateli_donel_ceriia_n96": {
+      "slug": "rozetki_i_vykliuchateli_donel_ceriia_n96",
+      "url": "https://3ddd.ru/3dmodels/show/rozetki_i_vykliuchateli_donel_ceriia_n96",
+      "name": "Розетки и выключатели Donel cерия N96",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7607/7607974.68062ccf9ec55.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-15T22:34:46.792Z"
+    },
+    "playstation_5_slim_collection": {
+      "slug": "playstation_5_slim_collection",
+      "url": "https://3ddd.ru/3dmodels/show/playstation_5_slim_collection",
+      "name": "PlayStation 5 Slim Collection",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6582/6582410.664f94a367559.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-15T22:34:46.792Z"
+    },
+    "onkron_ts1991e_b_motorizirovannaia_stoika_dlia_tv": {
+      "slug": "onkron_ts1991e_b_motorizirovannaia_stoika_dlia_tv",
+      "url": "https://3ddd.ru/3dmodels/show/onkron_ts1991e_b_motorizirovannaia_stoika_dlia_tv",
+      "name": "Onkron TS1991E-B Моторизированная стойка для ТВ",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7594/7594056.67ff736dac2b7.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tvs",
+      "subcatName": "Телевизоры",
+      "firstSeenAt": "2026-12-15T22:34:46.792Z"
+    },
+    "omron-ld-150-autonomous-mobile-robot-cart-mover": {
+      "slug": "omron-ld-150-autonomous-mobile-robot-cart-mover",
+      "url": "https://3ddd.ru/3dmodels/show/omron-ld-150-autonomous-mobile-robot-cart-mover",
+      "name": "OMRON LD-150 autonomous mobile robot Cart Mover",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9425/9425809.6b1e776100d20.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-15T22:34:46.792Z"
+    },
+    "snegogenerator-dlia-bani-i-sauny-sangens-snow-10-steel-black": {
+      "slug": "snegogenerator-dlia-bani-i-sauny-sangens-snow-10-steel-black",
+      "url": "https://3ddd.ru/3dmodels/show/snegogenerator-dlia-bani-i-sauny-sangens-snow-10-steel-black",
+      "name": "Снегогенератор для бани и сауны Sangens Snow 10 Steel Black",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9434/9434124.6b213ccfba59a.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-15T22:34:46.792Z"
+    },
+    "lg-oled-evo-ai-c5-all-size": {
+      "slug": "lg-oled-evo-ai-c5-all-size",
+      "url": "https://3ddd.ru/3dmodels/show/lg-oled-evo-ai-c5-all-size",
+      "name": "LG OLED evo AI C5 all size",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9430/9430103.6b1fee197f8a9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tvs",
+      "subcatName": "Телевизоры",
+      "firstSeenAt": "2026-12-15T22:34:46.792Z"
     }
   },
   "sampledToday": 5
