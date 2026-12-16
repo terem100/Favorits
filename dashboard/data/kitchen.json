@@ -2,12 +2,13 @@
   "id": "kitchen",
   "name": "Кухня",
   "icon": "🍳",
-  "updatedAt": "2026-12-15T22:34:13.185Z",
-  "totalModels": 139,
-  "totalWithFavorites": 6,
+  "updatedAt": "2026-12-16T13:56:48.179Z",
+  "totalModels": 153,
+  "totalWithFavorites": 7,
   "topByFavorites": [
     "grapes-in-bowls",
     "cookware-set-ng15",
+    "tableware-vintage-luxe-set31",
     "iabloki-v-chashakh-krasnye-zelionye-nabor-stv024",
     "vstraivaemaia-kukhonnaia-tekhnika-miele-02",
     "kitchen-06-4",
@@ -18,41 +19,41 @@
       "id": "miscellaneous-kitchen-accessories",
       "name": "Мелочь для кухни",
       "totalFavorites": 263,
-      "modelCount": 13,
+      "modelCount": 16,
       "topFavorites": 263,
       "topSlug": "cookware-set-ng15"
     },
     "food-and-drinks": {
       "id": "food-and-drinks",
       "name": "Еда и напитки",
-      "totalFavorites": 458,
-      "modelCount": 10,
+      "totalFavorites": 460,
+      "modelCount": 13,
       "topFavorites": 309,
       "topSlug": "grapes-in-bowls"
     },
     "kitchen-furniture-sets": {
       "id": "kitchen-furniture-sets",
       "name": "Кухни",
-      "totalFavorites": 80,
-      "modelCount": 44,
-      "topFavorites": 41,
+      "totalFavorites": 82,
+      "modelCount": 48,
+      "topFavorites": 43,
       "topSlug": "kitchen-06-4"
     },
     "kitchen-appliances": {
       "id": "kitchen-appliances",
       "name": "Техника",
       "totalFavorites": 84,
-      "modelCount": 38,
+      "modelCount": 40,
       "topFavorites": 84,
       "topSlug": "vstraivaemaia-kukhonnaia-tekhnika-miele-02"
     },
     "tableware": {
       "id": "tableware",
       "name": "Посуда",
-      "totalFavorites": 0,
-      "modelCount": 13,
-      "topFavorites": 0,
-      "topSlug": null
+      "totalFavorites": 181,
+      "modelCount": 15,
+      "topFavorites": 181,
+      "topSlug": "tableware-vintage-luxe-set31"
     },
     "kitchen-faucets": {
       "id": "kitchen-faucets",
@@ -84,7 +85,7 @@
       "subcatName": "Мелочь для кухни",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
       "favorites": 263,
-      "scannedAt": "2026-12-15T22:34:00.749Z",
+      "scannedAt": "2026-12-16T13:56:38.430Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:25.767Z",
@@ -92,6 +93,10 @@
         },
         {
           "date": "2026-12-15T22:34:00.749Z",
+          "value": 263
+        },
+        {
+          "date": "2026-12-16T13:56:38.430Z",
           "value": 263
         }
       ]
@@ -107,8 +112,8 @@
       "subcat": "food-and-drinks",
       "subcatName": "Еда и напитки",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
-      "favorites": 149,
-      "scannedAt": "2026-12-15T22:34:03.848Z",
+      "favorites": 151,
+      "scannedAt": "2026-12-16T13:56:35.293Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:28.773Z",
@@ -117,6 +122,10 @@
         {
           "date": "2026-12-15T22:34:03.848Z",
           "value": 149
+        },
+        {
+          "date": "2026-12-16T13:56:35.293Z",
+          "value": 151
         }
       ]
     },
@@ -131,8 +140,8 @@
       "subcat": "kitchen-furniture-sets",
       "subcatName": "Кухни",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
-      "favorites": 41,
-      "scannedAt": "2026-12-15T22:34:06.890Z",
+      "favorites": 43,
+      "scannedAt": "2026-12-16T13:56:48.179Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:31.899Z",
@@ -141,6 +150,10 @@
         {
           "date": "2026-12-15T22:34:06.890Z",
           "value": 41
+        },
+        {
+          "date": "2026-12-16T13:56:48.179Z",
+          "value": 43
         }
       ]
     },
@@ -180,10 +193,14 @@
       "subcatName": "Техника",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
       "favorites": 84,
-      "scannedAt": "2026-12-14T11:07:37.946Z",
+      "scannedAt": "2026-12-16T13:56:41.636Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:37.946Z",
+          "value": 84
+        },
+        {
+          "date": "2026-12-16T13:56:41.636Z",
           "value": 84
         }
       ]
@@ -218,7 +235,15 @@
       "isFree": false,
       "subcat": "tableware",
       "subcatName": "Посуда",
-      "firstSeenAt": "2026-12-14T11:07:22.775Z"
+      "firstSeenAt": "2026-12-14T11:07:22.775Z",
+      "favorites": 181,
+      "scannedAt": "2026-12-16T13:56:45.027Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-16T13:56:45.027Z",
+          "value": 181
+        }
+      ]
     },
     "uglovaia-sovremennaia-kukhnia-iz-orekha": {
       "slug": "uglovaia-sovremennaia-kukhnia-iz-orekha",
@@ -1803,6 +1828,174 @@
       "subcat": "kitchen-furniture-sets",
       "subcatName": "Кухни",
       "firstSeenAt": "2026-12-15T22:33:57.639Z"
+    },
+    "kitchen-accessories-set-080": {
+      "slug": "kitchen-accessories-set-080",
+      "url": "https://3ddd.ru/3dmodels/show/kitchen-accessories-set-080",
+      "name": "kitchen accessories set 080",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9344/9344485.6afad05a641d3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-kitchen-accessories",
+      "subcatName": "Мелочь для кухни",
+      "firstSeenAt": "2026-12-16T13:56:32.141Z"
+    },
+    "hario_v60_set_1": {
+      "slug": "hario_v60_set_1",
+      "url": "https://3ddd.ru/3dmodels/show/hario_v60_set_1",
+      "name": "Hario V60 Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/0606/606439.57aa4df24e284.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-kitchen-accessories",
+      "subcatName": "Мелочь для кухни",
+      "firstSeenAt": "2026-12-16T13:56:32.141Z"
+    },
+    "butylka_vody_i_stakan_ng5": {
+      "slug": "butylka_vody_i_stakan_ng5",
+      "url": "https://3ddd.ru/3dmodels/show/butylka_vody_i_stakan_ng5",
+      "name": "Бутылка воды и стакан NG5",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6376/6376516.660a454c38537.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "food-and-drinks",
+      "subcatName": "Еда и напитки",
+      "firstSeenAt": "2026-12-16T13:56:32.141Z"
+    },
+    "vstraivaemaia_kukhonnaia_tekhnika_weissgauff_01": {
+      "slug": "vstraivaemaia_kukhonnaia_tekhnika_weissgauff_01",
+      "url": "https://3ddd.ru/3dmodels/show/vstraivaemaia_kukhonnaia_tekhnika_weissgauff_01",
+      "name": "Встраиваемая кухонная техника Weissgauff 01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8000/8000322.68b55e853e71b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-16T13:56:32.141Z"
+    },
+    "scandinavian-shaker-kitchen-kukhnia-v-stile-sheiker": {
+      "slug": "scandinavian-shaker-kitchen-kukhnia-v-stile-sheiker",
+      "url": "https://3ddd.ru/3dmodels/show/scandinavian-shaker-kitchen-kukhnia-v-stile-sheiker",
+      "name": "Scandinavian Shaker Kitchen | Кухня в стиле «Шейкер»",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9081/9081267.6a88246dba6ae.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-furniture-sets",
+      "subcatName": "Кухни",
+      "firstSeenAt": "2026-12-16T13:56:32.141Z"
+    },
+    "166-decor-for-a-coffee-shop-01": {
+      "slug": "166-decor-for-a-coffee-shop-01",
+      "url": "https://3ddd.ru/3dmodels/show/166-decor-for-a-coffee-shop-01",
+      "name": "166 Decor for a coffee shop 01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9364/9364253.6b0351481451c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "food-and-drinks",
+      "subcatName": "Еда и напитки",
+      "firstSeenAt": "2026-12-16T13:56:32.141Z"
+    },
+    "kitchen-decor-06": {
+      "slug": "kitchen-decor-06",
+      "url": "https://3ddd.ru/3dmodels/show/kitchen-decor-06",
+      "name": "Kitchen decor 06",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9285/9285696.6ae0ca07c0856.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-kitchen-accessories",
+      "subcatName": "Мелочь для кухни",
+      "firstSeenAt": "2026-12-16T13:56:32.141Z"
+    },
+    "cheese-wine-aperitif-set": {
+      "slug": "cheese-wine-aperitif-set",
+      "url": "https://3ddd.ru/3dmodels/show/cheese-wine-aperitif-set",
+      "name": "Cheese & Wine Aperitif Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431229.6b20303618ee0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "food-and-drinks",
+      "subcatName": "Еда и напитки",
+      "firstSeenAt": "2026-12-16T13:56:32.141Z"
+    },
+    "kitchen-142-1": {
+      "slug": "kitchen-142-1",
+      "url": "https://3ddd.ru/3dmodels/show/kitchen-142-1",
+      "name": "kitchen 142",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9438/9438125.6b22938fb4d02.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-furniture-sets",
+      "subcatName": "Кухни",
+      "firstSeenAt": "2026-12-16T13:56:32.141Z"
+    },
+    "table-setting-h112": {
+      "slug": "table-setting-h112",
+      "url": "https://3ddd.ru/3dmodels/show/table-setting-h112",
+      "name": "Table setting-H112",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433117.6b20f646d3f0f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tableware",
+      "subcatName": "Посуда",
+      "firstSeenAt": "2026-12-16T13:56:32.141Z"
+    },
+    "kitchen-25-3": {
+      "slug": "kitchen-25-3",
+      "url": "https://3ddd.ru/3dmodels/show/kitchen-25-3",
+      "name": "Kitchen 25",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9435/9435666.6b21a5597a1df.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-furniture-sets",
+      "subcatName": "Кухни",
+      "firstSeenAt": "2026-12-16T13:56:32.141Z"
+    },
+    "burgundy-eclectic-tableware-set32": {
+      "slug": "burgundy-eclectic-tableware-set32",
+      "url": "https://3ddd.ru/3dmodels/show/burgundy-eclectic-tableware-set32",
+      "name": "Burgundy Eclectic Tableware Set32",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9434/9434821.6b2177391095f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tableware",
+      "subcatName": "Посуда",
+      "firstSeenAt": "2026-12-16T13:56:32.141Z"
+    },
+    "breville-air-fryer": {
+      "slug": "breville-air-fryer",
+      "url": "https://3ddd.ru/3dmodels/show/breville-air-fryer",
+      "name": "BREVILLE Air fryer",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9432/9432787.6b20d83bc152c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-16T13:56:32.141Z"
+    },
+    "kukhnia-mariia-sole-sole": {
+      "slug": "kukhnia-mariia-sole-sole",
+      "url": "https://3ddd.ru/3dmodels/show/kukhnia-mariia-sole-sole",
+      "name": "Кухня Мария Соле (Sole)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9421/9421912.6b1c49edeb102.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-furniture-sets",
+      "subcatName": "Кухни",
+      "firstSeenAt": "2026-12-16T13:56:32.141Z"
     }
   },
   "sampledToday": 5

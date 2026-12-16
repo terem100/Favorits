@@ -2,9 +2,9 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2026-12-15T22:35:03.291Z",
-  "totalModels": 190,
-  "totalWithFavorites": 7,
+  "updatedAt": "2026-12-16T13:57:39.927Z",
+  "totalModels": 202,
+  "totalWithFavorites": 8,
   "topByFavorites": [
     "televizor_samsung_qled_the_frame_4k_ls03b",
     "rozetki_i_vykliuchateli_voltum_seriia_s70",
@@ -12,6 +12,7 @@
     "nabor-pylesosov-dreame",
     "stiralnaia-sushilnaia-mashina-i-sushilnyi-shkaf-miele-01",
     "nabor-pylesosov-6",
+    "ochistitel_vozdukha_pritochnyi_ballu_oneair_asp_100_1",
     "nabor-pylesosov-dreame-2"
   ],
   "subcatStats": {
@@ -258,8 +259,8 @@
     "household-appliances": {
       "id": "household-appliances",
       "name": "Бытовая техника",
-      "totalFavorites": 487,
-      "modelCount": 61,
+      "totalFavorites": 585,
+      "modelCount": 63,
       "topFavorites": 179,
       "topSlug": "nabor-pylesosov-dreame"
     },
@@ -267,7 +268,7 @@
       "id": "tvs",
       "name": "Телевизоры",
       "totalFavorites": 457,
-      "modelCount": 9,
+      "modelCount": 10,
       "topFavorites": 457,
       "topSlug": "televizor_samsung_qled_the_frame_4k_ls03b"
     },
@@ -275,7 +276,7 @@
       "id": "miscellaneous-technology",
       "name": "Разное",
       "totalFavorites": 491,
-      "modelCount": 34,
+      "modelCount": 40,
       "topFavorites": 278,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
@@ -283,7 +284,7 @@
       "id": "pcs-and-electronics",
       "name": "Компьютеры, электроника",
       "totalFavorites": 0,
-      "modelCount": 18,
+      "modelCount": 20,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -291,7 +292,7 @@
       "id": "audio-tech",
       "name": "Аудиотехника",
       "totalFavorites": 0,
-      "modelCount": 7,
+      "modelCount": 8,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -1157,7 +1158,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 162,
-      "scannedAt": "2026-12-15T22:34:50.131Z",
+      "scannedAt": "2026-12-16T13:57:25.787Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:13.358Z",
@@ -1165,6 +1166,10 @@
         },
         {
           "date": "2026-12-15T22:34:50.131Z",
+          "value": 162
+        },
+        {
+          "date": "2026-12-16T13:57:25.787Z",
           "value": 162
         }
       ]
@@ -1229,10 +1234,14 @@
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 278,
-      "scannedAt": "2026-12-14T11:08:22.707Z",
+      "scannedAt": "2026-12-16T13:57:32.330Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:22.707Z",
+          "value": 278
+        },
+        {
+          "date": "2026-12-16T13:57:32.330Z",
           "value": 278
         }
       ]
@@ -1249,10 +1258,14 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 179,
-      "scannedAt": "2026-12-14T11:08:25.687Z",
+      "scannedAt": "2026-12-16T13:57:39.927Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:25.687Z",
+          "value": 179
+        },
+        {
+          "date": "2026-12-16T13:57:39.927Z",
           "value": 179
         }
       ]
@@ -1287,7 +1300,15 @@
       "isFree": false,
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 98,
+      "scannedAt": "2026-12-16T13:57:36.779Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-16T13:57:36.779Z",
+          "value": 98
+        }
+      ]
     },
     "nabor-brizerov-tion-ballu": {
       "slug": "nabor-brizerov-tion-ballu",
@@ -1325,10 +1346,14 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 127,
-      "scannedAt": "2026-12-15T22:34:53.402Z",
+      "scannedAt": "2026-12-16T13:57:28.914Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:34:53.402Z",
+          "value": 127
+        },
+        {
+          "date": "2026-12-16T13:57:28.914Z",
           "value": 127
         }
       ]
@@ -2772,6 +2797,150 @@
       "subcat": "tvs",
       "subcatName": "Телевизоры",
       "firstSeenAt": "2026-12-15T22:34:46.792Z"
+    },
+    "umnaia_kolonka_iandeks_stantsiia_maks": {
+      "slug": "umnaia_kolonka_iandeks_stantsiia_maks",
+      "url": "https://3ddd.ru/3dmodels/show/umnaia_kolonka_iandeks_stantsiia_maks",
+      "name": "Умная колонка Яндекс Станция Макс",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6447/6447978.662223de19cc4.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-16T13:57:22.675Z"
+    },
+    "televizor_led_samsung_70": {
+      "slug": "televizor_led_samsung_70",
+      "url": "https://3ddd.ru/3dmodels/show/televizor_led_samsung_70",
+      "name": "Телевизор LED Samsung 70\"",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3800/3800350.619b496ec40bc.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tvs",
+      "subcatName": "Телевизоры",
+      "firstSeenAt": "2026-12-16T13:57:22.675Z"
+    },
+    "outdoor_heaters": {
+      "slug": "outdoor_heaters",
+      "url": "https://3ddd.ru/3dmodels/show/outdoor_heaters",
+      "name": "Outdoor heaters",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3961/3961494.61fd072db0001.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-16T13:57:22.675Z"
+    },
+    "rozetki_i_vykliuchateli_voltum_ceriia_s70": {
+      "slug": "rozetki_i_vykliuchateli_voltum_ceriia_s70",
+      "url": "https://3ddd.ru/3dmodels/show/rozetki_i_vykliuchateli_voltum_ceriia_s70",
+      "name": "Розетки и выключатели Voltum cерия S70",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7542/7542810.67e6cfabe160b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:57:22.675Z"
+    },
+    "nabor_printerov_epson_3": {
+      "slug": "nabor_printerov_epson_3",
+      "url": "https://3ddd.ru/3dmodels/show/nabor_printerov_epson_3",
+      "name": "Набор принтеров Epson",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7215/7215356.67496aded8755.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-16T13:57:22.675Z"
+    },
+    "stacker_loader": {
+      "slug": "stacker_loader",
+      "url": "https://3ddd.ru/3dmodels/show/stacker_loader",
+      "name": "stacker loader",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2845/2845765.5eba6890982fa.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:57:22.675Z"
+    },
+    "mini_kholodilnik_dlia_kosmetiki": {
+      "slug": "mini_kholodilnik_dlia_kosmetiki",
+      "url": "https://3ddd.ru/3dmodels/show/mini_kholodilnik_dlia_kosmetiki",
+      "name": "Мини холодильник для косметики",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7134/7134629.672464c37af64.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:57:22.675Z"
+    },
+    "air-conditioner-toshiba-konditsioner-toshiba-ras": {
+      "slug": "air-conditioner-toshiba-konditsioner-toshiba-ras",
+      "url": "https://3ddd.ru/3dmodels/show/air-conditioner-toshiba-konditsioner-toshiba-ras",
+      "name": "Air conditioner Toshiba, Кондиционер Toshiba RAS",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8402/8402157.6966635c96de5.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-16T13:57:22.675Z"
+    },
+    "sony_playstation_5_slim_set_1": {
+      "slug": "sony_playstation_5_slim_set_1",
+      "url": "https://3ddd.ru/3dmodels/show/sony_playstation_5_slim_set_1",
+      "name": "Sony Playstation 5 slim set 1",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6342/6342934.65ff8a957adcf.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-16T13:57:22.675Z"
+    },
+    "avtopodemnik-sivic": {
+      "slug": "avtopodemnik-sivic",
+      "url": "https://3ddd.ru/3dmodels/show/avtopodemnik-sivic",
+      "name": "Автоподъемник Sivic",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9434/9434267.6b214acb7a650.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:57:22.675Z"
+    },
+    "rozetki-i-vykliuchateli-rikett-ceriia-metal": {
+      "slug": "rozetki-i-vykliuchateli-rikett-ceriia-metal",
+      "url": "https://3ddd.ru/3dmodels/show/rozetki-i-vykliuchateli-rikett-ceriia-metal",
+      "name": "Розетки и выключатели Rikett, cерия Metal",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433547.6b21136c89088.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:57:22.675Z"
+    },
+    "rozetki-i-vykliuchateli-rikett-ceriia-glass": {
+      "slug": "rozetki-i-vykliuchateli-rikett-ceriia-glass",
+      "url": "https://3ddd.ru/3dmodels/show/rozetki-i-vykliuchateli-rikett-ceriia-glass",
+      "name": "Розетки и выключатели Rikett, cерия Glass",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433510.6b210f4dd8759.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:57:22.675Z"
     }
   },
   "sampledToday": 5

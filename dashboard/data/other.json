@@ -2,10 +2,11 @@
   "id": "other",
   "name": "Другие модели",
   "icon": "📦",
-  "updatedAt": "2026-12-15T22:37:32.089Z",
-  "totalModels": 179,
-  "totalWithFavorites": 6,
+  "updatedAt": "2026-12-16T14:00:15.893Z",
+  "totalModels": 209,
+  "totalWithFavorites": 7,
   "topByFavorites": [
+    "mramornye-mebelnye-ruchki-touchstone",
     "mebelnye-ruchki-s-aliexpress",
     "panoramnye-okna",
     "stsena-sbornaia-s-oborudovaniem",
@@ -25,16 +26,16 @@
     "miscellaneous-objects": {
       "id": "miscellaneous-objects",
       "name": "Разное",
-      "totalFavorites": 695,
-      "modelCount": 21,
-      "topFavorites": 280,
-      "topSlug": "mebelnye-ruchki-s-aliexpress"
+      "totalFavorites": 982,
+      "modelCount": 30,
+      "topFavorites": 287,
+      "topSlug": "mramornye-mebelnye-ruchki-touchstone"
     },
     "windows": {
       "id": "windows",
       "name": "Окна",
       "totalFavorites": 240,
-      "modelCount": 4,
+      "modelCount": 6,
       "topFavorites": 240,
       "topSlug": "panoramnye-okna"
     },
@@ -42,7 +43,7 @@
       "id": "restaurants",
       "name": "Ресторан",
       "totalFavorites": 0,
-      "modelCount": 8,
+      "modelCount": 9,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -50,7 +51,7 @@
       "id": "doors",
       "name": "Двери",
       "totalFavorites": 0,
-      "modelCount": 27,
+      "modelCount": 34,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -58,7 +59,7 @@
       "id": "musical-instruments",
       "name": "Музыкальные инструменты",
       "totalFavorites": 0,
-      "modelCount": 4,
+      "modelCount": 5,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -66,7 +67,7 @@
       "id": "beauty-salons",
       "name": "Салон красоты",
       "totalFavorites": 0,
-      "modelCount": 3,
+      "modelCount": 4,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -74,7 +75,7 @@
       "id": "fireplaces",
       "name": "Камин",
       "totalFavorites": 0,
-      "modelCount": 7,
+      "modelCount": 8,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -82,7 +83,7 @@
       "id": "shops",
       "name": "Магазин",
       "totalFavorites": 0,
-      "modelCount": 77,
+      "modelCount": 84,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -109,6 +110,14 @@
       "modelCount": 1,
       "topFavorites": 0,
       "topSlug": null
+    },
+    "radiators": {
+      "id": "radiators",
+      "name": "Радиатор",
+      "totalFavorites": 0,
+      "modelCount": 1,
+      "topFavorites": 0,
+      "topSlug": null
     }
   },
   "models": {
@@ -124,7 +133,7 @@
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 53,
-      "scannedAt": "2026-12-15T22:37:19.370Z",
+      "scannedAt": "2026-12-16T14:00:01.320Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:37.680Z",
@@ -132,6 +141,10 @@
         },
         {
           "date": "2026-12-15T22:37:19.370Z",
+          "value": 53
+        },
+        {
+          "date": "2026-12-16T14:00:01.320Z",
           "value": 53
         }
       ]
@@ -148,7 +161,7 @@
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 73,
-      "scannedAt": "2026-12-15T22:37:22.638Z",
+      "scannedAt": "2026-12-16T14:00:15.892Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:40.703Z",
@@ -156,6 +169,10 @@
         },
         {
           "date": "2026-12-15T22:37:22.638Z",
+          "value": 73
+        },
+        {
+          "date": "2026-12-16T14:00:15.892Z",
           "value": 73
         }
       ]
@@ -196,7 +213,7 @@
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 232,
-      "scannedAt": "2026-12-15T22:37:32.089Z",
+      "scannedAt": "2026-12-16T14:00:04.492Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:46.777Z",
@@ -204,6 +221,10 @@
         },
         {
           "date": "2026-12-15T22:37:32.089Z",
+          "value": 232
+        },
+        {
+          "date": "2026-12-16T14:00:04.492Z",
           "value": 232
         }
       ]
@@ -220,10 +241,14 @@
       "subcatName": "Окна",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 240,
-      "scannedAt": "2026-12-14T11:10:49.820Z",
+      "scannedAt": "2026-12-16T14:00:08.173Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:49.820Z",
+          "value": 240
+        },
+        {
+          "date": "2026-12-16T14:00:08.173Z",
           "value": 240
         }
       ]
@@ -258,7 +283,15 @@
       "isFree": false,
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
-      "firstSeenAt": "2026-12-14T11:10:34.672Z"
+      "firstSeenAt": "2026-12-14T11:10:34.672Z",
+      "favorites": 287,
+      "scannedAt": "2026-12-16T14:00:11.391Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-16T14:00:11.391Z",
+          "value": 287
+        }
+      ]
     },
     "technogym-sandstone-gym-collection-set-artis-vario-climb-reform": {
       "slug": "technogym-sandstone-gym-collection-set-artis-vario-climb-reform",
@@ -2323,6 +2356,366 @@
       "subcat": "shops",
       "subcatName": "Магазин",
       "firstSeenAt": "2026-12-15T22:37:16.247Z"
+    },
+    "akusticheskii_roial_yamaha_c3": {
+      "slug": "akusticheskii_roial_yamaha_c3",
+      "url": "https://3ddd.ru/3dmodels/show/akusticheskii_roial_yamaha_c3",
+      "name": "Акустический рояль Yamaha C3",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4596/4596563.6356de43255ec.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "musical-instruments",
+      "subcatName": "Музыкальные инструменты",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "plastikovye_okna_3": {
+      "slug": "plastikovye_okna_3",
+      "url": "https://3ddd.ru/3dmodels/show/plastikovye_okna_3",
+      "name": "Пластиковые окна",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7448/7448868.67b9da7c48c22.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "spa_massage_table": {
+      "slug": "spa_massage_table",
+      "url": "https://3ddd.ru/3dmodels/show/spa_massage_table",
+      "name": "Spa Massage Table",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6370/6370639.66086212e2046.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "beauty-salons",
+      "subcatName": "Салон красоты",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "dver_dlia_koshek": {
+      "slug": "dver_dlia_koshek",
+      "url": "https://3ddd.ru/3dmodels/show/dver_dlia_koshek",
+      "name": "Дверь для кошек",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6402/6402128.6612c20b6c037.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "domashniaia_sauna_7": {
+      "slug": "domashniaia_sauna_7",
+      "url": "https://3ddd.ru/3dmodels/show/domashniaia_sauna_7",
+      "name": "Домашняя сауна",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6225/6225852.65d5614f7b31e.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "napolnyi_konvektor_carrera_frh": {
+      "slug": "napolnyi_konvektor_carrera_frh",
+      "url": "https://3ddd.ru/3dmodels/show/napolnyi_konvektor_carrera_frh",
+      "name": "Напольный конвектор Carrera FRH",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5303/5303230.6474b092b2d26.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "radiators",
+      "subcatName": "Радиатор",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "arched-wooden-sliding-door-with-fluted-glass-panels": {
+      "slug": "arched-wooden-sliding-door-with-fluted-glass-panels",
+      "url": "https://3ddd.ru/3dmodels/show/arched-wooden-sliding-door-with-fluted-glass-panels",
+      "name": "Arched Wooden Sliding Door with Fluted Glass Panels",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8460/8460080.697d8ddf130d5.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "modern-aluminum-glass-entrance-system": {
+      "slug": "modern-aluminum-glass-entrance-system",
+      "url": "https://3ddd.ru/3dmodels/show/modern-aluminum-glass-entrance-system",
+      "name": "Modern Aluminum Glass Entrance System",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8836/8836582.6a1ddc88a9fe3.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "komplekt-vtoroe-dykhanie-dlia-bani": {
+      "slug": "komplekt-vtoroe-dykhanie-dlia-bani",
+      "url": "https://3ddd.ru/3dmodels/show/komplekt-vtoroe-dykhanie-dlia-bani",
+      "name": "Комплект \"второе дыхание\" для бани",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8304/8304422.693699668fb0a.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "razdvizhnye-dveri-s-riflenym-steklom-14": {
+      "slug": "razdvizhnye-dveri-s-riflenym-steklom-14",
+      "url": "https://3ddd.ru/3dmodels/show/razdvizhnye-dveri-s-riflenym-steklom-14",
+      "name": "Раздвижные двери с рифленым стеклом №14",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8965/8965869.6a54e4406d316.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "pech-kamin-uglovaia-s-izraztsami-albion": {
+      "slug": "pech-kamin-uglovaia-s-izraztsami-albion",
+      "url": "https://3ddd.ru/3dmodels/show/pech-kamin-uglovaia-s-izraztsami-albion",
+      "name": "Печь-камин угловая с изразцами Альбион.",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431404.6b2036c83c980.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fireplaces",
+      "subcatName": "Камин",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "windows-veka-n1": {
+      "slug": "windows-veka-n1",
+      "url": "https://3ddd.ru/3dmodels/show/windows-veka-n1",
+      "name": "Windows Veka n1",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9436/9436167.6b21d85781f9d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "kassovaia-stoika-kofeini-s-terminalom-samoobsluzhivaniia-i-zonoi-vydachi": {
+      "slug": "kassovaia-stoika-kofeini-s-terminalom-samoobsluzhivaniia-i-zonoi-vydachi",
+      "url": "https://3ddd.ru/3dmodels/show/kassovaia-stoika-kofeini-s-terminalom-samoobsluzhivaniia-i-zonoi-vydachi",
+      "name": "Кассовая стойка кофейни с терминалом самообслуживания и зоной выдачи",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9432/9432391.6b20a60ecd4aa.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "ergonomichnoe-vedro-dlia-musora-na-podstavke": {
+      "slug": "ergonomichnoe-vedro-dlia-musora-na-podstavke",
+      "url": "https://3ddd.ru/3dmodels/show/ergonomichnoe-vedro-dlia-musora-na-podstavke",
+      "name": "Эргономичное ведро для мусора на подставке",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433830.6b21254b8addd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "biletnaia-kassa-kinoteatra-s-dvustoronnim-kioskom": {
+      "slug": "biletnaia-kassa-kinoteatra-s-dvustoronnim-kioskom",
+      "url": "https://3ddd.ru/3dmodels/show/biletnaia-kassa-kinoteatra-s-dvustoronnim-kioskom",
+      "name": "Билетная касса кинотеатра с двусторонним киоском",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433660.6b21195533125.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "prilavok-parfiumernogo-butika-s-podvesnym-terminalom": {
+      "slug": "prilavok-parfiumernogo-butika-s-podvesnym-terminalom",
+      "url": "https://3ddd.ru/3dmodels/show/prilavok-parfiumernogo-butika-s-podvesnym-terminalom",
+      "name": "Прилавок парфюмерного бутика с подвесным терминалом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433625.6b21189b065c5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "stoika-chainogo-bara-s-naklonnym-kioskom": {
+      "slug": "stoika-chainogo-bara-s-naklonnym-kioskom",
+      "url": "https://3ddd.ru/3dmodels/show/stoika-chainogo-bara-s-naklonnym-kioskom",
+      "name": "Стойка чайного бара с наклонным киоском",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433618.6b21184fb4bdd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "dvustvorchatye-dveri-s-relefnym-steklom-11": {
+      "slug": "dvustvorchatye-dveri-s-relefnym-steklom-11",
+      "url": "https://3ddd.ru/3dmodels/show/dvustvorchatye-dveri-s-relefnym-steklom-11",
+      "name": "Двустворчатые двери с рельефным стеклом 11",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433600.6b2117da217eb.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "stoika-pitstserii-s-dvumia-kassami-samoobsluzhivaniia": {
+      "slug": "stoika-pitstserii-s-dvumia-kassami-samoobsluzhivaniia",
+      "url": "https://3ddd.ru/3dmodels/show/stoika-pitstserii-s-dvumia-kassami-samoobsluzhivaniia",
+      "name": "Стойка пиццерии с двумя кассами самообслуживания",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433572.6b2115eb97e8c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "razdvizhnye-dveri-s-relefnym-steklom-17": {
+      "slug": "razdvizhnye-dveri-s-relefnym-steklom-17",
+      "url": "https://3ddd.ru/3dmodels/show/razdvizhnye-dveri-s-relefnym-steklom-17",
+      "name": "Раздвижные двери с рельефным стеклом №17",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433424.6b210a55caa78.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "art-deco-door-glass-door-metal-door-2": {
+      "slug": "art-deco-door-glass-door-metal-door-2",
+      "url": "https://3ddd.ru/3dmodels/show/art-deco-door-glass-door-metal-door-2",
+      "name": "Art deco door - glass door - metal door",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9432/9432854.6b20e1a6a597f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "stoika-shokoladnogo-butika-s-kassoi-samoobsluzhivaniia": {
+      "slug": "stoika-shokoladnogo-butika-s-kassoi-samoobsluzhivaniia",
+      "url": "https://3ddd.ru/3dmodels/show/stoika-shokoladnogo-butika-s-kassoi-samoobsluzhivaniia",
+      "name": "Стойка шоколадного бутика с кассой самообслуживания",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9432/9432832.6b20dcb106c1f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "koshachia-lezhanka-mew00562": {
+      "slug": "koshachia-lezhanka-mew00562",
+      "url": "https://3ddd.ru/3dmodels/show/koshachia-lezhanka-mew00562",
+      "name": "Кошачья лежанка MEW00562",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9434/9434697.6b216d80b1c52.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "mebel-stomatologicheskaia-avanta-seriia-biznes": {
+      "slug": "mebel-stomatologicheskaia-avanta-seriia-biznes",
+      "url": "https://3ddd.ru/3dmodels/show/mebel-stomatologicheskaia-avanta-seriia-biznes",
+      "name": "Мебель стоматологическая Аванта серия БИЗНЕС",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9434/9434537.6b2163394eb4f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "metallicheskie-kolonny-industrial-loft": {
+      "slug": "metallicheskie-kolonny-industrial-loft",
+      "url": "https://3ddd.ru/3dmodels/show/metallicheskie-kolonny-industrial-loft",
+      "name": "Металлические колонны Industrial Loft",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9435/9435538.6b219e86e1c64.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "fashion-installiatsiia-ledianaia-elegantnost": {
+      "slug": "fashion-installiatsiia-ledianaia-elegantnost",
+      "url": "https://3ddd.ru/3dmodels/show/fashion-installiatsiia-ledianaia-elegantnost",
+      "name": "Fashion-инсталляция Ледяная элегантность",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9434/9434095.6b2139d73b87b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "doors-neo-classic-02": {
+      "slug": "doors-neo-classic-02",
+      "url": "https://3ddd.ru/3dmodels/show/doors-neo-classic-02",
+      "name": "Doors Neo Classic 02",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9434/9434530.6b21630de3988.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "uglovaia-kassovaia-stoika-matcha-bara-s-kioskom-samoobsluzhivaniia": {
+      "slug": "uglovaia-kassovaia-stoika-matcha-bara-s-kioskom-samoobsluzhivaniia",
+      "url": "https://3ddd.ru/3dmodels/show/uglovaia-kassovaia-stoika-matcha-bara-s-kioskom-samoobsluzhivaniia",
+      "name": "Угловая кассовая стойка матча-бара с киоском самообслуживания",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9432/9432510.6b20bad22b7cc.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "ice-cream-cat-cave": {
+      "slug": "ice-cream-cat-cave",
+      "url": "https://3ddd.ru/3dmodels/show/ice-cream-cat-cave",
+      "name": "Ice cream cat cave",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429901.6b1fe55a2ecfa.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "east-style-arch": {
+      "slug": "east-style-arch",
+      "url": "https://3ddd.ru/3dmodels/show/east-style-arch",
+      "name": "East style arch",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9420/9420941.6b1bf87cf1c7c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:59:58.070Z"
     }
   },
   "sampledToday": 5

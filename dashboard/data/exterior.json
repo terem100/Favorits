@@ -2,16 +2,17 @@
   "id": "exterior",
   "name": "Экстерьер",
   "icon": "🏠",
-  "updatedAt": "2026-12-15T22:35:28.282Z",
-  "totalModels": 199,
-  "totalWithFavorites": 6,
+  "updatedAt": "2026-12-16T13:58:07.701Z",
+  "totalModels": 218,
+  "totalWithFavorites": 7,
   "topByFavorites": [
     "dorozhnaia_razmetka_gost",
     "barbekiu_kirpichnoe_3",
     "rh-ulichnaia-chast-5-pliazhnyi-nabor",
     "vysokovoltnaia_opora_lep_u35_2t",
     "striped-outdoor-octagonal-parasol",
-    "barbekiu-pech-bergen"
+    "barbekiu-pech-bergen",
+    "zhiloi-dom-khrushchevka-seriia-ii-14-modifikatsiia"
   ],
   "subcatStats": {
     "decorative-sets": {
@@ -202,7 +203,7 @@
       "id": "miscellaneous-exterior-elements",
       "name": "Разное",
       "totalFavorites": 314,
-      "modelCount": 33,
+      "modelCount": 36,
       "topFavorites": 147,
       "topSlug": "rh-ulichnaia-chast-5-pliazhnyi-nabor"
     },
@@ -258,7 +259,7 @@
       "id": "barbecue-and-grill",
       "name": "Барбекю и гриль",
       "totalFavorites": 467,
-      "modelCount": 7,
+      "modelCount": 9,
       "topFavorites": 422,
       "topSlug": "barbekiu_kirpichnoe_3"
     },
@@ -266,23 +267,23 @@
       "id": "urban-environment",
       "name": "Городская среда",
       "totalFavorites": 637,
-      "modelCount": 23,
+      "modelCount": 26,
       "topFavorites": 637,
       "topSlug": "dorozhnaia_razmetka_gost"
     },
     "buildings": {
       "id": "buildings",
       "name": "Здание",
-      "totalFavorites": 0,
-      "modelCount": 35,
-      "topFavorites": 0,
-      "topSlug": null
+      "totalFavorites": 25,
+      "modelCount": 39,
+      "topFavorites": 25,
+      "topSlug": "zhiloi-dom-khrushchevka-seriia-ii-14-modifikatsiia"
     },
     "facade-elements": {
       "id": "facade-elements",
       "name": "Элемент фасада",
       "totalFavorites": 0,
-      "modelCount": 16,
+      "modelCount": 18,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -306,7 +307,7 @@
       "id": "paving",
       "name": "Брусчатка",
       "totalFavorites": 0,
-      "modelCount": 9,
+      "modelCount": 12,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -314,7 +315,7 @@
       "id": "playgrounds",
       "name": "Детская площадка",
       "totalFavorites": 0,
-      "modelCount": 3,
+      "modelCount": 5,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -1172,7 +1173,7 @@
       "subcatName": "Барбекю и гриль",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
       "favorites": 45,
-      "scannedAt": "2026-12-15T22:35:15.479Z",
+      "scannedAt": "2026-12-16T13:57:54.482Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:37.621Z",
@@ -1180,6 +1181,10 @@
         },
         {
           "date": "2026-12-15T22:35:15.479Z",
+          "value": 45
+        },
+        {
+          "date": "2026-12-16T13:57:54.482Z",
           "value": 45
         }
       ]
@@ -1196,7 +1201,7 @@
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
       "favorites": 48,
-      "scannedAt": "2026-12-15T22:35:21.822Z",
+      "scannedAt": "2026-12-16T13:58:07.701Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:40.646Z",
@@ -1204,6 +1209,10 @@
         },
         {
           "date": "2026-12-15T22:35:21.822Z",
+          "value": 48
+        },
+        {
+          "date": "2026-12-16T13:58:07.701Z",
           "value": 48
         }
       ]
@@ -1220,7 +1229,7 @@
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
       "favorites": 147,
-      "scannedAt": "2026-12-15T22:35:18.663Z",
+      "scannedAt": "2026-12-16T13:57:57.809Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:43.639Z",
@@ -1228,6 +1237,10 @@
         },
         {
           "date": "2026-12-15T22:35:18.663Z",
+          "value": 147
+        },
+        {
+          "date": "2026-12-16T13:57:57.809Z",
           "value": 147
         }
       ]
@@ -1268,10 +1281,14 @@
       "subcatName": "Городская среда",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
       "favorites": 637,
-      "scannedAt": "2026-12-14T11:08:49.681Z",
+      "scannedAt": "2026-12-16T13:58:00.921Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:49.681Z",
+          "value": 637
+        },
+        {
+          "date": "2026-12-16T13:58:00.921Z",
           "value": 637
         }
       ]
@@ -1306,7 +1323,15 @@
       "isFree": false,
       "subcat": "buildings",
       "subcatName": "Здание",
-      "firstSeenAt": "2026-12-14T11:08:34.560Z"
+      "firstSeenAt": "2026-12-14T11:08:34.560Z",
+      "favorites": 25,
+      "scannedAt": "2026-12-16T13:58:04.413Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-16T13:58:04.413Z",
+          "value": 25
+        }
+      ]
     },
     "sections_of_road_3": {
       "slug": "sections_of_road_3",
@@ -2891,6 +2916,234 @@
       "subcat": "paving",
       "subcatName": "Брусчатка",
       "firstSeenAt": "2026-12-15T22:35:12.303Z"
+    },
+    "moshchenie_5": {
+      "slug": "moshchenie_5",
+      "url": "https://3ddd.ru/3dmodels/show/moshchenie_5",
+      "name": "Мощение",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3261/3261121.601efceb7df79.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "paving",
+      "subcatName": "Брусчатка",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "sovremennaia_detskaia_ploshchadka_4": {
+      "slug": "sovremennaia_detskaia_ploshchadka_4",
+      "url": "https://3ddd.ru/3dmodels/show/sovremennaia_detskaia_ploshchadka_4",
+      "name": "Современная детская площадка",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8007/8007525.68b828cb0f09d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "playgrounds",
+      "subcatName": "Детская площадка",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "trotuarnaia_plitka_29": {
+      "slug": "trotuarnaia_plitka_29",
+      "url": "https://3ddd.ru/3dmodels/show/trotuarnaia_plitka_29",
+      "name": "Тротуарная плитка",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2652/2652099.5e02247643205.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "paving",
+      "subcatName": "Брусчатка",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "piatietazhnyi_zhiloi_dom_khrushchevka_1_1": {
+      "slug": "piatietazhnyi_zhiloi_dom_khrushchevka_1_1",
+      "url": "https://3ddd.ru/3dmodels/show/piatietazhnyi_zhiloi_dom_khrushchevka_1_1",
+      "name": "Пятиэтажный жилой дом. Хрущевка #1",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7458/7458346.67be1ca24bd63.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "buildings",
+      "subcatName": "Здание",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "urban_furniture_bench_with_plants_76": {
+      "slug": "urban_furniture_bench_with_plants_76",
+      "url": "https://3ddd.ru/3dmodels/show/urban_furniture_bench_with_plants_76",
+      "name": "Urban Furniture Bench with Plants 76",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6376/6376357.660a297ed4fa8.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "urban-environment",
+      "subcatName": "Городская среда",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "pergola-renson-amani-canopy": {
+      "slug": "pergola-renson-amani-canopy",
+      "url": "https://3ddd.ru/3dmodels/show/pergola-renson-amani-canopy",
+      "name": "Пергола Renson Amani Canopy",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8277/8277695.692b0f8bc6d5d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "barbecue_59_1": {
+      "slug": "barbecue_59_1",
+      "url": "https://3ddd.ru/3dmodels/show/barbecue_59_1",
+      "name": "Barbecue 59",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6665/6665127.666d098abebef.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "barbecue-and-grill",
+      "subcatName": "Барбекю и гриль",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "statsionarnoe_barbekiu": {
+      "slug": "statsionarnoe_barbekiu",
+      "url": "https://3ddd.ru/3dmodels/show/statsionarnoe_barbekiu",
+      "name": "Стационарное барбекю",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2968/2968298.5f2460dbdd80d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "barbecue-and-grill",
+      "subcatName": "Барбекю и гриль",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "reznoi_nalichnik_na_okno": {
+      "slug": "reznoi_nalichnik_na_okno",
+      "url": "https://3ddd.ru/3dmodels/show/reznoi_nalichnik_na_okno",
+      "name": "Резной наличник на окно",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2948/2948140.5f13313fa7b18.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "facade-elements",
+      "subcatName": "Элемент фасада",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "brevna_doski_logs_boards_2": {
+      "slug": "brevna_doski_logs_boards_2",
+      "url": "https://3ddd.ru/3dmodels/show/brevna_doski_logs_boards_2",
+      "name": "Бревна, доски/ Logs, boards.",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2584/2584806.5dac84745ed3c.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "facade-elements",
+      "subcatName": "Элемент фасада",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "ulichnyi-zont-crema-outdoor-lotus-pagoda": {
+      "slug": "ulichnyi-zont-crema-outdoor-lotus-pagoda",
+      "url": "https://3ddd.ru/3dmodels/show/ulichnyi-zont-crema-outdoor-lotus-pagoda",
+      "name": "Уличный зонт Crema Outdoor Lotus Pagoda",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9427/9427515.6b1ee6f031a53.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "neftianoi-rezervuar-rvsp-5000": {
+      "slug": "neftianoi-rezervuar-rvsp-5000",
+      "url": "https://3ddd.ru/3dmodels/show/neftianoi-rezervuar-rvsp-5000",
+      "name": "Нефтяной резервуар РВСП-5000",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9422/9422888.6b1cfd4e9cfe0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "pesochnitsa-fasol": {
+      "slug": "pesochnitsa-fasol",
+      "url": "https://3ddd.ru/3dmodels/show/pesochnitsa-fasol",
+      "name": "Песочница Фасоль",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9434/9434863.6b21799068dbf.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "playgrounds",
+      "subcatName": "Детская площадка",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "arkhitekturnyi-velopavilon-zhk-s-velostoikami-i-veloremontnoi-stantsiei": {
+      "slug": "arkhitekturnyi-velopavilon-zhk-s-velostoikami-i-veloremontnoi-stantsiei",
+      "url": "https://3ddd.ru/3dmodels/show/arkhitekturnyi-velopavilon-zhk-s-velostoikami-i-veloremontnoi-stantsiei",
+      "name": "Архитектурный велопавильон ЖК с велостойками и велоремонтной станцией",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9434/9434309.6b214f49c1fc4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "urban-environment",
+      "subcatName": "Городская среда",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "house-db35": {
+      "slug": "house-db35",
+      "url": "https://3ddd.ru/3dmodels/show/house-db35",
+      "name": "House DB35",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433871.6b212944595c0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "buildings",
+      "subcatName": "Здание",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "transformatornaia-podstantsiia-s-reechnym-fasadom": {
+      "slug": "transformatornaia-podstantsiia-s-reechnym-fasadom",
+      "url": "https://3ddd.ru/3dmodels/show/transformatornaia-podstantsiia-s-reechnym-fasadom",
+      "name": "Трансформаторная подстанция с реечным фасадом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9435/9435387.6b21969c65dab.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "buildings",
+      "subcatName": "Здание",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "classic-european-commercial-corner-building": {
+      "slug": "classic-european-commercial-corner-building",
+      "url": "https://3ddd.ru/3dmodels/show/classic-european-commercial-corner-building",
+      "name": "Classic European Commercial Corner Building",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9434/9434305.6b214ed8ae48c.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "buildings",
+      "subcatName": "Здание",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "kollektsiia-parkovykh-besedok-iabloko": {
+      "slug": "kollektsiia-parkovykh-besedok-iabloko",
+      "url": "https://3ddd.ru/3dmodels/show/kollektsiia-parkovykh-besedok-iabloko",
+      "name": "Коллекция парковых беседок Яблоко",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433606.6b2118070292b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "urban-environment",
+      "subcatName": "Городская среда",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
+    },
+    "paving-decor-n97a": {
+      "slug": "paving-decor-n97a",
+      "url": "https://3ddd.ru/3dmodels/show/paving-decor-n97a",
+      "name": "Paving decor n97a",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9436/9436264.6b21f0985e16b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "paving",
+      "subcatName": "Брусчатка",
+      "firstSeenAt": "2026-12-16T13:57:50.557Z"
     }
   },
   "sampledToday": 5
