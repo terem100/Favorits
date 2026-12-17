@@ -2,9 +2,9 @@
   "id": "other",
   "name": "Другие модели",
   "icon": "📦",
-  "updatedAt": "2026-12-16T14:00:15.893Z",
-  "totalModels": 209,
-  "totalWithFavorites": 7,
+  "updatedAt": "2026-12-17T09:15:52.181Z",
+  "totalModels": 243,
+  "totalWithFavorites": 8,
   "topByFavorites": [
     "mramornye-mebelnye-ruchki-touchstone",
     "mebelnye-ruchki-s-aliexpress",
@@ -12,22 +12,23 @@
     "stsena-sbornaia-s-oborudovaniem",
     "nabor-gladilnykh-dosok",
     "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree",
-    "technogym-sandstone-gym-collection-set-artis-bike-synchro-run"
+    "technogym-sandstone-gym-collection-set-artis-bike-synchro-run",
+    "technogym-sandstone-gym-collection-set-artis-vario-climb-reform"
   ],
   "subcatStats": {
     "sports": {
       "id": "sports",
       "name": "Спорт",
-      "totalFavorites": 126,
-      "modelCount": 19,
+      "totalFavorites": 157,
+      "modelCount": 25,
       "topFavorites": 73,
       "topSlug": "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree"
     },
     "miscellaneous-objects": {
       "id": "miscellaneous-objects",
       "name": "Разное",
-      "totalFavorites": 982,
-      "modelCount": 30,
+      "totalFavorites": 983,
+      "modelCount": 36,
       "topFavorites": 287,
       "topSlug": "mramornye-mebelnye-ruchki-touchstone"
     },
@@ -43,7 +44,7 @@
       "id": "restaurants",
       "name": "Ресторан",
       "totalFavorites": 0,
-      "modelCount": 9,
+      "modelCount": 11,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -51,7 +52,7 @@
       "id": "doors",
       "name": "Двери",
       "totalFavorites": 0,
-      "modelCount": 34,
+      "modelCount": 36,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -67,7 +68,7 @@
       "id": "beauty-salons",
       "name": "Салон красоты",
       "totalFavorites": 0,
-      "modelCount": 4,
+      "modelCount": 6,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -83,7 +84,7 @@
       "id": "shops",
       "name": "Магазин",
       "totalFavorites": 0,
-      "modelCount": 84,
+      "modelCount": 97,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -91,7 +92,7 @@
       "id": "staircases",
       "name": "Лестницы",
       "totalFavorites": 0,
-      "modelCount": 3,
+      "modelCount": 4,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -99,7 +100,7 @@
       "id": "creatures",
       "name": "Живые существа",
       "totalFavorites": 0,
-      "modelCount": 5,
+      "modelCount": 7,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -133,7 +134,7 @@
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 53,
-      "scannedAt": "2026-12-16T14:00:01.320Z",
+      "scannedAt": "2026-12-17T09:15:39.434Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:37.680Z",
@@ -145,6 +146,10 @@
         },
         {
           "date": "2026-12-16T14:00:01.320Z",
+          "value": 53
+        },
+        {
+          "date": "2026-12-17T09:15:39.434Z",
           "value": 53
         }
       ]
@@ -189,7 +194,7 @@
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 183,
-      "scannedAt": "2026-12-15T22:37:25.888Z",
+      "scannedAt": "2026-12-17T09:15:46.039Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:43.685Z",
@@ -197,6 +202,10 @@
         },
         {
           "date": "2026-12-15T22:37:25.888Z",
+          "value": 183
+        },
+        {
+          "date": "2026-12-17T09:15:46.039Z",
           "value": 183
         }
       ]
@@ -213,7 +222,7 @@
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 232,
-      "scannedAt": "2026-12-16T14:00:04.492Z",
+      "scannedAt": "2026-12-17T09:15:42.534Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:46.777Z",
@@ -225,6 +234,10 @@
         },
         {
           "date": "2026-12-16T14:00:04.492Z",
+          "value": 232
+        },
+        {
+          "date": "2026-12-17T09:15:42.534Z",
           "value": 232
         }
       ]
@@ -264,12 +277,16 @@
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 280,
-      "scannedAt": "2026-12-15T22:37:28.975Z",
+      "favorites": 281,
+      "scannedAt": "2026-12-17T09:15:52.181Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:37:28.975Z",
           "value": 280
+        },
+        {
+          "date": "2026-12-17T09:15:52.181Z",
+          "value": 281
         }
       ]
     },
@@ -303,7 +320,15 @@
       "isFree": false,
       "subcat": "sports",
       "subcatName": "Спорт",
-      "firstSeenAt": "2026-12-14T11:10:34.672Z"
+      "firstSeenAt": "2026-12-14T11:10:34.672Z",
+      "favorites": 31,
+      "scannedAt": "2026-12-17T09:15:49.090Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-17T09:15:49.090Z",
+          "value": 31
+        }
+      ]
     },
     "165-coffee-shop-set-01": {
       "slug": "165-coffee-shop-set-01",
@@ -2716,6 +2741,414 @@
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-16T13:59:58.070Z"
+    },
+    "your-reformer-studio": {
+      "slug": "your-reformer-studio",
+      "url": "https://3ddd.ru/3dmodels/show/your-reformer-studio",
+      "name": "Your Reformer Studio",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8242/8242935.691cd00116c23.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "outdoor-food-3": {
+      "slug": "outdoor-food-3",
+      "url": "https://3ddd.ru/3dmodels/show/outdoor-food-3",
+      "name": "Outdoor food 3",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8553/8553372.699f234fac214.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "wooden-entrance-door-door-297": {
+      "slug": "wooden-entrance-door-door-297",
+      "url": "https://3ddd.ru/3dmodels/show/wooden-entrance-door-door-297",
+      "name": "wooden Entrance door - door 297",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8212/8212970.69106a2e70de6.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "sistema-ventiliatsii-s-teploizolirovannymi-vozdukhovodami-i-sistemoi-pozharotusheniia-pbr-1": {
+      "slug": "sistema-ventiliatsii-s-teploizolirovannymi-vozdukhovodami-i-sistemoi-pozharotusheniia-pbr-1",
+      "url": "https://3ddd.ru/3dmodels/show/sistema-ventiliatsii-s-teploizolirovannymi-vozdukhovodami-i-sistemoi-pozharotusheniia-pbr-1",
+      "name": "Система вентиляции с теплоизолированными воздуховодами и системой пожаротушения PBR",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9338/9338465.6af803b94b717.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "male-mannequins-with-clothes-13": {
+      "slug": "male-mannequins-with-clothes-13",
+      "url": "https://3ddd.ru/3dmodels/show/male-mannequins-with-clothes-13",
+      "name": "male mannequins with clothes 13",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9130/9130231.6a9eb0c306623.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "fitness_machine_1": {
+      "slug": "fitness_machine_1",
+      "url": "https://3ddd.ru/3dmodels/show/fitness_machine_1",
+      "name": "Fitness machine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2894/2894622.5ee216789b930.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "photo_studio_kit": {
+      "slug": "photo_studio_kit",
+      "url": "https://3ddd.ru/3dmodels/show/photo_studio_kit",
+      "name": "Photo Studio Kit",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3221/3221112.6001747c9b10d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "massazhnyi-stol-v3": {
+      "slug": "massazhnyi-stol-v3",
+      "url": "https://3ddd.ru/3dmodels/show/massazhnyi-stol-v3",
+      "name": "Массажный Стол V3",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9440/9440439.6b230a46dedb3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "beauty-salons",
+      "subcatName": "Салон красоты",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "premium-gym-equipment-storage-system": {
+      "slug": "premium-gym-equipment-storage-system",
+      "url": "https://3ddd.ru/3dmodels/show/premium-gym-equipment-storage-system",
+      "name": "Premium Gym Equipment Storage System",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431506.6b2038ac578a5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "muzhchina-na-konkakh": {
+      "slug": "muzhchina-na-konkakh",
+      "url": "https://3ddd.ru/3dmodels/show/muzhchina-na-konkakh",
+      "name": "Мужчина на коньках",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429728.6b1fd9261bfc5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "elegant-man-in-camel-coat": {
+      "slug": "elegant-man-in-camel-coat",
+      "url": "https://3ddd.ru/3dmodels/show/elegant-man-in-camel-coat",
+      "name": "Elegant Man in Camel Coat",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429266.6b1fbc5f6cc69.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "vintage-bakery-bicycle-cart": {
+      "slug": "vintage-bakery-bicycle-cart",
+      "url": "https://3ddd.ru/3dmodels/show/vintage-bakery-bicycle-cart",
+      "name": "Vintage Bakery Bicycle Cart",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9435/9435324.6b2194116b8a3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "shelving-store": {
+      "slug": "shelving-store",
+      "url": "https://3ddd.ru/3dmodels/show/shelving-store",
+      "name": "shelving store",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429450.6b1fc56381582.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "rodjo-bag-by-polene": {
+      "slug": "rodjo-bag-by-polene",
+      "url": "https://3ddd.ru/3dmodels/show/rodjo-bag-by-polene",
+      "name": "Rodjo Bag by Polène",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9424/9424171.6b1d8a2d9b27b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "pigi-bag-by-polene": {
+      "slug": "pigi-bag-by-polene",
+      "url": "https://3ddd.ru/3dmodels/show/pigi-bag-by-polene",
+      "name": "Pigi Bag by Polène",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9424/9424157.6b1d88e26c85b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "christmas-decorations-kiosk": {
+      "slug": "christmas-decorations-kiosk",
+      "url": "https://3ddd.ru/3dmodels/show/christmas-decorations-kiosk",
+      "name": "christmas decorations kiosk",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9440/9440251.6b22fc53cc13e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "punkt-vydachi-zakazov-s-zonoi-primerki-obuvi": {
+      "slug": "punkt-vydachi-zakazov-s-zonoi-primerki-obuvi",
+      "url": "https://3ddd.ru/3dmodels/show/punkt-vydachi-zakazov-s-zonoi-primerki-obuvi",
+      "name": "Пункт выдачи заказов с зоной примерки обуви",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9438/9438694.6b22b18398022.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "punkt-vydachi-zakazov-s-terminalom-i-postamatom": {
+      "slug": "punkt-vydachi-zakazov-s-terminalom-i-postamatom",
+      "url": "https://3ddd.ru/3dmodels/show/punkt-vydachi-zakazov-s-terminalom-i-postamatom",
+      "name": "Пункт выдачи заказов с терминалом и постаматом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9438/9438671.6b22b1292f254.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "figurnye-konki": {
+      "slug": "figurnye-konki",
+      "url": "https://3ddd.ru/3dmodels/show/figurnye-konki",
+      "name": "Фигурные коньки",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9438/9438492.6b22aa223daf1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "punkt-vydachi-zakazov-s-primerochnoi-kabinoi": {
+      "slug": "punkt-vydachi-zakazov-s-primerochnoi-kabinoi",
+      "url": "https://3ddd.ru/3dmodels/show/punkt-vydachi-zakazov-s-primerochnoi-kabinoi",
+      "name": "Пункт выдачи заказов с примерочной кабиной",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9438/9438285.6b229a73ee777.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "punkt-vydachi-s-vesami-i-upakovochnym-stolom": {
+      "slug": "punkt-vydachi-s-vesami-i-upakovochnym-stolom",
+      "url": "https://3ddd.ru/3dmodels/show/punkt-vydachi-s-vesami-i-upakovochnym-stolom",
+      "name": "Пункт выдачи с весами и упаковочным столом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9438/9438270.6b229a64b45ab.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "punkt-vydachi-zakazov-s-gruzovoi-telezhkoi": {
+      "slug": "punkt-vydachi-zakazov-s-gruzovoi-telezhkoi",
+      "url": "https://3ddd.ru/3dmodels/show/punkt-vydachi-zakazov-s-gruzovoi-telezhkoi",
+      "name": "Пункт выдачи заказов с грузовой тележкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9437/9437918.6b228024a6d7e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "technogym-kinesis-personal": {
+      "slug": "technogym-kinesis-personal",
+      "url": "https://3ddd.ru/3dmodels/show/technogym-kinesis-personal",
+      "name": "Technogym Kinesis Personal",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9437/9437407.6b226368e1889.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "modern-minimalistic-door-30": {
+      "slug": "modern-minimalistic-door-30",
+      "url": "https://3ddd.ru/3dmodels/show/modern-minimalistic-door-30",
+      "name": "Modern Minimalistic Door 30",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9437/9437057.6b224aa6d8724.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "apex-power-rack-and-weights-1": {
+      "slug": "apex-power-rack-and-weights-1",
+      "url": "https://3ddd.ru/3dmodels/show/apex-power-rack-and-weights-1",
+      "name": "Apex Power Rack and Weights",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9436/9436969.6b22436c2e029.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "stoika-magazina-kosmetiki-s-sensornym-terminalom": {
+      "slug": "stoika-magazina-kosmetiki-s-sensornym-terminalom",
+      "url": "https://3ddd.ru/3dmodels/show/stoika-magazina-kosmetiki-s-sensornym-terminalom",
+      "name": "Стойка магазина косметики с сенсорным терминалом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9436/9436667.6b222d459100a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "prilavok-magazina-vinila-s-terminalom": {
+      "slug": "prilavok-magazina-vinila-s-terminalom",
+      "url": "https://3ddd.ru/3dmodels/show/prilavok-magazina-vinila-s-terminalom",
+      "name": "Прилавок магазина винила с терминалом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9436/9436655.6b222cf5a160e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "ulichnaia-lestnitsa-s-podsvetkoi-i-kashpo": {
+      "slug": "ulichnaia-lestnitsa-s-podsvetkoi-i-kashpo",
+      "url": "https://3ddd.ru/3dmodels/show/ulichnaia-lestnitsa-s-podsvetkoi-i-kashpo",
+      "name": "Уличная лестница с подсветкой и кашпо",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9436/9436625.6b222c5adea43.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "stoika-vydachi-zakazov-burgernoi-s-nastennoi-kassoi-samoobsluzhivaniia": {
+      "slug": "stoika-vydachi-zakazov-burgernoi-s-nastennoi-kassoi-samoobsluzhivaniia",
+      "url": "https://3ddd.ru/3dmodels/show/stoika-vydachi-zakazov-burgernoi-s-nastennoi-kassoi-samoobsluzhivaniia",
+      "name": "Стойка выдачи заказов бургерной с настенной кассой самообслуживания",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9432/9432662.6b20c732a001c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "kassovaia-stoika-s-kassoi-samoobsluzhivaniia-dlia-shouruma": {
+      "slug": "kassovaia-stoika-s-kassoi-samoobsluzhivaniia-dlia-shouruma",
+      "url": "https://3ddd.ru/3dmodels/show/kassovaia-stoika-s-kassoi-samoobsluzhivaniia-dlia-shouruma",
+      "name": "Кассовая стойка с кассой самообслуживания для шоурума",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9432/9432009.6b205875386f6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "veshalka-1": {
+      "slug": "veshalka-1",
+      "url": "https://3ddd.ru/3dmodels/show/veshalka-1",
+      "name": "Вешалка",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9430/9430306.6b1ff55b91455.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "stoika-otelia-s-terminalom-registratsii-na-kolonne": {
+      "slug": "stoika-otelia-s-terminalom-registratsii-na-kolonne",
+      "url": "https://3ddd.ru/3dmodels/show/stoika-otelia-s-terminalom-registratsii-na-kolonne",
+      "name": "Стойка отеля с терминалом регистрации на колонне",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433594.6b2116c9bc580.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "slab-stone-1": {
+      "slug": "slab-stone-1",
+      "url": "https://3ddd.ru/3dmodels/show/slab-stone-1",
+      "name": "slab stone",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9432/9432406.6b20a9bcb950a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "massazhnyi-stol-v2": {
+      "slug": "massazhnyi-stol-v2",
+      "url": "https://3ddd.ru/3dmodels/show/massazhnyi-stol-v2",
+      "name": "Массажный Стол V2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9438/9438978.6b22bef18e355.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "beauty-salons",
+      "subcatName": "Салон красоты",
+      "firstSeenAt": "2026-12-17T09:15:36.363Z"
     }
   },
   "sampledToday": 5

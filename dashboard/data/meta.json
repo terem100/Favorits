@@ -1,6 +1,6 @@
 {
   "startedAt": "2025-01-15T03:00:00.000Z",
-  "finishedAt": "2026-12-16T14:00:15.893Z",
+  "finishedAt": "2026-12-17T09:15:52.181Z",
   "sections_list": [
     {
       "id": "furniture",
@@ -72,19 +72,19 @@
     "furniture": {
       "name": "Мебель",
       "icon": "🛋️",
-      "totalModels": 250,
-      "totalFavorites": 1362,
-      "updatedAt": "2026-12-16T13:55:09.693Z",
+      "totalModels": 311,
+      "totalFavorites": 1428,
+      "updatedAt": "2026-12-17T09:10:59.903Z",
       "sampledToday": 5,
       "topModel": "Гардеробная 1",
-      "topFavorites": 589
+      "topFavorites": 591
     },
     "lighting": {
       "name": "Освещение",
       "icon": "💡",
-      "totalModels": 246,
-      "totalFavorites": 551,
-      "updatedAt": "2026-12-16T13:55:34.107Z",
+      "totalModels": 308,
+      "totalFavorites": 610,
+      "updatedAt": "2026-12-17T09:11:23.615Z",
       "sampledToday": 5,
       "topModel": "Vibia Array Pendant lamp",
       "topFavorites": 155
@@ -92,19 +92,19 @@
     "decor": {
       "name": "Декор",
       "icon": "🖼️",
-      "totalModels": 219,
-      "totalFavorites": 1661,
-      "updatedAt": "2026-12-16T13:55:59.053Z",
+      "totalModels": 277,
+      "totalFavorites": 1726,
+      "updatedAt": "2026-12-17T09:11:48.026Z",
       "sampledToday": 5,
       "topModel": "Декоративный набор для журнального столика 04",
-      "topFavorites": 463
+      "topFavorites": 461
     },
     "bathroom": {
       "name": "Санузел",
       "icon": "🚿",
-      "totalModels": 165,
-      "totalFavorites": 741,
-      "updatedAt": "2026-12-16T13:56:23.441Z",
+      "totalModels": 199,
+      "totalFavorites": 807,
+      "updatedAt": "2026-12-17T09:12:12.387Z",
       "sampledToday": 5,
       "topModel": "Встраиваемые аксессуары для санузла ESS, hansgrohe, Antonio Lupi Sesamo",
       "topFavorites": 335
@@ -112,19 +112,19 @@
     "kitchen": {
       "name": "Кухня",
       "icon": "🍳",
-      "totalModels": 153,
-      "totalFavorites": 1070,
-      "updatedAt": "2026-12-16T13:56:48.179Z",
+      "totalModels": 175,
+      "totalFavorites": 1097,
+      "updatedAt": "2026-12-17T09:12:36.186Z",
       "sampledToday": 5,
       "topModel": "Grapes in bowls",
-      "topFavorites": 309
+      "topFavorites": 311
     },
     "plants": {
       "name": "Растения",
       "icon": "🌿",
-      "totalModels": 201,
-      "totalFavorites": 1333,
-      "updatedAt": "2026-12-16T13:57:13.784Z",
+      "totalModels": 221,
+      "totalFavorites": 1369,
+      "updatedAt": "2026-12-17T09:13:00.471Z",
       "sampledToday": 5,
       "topModel": "Luxury Floral Arrangement62",
       "topFavorites": 464
@@ -132,29 +132,29 @@
     "tech": {
       "name": "Техника",
       "icon": "📱",
-      "totalModels": 202,
-      "totalFavorites": 1533,
-      "updatedAt": "2026-12-16T13:57:39.927Z",
+      "totalModels": 211,
+      "totalFavorites": 1605,
+      "updatedAt": "2026-12-17T09:13:25.007Z",
       "sampledToday": 5,
       "topModel": "Телевизор Samsung QLED The Frame 4K LS03B",
-      "topFavorites": 457
+      "topFavorites": 458
     },
     "exterior": {
       "name": "Экстерьер",
       "icon": "🏠",
-      "totalModels": 218,
-      "totalFavorites": 1443,
-      "updatedAt": "2026-12-16T13:58:07.701Z",
+      "totalModels": 240,
+      "totalFavorites": 2211,
+      "updatedAt": "2026-12-17T09:13:49.336Z",
       "sampledToday": 5,
-      "topModel": "Дорожная разметка ГОСТ",
-      "topFavorites": 637
+      "topModel": "Sections of road",
+      "topFavorites": 767
     },
     "other": {
       "name": "Другие модели",
       "icon": "📦",
-      "totalModels": 209,
-      "totalFavorites": 1348,
-      "updatedAt": "2026-12-16T14:00:15.893Z",
+      "totalModels": 243,
+      "totalFavorites": 1380,
+      "updatedAt": "2026-12-17T09:15:52.181Z",
       "sampledToday": 5,
       "topModel": "Мраморные мебельные ручки TouchStone",
       "topFavorites": 287
@@ -162,9 +162,9 @@
     "children": {
       "name": "Детская",
       "icon": "🧸",
-      "totalModels": 210,
-      "totalFavorites": 397,
-      "updatedAt": "2026-12-16T13:58:32.928Z",
+      "totalModels": 224,
+      "totalFavorites": 419,
+      "updatedAt": "2026-12-17T09:14:13.639Z",
       "sampledToday": 5,
       "topModel": "Bruni Children's Bed, Детская Кровать Бруни",
       "topFavorites": 98
@@ -172,9 +172,9 @@
     "transport": {
       "name": "Транспорт",
       "icon": "🚗",
-      "totalModels": 136,
-      "totalFavorites": 1330,
-      "updatedAt": "2026-12-16T13:58:57.866Z",
+      "totalModels": 148,
+      "totalFavorites": 1363,
+      "updatedAt": "2026-12-17T09:14:37.948Z",
       "sampledToday": 5,
       "topModel": "KAMAZ 54901",
       "topFavorites": 359
@@ -182,9 +182,9 @@
     "materials": {
       "name": "Материалы",
       "icon": "🎨",
-      "totalModels": 149,
-      "totalFavorites": 1545,
-      "updatedAt": "2026-12-16T13:59:23.229Z",
+      "totalModels": 161,
+      "totalFavorites": 1726,
+      "updatedAt": "2026-12-17T09:15:02.250Z",
       "sampledToday": 5,
       "topModel": "Плитка Медина Керама Марацци",
       "topFavorites": 344
@@ -192,9 +192,9 @@
     "textures": {
       "name": "Текстуры",
       "icon": "🖼️",
-      "totalModels": 205,
-      "totalFavorites": 1477,
-      "updatedAt": "2026-12-16T13:59:48.631Z",
+      "totalModels": 236,
+      "totalFavorites": 1537,
+      "updatedAt": "2026-12-17T09:15:27.213Z",
       "sampledToday": 5,
       "topModel": "WOW Nouvelle",
       "topFavorites": 405

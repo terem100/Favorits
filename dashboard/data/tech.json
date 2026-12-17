@@ -2,9 +2,9 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2026-12-16T13:57:39.927Z",
-  "totalModels": 202,
-  "totalWithFavorites": 8,
+  "updatedAt": "2026-12-17T09:13:25.007Z",
+  "totalModels": 211,
+  "totalWithFavorites": 9,
   "topByFavorites": [
     "televizor_samsung_qled_the_frame_4k_ls03b",
     "rozetki_i_vykliuchateli_voltum_seriia_s70",
@@ -13,6 +13,7 @@
     "stiralnaia-sushilnaia-mashina-i-sushilnyi-shkaf-miele-01",
     "nabor-pylesosov-6",
     "ochistitel_vozdukha_pritochnyi_ballu_oneair_asp_100_1",
+    "nabor-brizerov-tion-ballu",
     "nabor-pylesosov-dreame-2"
   ],
   "subcatStats": {
@@ -259,24 +260,24 @@
     "household-appliances": {
       "id": "household-appliances",
       "name": "Бытовая техника",
-      "totalFavorites": 585,
-      "modelCount": 63,
+      "totalFavorites": 656,
+      "modelCount": 68,
       "topFavorites": 179,
       "topSlug": "nabor-pylesosov-dreame"
     },
     "tvs": {
       "id": "tvs",
       "name": "Телевизоры",
-      "totalFavorites": 457,
-      "modelCount": 10,
-      "topFavorites": 457,
+      "totalFavorites": 458,
+      "modelCount": 12,
+      "topFavorites": 458,
       "topSlug": "televizor_samsung_qled_the_frame_4k_ls03b"
     },
     "miscellaneous-technology": {
       "id": "miscellaneous-technology",
       "name": "Разное",
       "totalFavorites": 491,
-      "modelCount": 40,
+      "modelCount": 41,
       "topFavorites": 278,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
@@ -292,7 +293,7 @@
       "id": "audio-tech",
       "name": "Аудиотехника",
       "totalFavorites": 0,
-      "modelCount": 8,
+      "modelCount": 9,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -1158,7 +1159,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 162,
-      "scannedAt": "2026-12-16T13:57:25.787Z",
+      "scannedAt": "2026-12-17T09:13:12.286Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:13.358Z",
@@ -1170,6 +1171,10 @@
         },
         {
           "date": "2026-12-16T13:57:25.787Z",
+          "value": 162
+        },
+        {
+          "date": "2026-12-17T09:13:12.286Z",
           "value": 162
         }
       ]
@@ -1185,8 +1190,8 @@
       "subcat": "tvs",
       "subcatName": "Телевизоры",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 457,
-      "scannedAt": "2026-12-15T22:34:56.701Z",
+      "favorites": 458,
+      "scannedAt": "2026-12-17T09:13:18.549Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:16.406Z",
@@ -1195,6 +1200,10 @@
         {
           "date": "2026-12-15T22:34:56.701Z",
           "value": 457
+        },
+        {
+          "date": "2026-12-17T09:13:18.549Z",
+          "value": 458
         }
       ]
     },
@@ -1282,10 +1291,14 @@
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 213,
-      "scannedAt": "2026-12-15T22:34:59.985Z",
+      "scannedAt": "2026-12-17T09:13:25.007Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:34:59.985Z",
+          "value": 213
+        },
+        {
+          "date": "2026-12-17T09:13:25.007Z",
           "value": 213
         }
       ]
@@ -1320,7 +1333,15 @@
       "isFree": false,
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 70,
+      "scannedAt": "2026-12-17T09:13:21.912Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-17T09:13:21.912Z",
+          "value": 70
+        }
+      ]
     },
     "rozetki-i-vykliuchateli-systeme-electric-infinity": {
       "slug": "rozetki-i-vykliuchateli-systeme-electric-infinity",
@@ -1345,8 +1366,8 @@
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 127,
-      "scannedAt": "2026-12-16T13:57:28.914Z",
+      "favorites": 128,
+      "scannedAt": "2026-12-17T09:13:15.372Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:34:53.402Z",
@@ -1355,6 +1376,10 @@
         {
           "date": "2026-12-16T13:57:28.914Z",
           "value": 127
+        },
+        {
+          "date": "2026-12-17T09:13:15.372Z",
+          "value": 128
         }
       ]
     },
@@ -2941,6 +2966,114 @@
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-16T13:57:22.675Z"
+    },
+    "komplekt_asko_logic_26": {
+      "slug": "komplekt_asko_logic_26",
+      "url": "https://3ddd.ru/3dmodels/show/komplekt_asko_logic_26",
+      "name": "Комплект Asko Logic 26",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7478/7478820.67c7ceaca5562.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-17T09:13:09.216Z"
+    },
+    "otparivateli-tefal-ixeo-tefal-pro-style-care": {
+      "slug": "otparivateli-tefal-ixeo-tefal-pro-style-care",
+      "url": "https://3ddd.ru/3dmodels/show/otparivateli-tefal-ixeo-tefal-pro-style-care",
+      "name": "Отпариватели Tefal Ixeo / Tefal Pro Style Care.",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8472/8472501.69822cd879efd.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-17T09:13:09.216Z"
+    },
+    "stekker-emili-rozetki-i-vykliuchateli": {
+      "slug": "stekker-emili-rozetki-i-vykliuchateli",
+      "url": "https://3ddd.ru/3dmodels/show/stekker-emili-rozetki-i-vykliuchateli",
+      "name": "Stekker Эмили розетки и выключатели",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8537/8537056.699981e3eb07e.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-17T09:13:09.216Z"
+    },
+    "haier-x7": {
+      "slug": "haier-x7",
+      "url": "https://3ddd.ru/3dmodels/show/haier-x7",
+      "name": "Haier X7",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8942/8942994.6a4b6d03dc9c6.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-17T09:13:09.216Z"
+    },
+    "mobilnaia-tv-stoika-onkron-ts1871": {
+      "slug": "mobilnaia-tv-stoika-onkron-ts1871",
+      "url": "https://3ddd.ru/3dmodels/show/mobilnaia-tv-stoika-onkron-ts1871",
+      "name": "Мобильная ТВ-стойка ONKRON TS1871",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9388/9388177.6b0eb8d49b869.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tvs",
+      "subcatName": "Телевизоры",
+      "firstSeenAt": "2026-12-17T09:13:09.216Z"
+    },
+    "air-conditioner-toshiba-konditsioner-toshiba-ras-4": {
+      "slug": "air-conditioner-toshiba-konditsioner-toshiba-ras-4",
+      "url": "https://3ddd.ru/3dmodels/show/air-conditioner-toshiba-konditsioner-toshiba-ras-4",
+      "name": "Air conditioner Toshiba Кондиционер Toshiba RAS",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9384/9384633.6b0d436db56b9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-17T09:13:09.216Z"
+    },
+    "washing_machine_and_dryer_samsung": {
+      "slug": "washing_machine_and_dryer_samsung",
+      "url": "https://3ddd.ru/3dmodels/show/washing_machine_and_dryer_samsung",
+      "name": "Washing machine and dryer Samsung",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4248/4248215.62a20257286c7.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-17T09:13:09.216Z"
+    },
+    "iandeks_stantsiia_3": {
+      "slug": "iandeks_stantsiia_3",
+      "url": "https://3ddd.ru/3dmodels/show/iandeks_stantsiia_3",
+      "name": "Яндекс Станция",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6060/6060652.659c8bb7d8c40.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-17T09:13:09.216Z"
+    },
+    "portativnyi_besprovodnoi_ekran_lg_stanbyme_rollable_smart_tv_27": {
+      "slug": "portativnyi_besprovodnoi_ekran_lg_stanbyme_rollable_smart_tv_27",
+      "url": "https://3ddd.ru/3dmodels/show/portativnyi_besprovodnoi_ekran_lg_stanbyme_rollable_smart_tv_27",
+      "name": "Портативный беспроводной экран LG StanbyME Rollable Smart TV 27\"",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6399/6399164.6611aec58fc2f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tvs",
+      "subcatName": "Телевизоры",
+      "firstSeenAt": "2026-12-17T09:13:09.216Z"
     }
   },
   "sampledToday": 5

@@ -2,9 +2,9 @@
   "id": "transport",
   "name": "Транспорт",
   "icon": "🚗",
-  "updatedAt": "2026-12-16T13:58:57.866Z",
-  "totalModels": 136,
-  "totalWithFavorites": 8,
+  "updatedAt": "2026-12-17T09:14:37.948Z",
+  "totalModels": 148,
+  "totalWithFavorites": 9,
   "topByFavorites": [
     "kamaz_54901_1",
     "electrobus_kamaz_6282",
@@ -12,6 +12,7 @@
     "porsche_taycan_1",
     "iakhta_4_1",
     "rolls-royce-cullinan-mid-poly",
+    "lada-azimut",
     "sinotruk-sitrak-c7h-max",
     "volkswagen-t-roc-r-2027"
   ],
@@ -19,8 +20,8 @@
     "ground-transport": {
       "id": "ground-transport",
       "name": "Наземный транспорт",
-      "totalFavorites": 1269,
-      "modelCount": 123,
+      "totalFavorites": 1302,
+      "modelCount": 133,
       "topFavorites": 359,
       "topSlug": "kamaz_54901_1"
     },
@@ -28,7 +29,7 @@
       "id": "water-transport",
       "name": "Водный транспорт",
       "totalFavorites": 61,
-      "modelCount": 10,
+      "modelCount": 11,
       "topFavorites": 61,
       "topSlug": "iakhta_4_1"
     },
@@ -36,7 +37,7 @@
       "id": "air-transport",
       "name": "Воздушный транспорт",
       "totalFavorites": 0,
-      "modelCount": 3,
+      "modelCount": 4,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -54,7 +55,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 297,
-      "scannedAt": "2026-12-16T13:58:45.048Z",
+      "scannedAt": "2026-12-17T09:14:25.526Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:25.071Z",
@@ -66,6 +67,10 @@
         },
         {
           "date": "2026-12-16T13:58:45.048Z",
+          "value": 297
+        },
+        {
+          "date": "2026-12-17T09:14:25.526Z",
           "value": 297
         }
       ]
@@ -82,7 +87,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 184,
-      "scannedAt": "2026-12-15T22:36:11.439Z",
+      "scannedAt": "2026-12-17T09:14:31.689Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:28.127Z",
@@ -90,6 +95,10 @@
         },
         {
           "date": "2026-12-15T22:36:11.439Z",
+          "value": 184
+        },
+        {
+          "date": "2026-12-17T09:14:31.689Z",
           "value": 184
         }
       ]
@@ -178,10 +187,14 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 351,
-      "scannedAt": "2026-12-15T22:36:14.791Z",
+      "scannedAt": "2026-12-17T09:14:37.948Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:36:14.791Z",
+          "value": 351
+        },
+        {
+          "date": "2026-12-17T09:14:37.948Z",
           "value": 351
         }
       ]
@@ -216,7 +229,15 @@
       "isFree": false,
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
-      "firstSeenAt": "2026-12-14T11:09:21.920Z"
+      "firstSeenAt": "2026-12-14T11:09:21.920Z",
+      "favorites": 33,
+      "scannedAt": "2026-12-17T09:14:34.786Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-17T09:14:34.786Z",
+          "value": 33
+        }
+      ]
     },
     "sinotruk-sitrak-c7h-max": {
       "slug": "sinotruk-sitrak-c7h-max",
@@ -230,7 +251,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 15,
-      "scannedAt": "2026-12-16T13:58:48.420Z",
+      "scannedAt": "2026-12-17T09:14:28.587Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:36:08.202Z",
@@ -238,6 +259,10 @@
         },
         {
           "date": "2026-12-16T13:58:48.420Z",
+          "value": 15
+        },
+        {
+          "date": "2026-12-17T09:14:28.587Z",
           "value": 15
         }
       ]
@@ -1765,6 +1790,150 @@
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-16T13:58:41.699Z"
+    },
+    "bmw-alpina": {
+      "slug": "bmw-alpina",
+      "url": "https://3ddd.ru/3dmodels/show/bmw-alpina",
+      "name": "Bmw Alpina",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8904/8904414.6a3a666c6e120.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-17T09:14:22.254Z"
+    },
+    "ural-4320-atz-5-1998": {
+      "slug": "ural-4320-atz-5-1998",
+      "url": "https://3ddd.ru/3dmodels/show/ural-4320-atz-5-1998",
+      "name": "Урал 4320 АТЗ-5 1998",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8111/8111616.68e415a97ddb6.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-17T09:14:22.254Z"
+    },
+    "lucid-gravity": {
+      "slug": "lucid-gravity",
+      "url": "https://3ddd.ru/3dmodels/show/lucid-gravity",
+      "name": "Lucid Gravity",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9271/9271330.6ada47dcdea07.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-17T09:14:22.254Z"
+    },
+    "retro_bicycles": {
+      "slug": "retro_bicycles",
+      "url": "https://3ddd.ru/3dmodels/show/retro_bicycles",
+      "name": "Retro Bicycles",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3136/3136607.5fbe2ed0a413c.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-17T09:14:22.254Z"
+    },
+    "wooden_boat_5": {
+      "slug": "wooden_boat_5",
+      "url": "https://3ddd.ru/3dmodels/show/wooden_boat_5",
+      "name": "Wooden Boat",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3297/3297978.603b663798d90.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "water-transport",
+      "subcatName": "Водный транспорт",
+      "firstSeenAt": "2026-12-17T09:14:22.254Z"
+    },
+    "velosiped_stern_energy_fs1": {
+      "slug": "velosiped_stern_energy_fs1",
+      "url": "https://3ddd.ru/3dmodels/show/velosiped_stern_energy_fs1",
+      "name": "Велосипед Stern Energy FS1",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/1548/1548782.5a2e885dd1364.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-17T09:14:22.254Z"
+    },
+    "fiat_abarth_500": {
+      "slug": "fiat_abarth_500",
+      "url": "https://3ddd.ru/3dmodels/show/fiat_abarth_500",
+      "name": "Fiat abarth 500",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3301/3301902.603e2e3711ee4.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-17T09:14:22.254Z"
+    },
+    "ecar_lt_a2dsp_2_seat_golf_cart": {
+      "slug": "ecar_lt_a2dsp_2_seat_golf_cart",
+      "url": "https://3ddd.ru/3dmodels/show/ecar_lt_a2dsp_2_seat_golf_cart",
+      "name": "ECAR LT-A2DSP 2 Seat Golf Cart",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7206/7206068.6744d895cdeab.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-17T09:14:22.254Z"
+    },
+    "jetour_t2_1": {
+      "slug": "jetour_t2_1",
+      "url": "https://3ddd.ru/3dmodels/show/jetour_t2_1",
+      "name": "Jetour T2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7976/7976905.68ab5d3c42cc5.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-17T09:14:22.254Z"
+    },
+    "land_rover_range_rover_sv_lwb_serenity_2022": {
+      "slug": "land_rover_range_rover_sv_lwb_serenity_2022",
+      "url": "https://3ddd.ru/3dmodels/show/land_rover_range_rover_sv_lwb_serenity_2022",
+      "name": "Land Rover Range Rover SV LWB Serenity 2022",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4725/4725940.6396b25b5c1b6.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-17T09:14:22.254Z"
+    },
+    "voennyi_vertoliot_mi_8_1": {
+      "slug": "voennyi_vertoliot_mi_8_1",
+      "url": "https://3ddd.ru/3dmodels/show/voennyi_vertoliot_mi_8_1",
+      "name": "Военный вертолёт Ми-8",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7535/7535378.67e3435210011.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "air-transport",
+      "subcatName": "Воздушный транспорт",
+      "firstSeenAt": "2026-12-17T09:14:22.254Z"
+    },
+    "hyundai-tucson-n-line-2027": {
+      "slug": "hyundai-tucson-n-line-2027",
+      "url": "https://3ddd.ru/3dmodels/show/hyundai-tucson-n-line-2027",
+      "name": "Hyundai Tucson N-Line 2027",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9440/9440730.6b2358504e0cb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-17T09:14:22.254Z"
     }
   },
   "sampledToday": 5
