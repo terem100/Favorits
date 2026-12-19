@@ -2,9 +2,9 @@
   "id": "other",
   "name": "Другие модели",
   "icon": "📦",
-  "updatedAt": "2026-12-17T09:15:52.181Z",
-  "totalModels": 243,
-  "totalWithFavorites": 8,
+  "updatedAt": "2026-12-19T08:56:37.796Z",
+  "totalModels": 306,
+  "totalWithFavorites": 9,
   "topByFavorites": [
     "mramornye-mebelnye-ruchki-touchstone",
     "mebelnye-ruchki-s-aliexpress",
@@ -13,6 +13,7 @@
     "nabor-gladilnykh-dosok",
     "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree",
     "technogym-sandstone-gym-collection-set-artis-bike-synchro-run",
+    "165-coffee-shop-set-01",
     "technogym-sandstone-gym-collection-set-artis-vario-climb-reform"
   ],
   "subcatStats": {
@@ -20,39 +21,39 @@
       "id": "sports",
       "name": "Спорт",
       "totalFavorites": 157,
-      "modelCount": 25,
+      "modelCount": 29,
       "topFavorites": 73,
       "topSlug": "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree"
     },
     "miscellaneous-objects": {
       "id": "miscellaneous-objects",
       "name": "Разное",
-      "totalFavorites": 983,
-      "modelCount": 36,
-      "topFavorites": 287,
+      "totalFavorites": 985,
+      "modelCount": 41,
+      "topFavorites": 289,
       "topSlug": "mramornye-mebelnye-ruchki-touchstone"
     },
     "windows": {
       "id": "windows",
       "name": "Окна",
-      "totalFavorites": 240,
-      "modelCount": 6,
-      "topFavorites": 240,
+      "totalFavorites": 241,
+      "modelCount": 26,
+      "topFavorites": 241,
       "topSlug": "panoramnye-okna"
     },
     "restaurants": {
       "id": "restaurants",
       "name": "Ресторан",
-      "totalFavorites": 0,
-      "modelCount": 11,
-      "topFavorites": 0,
-      "topSlug": null
+      "totalFavorites": 45,
+      "modelCount": 12,
+      "topFavorites": 45,
+      "topSlug": "165-coffee-shop-set-01"
     },
     "doors": {
       "id": "doors",
       "name": "Двери",
       "totalFavorites": 0,
-      "modelCount": 36,
+      "modelCount": 47,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -60,7 +61,7 @@
       "id": "musical-instruments",
       "name": "Музыкальные инструменты",
       "totalFavorites": 0,
-      "modelCount": 5,
+      "modelCount": 6,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -76,7 +77,7 @@
       "id": "fireplaces",
       "name": "Камин",
       "totalFavorites": 0,
-      "modelCount": 8,
+      "modelCount": 9,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -84,7 +85,7 @@
       "id": "shops",
       "name": "Магазин",
       "totalFavorites": 0,
-      "modelCount": 97,
+      "modelCount": 98,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -92,7 +93,7 @@
       "id": "staircases",
       "name": "Лестницы",
       "totalFavorites": 0,
-      "modelCount": 4,
+      "modelCount": 20,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -100,7 +101,7 @@
       "id": "creatures",
       "name": "Живые существа",
       "totalFavorites": 0,
-      "modelCount": 7,
+      "modelCount": 9,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -115,6 +116,14 @@
     "radiators": {
       "id": "radiators",
       "name": "Радиатор",
+      "totalFavorites": 0,
+      "modelCount": 1,
+      "topFavorites": 0,
+      "topSlug": null
+    },
+    "billiards": {
+      "id": "billiards",
+      "name": "Бильярд",
       "totalFavorites": 0,
       "modelCount": 1,
       "topFavorites": 0,
@@ -134,7 +143,7 @@
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 53,
-      "scannedAt": "2026-12-17T09:15:39.434Z",
+      "scannedAt": "2026-12-19T08:56:28.926Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:37.680Z",
@@ -151,6 +160,10 @@
         {
           "date": "2026-12-17T09:15:39.434Z",
           "value": 53
+        },
+        {
+          "date": "2026-12-19T08:56:28.926Z",
+          "value": 53
         }
       ]
     },
@@ -166,7 +179,7 @@
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 73,
-      "scannedAt": "2026-12-16T14:00:15.892Z",
+      "scannedAt": "2026-12-19T08:56:26.035Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:40.703Z",
@@ -178,6 +191,10 @@
         },
         {
           "date": "2026-12-16T14:00:15.892Z",
+          "value": 73
+        },
+        {
+          "date": "2026-12-19T08:56:26.035Z",
           "value": 73
         }
       ]
@@ -253,8 +270,8 @@
       "subcat": "windows",
       "subcatName": "Окна",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 240,
-      "scannedAt": "2026-12-16T14:00:08.173Z",
+      "favorites": 241,
+      "scannedAt": "2026-12-19T08:56:31.904Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:49.820Z",
@@ -263,6 +280,10 @@
         {
           "date": "2026-12-16T14:00:08.173Z",
           "value": 240
+        },
+        {
+          "date": "2026-12-19T08:56:31.904Z",
+          "value": 241
         }
       ]
     },
@@ -301,12 +322,16 @@
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 287,
-      "scannedAt": "2026-12-16T14:00:11.391Z",
+      "favorites": 289,
+      "scannedAt": "2026-12-19T08:56:37.795Z",
       "favoritesHistory": [
         {
           "date": "2026-12-16T14:00:11.391Z",
           "value": 287
+        },
+        {
+          "date": "2026-12-19T08:56:37.795Z",
+          "value": 289
         }
       ]
     },
@@ -340,7 +365,15 @@
       "isFree": false,
       "subcat": "restaurants",
       "subcatName": "Ресторан",
-      "firstSeenAt": "2026-12-14T11:10:34.672Z"
+      "firstSeenAt": "2026-12-14T11:10:34.672Z",
+      "favorites": 45,
+      "scannedAt": "2026-12-19T08:56:34.863Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-19T08:56:34.863Z",
+          "value": 45
+        }
+      ]
     },
     "nabor_okhranno_pozharnoi_signalizatsii_3": {
       "slug": "nabor_okhranno_pozharnoi_signalizatsii_3",
@@ -3149,6 +3182,762 @@
       "subcat": "beauty-salons",
       "subcatName": "Салон красоты",
       "firstSeenAt": "2026-12-17T09:15:36.363Z"
+    },
+    "classic-wooden-door-with-transom-window-jt-2230": {
+      "slug": "classic-wooden-door-with-transom-window-jt-2230",
+      "url": "https://3ddd.ru/3dmodels/show/classic-wooden-door-with-transom-window-jt-2230",
+      "name": "Classic wooden door with transom window jt 2230",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9132/9132167.6a9faf3f4faba.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "yamaha_ydp_164": {
+      "slug": "yamaha_ydp_164",
+      "url": "https://3ddd.ru/3dmodels/show/yamaha_ydp_164",
+      "name": "Yamaha YDP-164",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3182/3182265.5fe077de33342.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "musical-instruments",
+      "subcatName": "Музыкальные инструменты",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "dveri_mezhkomnatnye_volkhovets_galant": {
+      "slug": "dveri_mezhkomnatnye_volkhovets_galant",
+      "url": "https://3ddd.ru/3dmodels/show/dveri_mezhkomnatnye_volkhovets_galant",
+      "name": "Двери межкомнатные Волховец Galant",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7415/7415260.67ab1ffb1e89e.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "technogym_skill_line_4_high_end_fitness_equipment_models_skillrun_skillmill_skillrow_skillup": {
+      "slug": "technogym_skill_line_4_high_end_fitness_equipment_models_skillrun_skillmill_skillrow_skillup",
+      "url": "https://3ddd.ru/3dmodels/show/technogym_skill_line_4_high_end_fitness_equipment_models_skillrun_skillmill_skillrow_skillup",
+      "name": "Technogym Skill Line – 4 High-End Fitness Equipment Models (Skillrun, Skillmill, Skillrow, Skillup)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7921/7921885.6891d2dbebd82.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "tekhnicheskie-protivopozharnye-dvustvorchatye-dveri-doorhan": {
+      "slug": "tekhnicheskie-protivopozharnye-dvustvorchatye-dveri-doorhan",
+      "url": "https://3ddd.ru/3dmodels/show/tekhnicheskie-protivopozharnye-dvustvorchatye-dveri-doorhan",
+      "name": "Технические, противопожарные двустворчатые двери DoorHan",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8263/8263707.69256914df6ab.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "contur-novadveri-door-modern-interior-door-contur": {
+      "slug": "contur-novadveri-door-modern-interior-door-contur",
+      "url": "https://3ddd.ru/3dmodels/show/contur-novadveri-door-modern-interior-door-contur",
+      "name": "Contur novadveri door - Modern Interior Door CONTUR",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9076/9076572.6a85d38074606.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "stilnyi_fitnes_nabor_ot_technogym_skilltools_kit_sportivnyi_inventar": {
+      "slug": "stilnyi_fitnes_nabor_ot_technogym_skilltools_kit_sportivnyi_inventar",
+      "url": "https://3ddd.ru/3dmodels/show/stilnyi_fitnes_nabor_ot_technogym_skilltools_kit_sportivnyi_inventar",
+      "name": "Стильный фитнес набор от Technogym SKILLTOOLS Kit. Спортивный инвентарь",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3254/3254848.601a8f402f460.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "bio_fireplaces_2": {
+      "slug": "bio_fireplaces_2",
+      "url": "https://3ddd.ru/3dmodels/show/bio_fireplaces_2",
+      "name": "Bio fireplaces",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3220/3220909.600165ad882be.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fireplaces",
+      "subcatName": "Камин",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "parnyi-eskalator-so-stekliannym-ograzhdeniem": {
+      "slug": "parnyi-eskalator-so-stekliannym-ograzhdeniem",
+      "url": "https://3ddd.ru/3dmodels/show/parnyi-eskalator-so-stekliannym-ograzhdeniem",
+      "name": "Парный эскалатор со стеклянным ограждением",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9441/9441504.6b2387913de2d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "ulichnyi-eskalator-pod-arochnym-navesom": {
+      "slug": "ulichnyi-eskalator-pod-arochnym-navesom",
+      "url": "https://3ddd.ru/3dmodels/show/ulichnyi-eskalator-pod-arochnym-navesom",
+      "name": "Уличный эскалатор под арочным навесом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443799.6b2403606c6db.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "man-playing-darts": {
+      "slug": "man-playing-darts",
+      "url": "https://3ddd.ru/3dmodels/show/man-playing-darts",
+      "name": "Man playing darts",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443933.6b240870959e9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "christmas-hot-chocolate-kiosk-2": {
+      "slug": "christmas-hot-chocolate-kiosk-2",
+      "url": "https://3ddd.ru/3dmodels/show/christmas-hot-chocolate-kiosk-2",
+      "name": "christmas hot chocolate kiosk",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9439/9439010.6b22c10d322ef.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "ekspress-vydacha-zakazov-s-otkrytym-stellazhom": {
+      "slug": "ekspress-vydacha-zakazov-s-otkrytym-stellazhom",
+      "url": "https://3ddd.ru/3dmodels/show/ekspress-vydacha-zakazov-s-otkrytym-stellazhom",
+      "name": "Экспресс-выдача заказов с открытым стеллажом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9438/9438655.6b22b0f280749.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "perekriostnye-eskalatory-so-stekliannymi-baliustradami": {
+      "slug": "perekriostnye-eskalatory-so-stekliannymi-baliustradami",
+      "url": "https://3ddd.ru/3dmodels/show/perekriostnye-eskalatory-so-stekliannymi-baliustradami",
+      "name": "Перекрёстные эскалаторы со стеклянными балюстрадами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443086.6b23e1d04b600.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "panoramnyi-lift-v-stekliannoi-shakhte": {
+      "slug": "panoramnyi-lift-v-stekliannoi-shakhte",
+      "url": "https://3ddd.ru/3dmodels/show/panoramnyi-lift-v-stekliannoi-shakhte",
+      "name": "Панорамный лифт в стеклянной шахте",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443079.6b23e16b96a3a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "dvustvorchatye-dveri-s-relefnym-steklom-12": {
+      "slug": "dvustvorchatye-dveri-s-relefnym-steklom-12",
+      "url": "https://3ddd.ru/3dmodels/show/dvustvorchatye-dveri-s-relefnym-steklom-12",
+      "name": "Двустворчатые двери с рельефным стеклом 12",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9442/9442877.6b23d0aa0b8ea.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "okna-shampan-s-granionymi-ruchkami": {
+      "slug": "okna-shampan-s-granionymi-ruchkami",
+      "url": "https://3ddd.ru/3dmodels/show/okna-shampan-s-granionymi-ruchkami",
+      "name": "Окна шампань с гранёными ручками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9442/9442677.6b23bf7128a01.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "okna-s-riflionymi-latunnymi-ruchkami": {
+      "slug": "okna-s-riflionymi-latunnymi-ruchkami",
+      "url": "https://3ddd.ru/3dmodels/show/okna-s-riflionymi-latunnymi-ruchkami",
+      "name": "Окна с рифлёными латунными ручками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9442/9442572.6b23babe90078.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "dveri-fabriki-akademiia-dverei-kollektsiia-verona": {
+      "slug": "dveri-fabriki-akademiia-dverei-kollektsiia-verona",
+      "url": "https://3ddd.ru/3dmodels/show/dveri-fabriki-akademiia-dverei-kollektsiia-verona",
+      "name": "Двери фабрики Академия дверей коллекция Verona",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445900.6b2524bd3dd1e.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "modern-gym-equipment-storage-cabinet-fitness-organizer": {
+      "slug": "modern-gym-equipment-storage-cabinet-fitness-organizer",
+      "url": "https://3ddd.ru/3dmodels/show/modern-gym-equipment-storage-cabinet-fitness-organizer",
+      "name": "Modern Gym Equipment Storage Cabinet – Fitness Organizer",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9437/9437874.6b227cedd986c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "tiomno-zelionye-okna-s-bronzovoi-raskladkoi": {
+      "slug": "tiomno-zelionye-okna-s-bronzovoi-raskladkoi",
+      "url": "https://3ddd.ru/3dmodels/show/tiomno-zelionye-okna-s-bronzovoi-raskladkoi",
+      "name": "Тёмно-зелёные окна с бронзовой раскладкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444403.6b242bea236a8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "okna-s-zhaliuzi-i-riflionymi-ruchkami": {
+      "slug": "okna-s-zhaliuzi-i-riflionymi-ruchkami",
+      "url": "https://3ddd.ru/3dmodels/show/okna-s-zhaliuzi-i-riflionymi-ruchkami",
+      "name": "Окна с жалюзи и рифлёными ручками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444396.6b242b6b20484.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "orekhovye-okna-s-veernymi-framugami": {
+      "slug": "orekhovye-okna-s-veernymi-framugami",
+      "url": "https://3ddd.ru/3dmodels/show/orekhovye-okna-s-veernymi-framugami",
+      "name": "Ореховые окна с веерными фрамугами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444389.6b242a913cc20.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "dubovaia-lestnitsa-na-stalnykh-podvesakh": {
+      "slug": "dubovaia-lestnitsa-na-stalnykh-podvesakh",
+      "url": "https://3ddd.ru/3dmodels/show/dubovaia-lestnitsa-na-stalnykh-podvesakh",
+      "name": "Дубовая лестница на стальных подвесах",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443754.6b2402690de67.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "modern-gym-equipment-storage-cabinet-fitness-organization-system-set-073": {
+      "slug": "modern-gym-equipment-storage-cabinet-fitness-organization-system-set-073",
+      "url": "https://3ddd.ru/3dmodels/show/modern-gym-equipment-storage-cabinet-fitness-organization-system-set-073",
+      "name": "Modern Gym Equipment Storage Cabinet – Fitness Organization System Set 073",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443637.6b23fc0fd4aa0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "sine-chiornye-okna-s-plisse": {
+      "slug": "sine-chiornye-okna-s-plisse",
+      "url": "https://3ddd.ru/3dmodels/show/sine-chiornye-okna-s-plisse",
+      "name": "Сине-чёрные окна с плиссе",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443585.6b23f7b07c0c4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "chiornye-okna-s-zhaliuzi-i-latunnymi-ruchkami": {
+      "slug": "chiornye-okna-s-zhaliuzi-i-latunnymi-ruchkami",
+      "url": "https://3ddd.ru/3dmodels/show/chiornye-okna-s-zhaliuzi-i-latunnymi-ruchkami",
+      "name": "Чёрные окна с жалюзи и латунными ручками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443509.6b23f1f138523.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "billiard-cue-rack-wall-mount": {
+      "slug": "billiard-cue-rack-wall-mount",
+      "url": "https://3ddd.ru/3dmodels/show/billiard-cue-rack-wall-mount",
+      "name": "billiard cue rack wall mount",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448119.6b25d02a23506.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "billiards",
+      "subcatName": "Бильярд",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "belye-okna-s-uglovoi-raskladkoi": {
+      "slug": "belye-okna-s-uglovoi-raskladkoi",
+      "url": "https://3ddd.ru/3dmodels/show/belye-okna-s-uglovoi-raskladkoi",
+      "name": "Белые окна с угловой раскладкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445293.6b24e108e8bf4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "bronzovye-okna-s-gorizontalnymi-zhaliuzi": {
+      "slug": "bronzovye-okna-s-gorizontalnymi-zhaliuzi",
+      "url": "https://3ddd.ru/3dmodels/show/bronzovye-okna-s-gorizontalnymi-zhaliuzi",
+      "name": "Бронзовые окна с горизонтальными жалюзи",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445286.6b24e0a7d6398.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "orekhovye-okna-s-t-obraznymi-ruchkami": {
+      "slug": "orekhovye-okna-s-t-obraznymi-ruchkami",
+      "url": "https://3ddd.ru/3dmodels/show/orekhovye-okna-s-t-obraznymi-ruchkami",
+      "name": "Ореховые окна с Т-образными ручками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445279.6b24e04c62b46.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "eskalator-s-riflionoi-bronzovoi-oblitsovkoi": {
+      "slug": "eskalator-s-riflionoi-bronzovoi-oblitsovkoi",
+      "url": "https://3ddd.ru/3dmodels/show/eskalator-s-riflionoi-bronzovoi-oblitsovkoi",
+      "name": "Эскалатор с рифлёной бронзовой облицовкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444767.6b2469c180211.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "passazhirskie-lifty-s-bronzovymi-portalami": {
+      "slug": "passazhirskie-lifty-s-bronzovymi-portalami",
+      "url": "https://3ddd.ru/3dmodels/show/passazhirskie-lifty-s-bronzovymi-portalami",
+      "name": "Пассажирские лифты с бронзовыми порталами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444727.6b2466b3dd0d6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "marshevaia-lestnitsa-iz-gnutoi-stali": {
+      "slug": "marshevaia-lestnitsa-iz-gnutoi-stali",
+      "url": "https://3ddd.ru/3dmodels/show/marshevaia-lestnitsa-iz-gnutoi-stali",
+      "name": "Маршевая лестница из гнутой стали",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444710.6b24658e7f72a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "chiornye-okna-s-sektsionnymi-framugami": {
+      "slug": "chiornye-okna-s-sektsionnymi-framugami",
+      "url": "https://3ddd.ru/3dmodels/show/chiornye-okna-s-sektsionnymi-framugami",
+      "name": "Чёрные окна с секционными фрамугами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444688.6b2464a43ca01.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "lestnitsa-so-vstroennymi-shkafami-i-polkami": {
+      "slug": "lestnitsa-so-vstroennymi-shkafami-i-polkami",
+      "url": "https://3ddd.ru/3dmodels/show/lestnitsa-so-vstroennymi-shkafami-i-polkami",
+      "name": "Лестница со встроенными шкафами и полками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445783.6b2515ce493b6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "eskalator-s-dereviannymi-stupeniami-i-paneliami": {
+      "slug": "eskalator-s-dereviannymi-stupeniami-i-paneliami",
+      "url": "https://3ddd.ru/3dmodels/show/eskalator-s-dereviannymi-stupeniami-i-paneliami",
+      "name": "Эскалатор с деревянными ступенями и панелями",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445753.6b2515661518f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "kruglyi-panoramnyi-lift-na-dva-etazha": {
+      "slug": "kruglyi-panoramnyi-lift-na-dva-etazha",
+      "url": "https://3ddd.ru/3dmodels/show/kruglyi-panoramnyi-lift-na-dva-etazha",
+      "name": "Круглый панорамный лифт на два этажа",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445734.6b2514e2633da.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "svetlo-serye-okna-pvkh-s-balkonnymi-blokami": {
+      "slug": "svetlo-serye-okna-pvkh-s-balkonnymi-blokami",
+      "url": "https://3ddd.ru/3dmodels/show/svetlo-serye-okna-pvkh-s-balkonnymi-blokami",
+      "name": "Светло-серые окна ПВХ с балконными блоками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447732.6b259d0e615ea.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "stekliannye-vkhodnye-dveri-s-bronzovymi-ruchkami": {
+      "slug": "stekliannye-vkhodnye-dveri-s-bronzovymi-ruchkami",
+      "url": "https://3ddd.ru/3dmodels/show/stekliannye-vkhodnye-dveri-s-bronzovymi-ruchkami",
+      "name": "Стеклянные входные двери с бронзовыми ручками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447725.6b259c2d552a9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "dubovye-okna-s-tiomnymi-ruchkami": {
+      "slug": "dubovye-okna-s-tiomnymi-ruchkami",
+      "url": "https://3ddd.ru/3dmodels/show/dubovye-okna-s-tiomnymi-ruchkami",
+      "name": "Дубовые окна с тёмными ручками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447711.6b259baa81b10.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "vkhodnye-dveri-s-otdelkoi-orekhom": {
+      "slug": "vkhodnye-dveri-s-otdelkoi-orekhom",
+      "url": "https://3ddd.ru/3dmodels/show/vkhodnye-dveri-s-otdelkoi-orekhom",
+      "name": "Входные двери с отделкой орехом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447000.6b256e1d34f1e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "belye-vkhodnye-dveri-s-filionkami": {
+      "slug": "belye-vkhodnye-dveri-s-filionkami",
+      "url": "https://3ddd.ru/3dmodels/show/belye-vkhodnye-dveri-s-filionkami",
+      "name": "Белые входные двери с филёнками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446950.6b256d09e1d31.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "chiornye-vkhodnye-dveri-s-raskladkoi": {
+      "slug": "chiornye-vkhodnye-dveri-s-raskladkoi",
+      "url": "https://3ddd.ru/3dmodels/show/chiornye-vkhodnye-dveri-s-raskladkoi",
+      "name": "Чёрные входные двери с раскладкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446856.6b256851f08ea.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "okna-s-raskladkoi-i-bronzovymi-ruchkami": {
+      "slug": "okna-s-raskladkoi-i-bronzovymi-ruchkami",
+      "url": "https://3ddd.ru/3dmodels/show/okna-s-raskladkoi-i-bronzovymi-ruchkami",
+      "name": "Окна с раскладкой и бронзовыми ручками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9441/9441443.6b23850f4a572.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "chiornye-okna-s-riflionymi-ruchkami": {
+      "slug": "chiornye-okna-s-riflionymi-ruchkami",
+      "url": "https://3ddd.ru/3dmodels/show/chiornye-okna-s-riflionymi-ruchkami",
+      "name": "Чёрные окна с рифлёными ручками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9441/9441414.6b23847012be6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "eskalator-so-stekliannoi-baliustradoi": {
+      "slug": "eskalator-so-stekliannoi-baliustradoi",
+      "url": "https://3ddd.ru/3dmodels/show/eskalator-so-stekliannoi-baliustradoi",
+      "name": "Эскалатор со стеклянной балюстрадой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9440/9440387.6b2305f20677e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "radiusnaia-mramornaia-lestnitsa-s-podsvetkoi": {
+      "slug": "radiusnaia-mramornaia-lestnitsa-s-podsvetkoi",
+      "url": "https://3ddd.ru/3dmodels/show/radiusnaia-mramornaia-lestnitsa-s-podsvetkoi",
+      "name": "Радиусная мраморная лестница с подсветкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443108.6b23e29bc7e76.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "klassicheskii-lift-s-latunnoi-reshiotkoi": {
+      "slug": "klassicheskii-lift-s-latunnoi-reshiotkoi",
+      "url": "https://3ddd.ru/3dmodels/show/klassicheskii-lift-s-latunnoi-reshiotkoi",
+      "name": "Классический лифт с латунной решёткой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443093.6b23e258612b4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "lestnitsa-tribuna-s-ograzhdeniem-iz-stekla": {
+      "slug": "lestnitsa-tribuna-s-ograzhdeniem-iz-stekla",
+      "url": "https://3ddd.ru/3dmodels/show/lestnitsa-tribuna-s-ograzhdeniem-iz-stekla",
+      "name": "Лестница-трибуна с ограждением из стекла",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443063.6b23df6367332.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "okna-s-otdelkoi-dubom-i-mednymi-vstavkami": {
+      "slug": "okna-s-otdelkoi-dubom-i-mednymi-vstavkami",
+      "url": "https://3ddd.ru/3dmodels/show/okna-s-otdelkoi-dubom-i-mednymi-vstavkami",
+      "name": "Окна с отделкой дубом и медными вставками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9442/9442723.6b23c273dfd0a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "tiomno-zelionye-okna-s-farforovymi-ruchkami": {
+      "slug": "tiomno-zelionye-okna-s-farforovymi-ruchkami",
+      "url": "https://3ddd.ru/3dmodels/show/tiomno-zelionye-okna-s-farforovymi-ruchkami",
+      "name": "Тёмно-зелёные окна с фарфоровыми ручками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9442/9442712.6b23c1e3e26ea.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "eskalator-metro-so-stalnoi-baliustradoi": {
+      "slug": "eskalator-metro-so-stalnoi-baliustradoi",
+      "url": "https://3ddd.ru/3dmodels/show/eskalator-metro-so-stalnoi-baliustradoi",
+      "name": "Эскалатор метро со стальной балюстрадой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9442/9442184.6b23b1be8001e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "chiornye-okna-s-mezhstekolnymi-zhaliuzi": {
+      "slug": "chiornye-okna-s-mezhstekolnymi-zhaliuzi",
+      "url": "https://3ddd.ru/3dmodels/show/chiornye-okna-s-mezhstekolnymi-zhaliuzi",
+      "name": "Чёрные окна с межстекольными жалюзи",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9441/9441450.6b23851117234.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "devushka-sidit-v-khalate-1": {
+      "slug": "devushka-sidit-v-khalate-1",
+      "url": "https://3ddd.ru/3dmodels/show/devushka-sidit-v-khalate-1",
+      "name": "Девушка сидит в халате",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9440/9440713.6b23541f27a1d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "naruzhnaia-lestnitsa-s-reshiotchatoi-ploshchadkoi": {
+      "slug": "naruzhnaia-lestnitsa-s-reshiotchatoi-ploshchadkoi",
+      "url": "https://3ddd.ru/3dmodels/show/naruzhnaia-lestnitsa-s-reshiotchatoi-ploshchadkoi",
+      "name": "Наружная лестница с решётчатой площадкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9440/9440373.6b23047e72fa9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "okna-s-zhaliuzi-i-t-obraznymi-ruchkami": {
+      "slug": "okna-s-zhaliuzi-i-t-obraznymi-ruchkami",
+      "url": "https://3ddd.ru/3dmodels/show/okna-s-zhaliuzi-i-t-obraznymi-ruchkami",
+      "name": "Окна с жалюзи и Т-образными ручками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443606.6b23f8a3582b1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "bronzovye-okna-s-kozhanymi-ruchkami": {
+      "slug": "bronzovye-okna-s-kozhanymi-ruchkami",
+      "url": "https://3ddd.ru/3dmodels/show/bronzovye-okna-s-kozhanymi-ruchkami",
+      "name": "Бронзовые окна с кожаными ручками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9442/9442591.6b23bc7eae553.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "dvukhmarshevaia-lestnitsa-s-petlevym-ograzhdeniem": {
+      "slug": "dvukhmarshevaia-lestnitsa-s-petlevym-ograzhdeniem",
+      "url": "https://3ddd.ru/3dmodels/show/dvukhmarshevaia-lestnitsa-s-petlevym-ograzhdeniem",
+      "name": "Двухмаршевая лестница с петлевым ограждением",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9442/9442291.6b23b3076672c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "parnye-portaly-passazhirskikh-liftov-s-kabinami": {
+      "slug": "parnye-portaly-passazhirskikh-liftov-s-kabinami",
+      "url": "https://3ddd.ru/3dmodels/show/parnye-portaly-passazhirskikh-liftov-s-kabinami",
+      "name": "Парные порталы пассажирских лифтов с кабинами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9442/9442435.6b23b4ff81893.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "gruzovoi-lift-s-vertikalnymi-dveriami": {
+      "slug": "gruzovoi-lift-s-vertikalnymi-dveriami",
+      "url": "https://3ddd.ru/3dmodels/show/gruzovoi-lift-s-vertikalnymi-dveriami",
+      "name": "Грузовой лифт с вертикальными дверями",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9442/9442149.6b23b13f00176.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "konsolnaia-lestnitsa-iz-orekha-so-steklom": {
+      "slug": "konsolnaia-lestnitsa-iz-orekha-so-steklom",
+      "url": "https://3ddd.ru/3dmodels/show/konsolnaia-lestnitsa-iz-orekha-so-steklom",
+      "name": "Консольная лестница из ореха со стеклом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9442/9442034.6b23ad3418b0c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "vintovaia-lestnitsa-s-perforirovannymi-stupeniami": {
+      "slug": "vintovaia-lestnitsa-s-perforirovannymi-stupeniami",
+      "url": "https://3ddd.ru/3dmodels/show/vintovaia-lestnitsa-s-perforirovannymi-stupeniami",
+      "name": "Винтовая лестница с перфорированными ступенями",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9441/9441497.6b23878dae1d3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-19T08:56:23.042Z"
     }
   },
   "sampledToday": 5

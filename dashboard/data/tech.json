@@ -2,18 +2,20 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2026-12-17T09:13:25.007Z",
-  "totalModels": 211,
-  "totalWithFavorites": 9,
+  "updatedAt": "2026-12-19T08:54:20.619Z",
+  "totalModels": 226,
+  "totalWithFavorites": 11,
   "topByFavorites": [
     "televizor_samsung_qled_the_frame_4k_ls03b",
     "rozetki_i_vykliuchateli_voltum_seriia_s70",
+    "nabor-gladilnykh-sistem-miele-i-laurastar-smart",
     "kotelnaia-polnyi-komplekt",
     "nabor-pylesosov-dreame",
     "stiralnaia-sushilnaia-mashina-i-sushilnyi-shkaf-miele-01",
     "nabor-pylesosov-6",
     "ochistitel_vozdukha_pritochnyi_ballu_oneair_asp_100_1",
     "nabor-brizerov-tion-ballu",
+    "rozetki-i-vykliuchateli-systeme-electric-infinity",
     "nabor-pylesosov-dreame-2"
   ],
   "subcatStats": {
@@ -260,10 +262,10 @@
     "household-appliances": {
       "id": "household-appliances",
       "name": "Бытовая техника",
-      "totalFavorites": 656,
-      "modelCount": 68,
-      "topFavorites": 179,
-      "topSlug": "nabor-pylesosov-dreame"
+      "totalFavorites": 898,
+      "modelCount": 72,
+      "topFavorites": 241,
+      "topSlug": "nabor-gladilnykh-sistem-miele-i-laurastar-smart"
     },
     "tvs": {
       "id": "tvs",
@@ -276,16 +278,16 @@
     "miscellaneous-technology": {
       "id": "miscellaneous-technology",
       "name": "Разное",
-      "totalFavorites": 491,
-      "modelCount": 41,
-      "topFavorites": 278,
+      "totalFavorites": 553,
+      "modelCount": 48,
+      "topFavorites": 279,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
     "pcs-and-electronics": {
       "id": "pcs-and-electronics",
       "name": "Компьютеры, электроника",
       "totalFavorites": 0,
-      "modelCount": 20,
+      "modelCount": 22,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -293,7 +295,7 @@
       "id": "audio-tech",
       "name": "Аудиотехника",
       "totalFavorites": 0,
-      "modelCount": 9,
+      "modelCount": 11,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -1158,8 +1160,8 @@
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 162,
-      "scannedAt": "2026-12-17T09:13:12.286Z",
+      "favorites": 163,
+      "scannedAt": "2026-12-19T08:54:11.990Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:13.358Z",
@@ -1176,6 +1178,10 @@
         {
           "date": "2026-12-17T09:13:12.286Z",
           "value": 162
+        },
+        {
+          "date": "2026-12-19T08:54:11.990Z",
+          "value": 163
         }
       ]
     },
@@ -1219,7 +1225,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 19,
-      "scannedAt": "2026-12-15T22:35:03.291Z",
+      "scannedAt": "2026-12-19T08:54:14.850Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:19.658Z",
@@ -1227,6 +1233,10 @@
         },
         {
           "date": "2026-12-15T22:35:03.291Z",
+          "value": 19
+        },
+        {
+          "date": "2026-12-19T08:54:14.850Z",
           "value": 19
         }
       ]
@@ -1242,8 +1252,8 @@
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 278,
-      "scannedAt": "2026-12-16T13:57:32.330Z",
+      "favorites": 279,
+      "scannedAt": "2026-12-19T08:54:20.619Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:22.707Z",
@@ -1252,6 +1262,10 @@
         {
           "date": "2026-12-16T13:57:32.330Z",
           "value": 278
+        },
+        {
+          "date": "2026-12-19T08:54:20.619Z",
+          "value": 279
         }
       ]
     },
@@ -1353,7 +1367,15 @@
       "isFree": false,
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 61,
+      "scannedAt": "2026-12-19T08:54:17.727Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-19T08:54:17.727Z",
+          "value": 61
+        }
+      ]
     },
     "nabor-pylesosov-6": {
       "slug": "nabor-pylesosov-6",
@@ -1429,7 +1451,15 @@
       "isFree": false,
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 241,
+      "scannedAt": "2026-12-19T08:54:09.094Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-19T08:54:09.094Z",
+          "value": 241
+        }
+      ]
     },
     "monitory_lg_i_kronshteiny_silverstone": {
       "slug": "monitory_lg_i_kronshteiny_silverstone",
@@ -3074,6 +3104,186 @@
       "subcat": "tvs",
       "subcatName": "Телевизоры",
       "firstSeenAt": "2026-12-17T09:13:09.216Z"
+    },
+    "dreame_x50_ultra_robot_pylesos": {
+      "slug": "dreame_x50_ultra_robot_pylesos",
+      "url": "https://3ddd.ru/3dmodels/show/dreame_x50_ultra_robot_pylesos",
+      "name": "Dreame x50 Ultra робот пылесос",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7964/7964792.68a59c36adc67.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-19T08:54:05.868Z"
+    },
+    "apple-studio-display-with-mac-mini": {
+      "slug": "apple-studio-display-with-mac-mini",
+      "url": "https://3ddd.ru/3dmodels/show/apple-studio-display-with-mac-mini",
+      "name": "Apple Studio Display with Mac Mini",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8266/8266917.692697e208f2c.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-19T08:54:05.868Z"
+    },
+    "nabor-pylesosov-dreame-1": {
+      "slug": "nabor-pylesosov-dreame-1",
+      "url": "https://3ddd.ru/3dmodels/show/nabor-pylesosov-dreame-1",
+      "name": "Набор пылесосов Dreame.",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9257/9257822.6ad54a7bb1ab9.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-19T08:54:05.868Z"
+    },
+    "intercom-and-security-set-12-hikvision-set": {
+      "slug": "intercom-and-security-set-12-hikvision-set",
+      "url": "https://3ddd.ru/3dmodels/show/intercom-and-security-set-12-hikvision-set",
+      "name": "Intercom And Security Set 12 Hikvision Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8938/8938339.6a4923349570e.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-19T08:54:05.868Z"
+    },
+    "canon_printing_technology": {
+      "slug": "canon_printing_technology",
+      "url": "https://3ddd.ru/3dmodels/show/canon_printing_technology",
+      "name": "CANON printing technology",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3135/3135479.5fbd399d106e1.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-19T08:54:05.868Z"
+    },
+    "racing_game_simulator": {
+      "slug": "racing_game_simulator",
+      "url": "https://3ddd.ru/3dmodels/show/racing_game_simulator",
+      "name": "Racing Game Simulator",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2825/2825050.5eaa0eadc96f3.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-19T08:54:05.868Z"
+    },
+    "dj_mixer": {
+      "slug": "dj_mixer",
+      "url": "https://3ddd.ru/3dmodels/show/dj_mixer",
+      "name": "Dj mixer",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/1692/1692399.5a8187e0ab45a.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-19T08:54:05.868Z"
+    },
+    "nabor_elektrooborudovaniia_3": {
+      "slug": "nabor_elektrooborudovaniia_3",
+      "url": "https://3ddd.ru/3dmodels/show/nabor_elektrooborudovaniia_3",
+      "name": "Набор электрооборудования 3",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6689/6689925.66767ff0a07d4.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-19T08:54:05.868Z"
+    },
+    "kollektsiia_iandeks_stantsiia": {
+      "slug": "kollektsiia_iandeks_stantsiia",
+      "url": "https://3ddd.ru/3dmodels/show/kollektsiia_iandeks_stantsiia",
+      "name": "Коллекция Яндекс Станция",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7104/7104028.671515bd2daaf.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-19T08:54:05.868Z"
+    },
+    "built_in_dreame_x40_master_robot_vacuum_cleaner": {
+      "slug": "built_in_dreame_x40_master_robot_vacuum_cleaner",
+      "url": "https://3ddd.ru/3dmodels/show/built_in_dreame_x40_master_robot_vacuum_cleaner",
+      "name": "Built-in Dreame X40 Master Robot Vacuum Cleaner",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7095/7095687.6710b24f11ebc.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-19T08:54:05.868Z"
+    },
+    "nozhnichnyi-gruzovoi-podiomnik-s-ograzhdeniiami": {
+      "slug": "nozhnichnyi-gruzovoi-podiomnik-s-ograzhdeniiami",
+      "url": "https://3ddd.ru/3dmodels/show/nozhnichnyi-gruzovoi-podiomnik-s-ograzhdeniiami",
+      "name": "Ножничный грузовой подъёмник с ограждениями",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445767.6b2515991db0f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-19T08:54:05.868Z"
+    },
+    "nakladnoi-ventiliator-vakio-100-nt-1": {
+      "slug": "nakladnoi-ventiliator-vakio-100-nt-1",
+      "url": "https://3ddd.ru/3dmodels/show/nakladnoi-ventiliator-vakio-100-nt-1",
+      "name": "Накладной вентилятор VAKIO 100 НТ",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9429/9429873.6b1fe27c2b601.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-19T08:54:05.868Z"
+    },
+    "rozetki-i-vykliuchateli-schneider-electric-renova-glass": {
+      "slug": "rozetki-i-vykliuchateli-schneider-electric-renova-glass",
+      "url": "https://3ddd.ru/3dmodels/show/rozetki-i-vykliuchateli-schneider-electric-renova-glass",
+      "name": "Розетки и выключатели Schneider Electric Renova Glass",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444138.6b24176d768eb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-19T08:54:05.868Z"
+    },
+    "rozetki-i-vykliuchateli-rikett-kollektsiia-metal": {
+      "slug": "rozetki-i-vykliuchateli-rikett-kollektsiia-metal",
+      "url": "https://3ddd.ru/3dmodels/show/rozetki-i-vykliuchateli-rikett-kollektsiia-metal",
+      "name": "Розетки и выключатели Rikett, коллекция Metal",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433547.6b21136c89088.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-19T08:54:05.868Z"
+    },
+    "rozetki-i-vykliuchateli-rikett-kollektsiia-glass": {
+      "slug": "rozetki-i-vykliuchateli-rikett-kollektsiia-glass",
+      "url": "https://3ddd.ru/3dmodels/show/rozetki-i-vykliuchateli-rikett-kollektsiia-glass",
+      "name": "Розетки и выключатели Rikett, коллекция Glass",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9433/9433510.6b210f4dd8759.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-19T08:54:05.868Z"
     }
   },
   "sampledToday": 5

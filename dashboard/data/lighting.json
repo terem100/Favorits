@@ -2,9 +2,9 @@
   "id": "lighting",
   "name": "Освещение",
   "icon": "💡",
-  "updatedAt": "2026-12-17T09:11:23.615Z",
-  "totalModels": 308,
-  "totalWithFavorites": 9,
+  "updatedAt": "2026-12-19T08:52:28.409Z",
+  "totalModels": 377,
+  "totalWithFavorites": 11,
   "topByFavorites": [
     "vibia-array-pendant-lamp",
     "nastennyi-svetilnik-pottery-barn-palmer-24",
@@ -12,6 +12,8 @@
     "flos-maap",
     "modern-fabric-pendant-light",
     "glazed-tier-chandelier",
+    "boie-wall-lamp-by-lampatron-nastennyi-svetilnik-boie",
+    "murano-glass-leaf-chandelier",
     "core-suspension-lamp-by-visionnaire-2-1",
     "tako-02-galerie-nainoa",
     "tako-wall-lamp"
@@ -20,16 +22,16 @@
     "pendant-lights": {
       "id": "pendant-lights",
       "name": "Подвесной",
-      "totalFavorites": 409,
-      "modelCount": 157,
+      "totalFavorites": 457,
+      "modelCount": 188,
       "topFavorites": 155,
       "topSlug": "vibia-array-pendant-lamp"
     },
     "wall-lights": {
       "id": "wall-lights",
       "name": "Бра",
-      "totalFavorites": 201,
-      "modelCount": 80,
+      "totalFavorites": 253,
+      "modelCount": 94,
       "topFavorites": 119,
       "topSlug": "nastennyi-svetilnik-pottery-barn-palmer-24"
     },
@@ -37,7 +39,7 @@
       "id": "floor-lamps",
       "name": "Торшеры",
       "totalFavorites": 0,
-      "modelCount": 35,
+      "modelCount": 42,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -53,7 +55,7 @@
       "id": "technical-lighting",
       "name": "Технический",
       "totalFavorites": 0,
-      "modelCount": 9,
+      "modelCount": 18,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -61,7 +63,7 @@
       "id": "ceiling-lamps",
       "name": "Потолочный",
       "totalFavorites": 0,
-      "modelCount": 6,
+      "modelCount": 12,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -69,7 +71,7 @@
       "id": "table-lamps",
       "name": "Настольный",
       "totalFavorites": 0,
-      "modelCount": 14,
+      "modelCount": 16,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -95,7 +97,7 @@
       "subcatName": "Подвесной",
       "firstSeenAt": "2026-12-14T11:06:07.402Z",
       "favorites": 33,
-      "scannedAt": "2026-12-17T09:11:11.119Z",
+      "scannedAt": "2026-12-19T08:52:16.790Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:06:10.867Z",
@@ -111,6 +113,10 @@
         },
         {
           "date": "2026-12-17T09:11:11.119Z",
+          "value": 33
+        },
+        {
+          "date": "2026-12-19T08:52:16.790Z",
           "value": 33
         }
       ]
@@ -182,8 +188,8 @@
       "subcat": "wall-lights",
       "subcatName": "Бра",
       "firstSeenAt": "2026-12-14T11:06:07.402Z",
-      "favorites": 12,
-      "scannedAt": "2026-12-15T22:33:00.735Z",
+      "favorites": 13,
+      "scannedAt": "2026-12-19T08:52:22.654Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:06:20.958Z",
@@ -192,6 +198,10 @@
         {
           "date": "2026-12-15T22:33:00.735Z",
           "value": 12
+        },
+        {
+          "date": "2026-12-19T08:52:22.654Z",
+          "value": 13
         }
       ]
     },
@@ -207,7 +217,7 @@
       "subcatName": "Подвесной",
       "firstSeenAt": "2026-12-14T11:06:07.402Z",
       "favorites": 155,
-      "scannedAt": "2026-12-16T13:55:27.695Z",
+      "scannedAt": "2026-12-19T08:52:28.409Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:06:24.015Z",
@@ -215,6 +225,10 @@
         },
         {
           "date": "2026-12-16T13:55:27.695Z",
+          "value": 155
+        },
+        {
+          "date": "2026-12-19T08:52:28.409Z",
           "value": 155
         }
       ]
@@ -293,7 +307,15 @@
       "isFree": false,
       "subcat": "pendant-lights",
       "subcatName": "Подвесной",
-      "firstSeenAt": "2026-12-14T11:06:07.402Z"
+      "firstSeenAt": "2026-12-14T11:06:07.402Z",
+      "favorites": 48,
+      "scannedAt": "2026-12-19T08:52:25.523Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-19T08:52:25.523Z",
+          "value": 48
+        }
+      ]
     },
     "elegant-wall-lamp-1": {
       "slug": "elegant-wall-lamp-1",
@@ -461,7 +483,15 @@
       "isFree": false,
       "subcat": "wall-lights",
       "subcatName": "Бра",
-      "firstSeenAt": "2026-12-14T11:06:07.402Z"
+      "firstSeenAt": "2026-12-14T11:06:07.402Z",
+      "favorites": 51,
+      "scannedAt": "2026-12-19T08:52:19.727Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-19T08:52:19.727Z",
+          "value": 51
+        }
+      ]
     },
     "contemporary-decorative-glass-pendant-light": {
       "slug": "contemporary-decorative-glass-pendant-light",
@@ -3894,6 +3924,834 @@
       "subcat": "floor-lamps",
       "subcatName": "Торшеры",
       "firstSeenAt": "2026-12-17T09:11:08.040Z"
+    },
+    "murano-cala-pendant-lamp": {
+      "slug": "murano-cala-pendant-lamp",
+      "url": "https://3ddd.ru/3dmodels/show/murano-cala-pendant-lamp",
+      "name": "Murano Cala pendant lamp",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8783/8783459.6a06fb890f4d7.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "murano-chandelier-muranoclassics": {
+      "slug": "murano-chandelier-muranoclassics",
+      "url": "https://3ddd.ru/3dmodels/show/murano-chandelier-muranoclassics",
+      "name": "Murano Chandelier Muranoclassics",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9408/9408688.6b170d7febb78.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "lily-1": {
+      "slug": "lily-1",
+      "url": "https://3ddd.ru/3dmodels/show/lily-1",
+      "name": "LILY",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9006/9006771.6a6679cf94e67.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-lights",
+      "subcatName": "Бра",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "neon-pendant-light": {
+      "slug": "neon-pendant-light",
+      "url": "https://3ddd.ru/3dmodels/show/neon-pendant-light",
+      "name": "Neon Pendant Light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8679/8679130.69d823201eebb.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "lampatron-keid-wall-lamp-nastennyi-svetilnik-keid-wall-2": {
+      "slug": "lampatron-keid-wall-lamp-nastennyi-svetilnik-keid-wall-2",
+      "url": "https://3ddd.ru/3dmodels/show/lampatron-keid-wall-lamp-nastennyi-svetilnik-keid-wall-2",
+      "name": "Lampatron Keid Wall Lamp, Настенный светильник KEID WALL",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9425/9425735.6b1e731e8e752.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-lights",
+      "subcatName": "Бра",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podvesnye_liustry_voyage_by_lampatron_60cm_80cm_100cm": {
+      "slug": "podvesnye_liustry_voyage_by_lampatron_60cm_80cm_100cm",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnye_liustry_voyage_by_lampatron_60cm_80cm_100cm",
+      "name": "Подвесные люстры VOYAGE by lampatron ⌀ 60cm ⌀ 80cm ⌀ 100cm",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4159/4159336.626ad3110027e.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "irregular-propellor-cumulus-white-chandelier-7": {
+      "slug": "irregular-propellor-cumulus-white-chandelier-7",
+      "url": "https://3ddd.ru/3dmodels/show/irregular-propellor-cumulus-white-chandelier-7",
+      "name": "Irregular Propellor Cumulus White Chandelier",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8919/8919136.6a413493b0e7d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "vstroennyi-bezramochnyi-svetilnik-trubka-locus": {
+      "slug": "vstroennyi-bezramochnyi-svetilnik-trubka-locus",
+      "url": "https://3ddd.ru/3dmodels/show/vstroennyi-bezramochnyi-svetilnik-trubka-locus",
+      "name": "Встроенный безрамочный светильник трубка Locus",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8582/8582289.69ab535763383.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "technical-lighting",
+      "subcatName": "Технический",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "queen_lifedecor_collection_2": {
+      "slug": "queen_lifedecor_collection_2",
+      "url": "https://3ddd.ru/3dmodels/show/queen_lifedecor_collection_2",
+      "name": "Queen Lifedecor collection",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6743/6743240.668a947b0536b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "terzani-genesis-ceiling-light-1": {
+      "slug": "terzani-genesis-ceiling-light-1",
+      "url": "https://3ddd.ru/3dmodels/show/terzani-genesis-ceiling-light-1",
+      "name": "Terzani genesis ceiling light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8527/8527235.6995dc538e29b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "kooij-accrete": {
+      "slug": "kooij-accrete",
+      "url": "https://3ddd.ru/3dmodels/show/kooij-accrete",
+      "name": "Kooij Accrete",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8473/8473742.6982ec58c456f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-lamps",
+      "subcatName": "Торшеры",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "hugo_barbell_floor_lamp_9": {
+      "slug": "hugo_barbell_floor_lamp_9",
+      "url": "https://3ddd.ru/3dmodels/show/hugo_barbell_floor_lamp_9",
+      "name": "Hugo Barbell Floor Lamp",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7899/7899860.6887d606de2a7.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-lamps",
+      "subcatName": "Торшеры",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "wave-floating-leaf-chandelier": {
+      "slug": "wave-floating-leaf-chandelier",
+      "url": "https://3ddd.ru/3dmodels/show/wave-floating-leaf-chandelier",
+      "name": "Wave Floating Leaf Chandelier",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8036/8036541.68c51668561c0.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "lulu-and-georgia-ibsen-sconce-wall-lamp": {
+      "slug": "lulu-and-georgia-ibsen-sconce-wall-lamp",
+      "url": "https://3ddd.ru/3dmodels/show/lulu-and-georgia-ibsen-sconce-wall-lamp",
+      "name": "Lulu and Georgia Ibsen Sconce Wall Lamp",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444483.6b2433fcace9d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-lights",
+      "subcatName": "Бра",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "manu-bano-obj-01-floor-light": {
+      "slug": "manu-bano-obj-01-floor-light",
+      "url": "https://3ddd.ru/3dmodels/show/manu-bano-obj-01-floor-light",
+      "name": "Manu Bañó OBJ-01 Floor Light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9436/9436226.6b21e9111fb50.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-lamps",
+      "subcatName": "Торшеры",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podvesnoi-svetilnik-lc0626-vargov-r-design-5": {
+      "slug": "podvesnoi-svetilnik-lc0626-vargov-r-design-5",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnoi-svetilnik-lc0626-vargov-r-design-5",
+      "name": "Подвесной светильник LC0626 — Vargov®Design",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9424/9424519.6b1dabce5908d.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "astep-vv-cinquanta-sconce": {
+      "slug": "astep-vv-cinquanta-sconce",
+      "url": "https://3ddd.ru/3dmodels/show/astep-vv-cinquanta-sconce",
+      "name": "Astep - VV Cinquanta Sconce",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9442/9442657.6b23bdff6a285.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-lights",
+      "subcatName": "Бра",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podvesnoi-svetilnik-lc0630-vargov-r-design-6": {
+      "slug": "podvesnoi-svetilnik-lc0630-vargov-r-design-6",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnoi-svetilnik-lc0630-vargov-r-design-6",
+      "name": "Подвесной светильник LC0630 — Vargov®Design",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9424/9424569.6b1dac718ea00.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "pierce-ward-swoop-chandelier-westelm": {
+      "slug": "pierce-ward-swoop-chandelier-westelm",
+      "url": "https://3ddd.ru/3dmodels/show/pierce-ward-swoop-chandelier-westelm",
+      "name": "Pierce & Ward Swoop Chandelier Westelm",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9441/9441738.6b2397b95ae85.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podvesnoi-svetilnik-lc0603-vargov-r-design-29": {
+      "slug": "podvesnoi-svetilnik-lc0603-vargov-r-design-29",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnoi-svetilnik-lc0603-vargov-r-design-29",
+      "name": "Подвесной светильник LC0603 — Vargov®Design",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9392/9392718.6b1055704e9a3.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podvesnoi-svetilnik-lc0607-vargov-r-design-8": {
+      "slug": "podvesnoi-svetilnik-lc0607-vargov-r-design-8",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnoi-svetilnik-lc0607-vargov-r-design-8",
+      "name": "Подвесной светильник LC0607 — Vargov®Design",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9393/9393010.6b105b0902fc9.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "iolamp-milkball-glass-ceiling-light": {
+      "slug": "iolamp-milkball-glass-ceiling-light",
+      "url": "https://3ddd.ru/3dmodels/show/iolamp-milkball-glass-ceiling-light",
+      "name": "Iolamp Milkball Glass Ceiling Light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9441/9441375.6b23831104d41.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ceiling-lamps",
+      "subcatName": "Потолочный",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "atelier-mel-a-marine-inspired-sculptural-floor-ceiling-light-corona": {
+      "slug": "atelier-mel-a-marine-inspired-sculptural-floor-ceiling-light-corona",
+      "url": "https://3ddd.ru/3dmodels/show/atelier-mel-a-marine-inspired-sculptural-floor-ceiling-light-corona",
+      "name": "Atelier Mel A marine-inspired sculptural Floor Ceiling Light corona",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9434/9434261.6b2149ff2e567.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-lamps",
+      "subcatName": "Торшеры",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "nautilus-paper-lamp-1": {
+      "slug": "nautilus-paper-lamp-1",
+      "url": "https://3ddd.ru/3dmodels/show/nautilus-paper-lamp-1",
+      "name": "Nautilus Paper Lamp",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9438/9438839.6b22b878d086b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "belinda-confetti-glass-table-lamp": {
+      "slug": "belinda-confetti-glass-table-lamp",
+      "url": "https://3ddd.ru/3dmodels/show/belinda-confetti-glass-table-lamp",
+      "name": "Belinda Confetti Glass Table Lamp",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9440/9440736.6b23587f4bd8a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "table-lamps",
+      "subcatName": "Настольный",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podsvetka-dlia-kartin-elowen-17-5": {
+      "slug": "podsvetka-dlia-kartin-elowen-17-5",
+      "url": "https://3ddd.ru/3dmodels/show/podsvetka-dlia-kartin-elowen-17-5",
+      "name": "Подсветка для картин Elowen 17,5",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444346.6b24280a865e8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "technical-lighting",
+      "subcatName": "Технический",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "tubular-wall-light": {
+      "slug": "tubular-wall-light",
+      "url": "https://3ddd.ru/3dmodels/show/tubular-wall-light",
+      "name": "Tubular Wall Light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444072.6b24126639042.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-lights",
+      "subcatName": "Бра",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podsvetka-dlia-kartin-kenton-12": {
+      "slug": "podsvetka-dlia-kartin-kenton-12",
+      "url": "https://3ddd.ru/3dmodels/show/podsvetka-dlia-kartin-kenton-12",
+      "name": "Подсветка для картин Kenton 12",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443854.6b240510bd3a7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "technical-lighting",
+      "subcatName": "Технический",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podvesnoi-svetilnik-citilux-orton-cl202210": {
+      "slug": "podvesnoi-svetilnik-citilux-orton-cl202210",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnoi-svetilnik-citilux-orton-cl202210",
+      "name": "Подвесной светильник Citilux Orton CL202210",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443721.6b24003b899e9.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "adina-long-pendant-lamp": {
+      "slug": "adina-long-pendant-lamp",
+      "url": "https://3ddd.ru/3dmodels/show/adina-long-pendant-lamp",
+      "name": "ADINA LONG PENDANT LAMP",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443529.6b23f42807725.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "diora-sculptural-design-pendant-light-b": {
+      "slug": "diora-sculptural-design-pendant-light-b",
+      "url": "https://3ddd.ru/3dmodels/show/diora-sculptural-design-pendant-light-b",
+      "name": "Diora Sculptural Design Pendant Light B",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443291.6b23e9186b454.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podsvetka-dlia-kartin-david-12": {
+      "slug": "podsvetka-dlia-kartin-david-12",
+      "url": "https://3ddd.ru/3dmodels/show/podsvetka-dlia-kartin-david-12",
+      "name": "Подсветка для картин David 12″",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445675.6b250fb8ae567.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "technical-lighting",
+      "subcatName": "Технический",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "iolamp-vieno-modern-glass-ceiling-light": {
+      "slug": "iolamp-vieno-modern-glass-ceiling-light",
+      "url": "https://3ddd.ru/3dmodels/show/iolamp-vieno-modern-glass-ceiling-light",
+      "name": "Iolamp Vieno Modern Glass Ceiling Light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445605.6b250b4579a5a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ceiling-lamps",
+      "subcatName": "Потолочный",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "modern-floor-lamp-15": {
+      "slug": "modern-floor-lamp-15",
+      "url": "https://3ddd.ru/3dmodels/show/modern-floor-lamp-15",
+      "name": "modern floor lamp",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445498.6b2504a1cdb63.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-lamps",
+      "subcatName": "Торшеры",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "tense-pendant-light-5": {
+      "slug": "tense-pendant-light-5",
+      "url": "https://3ddd.ru/3dmodels/show/tense-pendant-light-5",
+      "name": "Tense Pendant Light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445359.6b24f3e19a33d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "iolamp-synthetic-alabaster-glass-linear-wall-sconce-light-1": {
+      "slug": "iolamp-synthetic-alabaster-glass-linear-wall-sconce-light-1",
+      "url": "https://3ddd.ru/3dmodels/show/iolamp-synthetic-alabaster-glass-linear-wall-sconce-light-1",
+      "name": "Iolamp Synthetic Alabaster Glass Linear Wall Sconce Light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445238.6b24da43521e4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-lights",
+      "subcatName": "Бра",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "oslo-pendant-light-3": {
+      "slug": "oslo-pendant-light-3",
+      "url": "https://3ddd.ru/3dmodels/show/oslo-pendant-light-3",
+      "name": "Oslo Pendant Light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446518.6b2559455755f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "luz-exterior-con-sensor-de-movimiento-del-anochecer-al-amanecer": {
+      "slug": "luz-exterior-con-sensor-de-movimiento-del-anochecer-al-amanecer",
+      "url": "https://3ddd.ru/3dmodels/show/luz-exterior-con-sensor-de-movimiento-del-anochecer-al-amanecer",
+      "name": "Luz exterior con sensor de movimiento del anochecer al amanecer",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446421.6b2553d0b6593.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-lights",
+      "subcatName": "Бра",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "lampara-de-techo-ovalada-moderna": {
+      "slug": "lampara-de-techo-ovalada-moderna",
+      "url": "https://3ddd.ru/3dmodels/show/lampara-de-techo-ovalada-moderna",
+      "name": "Lampara de techo ovalada moderna",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446349.6b254bdd76f63.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ceiling-lamps",
+      "subcatName": "Потолочный",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "stilford-single-pendant": {
+      "slug": "stilford-single-pendant",
+      "url": "https://3ddd.ru/3dmodels/show/stilford-single-pendant",
+      "name": "Stilford Single Pendant",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446128.6b2535895ed91.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "lamps-edmon-wall-1": {
+      "slug": "lamps-edmon-wall-1",
+      "url": "https://3ddd.ru/3dmodels/show/lamps-edmon-wall-1",
+      "name": "lamps edmon wall",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446120.6b2535296cfec.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-lights",
+      "subcatName": "Бра",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "iolamp-low-profile-alabaster-drum-ceiling-light-1": {
+      "slug": "iolamp-low-profile-alabaster-drum-ceiling-light-1",
+      "url": "https://3ddd.ru/3dmodels/show/iolamp-low-profile-alabaster-drum-ceiling-light-1",
+      "name": "Iolamp Low Profile Alabaster Drum Ceiling Light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446005.6b2530401fa27.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ceiling-lamps",
+      "subcatName": "Потолочный",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podsvetka-dlia-kartin-dean-18": {
+      "slug": "podsvetka-dlia-kartin-dean-18",
+      "url": "https://3ddd.ru/3dmodels/show/podsvetka-dlia-kartin-dean-18",
+      "name": "Подсветка для картин Dean 18″",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445760.6b251571994d6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "technical-lighting",
+      "subcatName": "Технический",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podsvetka-dlia-kartin-dean-12": {
+      "slug": "podsvetka-dlia-kartin-dean-12",
+      "url": "https://3ddd.ru/3dmodels/show/podsvetka-dlia-kartin-dean-12",
+      "name": "Подсветка для картин Dean 12″",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445746.6b251560780cf.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "technical-lighting",
+      "subcatName": "Технический",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podsvetka-dlia-kartin-david-24": {
+      "slug": "podsvetka-dlia-kartin-david-24",
+      "url": "https://3ddd.ru/3dmodels/show/podsvetka-dlia-kartin-david-24",
+      "name": "Подсветка для картин David 24″",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445704.6b2512b857acc.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "technical-lighting",
+      "subcatName": "Технический",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "wabi-sabi-pendant-light-7": {
+      "slug": "wabi-sabi-pendant-light-7",
+      "url": "https://3ddd.ru/3dmodels/show/wabi-sabi-pendant-light-7",
+      "name": "Wabi Sabi Pendant Light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447663.6b2595bd319ae.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "obery-elias-table-lamp": {
+      "slug": "obery-elias-table-lamp",
+      "url": "https://3ddd.ru/3dmodels/show/obery-elias-table-lamp",
+      "name": "OBERY ELIAS TABLE LAMP",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447612.6b258ea1d464a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "table-lamps",
+      "subcatName": "Настольный",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "aria-light": {
+      "slug": "aria-light",
+      "url": "https://3ddd.ru/3dmodels/show/aria-light",
+      "name": "Aria Light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447526.6b25885903d04.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "nosund-1": {
+      "slug": "nosund-1",
+      "url": "https://3ddd.ru/3dmodels/show/nosund-1",
+      "name": "Nosund",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446894.6b256b141a585.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ceiling-lamps",
+      "subcatName": "Потолочный",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podsvetka-dlia-kartin-langley-24": {
+      "slug": "podsvetka-dlia-kartin-langley-24",
+      "url": "https://3ddd.ru/3dmodels/show/podsvetka-dlia-kartin-langley-24",
+      "name": "Подсветка для картин Langley 24″",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446720.6b25637bef390.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-lights",
+      "subcatName": "Бра",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podsvetka-dlia-kartin-cabinet-makers-30": {
+      "slug": "podsvetka-dlia-kartin-cabinet-makers-30",
+      "url": "https://3ddd.ru/3dmodels/show/podsvetka-dlia-kartin-cabinet-makers-30",
+      "name": "Подсветка для картин Cabinet Maker's 30″",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446708.6b2562f43dcad.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "technical-lighting",
+      "subcatName": "Технический",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podsvetka-dlia-kartin-cabinet-makers-24": {
+      "slug": "podsvetka-dlia-kartin-cabinet-makers-24",
+      "url": "https://3ddd.ru/3dmodels/show/podsvetka-dlia-kartin-cabinet-makers-24",
+      "name": "Подсветка для картин Cabinet Maker's 24″",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446694.6b2562366315a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "technical-lighting",
+      "subcatName": "Технический",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "alessandrini-by-allmodern": {
+      "slug": "alessandrini-by-allmodern",
+      "url": "https://3ddd.ru/3dmodels/show/alessandrini-by-allmodern",
+      "name": "Alessandrini by AllModern",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446766.6b2564ba96069.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podvesnoi-svetilnik-lc0605-vargov-r-design-12": {
+      "slug": "podvesnoi-svetilnik-lc0605-vargov-r-design-12",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnoi-svetilnik-lc0605-vargov-r-design-12",
+      "name": "Подвесной светильник LC0605 — Vargov®Design",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9393/9393157.6b105e4093de5.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podvesnoi-svetilnik-lc0631-vargov-r-design-10": {
+      "slug": "podvesnoi-svetilnik-lc0631-vargov-r-design-10",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnoi-svetilnik-lc0631-vargov-r-design-10",
+      "name": "Подвесной светильник LC0631 — Vargov®Design",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9424/9424628.6b1dae1ce8916.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podvesnoi-svetilnik-lc0612-vargov-r-design-3": {
+      "slug": "podvesnoi-svetilnik-lc0612-vargov-r-design-3",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnoi-svetilnik-lc0612-vargov-r-design-3",
+      "name": "Подвесной светильник LC0612 — Vargov®Design",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9424/9424471.6b1daafee9dd1.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "iolamp-bracket-wall-sconce-light-1": {
+      "slug": "iolamp-bracket-wall-sconce-light-1",
+      "url": "https://3ddd.ru/3dmodels/show/iolamp-bracket-wall-sconce-light-1",
+      "name": "Iolamp Bracket Wall Sconce Light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9441/9441155.6b237abc82e54.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-lights",
+      "subcatName": "Бра",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "triple-dome-wall-sconce": {
+      "slug": "triple-dome-wall-sconce",
+      "url": "https://3ddd.ru/3dmodels/show/triple-dome-wall-sconce",
+      "name": "Triple Dome Wall Sconce",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9441/9441114.6b23790b4dc2e.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-lights",
+      "subcatName": "Бра",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "pendant-light-94-pod-kombinations": {
+      "slug": "pendant-light-94-pod-kombinations",
+      "url": "https://3ddd.ru/3dmodels/show/pendant-light-94-pod-kombinations",
+      "name": "Pendant light 94 - Pod Kombinations",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9441/9441093.6b2375958608c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "oculus-wall-lamp": {
+      "slug": "oculus-wall-lamp",
+      "url": "https://3ddd.ru/3dmodels/show/oculus-wall-lamp",
+      "name": "Oculus Wall Lamp",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9441/9441034.6b236f1b7c61d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-lights",
+      "subcatName": "Бра",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "cream-pudding-pleated-glass-ceiling-light": {
+      "slug": "cream-pudding-pleated-glass-ceiling-light",
+      "url": "https://3ddd.ru/3dmodels/show/cream-pudding-pleated-glass-ceiling-light",
+      "name": "Cream Pudding Pleated Glass Ceiling Light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9440/9440968.6b2369fccda6a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ceiling-lamps",
+      "subcatName": "Потолочный",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "memoria-linen-fabric-wall-sconce-light": {
+      "slug": "memoria-linen-fabric-wall-sconce-light",
+      "url": "https://3ddd.ru/3dmodels/show/memoria-linen-fabric-wall-sconce-light",
+      "name": "Memoria Linen Fabric Wall Sconce Light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9440/9440597.6b231b26e928f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-lights",
+      "subcatName": "Бра",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podvesnoi-svetilnik-lc0623-vargov-r-design-19": {
+      "slug": "podvesnoi-svetilnik-lc0623-vargov-r-design-19",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnoi-svetilnik-lc0623-vargov-r-design-19",
+      "name": "Подвесной светильник LC0623 — Vargov®Design",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9397/9397507.6b11c70a40f45.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podvesnoi-svetilnik-lc0625-vargov-r-design-3": {
+      "slug": "podvesnoi-svetilnik-lc0625-vargov-r-design-3",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnoi-svetilnik-lc0625-vargov-r-design-3",
+      "name": "Подвесной светильник LC0625 — Vargov®Design",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9424/9424473.6b1dab112f5f2.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podvesnoi-svetilnik-lc0603-vargov-r-design-63": {
+      "slug": "podvesnoi-svetilnik-lc0603-vargov-r-design-63",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnoi-svetilnik-lc0603-vargov-r-design-63",
+      "name": "Подвесной светильник LC0603 — Vargov®Design",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9392/9392829.6b1056c0df6a3.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "podvesnoi-svetilnik-lc0617-vargov-r-design-7": {
+      "slug": "podvesnoi-svetilnik-lc0617-vargov-r-design-7",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnoi-svetilnik-lc0617-vargov-r-design-7",
+      "name": "Подвесной светильник LC0617 — Vargov®Design",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9397/9397260.6b11ba93f1579.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pendant-lights",
+      "subcatName": "Подвесной",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "pierreaugustinrose-applique-eole": {
+      "slug": "pierreaugustinrose-applique-eole",
+      "url": "https://3ddd.ru/3dmodels/show/pierreaugustinrose-applique-eole",
+      "name": "pierreaugustinrose Applique Eole",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445853.6b251ed519040.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-lights",
+      "subcatName": "Бра",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "bover-kando-p76r-floor-lamp": {
+      "slug": "bover-kando-p76r-floor-lamp",
+      "url": "https://3ddd.ru/3dmodels/show/bover-kando-p76r-floor-lamp",
+      "name": "Bover Kando P76R Floor Lamp",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443996.6b240c1a19e1a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-lamps",
+      "subcatName": "Торшеры",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
+    },
+    "brown-white-marble-tall-floor-lamp": {
+      "slug": "brown-white-marble-tall-floor-lamp",
+      "url": "https://3ddd.ru/3dmodels/show/brown-white-marble-tall-floor-lamp",
+      "name": "Brown & White Marble \"TALL\" Floor Lamp",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9434/9434721.6b216e9f30fd2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-lamps",
+      "subcatName": "Торшеры",
+      "firstSeenAt": "2026-12-19T08:52:13.839Z"
     }
   },
   "sampledToday": 5

@@ -2,13 +2,15 @@
   "id": "transport",
   "name": "Транспорт",
   "icon": "🚗",
-  "updatedAt": "2026-12-17T09:14:37.948Z",
-  "totalModels": 148,
-  "totalWithFavorites": 9,
+  "updatedAt": "2026-12-19T08:55:29.304Z",
+  "totalModels": 164,
+  "totalWithFavorites": 11,
   "topByFavorites": [
+    "cat_forklift_manual_loader_and_warehouse_carts_kit",
     "kamaz_54901_1",
     "electrobus_kamaz_6282",
     "lions_coach_efficient_line_silver",
+    "rolls_royce_ghost_ewb",
     "porsche_taycan_1",
     "iakhta_4_1",
     "rolls-royce-cullinan-mid-poly",
@@ -20,24 +22,24 @@
     "ground-transport": {
       "id": "ground-transport",
       "name": "Наземный транспорт",
-      "totalFavorites": 1302,
-      "modelCount": 133,
-      "topFavorites": 359,
-      "topSlug": "kamaz_54901_1"
+      "totalFavorites": 2169,
+      "modelCount": 147,
+      "topFavorites": 668,
+      "topSlug": "cat_forklift_manual_loader_and_warehouse_carts_kit"
     },
     "water-transport": {
       "id": "water-transport",
       "name": "Водный транспорт",
-      "totalFavorites": 61,
-      "modelCount": 11,
-      "topFavorites": 61,
+      "totalFavorites": 62,
+      "modelCount": 12,
+      "topFavorites": 62,
       "topSlug": "iakhta_4_1"
     },
     "air-transport": {
       "id": "air-transport",
       "name": "Воздушный транспорт",
       "totalFavorites": 0,
-      "modelCount": 4,
+      "modelCount": 5,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -114,8 +116,8 @@
       "subcat": "water-transport",
       "subcatName": "Водный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
-      "favorites": 61,
-      "scannedAt": "2026-12-15T22:36:18.034Z",
+      "favorites": 62,
+      "scannedAt": "2026-12-19T08:55:23.351Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:31.134Z",
@@ -124,6 +126,10 @@
         {
           "date": "2026-12-15T22:36:18.034Z",
           "value": 61
+        },
+        {
+          "date": "2026-12-19T08:55:23.351Z",
+          "value": 62
         }
       ]
     },
@@ -139,7 +145,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 5,
-      "scannedAt": "2026-12-16T13:58:51.539Z",
+      "scannedAt": "2026-12-19T08:55:29.304Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:34.118Z",
@@ -147,6 +153,10 @@
         },
         {
           "date": "2026-12-16T13:58:51.539Z",
+          "value": 5
+        },
+        {
+          "date": "2026-12-19T08:55:29.304Z",
           "value": 5
         }
       ]
@@ -251,7 +261,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 15,
-      "scannedAt": "2026-12-17T09:14:28.587Z",
+      "scannedAt": "2026-12-19T08:55:20.065Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:36:08.202Z",
@@ -263,6 +273,10 @@
         },
         {
           "date": "2026-12-17T09:14:28.587Z",
+          "value": 15
+        },
+        {
+          "date": "2026-12-19T08:55:20.065Z",
           "value": 15
         }
       ]
@@ -277,7 +291,15 @@
       "isFree": false,
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
-      "firstSeenAt": "2026-12-14T11:09:21.920Z"
+      "firstSeenAt": "2026-12-14T11:09:21.920Z",
+      "favorites": 668,
+      "scannedAt": "2026-12-19T08:55:17.150Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-19T08:55:17.150Z",
+          "value": 668
+        }
+      ]
     },
     "rolls_royce_ghost_ewb": {
       "slug": "rolls_royce_ghost_ewb",
@@ -289,7 +311,15 @@
       "isFree": false,
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
-      "firstSeenAt": "2026-12-14T11:09:21.920Z"
+      "firstSeenAt": "2026-12-14T11:09:21.920Z",
+      "favorites": 199,
+      "scannedAt": "2026-12-19T08:55:26.411Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-19T08:55:26.411Z",
+          "value": 199
+        }
+      ]
     },
     "bicycle_s_works_tarmac_sl7_speed_of_light_collection": {
       "slug": "bicycle_s_works_tarmac_sl7_speed_of_light_collection",
@@ -1934,6 +1964,198 @@
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-17T09:14:22.254Z"
+    },
+    "lada_granta_liftback_2018": {
+      "slug": "lada_granta_liftback_2018",
+      "url": "https://3ddd.ru/3dmodels/show/lada_granta_liftback_2018",
+      "name": "Lada Granta liftback 2018",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7319/7319094.6781176fa74af.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-19T08:55:14.272Z"
+    },
+    "zis_mmz_585": {
+      "slug": "zis_mmz_585",
+      "url": "https://3ddd.ru/3dmodels/show/zis_mmz_585",
+      "name": "ЗИС ММЗ 585",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4899/4899066.63e379dd8a35d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-19T08:55:14.272Z"
+    },
+    "fudtrak_krasnyi_marketruck": {
+      "slug": "fudtrak_krasnyi_marketruck",
+      "url": "https://3ddd.ru/3dmodels/show/fudtrak_krasnyi_marketruck",
+      "name": "Фудтрак красный Marketruck",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7455/7455524.67bce5082576c.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-19T08:55:14.272Z"
+    },
+    "boeing-737-flydubai-uzkofiuzeliazhnyi-blizhne-srednemagistralnyi-passazhirskii-samolet": {
+      "slug": "boeing-737-flydubai-uzkofiuzeliazhnyi-blizhne-srednemagistralnyi-passazhirskii-samolet",
+      "url": "https://3ddd.ru/3dmodels/show/boeing-737-flydubai-uzkofiuzeliazhnyi-blizhne-srednemagistralnyi-passazhirskii-samolet",
+      "name": "BOEING 737 FlyDubai Узкофюзеляжный ближне-среднемагистральный пассажирский самолет",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9203/9203588.6abe48428e8df.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "air-transport",
+      "subcatName": "Воздушный транспорт",
+      "firstSeenAt": "2026-12-19T08:55:14.272Z"
+    },
+    "riva_rivarama": {
+      "slug": "riva_rivarama",
+      "url": "https://3ddd.ru/3dmodels/show/riva_rivarama",
+      "name": "Riva RIVARAMA",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4113/4113092.62514f5cda979.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "water-transport",
+      "subcatName": "Водный транспорт",
+      "firstSeenAt": "2026-12-19T08:55:14.272Z"
+    },
+    "bentley_continental_gt_speed": {
+      "slug": "bentley_continental_gt_speed",
+      "url": "https://3ddd.ru/3dmodels/show/bentley_continental_gt_speed",
+      "name": "Bentley Continental GT Speed",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3973/3973583.62034cfd38ede.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-19T08:55:14.272Z"
+    },
+    "vaz_zhiguli_2102_1971": {
+      "slug": "vaz_zhiguli_2102_1971",
+      "url": "https://3ddd.ru/3dmodels/show/vaz_zhiguli_2102_1971",
+      "name": "ВАЗ Жигули 2102 1971",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5482/5482944.64b83fd59d493.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-19T08:55:14.272Z"
+    },
+    "bmw_m3_competition_g80_2021_1": {
+      "slug": "bmw_m3_competition_g80_2021_1",
+      "url": "https://3ddd.ru/3dmodels/show/bmw_m3_competition_g80_2021_1",
+      "name": "BMW M3 Competition G80 2021",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3494/3494544.60d035ba1e387.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-19T08:55:14.272Z"
+    },
+    "vaz_zhiguli_2103_1972": {
+      "slug": "vaz_zhiguli_2103_1972",
+      "url": "https://3ddd.ru/3dmodels/show/vaz_zhiguli_2103_1972",
+      "name": "ВАЗ Жигули 2103 1972",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5558/5558924.64d61cf99f5bf.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-19T08:55:14.272Z"
+    },
+    "yamaha-xsr-125": {
+      "slug": "yamaha-xsr-125",
+      "url": "https://3ddd.ru/3dmodels/show/yamaha-xsr-125",
+      "name": "Yamaha XSR-125",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8202/8202968.690bd65ac6eb1.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-19T08:55:14.272Z"
+    },
+    "mini_cooper_s_jcw_2024_1": {
+      "slug": "mini_cooper_s_jcw_2024_1",
+      "url": "https://3ddd.ru/3dmodels/show/mini_cooper_s_jcw_2024_1",
+      "name": "MINI Cooper S JCW 2024",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6696/6696189.6678e3873f96b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-19T08:55:14.272Z"
+    },
+    "volkswagen-id-cross-r-line-2027-1": {
+      "slug": "volkswagen-id-cross-r-line-2027-1",
+      "url": "https://3ddd.ru/3dmodels/show/volkswagen-id-cross-r-line-2027-1",
+      "name": "Volkswagen ID Cross R-Line 2027",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448464.6b2605174daed.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-19T08:55:14.272Z"
+    },
+    "denza-z-coupe-2027-1": {
+      "slug": "denza-z-coupe-2027-1",
+      "url": "https://3ddd.ru/3dmodels/show/denza-z-coupe-2027-1",
+      "name": "Denza Z Coupe 2027",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448453.6b2604365c747.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-19T08:55:14.272Z"
+    },
+    "toyota-sequoia-2027-1": {
+      "slug": "toyota-sequoia-2027-1",
+      "url": "https://3ddd.ru/3dmodels/show/toyota-sequoia-2027-1",
+      "name": "Toyota Sequoia 2027",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448446.6b2602f0a0b7d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-19T08:55:14.272Z"
+    },
+    "denza-z-spider-2027": {
+      "slug": "denza-z-spider-2027",
+      "url": "https://3ddd.ru/3dmodels/show/denza-z-spider-2027",
+      "name": "Denza Z Spider 2027",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444975.6b24ab3fb45db.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-19T08:55:14.272Z"
+    },
+    "nissan-z-performance-2027": {
+      "slug": "nissan-z-performance-2027",
+      "url": "https://3ddd.ru/3dmodels/show/nissan-z-performance-2027",
+      "name": "Nissan Z Performance 2027",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9442/9442374.6b23b3f012332.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-19T08:55:14.272Z"
     }
   },
   "sampledToday": 5
