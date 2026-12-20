@@ -2,9 +2,9 @@
   "id": "materials",
   "name": "Материалы",
   "icon": "🎨",
-  "updatedAt": "2026-12-19T08:55:51.610Z",
-  "totalModels": 190,
-  "totalWithFavorites": 9,
+  "updatedAt": "2026-12-20T09:01:18.984Z",
+  "totalModels": 207,
+  "totalWithFavorites": 10,
   "topByFavorites": [
     "plitka_medina_kerama_maratstsi",
     "seamless-wood-materials-02-exotica-02",
@@ -12,6 +12,7 @@
     "kollektsiia-plitki-mazhorel-ot-kerama-marazzi",
     "marble-chess-tile",
     "dub-kazella-egger",
+    "adex-pavimento",
     "brushed-metal-materials-01",
     "egger-dub-kasella",
     "scallop-mood-breccia-stone-mosaic"
@@ -20,16 +21,16 @@
     "material-tile": {
       "id": "material-tile",
       "name": "Кафель, плитка",
-      "totalFavorites": 1104,
-      "modelCount": 78,
+      "totalFavorites": 1233,
+      "modelCount": 89,
       "topFavorites": 344,
       "topSlug": "plitka_medina_kerama_maratstsi"
     },
     "material-wood": {
       "id": "material-wood",
       "name": "Дерево",
-      "totalFavorites": 578,
-      "modelCount": 25,
+      "totalFavorites": 579,
+      "modelCount": 26,
       "topFavorites": 329,
       "topSlug": "seamless-wood-materials-02-exotica-02"
     },
@@ -37,7 +38,7 @@
       "id": "material-metal",
       "name": "Металл",
       "totalFavorites": 114,
-      "modelCount": 29,
+      "modelCount": 30,
       "topFavorites": 114,
       "topSlug": "brushed-metal-materials-01"
     },
@@ -45,7 +46,7 @@
       "id": "material-stone",
       "name": "Камень",
       "totalFavorites": 0,
-      "modelCount": 47,
+      "modelCount": 50,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -61,7 +62,7 @@
       "id": "miscellaneous-materials",
       "name": "Разное",
       "totalFavorites": 0,
-      "modelCount": 7,
+      "modelCount": 8,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -118,8 +119,8 @@
       "subcat": "material-wood",
       "subcatName": "Дерево",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
-      "favorites": 145,
-      "scannedAt": "2026-12-19T08:55:39.915Z",
+      "favorites": 146,
+      "scannedAt": "2026-12-20T09:01:10.374Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:52.109Z",
@@ -140,6 +141,10 @@
         {
           "date": "2026-12-19T08:55:39.915Z",
           "value": 145
+        },
+        {
+          "date": "2026-12-20T09:01:10.374Z",
+          "value": 146
         }
       ]
     },
@@ -187,7 +192,7 @@
       "subcatName": "Кафель, плитка",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
       "favorites": 234,
-      "scannedAt": "2026-12-17T09:14:56.083Z",
+      "scannedAt": "2026-12-20T09:01:18.984Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:58.141Z",
@@ -199,6 +204,10 @@
         },
         {
           "date": "2026-12-17T09:14:56.083Z",
+          "value": 234
+        },
+        {
+          "date": "2026-12-20T09:01:18.984Z",
           "value": 234
         }
       ]
@@ -215,7 +224,7 @@
       "subcatName": "Кафель, плитка",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
       "favorites": 287,
-      "scannedAt": "2026-12-19T08:55:42.839Z",
+      "scannedAt": "2026-12-20T09:01:07.507Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:01.153Z",
@@ -227,6 +236,10 @@
         },
         {
           "date": "2026-12-19T08:55:42.839Z",
+          "value": 287
+        },
+        {
+          "date": "2026-12-20T09:01:07.507Z",
           "value": 287
         }
       ]
@@ -243,7 +256,7 @@
       "subcatName": "Металл",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
       "favorites": 114,
-      "scannedAt": "2026-12-17T09:14:49.791Z",
+      "scannedAt": "2026-12-20T09:01:13.268Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:36:39.504Z",
@@ -251,6 +264,10 @@
         },
         {
           "date": "2026-12-17T09:14:49.791Z",
+          "value": 114
+        },
+        {
+          "date": "2026-12-20T09:01:13.268Z",
           "value": 114
         }
       ]
@@ -329,7 +346,15 @@
       "isFree": false,
       "subcat": "material-tile",
       "subcatName": "Кафель, плитка",
-      "firstSeenAt": "2026-12-14T11:09:45.898Z"
+      "firstSeenAt": "2026-12-14T11:09:45.898Z",
+      "favorites": 129,
+      "scannedAt": "2026-12-20T09:01:16.116Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-20T09:01:16.116Z",
+          "value": 129
+        }
+      ]
     },
     "decorative-plaster-134-mikrotsement": {
       "slug": "decorative-plaster-134-mikrotsement",
@@ -2490,6 +2515,210 @@
       "subcat": "material-wood",
       "subcatName": "Дерево",
       "firstSeenAt": "2026-12-19T08:55:37.027Z"
+    },
+    "kamennaia-kladka-stena-09": {
+      "slug": "kamennaia-kladka-stena-09",
+      "url": "https://3ddd.ru/3dmodels/show/kamennaia-kladka-stena-09",
+      "name": "Каменная Кладка Стена 09",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8266/8266134.6926213958d1b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
+    },
+    "material-dereva-ng1": {
+      "slug": "material-dereva-ng1",
+      "url": "https://3ddd.ru/3dmodels/show/material-dereva-ng1",
+      "name": "Материал дерева NG1",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8819/8819669.6a16906bebb8f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
+    },
+    "izvestniak-oktagon-s-kamennymi-vstavkami-1": {
+      "slug": "izvestniak-oktagon-s-kamennymi-vstavkami-1",
+      "url": "https://3ddd.ru/3dmodels/show/izvestniak-oktagon-s-kamennymi-vstavkami-1",
+      "name": "Известняк октагон с каменными вставками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447981.6b25acb6d3e36.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
+    },
+    "matovyi-oktagon-s-chiornymi-i-serymi-vstavkami": {
+      "slug": "matovyi-oktagon-s-chiornymi-i-serymi-vstavkami",
+      "url": "https://3ddd.ru/3dmodels/show/matovyi-oktagon-s-chiornymi-i-serymi-vstavkami",
+      "name": "Матовый октагон с чёрными и серыми вставками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447954.6b25abf63d4c7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
+    },
+    "tsvetnaia-plitka-oktagon-s-keramicheskimi-vstavkami": {
+      "slug": "tsvetnaia-plitka-oktagon-s-keramicheskimi-vstavkami",
+      "url": "https://3ddd.ru/3dmodels/show/tsvetnaia-plitka-oktagon-s-keramicheskimi-vstavkami",
+      "name": "Цветная плитка октагон с керамическими вставками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447933.6b25a8b33359b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
+    },
+    "keramicheskaia-plitka-ape-grupo-carmen-verona": {
+      "slug": "keramicheskaia-plitka-ape-grupo-carmen-verona",
+      "url": "https://3ddd.ru/3dmodels/show/keramicheskaia-plitka-ape-grupo-carmen-verona",
+      "name": "Керамическая плитка APE Grupo Carmen Verona",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448571.6b26287a6efb4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
+    },
+    "mozaika-granat-inzhir-i-olivki": {
+      "slug": "mozaika-granat-inzhir-i-olivki",
+      "url": "https://3ddd.ru/3dmodels/show/mozaika-granat-inzhir-i-olivki",
+      "name": "Мозайка Гранат, инжир и оливки",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9439/9439551.6b22da2e14c90.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
+    },
+    "liquid-metal-forged-silver": {
+      "slug": "liquid-metal-forged-silver",
+      "url": "https://3ddd.ru/3dmodels/show/liquid-metal-forged-silver",
+      "name": "Liquid Metal — Forged Silver",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447760.6b259e26b782d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
+    },
+    "mozaika-zhenshchina-i-koi": {
+      "slug": "mozaika-zhenshchina-i-koi",
+      "url": "https://3ddd.ru/3dmodels/show/mozaika-zhenshchina-i-koi",
+      "name": "Мозайка Женщина и кои",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447372.6b258069d2eea.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
+    },
+    "marble-greystorm": {
+      "slug": "marble-greystorm",
+      "url": "https://3ddd.ru/3dmodels/show/marble-greystorm",
+      "name": "Marble GreyStorm",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446288.6b25470c2e5ef.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
+    },
+    "tile-material-170": {
+      "slug": "tile-material-170",
+      "url": "https://3ddd.ru/3dmodels/show/tile-material-170",
+      "name": "Tile Material 170",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9438/9438775.6b22b528e13f2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
+    },
+    "crown-molding-horses": {
+      "slug": "crown-molding-horses",
+      "url": "https://3ddd.ru/3dmodels/show/crown-molding-horses",
+      "name": "Crown molding horses",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9432/9432964.6b20ec8fb8411.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-materials",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
+    },
+    "wood-inlaid-concrete-wall-modern-architectural-material": {
+      "slug": "wood-inlaid-concrete-wall-modern-architectural-material",
+      "url": "https://3ddd.ru/3dmodels/show/wood-inlaid-concrete-wall-modern-architectural-material",
+      "name": "Wood Inlaid Concrete Wall – Modern Architectural Material",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9435/9435042.6b2184a7df012.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
+    },
+    "plitka-elite-marble-tiles-so-vstavkami": {
+      "slug": "plitka-elite-marble-tiles-so-vstavkami",
+      "url": "https://3ddd.ru/3dmodels/show/plitka-elite-marble-tiles-so-vstavkami",
+      "name": "Плитка Elite Marble Tiles со вставками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443689.6b23fdc71f1f2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
+    },
+    "plitka-fitz-so-vstavkami": {
+      "slug": "plitka-fitz-so-vstavkami",
+      "url": "https://3ddd.ru/3dmodels/show/plitka-fitz-so-vstavkami",
+      "name": "Плитка Fitz со вставками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443666.6b23fd4990b51.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
+    },
+    "plitka-old-england-so-vstavkami": {
+      "slug": "plitka-old-england-so-vstavkami",
+      "url": "https://3ddd.ru/3dmodels/show/plitka-old-england-so-vstavkami",
+      "name": "Плитка Old England со вставками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443659.6b23fcf538d18.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
+    },
+    "plitka-octagon-so-vstavkami-tri-raskladki": {
+      "slug": "plitka-octagon-so-vstavkami-tri-raskladki",
+      "url": "https://3ddd.ru/3dmodels/show/plitka-octagon-so-vstavkami-tri-raskladki",
+      "name": "Плитка Octagon со вставками - три раскладки",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443640.6b23fc67d130c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-20T09:01:04.596Z"
     }
   },
   "sampledToday": 5

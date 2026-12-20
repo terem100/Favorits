@@ -2,11 +2,12 @@
   "id": "textures",
   "name": "Текстуры",
   "icon": "🖼️",
-  "updatedAt": "2026-12-19T08:56:14.327Z",
-  "totalModels": 303,
-  "totalWithFavorites": 9,
+  "updatedAt": "2026-12-20T09:01:42.365Z",
+  "totalModels": 329,
+  "totalWithFavorites": 10,
   "topByFavorites": [
     "wow-nouvelle",
+    "kerama-marazzi-mazhorel",
     "equipe-village",
     "equipe-octagon",
     "equipe_kasbah",
@@ -20,8 +21,8 @@
     "texture-tile": {
       "id": "texture-tile",
       "name": "Кафель, Плитка",
-      "totalFavorites": 1746,
-      "modelCount": 108,
+      "totalFavorites": 2140,
+      "modelCount": 114,
       "topFavorites": 405,
       "topSlug": "wow-nouvelle"
     },
@@ -29,7 +30,7 @@
       "id": "wall-covering",
       "name": "Стены, обои",
       "totalFavorites": 59,
-      "modelCount": 63,
+      "modelCount": 68,
       "topFavorites": 59,
       "topSlug": "dekorativnaia-shtukaturka-shelk"
     },
@@ -37,7 +38,7 @@
       "id": "fabric",
       "name": "Ткань",
       "totalFavorites": 0,
-      "modelCount": 53,
+      "modelCount": 60,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -53,7 +54,7 @@
       "id": "texture-stone",
       "name": "Камень",
       "totalFavorites": 0,
-      "modelCount": 8,
+      "modelCount": 11,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -101,7 +102,7 @@
       "id": "brick",
       "name": "Кирпич",
       "totalFavorites": 0,
-      "modelCount": 4,
+      "modelCount": 5,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -117,7 +118,7 @@
       "id": "panorama",
       "name": "Панорамные изображения",
       "totalFavorites": 0,
-      "modelCount": 15,
+      "modelCount": 19,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -198,8 +199,8 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 389,
-      "scannedAt": "2026-12-17T09:15:17.629Z",
+      "favorites": 390,
+      "scannedAt": "2026-12-20T09:01:36.528Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:19.764Z",
@@ -212,6 +213,10 @@
         {
           "date": "2026-12-17T09:15:17.629Z",
           "value": 389
+        },
+        {
+          "date": "2026-12-20T09:01:36.528Z",
+          "value": 390
         }
       ]
     },
@@ -227,7 +232,7 @@
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
       "favorites": 31,
-      "scannedAt": "2026-12-19T08:56:02.363Z",
+      "scannedAt": "2026-12-20T09:01:30.701Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:22.888Z",
@@ -248,6 +253,10 @@
         {
           "date": "2026-12-19T08:56:02.363Z",
           "value": 31
+        },
+        {
+          "date": "2026-12-20T09:01:30.701Z",
+          "value": 31
         }
       ]
     },
@@ -263,7 +272,7 @@
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
       "favorites": 24,
-      "scannedAt": "2026-12-19T08:56:05.304Z",
+      "scannedAt": "2026-12-20T09:01:33.619Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:26.033Z",
@@ -275,6 +284,10 @@
         },
         {
           "date": "2026-12-19T08:56:05.304Z",
+          "value": 24
+        },
+        {
+          "date": "2026-12-20T09:01:33.619Z",
           "value": 24
         }
       ]
@@ -291,7 +304,7 @@
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
       "favorites": 405,
-      "scannedAt": "2026-12-17T09:15:20.991Z",
+      "scannedAt": "2026-12-20T09:01:42.364Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:37:04.135Z",
@@ -299,6 +312,10 @@
         },
         {
           "date": "2026-12-17T09:15:20.991Z",
+          "value": 405
+        },
+        {
+          "date": "2026-12-20T09:01:42.364Z",
           "value": 405
         }
       ]
@@ -377,7 +394,15 @@
       "isFree": false,
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
-      "firstSeenAt": "2026-12-14T11:10:10.204Z"
+      "firstSeenAt": "2026-12-14T11:10:10.204Z",
+      "favorites": 393,
+      "scannedAt": "2026-12-20T09:01:39.453Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-20T09:01:39.453Z",
+          "value": 393
+        }
+      ]
     },
     "porcelanosa_taranto": {
       "slug": "porcelanosa_taranto",
@@ -3894,6 +3919,318 @@
       "subcat": "floor-covering",
       "subcatName": "Напольные покрытия",
       "firstSeenAt": "2026-12-19T08:55:59.402Z"
+    },
+    "harmony_crisp": {
+      "slug": "harmony_crisp",
+      "url": "https://3ddd.ru/3dmodels/show/harmony_crisp",
+      "name": "Harmony CRISP",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8005/8005336.68b71b229b334.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "calacatta-viola-hd-marble": {
+      "slug": "calacatta-viola-hd-marble",
+      "url": "https://3ddd.ru/3dmodels/show/calacatta-viola-hd-marble",
+      "name": "Calacatta Viola HD Marble",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9206/9206348.6abf97cbc03b3.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "adex-pavimento-1": {
+      "slug": "adex-pavimento-1",
+      "url": "https://3ddd.ru/3dmodels/show/adex-pavimento-1",
+      "name": "Adex Pavimento",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9124/9124647.6a9c236097193.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "fresc-031": {
+      "slug": "fresc-031",
+      "url": "https://3ddd.ru/3dmodels/show/fresc-031",
+      "name": "fresc 031",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9449/9449982.6b26c27fc554b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "fresc-030": {
+      "slug": "fresc-030",
+      "url": "https://3ddd.ru/3dmodels/show/fresc-030",
+      "name": "fresc 030",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9449/9449977.6b26c21888f2c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "decorative-plaster-1760": {
+      "slug": "decorative-plaster-1760",
+      "url": "https://3ddd.ru/3dmodels/show/decorative-plaster-1760",
+      "name": "Decorative Plaster 1760",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9451/9451009.6b270ba50e4fd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "decorative-plaster-1750": {
+      "slug": "decorative-plaster-1750",
+      "url": "https://3ddd.ru/3dmodels/show/decorative-plaster-1750",
+      "name": "Decorative Plaster 1750",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9450/9450994.6b270ad531044.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "wide-angle-panorama-of-glass-office-buildings-in-frankfurt": {
+      "slug": "wide-angle-panorama-of-glass-office-buildings-in-frankfurt",
+      "url": "https://3ddd.ru/3dmodels/show/wide-angle-panorama-of-glass-office-buildings-in-frankfurt",
+      "name": "Wide Angle Panorama of Glass Office Buildings in frankfurt",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9450/9450413.6b26dd244a10e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "panorama",
+      "subcatName": "Панорамные изображения",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "obivochnyi-tekstil-pbr-4k-jpeg-seamless": {
+      "slug": "obivochnyi-tekstil-pbr-4k-jpeg-seamless",
+      "url": "https://3ddd.ru/3dmodels/show/obivochnyi-tekstil-pbr-4k-jpeg-seamless",
+      "name": "Обивочный текстиль | PBR 4K JPEG Seamless",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9449/9449518.6b2695d9c0cf8.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "wide-angle-panorama-of-glass-office-buildings-in-spain": {
+      "slug": "wide-angle-panorama-of-glass-office-buildings-in-spain",
+      "url": "https://3ddd.ru/3dmodels/show/wide-angle-panorama-of-glass-office-buildings-in-spain",
+      "name": "Wide Angle Panorama of Glass Office Buildings in spain",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9450/9450506.6b26e1de93330.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "panorama",
+      "subcatName": "Панорамные изображения",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "creativille-wallpapers-3810-japanees-ink-lines": {
+      "slug": "creativille-wallpapers-3810-japanees-ink-lines",
+      "url": "https://3ddd.ru/3dmodels/show/creativille-wallpapers-3810-japanees-ink-lines",
+      "name": "Creativille | Wallpapers | 3810 Japanees Ink Lines",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445822.6b251996a887b.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "decorative-plaster-1740": {
+      "slug": "decorative-plaster-1740",
+      "url": "https://3ddd.ru/3dmodels/show/decorative-plaster-1740",
+      "name": "Decorative Plaster 1740",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9450/9450978.6b270a696cdaa.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "fabric-pattern-19-1": {
+      "slug": "fabric-pattern-19-1",
+      "url": "https://3ddd.ru/3dmodels/show/fabric-pattern-19-1",
+      "name": "Fabric-Pattern-19",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9439/9439455.6b22d31392d45.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "wood-effect-ceramic-tile-geometric-pattern-1": {
+      "slug": "wood-effect-ceramic-tile-geometric-pattern-1",
+      "url": "https://3ddd.ru/3dmodels/show/wood-effect-ceramic-tile-geometric-pattern-1",
+      "name": "Wood Effect Ceramic Tile – Geometric Pattern",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9439/9439408.6b22cfda6a72d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "panorama-of-gloomy-autumn": {
+      "slug": "panorama-of-gloomy-autumn",
+      "url": "https://3ddd.ru/3dmodels/show/panorama-of-gloomy-autumn",
+      "name": "Panorama of Gloomy Autumn",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445941.6b2528b6ec3af.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "panorama",
+      "subcatName": "Панорамные изображения",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "tkan-besshovnaia-079": {
+      "slug": "tkan-besshovnaia-079",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-besshovnaia-079",
+      "name": "Ткань бесшовная 079",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9449/9449287.6b26846e83367.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "tkan-besshovnaia-078": {
+      "slug": "tkan-besshovnaia-078",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-besshovnaia-078",
+      "name": "Ткань бесшовная 078",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9449/9449278.6b2683bcb524c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "tkan-besshovnaia-077": {
+      "slug": "tkan-besshovnaia-077",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-besshovnaia-077",
+      "name": "Ткань бесшовная 077",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9449/9449263.6b2682fdaf0ee.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "keramicheskaia-plitka-s-tsvetochnym-ornamentom": {
+      "slug": "keramicheskaia-plitka-s-tsvetochnym-ornamentom",
+      "url": "https://3ddd.ru/3dmodels/show/keramicheskaia-plitka-s-tsvetochnym-ornamentom",
+      "name": "Керамическая плитка с цветочным орнаментом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9439/9439163.6b22c5f91076e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "keramicheskaia-plitka-s-medalonom": {
+      "slug": "keramicheskaia-plitka-s-medalonom",
+      "url": "https://3ddd.ru/3dmodels/show/keramicheskaia-plitka-s-medalonom",
+      "name": "Керамическая плитка с медальоном",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9438/9438713.6b22b2aed5c84.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "christmas-festive-pbr-fabric-fabric-collection-material-086": {
+      "slug": "christmas-festive-pbr-fabric-fabric-collection-material-086",
+      "url": "https://3ddd.ru/3dmodels/show/christmas-festive-pbr-fabric-fabric-collection-material-086",
+      "name": "Christmas Festive PBR Fabric || Fabric Collection || Material 086",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9438/9438406.6b22a4dd3ed5f.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "antitailing-kirpich-priamoi-kladki-6-ottenkov-set-02-antichnaia-terrakota-corona-v-ray": {
+      "slug": "antitailing-kirpich-priamoi-kladki-6-ottenkov-set-02-antichnaia-terrakota-corona-v-ray",
+      "url": "https://3ddd.ru/3dmodels/show/antitailing-kirpich-priamoi-kladki-6-ottenkov-set-02-antichnaia-terrakota-corona-v-ray",
+      "name": "Антитайлинг Кирпич прямой кладки 6 оттенков (Сет 02: Античная терракота) (Corona + V-Ray)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444659.6b2463840761a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "brick",
+      "subcatName": "Кирпич",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "fabric-pattern-20": {
+      "slug": "fabric-pattern-20",
+      "url": "https://3ddd.ru/3dmodels/show/fabric-pattern-20",
+      "name": "Fabric-Pattern-20",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9434/9434416.6b215828c241a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "fresc-028": {
+      "slug": "fresc-028",
+      "url": "https://3ddd.ru/3dmodels/show/fresc-028",
+      "name": "fresc 028",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443896.6b2406a3c2418.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "kollektsiia-keramicheskoi-plitki-s-rastitelnym-ornamentom-4": {
+      "slug": "kollektsiia-keramicheskoi-plitki-s-rastitelnym-ornamentom-4",
+      "url": "https://3ddd.ru/3dmodels/show/kollektsiia-keramicheskoi-plitki-s-rastitelnym-ornamentom-4",
+      "name": "Коллекция керамической плитки с растительным орнаментом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443730.6b24013989b68.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
+    },
+    "panorama-of-autumn-field01": {
+      "slug": "panorama-of-autumn-field01",
+      "url": "https://3ddd.ru/3dmodels/show/panorama-of-autumn-field01",
+      "name": "Panorama of Autumn Field01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443713.6b23ff61e0c93.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "panorama",
+      "subcatName": "Панорамные изображения",
+      "firstSeenAt": "2026-12-20T09:01:27.808Z"
     }
   },
   "sampledToday": 5

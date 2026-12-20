@@ -2,9 +2,9 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2026-12-19T08:54:20.619Z",
-  "totalModels": 226,
-  "totalWithFavorites": 11,
+  "updatedAt": "2026-12-20T08:59:45.916Z",
+  "totalModels": 234,
+  "totalWithFavorites": 12,
   "topByFavorites": [
     "televizor_samsung_qled_the_frame_4k_ls03b",
     "rozetki_i_vykliuchateli_voltum_seriia_s70",
@@ -16,7 +16,8 @@
     "ochistitel_vozdukha_pritochnyi_ballu_oneair_asp_100_1",
     "nabor-brizerov-tion-ballu",
     "rozetki-i-vykliuchateli-systeme-electric-infinity",
-    "nabor-pylesosov-dreame-2"
+    "nabor-pylesosov-dreame-2",
+    "proektory-epson-1"
   ],
   "subcatStats": {
     "decorative-sets": {
@@ -262,7 +263,7 @@
     "household-appliances": {
       "id": "household-appliances",
       "name": "Бытовая техника",
-      "totalFavorites": 898,
+      "totalFavorites": 899,
       "modelCount": 72,
       "topFavorites": 241,
       "topSlug": "nabor-gladilnykh-sistem-miele-i-laurastar-smart"
@@ -279,23 +280,23 @@
       "id": "miscellaneous-technology",
       "name": "Разное",
       "totalFavorites": 553,
-      "modelCount": 48,
+      "modelCount": 53,
       "topFavorites": 279,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
     "pcs-and-electronics": {
       "id": "pcs-and-electronics",
       "name": "Компьютеры, электроника",
-      "totalFavorites": 0,
-      "modelCount": 22,
-      "topFavorites": 0,
-      "topSlug": null
+      "totalFavorites": 11,
+      "modelCount": 23,
+      "topFavorites": 11,
+      "topSlug": "proektory-epson-1"
     },
     "audio-tech": {
       "id": "audio-tech",
       "name": "Аудиотехника",
       "totalFavorites": 0,
-      "modelCount": 11,
+      "modelCount": 13,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -1161,7 +1162,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 163,
-      "scannedAt": "2026-12-19T08:54:11.990Z",
+      "scannedAt": "2026-12-20T08:59:37.303Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:13.358Z",
@@ -1181,6 +1182,10 @@
         },
         {
           "date": "2026-12-19T08:54:11.990Z",
+          "value": 163
+        },
+        {
+          "date": "2026-12-20T08:59:37.303Z",
           "value": 163
         }
       ]
@@ -1281,7 +1286,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 179,
-      "scannedAt": "2026-12-16T13:57:39.927Z",
+      "scannedAt": "2026-12-20T08:59:45.915Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:25.687Z",
@@ -1289,6 +1294,10 @@
         },
         {
           "date": "2026-12-16T13:57:39.927Z",
+          "value": 179
+        },
+        {
+          "date": "2026-12-20T08:59:45.915Z",
           "value": 179
         }
       ]
@@ -1328,12 +1337,16 @@
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 98,
-      "scannedAt": "2026-12-16T13:57:36.779Z",
+      "favorites": 99,
+      "scannedAt": "2026-12-20T08:59:40.213Z",
       "favoritesHistory": [
         {
           "date": "2026-12-16T13:57:36.779Z",
           "value": 98
+        },
+        {
+          "date": "2026-12-20T08:59:40.213Z",
+          "value": 99
         }
       ]
     },
@@ -1415,7 +1428,15 @@
       "isFree": false,
       "subcat": "pcs-and-electronics",
       "subcatName": "Компьютеры, электроника",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 11,
+      "scannedAt": "2026-12-20T08:59:43.043Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-20T08:59:43.043Z",
+          "value": 11
+        }
+      ]
     },
     "playstation_5_digital_edition_1": {
       "slug": "playstation_5_digital_edition_1",
@@ -1453,10 +1474,14 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 241,
-      "scannedAt": "2026-12-19T08:54:09.094Z",
+      "scannedAt": "2026-12-20T08:59:34.475Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:54:09.094Z",
+          "value": 241
+        },
+        {
+          "date": "2026-12-20T08:59:34.475Z",
           "value": 241
         }
       ]
@@ -3284,6 +3309,102 @@
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-19T08:54:05.868Z"
+    },
+    "vstraivaemye_rozetki_bachmann": {
+      "slug": "vstraivaemye_rozetki_bachmann",
+      "url": "https://3ddd.ru/3dmodels/show/vstraivaemye_rozetki_bachmann",
+      "name": "Встраиваемые розетки Bachmann",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3804/3804779.619dcb31731db.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-20T08:59:31.558Z"
+    },
+    "besprovodnye-naushniki-nothing-headphone-a": {
+      "slug": "besprovodnye-naushniki-nothing-headphone-a",
+      "url": "https://3ddd.ru/3dmodels/show/besprovodnye-naushniki-nothing-headphone-a",
+      "name": "Беспроводные наушники Nothing Headphone (a)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444502.6b2438017b06a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-20T08:59:31.558Z"
+    },
+    "batareia-gazovogo-pozharotusheniia-na-6-ballonov-iso-14520": {
+      "slug": "batareia-gazovogo-pozharotusheniia-na-6-ballonov-iso-14520",
+      "url": "https://3ddd.ru/3dmodels/show/batareia-gazovogo-pozharotusheniia-na-6-ballonov-iso-14520",
+      "name": "Батарея газового пожаротушения на 6 баллонов (ISO 14520)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9449/9449464.6b269207336b1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-20T08:59:31.558Z"
+    },
+    "lenovo-thinkcenter": {
+      "slug": "lenovo-thinkcenter",
+      "url": "https://3ddd.ru/3dmodels/show/lenovo-thinkcenter",
+      "name": "Lenovo Thinkcenter",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448944.6b265a3a4ef79.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-20T08:59:31.558Z"
+    },
+    "proigryvatel-vinilovykh-plastinok-lt-5v": {
+      "slug": "proigryvatel-vinilovykh-plastinok-lt-5v",
+      "url": "https://3ddd.ru/3dmodels/show/proigryvatel-vinilovykh-plastinok-lt-5v",
+      "name": "Проигрыватель виниловых пластинок LT-5V",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9451/9451192.6b27308012c2f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-20T08:59:31.558Z"
+    },
+    "om-rozetki-i-vykliuchateli-serii-s08-podium": {
+      "slug": "om-rozetki-i-vykliuchateli-serii-s08-podium",
+      "url": "https://3ddd.ru/3dmodels/show/om-rozetki-i-vykliuchateli-serii-s08-podium",
+      "name": "ОМ Розетки и выключатели серии S08 Podium",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9437/9437405.6b2262afe8fc8.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-20T08:59:31.558Z"
+    },
+    "om-rozetki-i-vykliuchateli-serii-s08-flat": {
+      "slug": "om-rozetki-i-vykliuchateli-serii-s08-flat",
+      "url": "https://3ddd.ru/3dmodels/show/om-rozetki-i-vykliuchateli-serii-s08-flat",
+      "name": "ОМ Розетки и выключатели серии S08 Flat",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9437/9437376.6b2260d670d36.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-20T08:59:31.558Z"
+    },
+    "om-rozetki-i-vykliuchateli-serii-s08-antique": {
+      "slug": "om-rozetki-i-vykliuchateli-serii-s08-antique",
+      "url": "https://3ddd.ru/3dmodels/show/om-rozetki-i-vykliuchateli-serii-s08-antique",
+      "name": "ОМ Розетки и выключатели серии S08 Antique",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9437/9437371.6b2260cf6b058.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-20T08:59:31.558Z"
     }
   },
   "sampledToday": 5

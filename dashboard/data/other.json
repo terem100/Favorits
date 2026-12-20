@@ -2,15 +2,16 @@
   "id": "other",
   "name": "Другие модели",
   "icon": "📦",
-  "updatedAt": "2026-12-19T08:56:37.796Z",
-  "totalModels": 306,
-  "totalWithFavorites": 9,
+  "updatedAt": "2026-12-20T09:02:04.644Z",
+  "totalModels": 346,
+  "totalWithFavorites": 10,
   "topByFavorites": [
     "mramornye-mebelnye-ruchki-touchstone",
     "mebelnye-ruchki-s-aliexpress",
     "panoramnye-okna",
     "stsena-sbornaia-s-oborudovaniem",
     "nabor-gladilnykh-dosok",
+    "nabor_okhranno_pozharnoi_signalizatsii_3",
     "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree",
     "technogym-sandstone-gym-collection-set-artis-bike-synchro-run",
     "165-coffee-shop-set-01",
@@ -21,15 +22,15 @@
       "id": "sports",
       "name": "Спорт",
       "totalFavorites": 157,
-      "modelCount": 29,
+      "modelCount": 32,
       "topFavorites": 73,
       "topSlug": "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree"
     },
     "miscellaneous-objects": {
       "id": "miscellaneous-objects",
       "name": "Разное",
-      "totalFavorites": 985,
-      "modelCount": 41,
+      "totalFavorites": 1138,
+      "modelCount": 50,
       "topFavorites": 289,
       "topSlug": "mramornye-mebelnye-ruchki-touchstone"
     },
@@ -37,7 +38,7 @@
       "id": "windows",
       "name": "Окна",
       "totalFavorites": 241,
-      "modelCount": 26,
+      "modelCount": 38,
       "topFavorites": 241,
       "topSlug": "panoramnye-okna"
     },
@@ -45,7 +46,7 @@
       "id": "restaurants",
       "name": "Ресторан",
       "totalFavorites": 45,
-      "modelCount": 12,
+      "modelCount": 17,
       "topFavorites": 45,
       "topSlug": "165-coffee-shop-set-01"
     },
@@ -53,7 +54,7 @@
       "id": "doors",
       "name": "Двери",
       "totalFavorites": 0,
-      "modelCount": 47,
+      "modelCount": 51,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -93,7 +94,7 @@
       "id": "staircases",
       "name": "Лестницы",
       "totalFavorites": 0,
-      "modelCount": 20,
+      "modelCount": 25,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -101,7 +102,7 @@
       "id": "creatures",
       "name": "Живые существа",
       "totalFavorites": 0,
-      "modelCount": 9,
+      "modelCount": 10,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -117,7 +118,7 @@
       "id": "radiators",
       "name": "Радиатор",
       "totalFavorites": 0,
-      "modelCount": 1,
+      "modelCount": 2,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -143,7 +144,7 @@
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 53,
-      "scannedAt": "2026-12-19T08:56:28.926Z",
+      "scannedAt": "2026-12-20T09:01:52.992Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:37.680Z",
@@ -164,6 +165,10 @@
         {
           "date": "2026-12-19T08:56:28.926Z",
           "value": 53
+        },
+        {
+          "date": "2026-12-20T09:01:52.992Z",
+          "value": 53
         }
       ]
     },
@@ -179,7 +184,7 @@
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 73,
-      "scannedAt": "2026-12-19T08:56:26.035Z",
+      "scannedAt": "2026-12-20T09:01:55.870Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:40.703Z",
@@ -196,6 +201,10 @@
         {
           "date": "2026-12-19T08:56:26.035Z",
           "value": 73
+        },
+        {
+          "date": "2026-12-20T09:01:55.870Z",
+          "value": 73
         }
       ]
     },
@@ -211,7 +220,7 @@
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 183,
-      "scannedAt": "2026-12-17T09:15:46.039Z",
+      "scannedAt": "2026-12-20T09:02:04.644Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:43.685Z",
@@ -223,6 +232,10 @@
         },
         {
           "date": "2026-12-17T09:15:46.039Z",
+          "value": 183
+        },
+        {
+          "date": "2026-12-20T09:02:04.644Z",
           "value": 183
         }
       ]
@@ -238,8 +251,8 @@
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 232,
-      "scannedAt": "2026-12-17T09:15:42.534Z",
+      "favorites": 233,
+      "scannedAt": "2026-12-20T09:01:58.860Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:46.777Z",
@@ -256,6 +269,10 @@
         {
           "date": "2026-12-17T09:15:42.534Z",
           "value": 232
+        },
+        {
+          "date": "2026-12-20T09:01:58.860Z",
+          "value": 233
         }
       ]
     },
@@ -385,7 +402,15 @@
       "isFree": false,
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
-      "firstSeenAt": "2026-12-14T11:10:34.672Z"
+      "firstSeenAt": "2026-12-14T11:10:34.672Z",
+      "favorites": 152,
+      "scannedAt": "2026-12-20T09:02:01.717Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-20T09:02:01.717Z",
+          "value": 152
+        }
+      ]
     },
     "elevator-and-stair-no26": {
       "slug": "elevator-and-stair-no26",
@@ -3938,6 +3963,486 @@
       "subcat": "staircases",
       "subcatName": "Лестницы",
       "firstSeenAt": "2026-12-19T08:56:23.042Z"
+    },
+    "hotel-welcome-coffee-tea-set": {
+      "slug": "hotel-welcome-coffee-tea-set",
+      "url": "https://3ddd.ru/3dmodels/show/hotel-welcome-coffee-tea-set",
+      "name": "Hotel Welcome Coffee & Tea Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9405/9405298.6b15b038df104.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "designerdouble-door-interior-door-002": {
+      "slug": "designerdouble-door-interior-door-002",
+      "url": "https://3ddd.ru/3dmodels/show/designerdouble-door-interior-door-002",
+      "name": "DesignerDouble door – Interior door 002",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8364/8364769.69526ae1a7f5d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "nord-neoclassical-interior-doors-by-novadveri-6-models-3-colors": {
+      "slug": "nord-neoclassical-interior-doors-by-novadveri-6-models-3-colors",
+      "url": "https://3ddd.ru/3dmodels/show/nord-neoclassical-interior-doors-by-novadveri-6-models-3-colors",
+      "name": "Nord Neoclassical Interior Doors by Novadveri – 6 Models & 3 Colors",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9234/9234100.6acba0878d759.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "doctor-doom": {
+      "slug": "doctor-doom",
+      "url": "https://3ddd.ru/3dmodels/show/doctor-doom",
+      "name": "Doctor Doom",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447618.6b258ef88bf66.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "matrix-magnum-seated-lateral-raise": {
+      "slug": "matrix-magnum-seated-lateral-raise",
+      "url": "https://3ddd.ru/3dmodels/show/matrix-magnum-seated-lateral-raise",
+      "name": "Matrix Magnum Seated Lateral Raise",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9442/9442943.6b23d4e95b65a.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "avtomobilnyi-lift-s-osteklionnymi-vorotami": {
+      "slug": "avtomobilnyi-lift-s-osteklionnymi-vorotami",
+      "url": "https://3ddd.ru/3dmodels/show/avtomobilnyi-lift-s-osteklionnymi-vorotami",
+      "name": "Автомобильный лифт с остеклёнными воротами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444774.6b246a26ac01c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "chiornye-okna-s-nikelevymi-ruchkami-i-dubovymi-podokonnikami": {
+      "slug": "chiornye-okna-s-nikelevymi-ruchkami-i-dubovymi-podokonnikami",
+      "url": "https://3ddd.ru/3dmodels/show/chiornye-okna-s-nikelevymi-ruchkami-i-dubovymi-podokonnikami",
+      "name": "Чёрные окна с никелевыми ручками и дубовыми подоконниками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448350.6b25f02a6f7c6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "vkhodnye-dveri-s-orekhovymi-paneliami-i-bronzovymi-skobami": {
+      "slug": "vkhodnye-dveri-s-orekhovymi-paneliami-i-bronzovymi-skobami",
+      "url": "https://3ddd.ru/3dmodels/show/vkhodnye-dveri-s-orekhovymi-paneliami-i-bronzovymi-skobami",
+      "name": "Входные двери с ореховыми панелями и бронзовыми скобами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448322.6b25ef8231887.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "nozhnichnaia-cherdachnaia-lestnitsa-s-liukom": {
+      "slug": "nozhnichnaia-cherdachnaia-lestnitsa-s-liukom",
+      "url": "https://3ddd.ru/3dmodels/show/nozhnichnaia-cherdachnaia-lestnitsa-s-liukom",
+      "name": "Ножничная чердачная лестница с люком",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448044.6b25b252e49a2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "eskalator-s-osteklionnoi-stalnoi-fermoi": {
+      "slug": "eskalator-s-osteklionnoi-stalnoi-fermoi",
+      "url": "https://3ddd.ru/3dmodels/show/eskalator-s-osteklionnoi-stalnoi-fermoi",
+      "name": "Эскалатор с остеклённой стальной фермой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448007.6b25b06b0a2cf.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "lift-ar-deko-s-veernoi-inkrustatsiei": {
+      "slug": "lift-ar-deko-s-veernoi-inkrustatsiei",
+      "url": "https://3ddd.ru/3dmodels/show/lift-ar-deko-s-veernoi-inkrustatsiei",
+      "name": "Лифт ар-деко с веерной инкрустацией",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447995.6b25af1f1e263.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "povorotnaia-lestnitsa-s-podsvetkoi-na-monokosoure": {
+      "slug": "povorotnaia-lestnitsa-s-podsvetkoi-na-monokosoure",
+      "url": "https://3ddd.ru/3dmodels/show/povorotnaia-lestnitsa-s-podsvetkoi-na-monokosoure",
+      "name": "Поворотная лестница с подсветкой на монокосоуре",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447988.6b25ae283d62f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "smotrovoe-kreslo-stol-geneva": {
+      "slug": "smotrovoe-kreslo-stol-geneva",
+      "url": "https://3ddd.ru/3dmodels/show/smotrovoe-kreslo-stol-geneva",
+      "name": "Смотровое кресло-стол Geneva",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9449/9449041.6b2667e4eb8cb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "fitnes-oborudovanie-youli-luxury-functional-gym-01": {
+      "slug": "fitnes-oborudovanie-youli-luxury-functional-gym-01",
+      "url": "https://3ddd.ru/3dmodels/show/fitnes-oborudovanie-youli-luxury-functional-gym-01",
+      "name": "Фитнес-оборудование YOULI Luxury Functional Gym 01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9441/9441798.6b239cdb632ea.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "petli-mebelnye": {
+      "slug": "petli-mebelnye",
+      "url": "https://3ddd.ru/3dmodels/show/petli-mebelnye",
+      "name": "Петли мебельные",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444094.6b241361a6dc6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "skladnaia-zhaliuziinaia-dver-garmoshka": {
+      "slug": "skladnaia-zhaliuziinaia-dver-garmoshka",
+      "url": "https://3ddd.ru/3dmodels/show/skladnaia-zhaliuziinaia-dver-garmoshka",
+      "name": "Складная жалюзийная дверь-гармошка",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447245.6b2577cbc72bb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "angliiskie-bulavki-s-serdechkom": {
+      "slug": "angliiskie-bulavki-s-serdechkom",
+      "url": "https://3ddd.ru/3dmodels/show/angliiskie-bulavki-s-serdechkom",
+      "name": "Английские булавки с сердечком",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445959.6b252ae57398d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "stalnoi-trubchatyi-radiator-rifar-tubog-quarte": {
+      "slug": "stalnoi-trubchatyi-radiator-rifar-tubog-quarte",
+      "url": "https://3ddd.ru/3dmodels/show/stalnoi-trubchatyi-radiator-rifar-tubog-quarte",
+      "name": "Стальной трубчатый радиатор Rifar Tubog Quarte",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445446.6b24fea633ca1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "radiators",
+      "subcatName": "Радиатор",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "369-bakery-shop": {
+      "slug": "369-bakery-shop",
+      "url": "https://3ddd.ru/3dmodels/show/369-bakery-shop",
+      "name": "369 Bakery Shop",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9450/9450368.6b26d8c690c4a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "368-coffee-shop": {
+      "slug": "368-coffee-shop",
+      "url": "https://3ddd.ru/3dmodels/show/368-coffee-shop",
+      "name": "368 Coffee Shop",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9450/9450338.6b26d76a13f9a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "367-candy-store": {
+      "slug": "367-candy-store",
+      "url": "https://3ddd.ru/3dmodels/show/367-candy-store",
+      "name": "367 Candy Store",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9450/9450294.6b26d5a7b51f2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "chiornye-okna-s-latunnymi-ruchkami": {
+      "slug": "chiornye-okna-s-latunnymi-ruchkami",
+      "url": "https://3ddd.ru/3dmodels/show/chiornye-okna-s-latunnymi-ruchkami",
+      "name": "Чёрные окна с латунными ручками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447692.6b259a14a30da.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "grafitovye-okna-s-dubovymi-podokonnikami": {
+      "slug": "grafitovye-okna-s-dubovymi-podokonnikami",
+      "url": "https://3ddd.ru/3dmodels/show/grafitovye-okna-s-dubovymi-podokonnikami",
+      "name": "Графитовые окна с дубовыми подоконниками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446969.6b256d857add8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "belye-okna-pvkh-s-balkonnymi-blokami": {
+      "slug": "belye-okna-pvkh-s-balkonnymi-blokami",
+      "url": "https://3ddd.ru/3dmodels/show/belye-okna-pvkh-s-balkonnymi-blokami",
+      "name": "Белые окна ПВХ с балконными блоками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446870.6b256961d9a28.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "lestnitsa-iz-terratstso-s-latunnymi-vstavkami": {
+      "slug": "lestnitsa-iz-terratstso-s-latunnymi-vstavkami",
+      "url": "https://3ddd.ru/3dmodels/show/lestnitsa-iz-terratstso-s-latunnymi-vstavkami",
+      "name": "Лестница из терраццо с латунными вставками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445711.6b2512f1478a5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "chiornye-okna-s-gorizontalnoi-raskladkoi": {
+      "slug": "chiornye-okna-s-gorizontalnoi-raskladkoi",
+      "url": "https://3ddd.ru/3dmodels/show/chiornye-okna-s-gorizontalnoi-raskladkoi",
+      "name": "Чёрные окна с горизонтальной раскладкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445263.6b24deed174bf.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "tiomno-sinie-okna-s-gorizontalnymi-zhaliuzi": {
+      "slug": "tiomno-sinie-okna-s-gorizontalnymi-zhaliuzi",
+      "url": "https://3ddd.ru/3dmodels/show/tiomno-sinie-okna-s-gorizontalnymi-zhaliuzi",
+      "name": "Тёмно-синие окна с горизонтальными жалюзи",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444753.6b24694445d1f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "dubovaia-lestnitsa-na-stekliannykh-tetivakh": {
+      "slug": "dubovaia-lestnitsa-na-stekliannykh-tetivakh",
+      "url": "https://3ddd.ru/3dmodels/show/dubovaia-lestnitsa-na-stekliannykh-tetivakh",
+      "name": "Дубовая лестница на стеклянных тетивах",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444785.6b246a8e50c87.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "bordovye-okna-s-rombovidnoi-raskladkoi": {
+      "slug": "bordovye-okna-s-rombovidnoi-raskladkoi",
+      "url": "https://3ddd.ru/3dmodels/show/bordovye-okna-s-rombovidnoi-raskladkoi",
+      "name": "Бордовые окна с ромбовидной раскладкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444760.6b24699a2b149.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "musornoe-vedro-axel-21-l-raspashnoi-fasad-nerzhaveiushchaia-stal": {
+      "slug": "musornoe-vedro-axel-21-l-raspashnoi-fasad-nerzhaveiushchaia-stal",
+      "url": "https://3ddd.ru/3dmodels/show/musornoe-vedro-axel-21-l-raspashnoi-fasad-nerzhaveiushchaia-stal",
+      "name": "Мусорное ведро AXEL 21 л, распашной фасад, нержавеющая сталь",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9440/9440084.6b22f516cad9f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "ctalnye-fermy-trusses": {
+      "slug": "ctalnye-fermy-trusses",
+      "url": "https://3ddd.ru/3dmodels/show/ctalnye-fermy-trusses",
+      "name": "Cтальные фермы / Trusses",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9438/9438212.6b22988c8e125.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "elegantnaia-brosh-tsvetok-s-zhemchugom": {
+      "slug": "elegantnaia-brosh-tsvetok-s-zhemchugom",
+      "url": "https://3ddd.ru/3dmodels/show/elegantnaia-brosh-tsvetok-s-zhemchugom",
+      "name": "Элегантная брошь-цветок с жемчугом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445910.6b25262b60dc1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "shalfeinye-okna-so-shtorami-plisse": {
+      "slug": "shalfeinye-okna-so-shtorami-plisse",
+      "url": "https://3ddd.ru/3dmodels/show/shalfeinye-okna-so-shtorami-plisse",
+      "name": "Шалфейные окна со шторами плиссе",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445272.6b24dfe384b28.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "dubovye-okna-s-angliiskoi-raskladkoi": {
+      "slug": "dubovye-okna-s-angliiskoi-raskladkoi",
+      "url": "https://3ddd.ru/3dmodels/show/dubovye-okna-s-angliiskoi-raskladkoi",
+      "name": "Дубовые окна с английской раскладкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444748.6b24686e85f07.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "pesochnye-okna-so-shtorami-plisse": {
+      "slug": "pesochnye-okna-so-shtorami-plisse",
+      "url": "https://3ddd.ru/3dmodels/show/pesochnye-okna-so-shtorami-plisse",
+      "name": "Песочные окна со шторами плиссе",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444719.6b2465f345e7a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "grafitovye-okna-s-gorizontalnoi-raskladkoi": {
+      "slug": "grafitovye-okna-s-gorizontalnoi-raskladkoi",
+      "url": "https://3ddd.ru/3dmodels/show/grafitovye-okna-s-gorizontalnoi-raskladkoi",
+      "name": "Графитовые окна с горизонтальной раскладкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444366.6b2428ee31248.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "mebelnye-ruchki-1": {
+      "slug": "mebelnye-ruchki-1",
+      "url": "https://3ddd.ru/3dmodels/show/mebelnye-ruchki-1",
+      "name": "Мебельные ручки",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9444/9444069.6b2411c9381c4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "parnye-restorannye-lifty-s-podiomnymi-dvertsami": {
+      "slug": "parnye-restorannye-lifty-s-podiomnymi-dvertsami",
+      "url": "https://3ddd.ru/3dmodels/show/parnye-restorannye-lifty-s-podiomnymi-dvertsami",
+      "name": "Парные ресторанные лифты с подъёмными дверцами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443829.6b24042b8f578.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "gym-rack-with-sport-equipments-no10": {
+      "slug": "gym-rack-with-sport-equipments-no10",
+      "url": "https://3ddd.ru/3dmodels/show/gym-rack-with-sport-equipments-no10",
+      "name": "Gym Rack with Sport Equipment's No10",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443783.6b2402a0d94a1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "orekhovye-okna-s-framugami-i-zhaliuzi": {
+      "slug": "orekhovye-okna-s-framugami-i-zhaliuzi",
+      "url": "https://3ddd.ru/3dmodels/show/orekhovye-okna-s-framugami-i-zhaliuzi",
+      "name": "Ореховые окна с фрамугами и жалюзи",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443565.6b23f670417c7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-20T09:01:50.136Z"
     }
   },
   "sampledToday": 5
