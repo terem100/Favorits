@@ -2,9 +2,9 @@
   "id": "transport",
   "name": "Транспорт",
   "icon": "🚗",
-  "updatedAt": "2026-12-20T09:00:56.750Z",
-  "totalModels": 173,
-  "totalWithFavorites": 12,
+  "updatedAt": "2026-12-21T10:03:22.808Z",
+  "totalModels": 178,
+  "totalWithFavorites": 13,
   "topByFavorites": [
     "cat_forklift_manual_loader_and_warehouse_carts_kit",
     "kamaz_54901_1",
@@ -15,6 +15,7 @@
     "bicycle_s_works_tarmac_sl7_speed_of_light_collection",
     "iakhta_4_1",
     "rolls-royce-cullinan-mid-poly",
+    "lixiang_l9_3",
     "lada-azimut",
     "sinotruk-sitrak-c7h-max",
     "volkswagen-t-roc-r-2027"
@@ -23,8 +24,8 @@
     "ground-transport": {
       "id": "ground-transport",
       "name": "Наземный транспорт",
-      "totalFavorites": 2254,
-      "modelCount": 155,
+      "totalFavorites": 2310,
+      "modelCount": 158,
       "topFavorites": 668,
       "topSlug": "cat_forklift_manual_loader_and_warehouse_carts_kit"
     },
@@ -32,7 +33,7 @@
       "id": "water-transport",
       "name": "Водный транспорт",
       "totalFavorites": 62,
-      "modelCount": 13,
+      "modelCount": 14,
       "topFavorites": 62,
       "topSlug": "iakhta_4_1"
     },
@@ -40,7 +41,7 @@
       "id": "air-transport",
       "name": "Воздушный транспорт",
       "totalFavorites": 0,
-      "modelCount": 5,
+      "modelCount": 6,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -58,7 +59,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 297,
-      "scannedAt": "2026-12-17T09:14:25.526Z",
+      "scannedAt": "2026-12-21T10:03:17.351Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:25.071Z",
@@ -75,6 +76,10 @@
         {
           "date": "2026-12-17T09:14:25.526Z",
           "value": 297
+        },
+        {
+          "date": "2026-12-21T10:03:17.351Z",
+          "value": 297
         }
       ]
     },
@@ -90,7 +95,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 184,
-      "scannedAt": "2026-12-17T09:14:31.689Z",
+      "scannedAt": "2026-12-21T10:03:22.808Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:28.127Z",
@@ -102,6 +107,10 @@
         },
         {
           "date": "2026-12-17T09:14:31.689Z",
+          "value": 184
+        },
+        {
+          "date": "2026-12-21T10:03:22.808Z",
           "value": 184
         }
       ]
@@ -270,7 +279,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 15,
-      "scannedAt": "2026-12-20T09:00:47.957Z",
+      "scannedAt": "2026-12-21T10:03:14.383Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:36:08.202Z",
@@ -291,6 +300,10 @@
         {
           "date": "2026-12-20T09:00:47.957Z",
           "value": 15
+        },
+        {
+          "date": "2026-12-21T10:03:14.383Z",
+          "value": 15
         }
       ]
     },
@@ -306,7 +319,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 668,
-      "scannedAt": "2026-12-20T09:00:45.109Z",
+      "scannedAt": "2026-12-21T10:03:11.671Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:55:17.150Z",
@@ -314,6 +327,10 @@
         },
         {
           "date": "2026-12-20T09:00:45.109Z",
+          "value": 668
+        },
+        {
+          "date": "2026-12-21T10:03:11.671Z",
           "value": 668
         }
       ]
@@ -368,7 +385,15 @@
       "isFree": false,
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
-      "firstSeenAt": "2026-12-14T11:09:21.920Z"
+      "firstSeenAt": "2026-12-14T11:09:21.920Z",
+      "favorites": 56,
+      "scannedAt": "2026-12-21T10:03:20.097Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-21T10:03:20.097Z",
+          "value": 56
+        }
+      ]
     },
     "kirovets_k_701_sovetskii_koliosnyi_traktor": {
       "slug": "kirovets_k_701_sovetskii_koliosnyi_traktor",
@@ -2289,6 +2314,66 @@
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-20T09:00:42.253Z"
+    },
+    "lada-granta-fl-2023": {
+      "slug": "lada-granta-fl-2023",
+      "url": "https://3ddd.ru/3dmodels/show/lada-granta-fl-2023",
+      "name": "Lada Granta Fl 2023",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9140/9140457.6aa30ba12902b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-21T10:03:08.947Z"
+    },
+    "ship_santa_maria_1": {
+      "slug": "ship_santa_maria_1",
+      "url": "https://3ddd.ru/3dmodels/show/ship_santa_maria_1",
+      "name": "Ship Santa Maria",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4723/4723280.63957bc88449f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "water-transport",
+      "subcatName": "Водный транспорт",
+      "firstSeenAt": "2026-12-21T10:03:08.947Z"
+    },
+    "audi_rs_e_tron_gt": {
+      "slug": "audi_rs_e_tron_gt",
+      "url": "https://3ddd.ru/3dmodels/show/audi_rs_e_tron_gt",
+      "name": "Audi RS e-tron GT",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3333/3333586.60565a1e74182.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-21T10:03:08.947Z"
+    },
+    "rq_7_shadow_uav": {
+      "slug": "rq_7_shadow_uav",
+      "url": "https://3ddd.ru/3dmodels/show/rq_7_shadow_uav",
+      "name": "RQ-7 Shadow UAV",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/0190/190199.54ef2c86d2709.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "air-transport",
+      "subcatName": "Воздушный транспорт",
+      "firstSeenAt": "2026-12-21T10:03:08.947Z"
+    },
+    "toyota-sequoia-trd-pro-2027": {
+      "slug": "toyota-sequoia-trd-pro-2027",
+      "url": "https://3ddd.ru/3dmodels/show/toyota-sequoia-trd-pro-2027",
+      "name": "Toyota Sequoia TRD Pro 2027",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9456/9456031.6b28a03111e2b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-21T10:03:08.947Z"
     }
   },
   "sampledToday": 5

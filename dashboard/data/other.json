@@ -2,9 +2,9 @@
   "id": "other",
   "name": "Другие модели",
   "icon": "📦",
-  "updatedAt": "2026-12-20T09:02:04.644Z",
-  "totalModels": 346,
-  "totalWithFavorites": 10,
+  "updatedAt": "2026-12-21T10:04:26.505Z",
+  "totalModels": 364,
+  "totalWithFavorites": 11,
   "topByFavorites": [
     "mramornye-mebelnye-ruchki-touchstone",
     "mebelnye-ruchki-s-aliexpress",
@@ -12,6 +12,7 @@
     "stsena-sbornaia-s-oborudovaniem",
     "nabor-gladilnykh-dosok",
     "nabor_okhranno_pozharnoi_signalizatsii_3",
+    "elevator-and-stair-no26",
     "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree",
     "technogym-sandstone-gym-collection-set-artis-bike-synchro-run",
     "165-coffee-shop-set-01",
@@ -21,7 +22,7 @@
     "sports": {
       "id": "sports",
       "name": "Спорт",
-      "totalFavorites": 157,
+      "totalFavorites": 158,
       "modelCount": 32,
       "topFavorites": 73,
       "topSlug": "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree"
@@ -29,8 +30,8 @@
     "miscellaneous-objects": {
       "id": "miscellaneous-objects",
       "name": "Разное",
-      "totalFavorites": 1138,
-      "modelCount": 50,
+      "totalFavorites": 1255,
+      "modelCount": 52,
       "topFavorites": 289,
       "topSlug": "mramornye-mebelnye-ruchki-touchstone"
     },
@@ -38,7 +39,7 @@
       "id": "windows",
       "name": "Окна",
       "totalFavorites": 241,
-      "modelCount": 38,
+      "modelCount": 39,
       "topFavorites": 241,
       "topSlug": "panoramnye-okna"
     },
@@ -54,7 +55,7 @@
       "id": "doors",
       "name": "Двери",
       "totalFavorites": 0,
-      "modelCount": 51,
+      "modelCount": 58,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -70,7 +71,7 @@
       "id": "beauty-salons",
       "name": "Салон красоты",
       "totalFavorites": 0,
-      "modelCount": 6,
+      "modelCount": 8,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -78,7 +79,7 @@
       "id": "fireplaces",
       "name": "Камин",
       "totalFavorites": 0,
-      "modelCount": 9,
+      "modelCount": 10,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -86,7 +87,7 @@
       "id": "shops",
       "name": "Магазин",
       "totalFavorites": 0,
-      "modelCount": 98,
+      "modelCount": 99,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -94,7 +95,7 @@
       "id": "staircases",
       "name": "Лестницы",
       "totalFavorites": 0,
-      "modelCount": 25,
+      "modelCount": 28,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -102,7 +103,7 @@
       "id": "creatures",
       "name": "Живые существа",
       "totalFavorites": 0,
-      "modelCount": 10,
+      "modelCount": 11,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -144,7 +145,7 @@
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 53,
-      "scannedAt": "2026-12-20T09:01:52.992Z",
+      "scannedAt": "2026-12-21T10:04:15.595Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:37.680Z",
@@ -169,6 +170,10 @@
         {
           "date": "2026-12-20T09:01:52.992Z",
           "value": 53
+        },
+        {
+          "date": "2026-12-21T10:04:15.595Z",
+          "value": 53
         }
       ]
     },
@@ -184,7 +189,7 @@
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 73,
-      "scannedAt": "2026-12-20T09:01:55.870Z",
+      "scannedAt": "2026-12-21T10:04:18.339Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:40.703Z",
@@ -204,6 +209,10 @@
         },
         {
           "date": "2026-12-20T09:01:55.870Z",
+          "value": 73
+        },
+        {
+          "date": "2026-12-21T10:04:18.339Z",
           "value": 73
         }
       ]
@@ -316,7 +325,7 @@
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 281,
-      "scannedAt": "2026-12-17T09:15:52.181Z",
+      "scannedAt": "2026-12-21T10:04:26.505Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:37:28.975Z",
@@ -324,6 +333,10 @@
         },
         {
           "date": "2026-12-17T09:15:52.181Z",
+          "value": 281
+        },
+        {
+          "date": "2026-12-21T10:04:26.505Z",
           "value": 281
         }
       ]
@@ -363,12 +376,16 @@
       "subcat": "sports",
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 31,
-      "scannedAt": "2026-12-17T09:15:49.090Z",
+      "favorites": 32,
+      "scannedAt": "2026-12-21T10:04:21.033Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:15:49.090Z",
           "value": 31
+        },
+        {
+          "date": "2026-12-21T10:04:21.033Z",
+          "value": 32
         }
       ]
     },
@@ -422,7 +439,15 @@
       "isFree": false,
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
-      "firstSeenAt": "2026-12-14T11:10:34.672Z"
+      "firstSeenAt": "2026-12-14T11:10:34.672Z",
+      "favorites": 117,
+      "scannedAt": "2026-12-21T10:04:23.791Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-21T10:04:23.791Z",
+          "value": 117
+        }
+      ]
     },
     "dveri-fabriki-volkhovets-praim-so-stenovymi-paneliami": {
       "slug": "dveri-fabriki-volkhovets-praim-so-stenovymi-paneliami",
@@ -4443,6 +4468,222 @@
       "subcat": "windows",
       "subcatName": "Окна",
       "firstSeenAt": "2026-12-20T09:01:50.136Z"
+    },
+    "dveri-s-frezerovkoi-v-shpone-duba-03": {
+      "slug": "dveri-s-frezerovkoi-v-shpone-duba-03",
+      "url": "https://3ddd.ru/3dmodels/show/dveri-s-frezerovkoi-v-shpone-duba-03",
+      "name": "Двери с фрезеровкой в шпоне дуба 03",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9153/9153275.6aa8f6d6a6518.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "devushka-sidit-v-khalate-2": {
+      "slug": "devushka-sidit-v-khalate-2",
+      "url": "https://3ddd.ru/3dmodels/show/devushka-sidit-v-khalate-2",
+      "name": "Девушка сидит в халате",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448962.6b265c49e9770.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "supermarket-cash-desk-terminal": {
+      "slug": "supermarket-cash-desk-terminal",
+      "url": "https://3ddd.ru/3dmodels/show/supermarket-cash-desk-terminal",
+      "name": "Supermarket Cash Desk Terminal",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9451/9451819.6b277700b4359.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "doors-set-14": {
+      "slug": "doors-set-14",
+      "url": "https://3ddd.ru/3dmodels/show/doors-set-14",
+      "name": "Doors set 14",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448806.6b2647d9f1fdf.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "dver-iunit-08-09-10-11-fabrika-dverei-terem": {
+      "slug": "dver-iunit-08-09-10-11-fabrika-dverei-terem",
+      "url": "https://3ddd.ru/3dmodels/show/dver-iunit-08-09-10-11-fabrika-dverei-terem",
+      "name": "Дверь Юнит 08, 09, 10, 11. Фабрика дверей \"Терем\"",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9445/9445370.6b24f5ee8773e.png",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "rabochee-mesto-parikmakhera-beauty-01": {
+      "slug": "rabochee-mesto-parikmakhera-beauty-01",
+      "url": "https://3ddd.ru/3dmodels/show/rabochee-mesto-parikmakhera-beauty-01",
+      "name": "Рабочее место парикмахера Beauty 01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9442/9442739.6b23c2c3f1689.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "beauty-salons",
+      "subcatName": "Салон красоты",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "pech-ot-kratki-1": {
+      "slug": "pech-ot-kratki-1",
+      "url": "https://3ddd.ru/3dmodels/show/pech-ot-kratki-1",
+      "name": "Печь от Kratki",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9454/9454246.6b2803c2c848f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fireplaces",
+      "subcatName": "Камин",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "modulnaia-lestnitsa-s-orekhovymi-stupeniami": {
+      "slug": "modulnaia-lestnitsa-s-orekhovymi-stupeniami",
+      "url": "https://3ddd.ru/3dmodels/show/modulnaia-lestnitsa-s-orekhovymi-stupeniami",
+      "name": "Модульная лестница с ореховыми ступенями",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9455/9455349.6b285056ad969.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "koshachii-domik-mew00507": {
+      "slug": "koshachii-domik-mew00507",
+      "url": "https://3ddd.ru/3dmodels/show/koshachii-domik-mew00507",
+      "name": "Кошачий домик MEW00507",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9449/9449315.6b2685eeec320.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "wooden-front-door-set-192": {
+      "slug": "wooden-front-door-set-192",
+      "url": "https://3ddd.ru/3dmodels/show/wooden-front-door-set-192",
+      "name": "Wooden Front Door Set 192",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9453/9453840.6b27f36685302.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "modern-spa-and-facial-treatment-set-02": {
+      "slug": "modern-spa-and-facial-treatment-set-02",
+      "url": "https://3ddd.ru/3dmodels/show/modern-spa-and-facial-treatment-set-02",
+      "name": "Modern Spa and Facial Treatment Set 02",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9453/9453130.6b27cda056983.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "beauty-salons",
+      "subcatName": "Салон красоты",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "osteklionnye-vkhodnye-dveri-so-stalnymi-skobami": {
+      "slug": "osteklionnye-vkhodnye-dveri-so-stalnymi-skobami",
+      "url": "https://3ddd.ru/3dmodels/show/osteklionnye-vkhodnye-dveri-so-stalnymi-skobami",
+      "name": "Остеклённые входные двери со стальными скобами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448378.6b25f1d167bc4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "eskalatory-s-orekhovoi-oblitsovkoi-i-podsvetkoi": {
+      "slug": "eskalatory-s-orekhovoi-oblitsovkoi-i-podsvetkoi",
+      "url": "https://3ddd.ru/3dmodels/show/eskalatory-s-orekhovoi-oblitsovkoi-i-podsvetkoi",
+      "name": "Эскалаторы с ореховой облицовкой и подсветкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448542.6b2622682fa5a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "orekhovye-okna-s-farforovymi-ruchkami": {
+      "slug": "orekhovye-okna-s-farforovymi-ruchkami",
+      "url": "https://3ddd.ru/3dmodels/show/orekhovye-okna-s-farforovymi-ruchkami",
+      "name": "Ореховые окна с фарфоровыми ручками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448366.6b25f10092270.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "filionchatye-vkhodnye-dveri-s-riflionymi-ruchkami": {
+      "slug": "filionchatye-vkhodnye-dveri-s-riflionymi-ruchkami",
+      "url": "https://3ddd.ru/3dmodels/show/filionchatye-vkhodnye-dveri-s-riflionymi-ruchkami",
+      "name": "Филёнчатые входные двери с рифлёными ручками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448359.6b25f0a339e0c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "eskalatory-s-krasnymi-poruchniami": {
+      "slug": "eskalatory-s-krasnymi-poruchniami",
+      "url": "https://3ddd.ru/3dmodels/show/eskalatory-s-krasnymi-poruchniami",
+      "name": "Эскалаторы с красными поручнями",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448237.6b25e85b01268.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "domashnii-lift-na-dvukh-napravliaiushchikh": {
+      "slug": "domashnii-lift-na-dvukh-napravliaiushchikh",
+      "url": "https://3ddd.ru/3dmodels/show/domashnii-lift-na-dvukh-napravliaiushchikh",
+      "name": "Домашний лифт на двух направляющих",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448037.6b25b1d6a6583.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "vkhodnye-dveri-s-dubovymi-reikami": {
+      "slug": "vkhodnye-dveri-s-dubovymi-reikami",
+      "url": "https://3ddd.ru/3dmodels/show/vkhodnye-dveri-s-dubovymi-reikami",
+      "name": "Входные двери с дубовыми рейками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447704.6b259aeaaebe0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-21T10:04:12.873Z"
     }
   },
   "sampledToday": 5

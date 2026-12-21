@@ -2,13 +2,14 @@
   "id": "bathroom",
   "name": "Санузел",
   "icon": "🚿",
-  "updatedAt": "2026-12-20T08:58:38.688Z",
-  "totalModels": 266,
-  "totalWithFavorites": 10,
+  "updatedAt": "2026-12-21T10:01:15.539Z",
+  "totalModels": 279,
+  "totalWithFavorites": 11,
   "topByFavorites": [
     "vstraivaemye-aksessuary-dlia-sanuzla-ess-hansgrohe-antonio-lupi-sesamo",
     "bathroom-furniture-set-09-1",
     "zara-bathroom-set-02",
+    "prachechnaia-2",
     "boheme-uno-s-redaktiruemymi-shlangami",
     "boheme-medici-aksessuary-dlia-sanuzla-v-klassicheskom-stile",
     "smesiteli-gessi-via-tortona-s-redaktiruemymi-shlangami",
@@ -21,24 +22,24 @@
     "faucets": {
       "id": "faucets",
       "name": "Смеситель",
-      "totalFavorites": 216,
-      "modelCount": 51,
-      "topFavorites": 89,
+      "totalFavorites": 217,
+      "modelCount": 52,
+      "topFavorites": 90,
       "topSlug": "boheme-uno-s-redaktiruemymi-shlangami"
     },
     "bathroom-accessories": {
       "id": "bathroom-accessories",
       "name": "Декор для санузла",
-      "totalFavorites": 608,
-      "modelCount": 78,
+      "totalFavorites": 613,
+      "modelCount": 79,
       "topFavorites": 340,
       "topSlug": "vstraivaemye-aksessuary-dlia-sanuzla-ess-hansgrohe-antonio-lupi-sesamo"
     },
     "bathroom-furniture": {
       "id": "bathroom-furniture",
       "name": "Мебель",
-      "totalFavorites": 190,
-      "modelCount": 73,
+      "totalFavorites": 310,
+      "modelCount": 80,
       "topFavorites": 190,
       "topSlug": "bathroom-furniture-set-09-1"
     },
@@ -54,7 +55,7 @@
       "id": "toilet-and-bidet",
       "name": "Унитаз и Биде",
       "totalFavorites": 0,
-      "modelCount": 10,
+      "modelCount": 11,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -62,7 +63,7 @@
       "id": "showers",
       "name": "Душевая кабина",
       "totalFavorites": 0,
-      "modelCount": 15,
+      "modelCount": 16,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -78,7 +79,7 @@
       "id": "wash-basins",
       "name": "Умывальники",
       "totalFavorites": 0,
-      "modelCount": 15,
+      "modelCount": 17,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -160,7 +161,7 @@
       "subcatName": "Смеситель",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
       "favorites": 13,
-      "scannedAt": "2026-12-20T08:58:30.121Z",
+      "scannedAt": "2026-12-21T10:01:06.217Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:08.090Z",
@@ -181,6 +182,10 @@
         {
           "date": "2026-12-20T08:58:30.121Z",
           "value": 13
+        },
+        {
+          "date": "2026-12-21T10:01:06.217Z",
+          "value": 13
         }
       ]
     },
@@ -195,8 +200,8 @@
       "subcat": "bathroom-accessories",
       "subcatName": "Декор для санузла",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
-      "favorites": 22,
-      "scannedAt": "2026-12-17T09:12:12.387Z",
+      "favorites": 25,
+      "scannedAt": "2026-12-21T10:01:15.539Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:11.242Z",
@@ -209,6 +214,10 @@
         {
           "date": "2026-12-17T09:12:12.387Z",
           "value": 22
+        },
+        {
+          "date": "2026-12-21T10:01:15.539Z",
+          "value": 25
         }
       ]
     },
@@ -223,8 +232,8 @@
       "subcat": "faucets",
       "subcatName": "Смеситель",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
-      "favorites": 89,
-      "scannedAt": "2026-12-20T08:58:27.273Z",
+      "favorites": 90,
+      "scannedAt": "2026-12-21T10:01:03.504Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:14.265Z",
@@ -249,6 +258,10 @@
         {
           "date": "2026-12-20T08:58:27.273Z",
           "value": 89
+        },
+        {
+          "date": "2026-12-21T10:01:03.504Z",
+          "value": 90
         }
       ]
     },
@@ -315,12 +328,16 @@
       "subcat": "bathroom-accessories",
       "subcatName": "Декор для санузла",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
-      "favorites": 63,
-      "scannedAt": "2026-12-17T09:12:09.314Z",
+      "favorites": 65,
+      "scannedAt": "2026-12-21T10:01:09.868Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:12:09.314Z",
           "value": 63
+        },
+        {
+          "date": "2026-12-21T10:01:09.868Z",
+          "value": 65
         }
       ]
     },
@@ -374,7 +391,15 @@
       "isFree": false,
       "subcat": "bathroom-furniture",
       "subcatName": "Мебель",
-      "firstSeenAt": "2026-12-14T11:06:59.023Z"
+      "firstSeenAt": "2026-12-14T11:06:59.023Z",
+      "favorites": 120,
+      "scannedAt": "2026-12-21T10:01:12.646Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-21T10:01:12.646Z",
+          "value": 120
+        }
+      ]
     },
     "bathroom-set-03": {
       "slug": "bathroom-set-03",
@@ -3435,6 +3460,162 @@
       "subcat": "bathroom-furniture",
       "subcatName": "Мебель",
       "firstSeenAt": "2026-12-20T08:58:24.379Z"
+    },
+    "dushevaia-s-razdvizhnoi-dveriu-gessi-ventaglio": {
+      "slug": "dushevaia-s-razdvizhnoi-dveriu-gessi-ventaglio",
+      "url": "https://3ddd.ru/3dmodels/show/dushevaia-s-razdvizhnoi-dveriu-gessi-ventaglio",
+      "name": "Душевая с раздвижной дверью| Gessi Ventaglio",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8918/8918402.6a41006eba583.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "showers",
+      "subcatName": "Душевая кабина",
+      "firstSeenAt": "2026-12-21T10:01:00.761Z"
+    },
+    "bathroom-furniture-set-20-1": {
+      "slug": "bathroom-furniture-set-20-1",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-set-20-1",
+      "name": "Bathroom Furniture Set 20",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9331/9331254.6af4c31c3816a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-21T10:01:00.761Z"
+    },
+    "sink_for_people_with_disabilities": {
+      "slug": "sink_for_people_with_disabilities",
+      "url": "https://3ddd.ru/3dmodels/show/sink_for_people_with_disabilities",
+      "name": "Sink for people with disabilities",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3691/3691356.615c39095815d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-21T10:01:00.761Z"
+    },
+    "bathroom-furniture-by-fauset-bathroom-399-corona": {
+      "slug": "bathroom-furniture-by-fauset-bathroom-399-corona",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-by-fauset-bathroom-399-corona",
+      "name": "Bathroom furniture by Fauset Bathroom 399 corona",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9453/9453360.6b27d86d08085.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-21T10:01:00.761Z"
+    },
+    "nabor-gigienicheskii-dush-hansgrohe": {
+      "slug": "nabor-gigienicheskii-dush-hansgrohe",
+      "url": "https://3ddd.ru/3dmodels/show/nabor-gigienicheskii-dush-hansgrohe",
+      "name": "Набор гигиенический душ Hansgrohe",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9453/9453338.6b27d778a265f.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2026-12-21T10:01:00.761Z"
+    },
+    "sistema-gola-17": {
+      "slug": "sistema-gola-17",
+      "url": "https://3ddd.ru/3dmodels/show/sistema-gola-17",
+      "name": "Sistema gola 17",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9455/9455101.6b2843be43139.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-21T10:01:00.761Z"
+    },
+    "sistema-gola-16": {
+      "slug": "sistema-gola-16",
+      "url": "https://3ddd.ru/3dmodels/show/sistema-gola-16",
+      "name": "Sistema gola 16",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9455/9455085.6b2843057fde5.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-21T10:01:00.761Z"
+    },
+    "derzhatel-dlia-tualetnoi-bumagi-bez-kryshki-wonzon-woghand-lotte-khrom-ww-8316-ww-8316-bg-ww-8316-bgm-2": {
+      "slug": "derzhatel-dlia-tualetnoi-bumagi-bez-kryshki-wonzon-woghand-lotte-khrom-ww-8316-ww-8316-bg-ww-8316-bgm-2",
+      "url": "https://3ddd.ru/3dmodels/show/derzhatel-dlia-tualetnoi-bumagi-bez-kryshki-wonzon-woghand-lotte-khrom-ww-8316-ww-8316-bg-ww-8316-bgm-2",
+      "name": "Держатель для туалетной бумаги без крышки WONZON & WOGHAND LOTTE, Хром (WW-8316, WW-8316-BG, WW-8316-BGM)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9454/9454925.6b282d042a617.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-21T10:01:00.761Z"
+    },
+    "raspisnaia-rakovina": {
+      "slug": "raspisnaia-rakovina",
+      "url": "https://3ddd.ru/3dmodels/show/raspisnaia-rakovina",
+      "name": "Расписная раковина",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9455/9455473.6b28531935f95.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-21T10:01:00.761Z"
+    },
+    "bathroom-furniture-90-1": {
+      "slug": "bathroom-furniture-90-1",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-90-1",
+      "name": "Bathroom Furniture 90",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9450/9450740.6b26ed8655813.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-21T10:01:00.761Z"
+    },
+    "bathroom-furniture-03-24": {
+      "slug": "bathroom-furniture-03-24",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-03-24",
+      "name": "Bathroom furniture 03",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9449/9449653.6b26aa2428c54.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-21T10:01:00.761Z"
+    },
+    "compact-newport-model-toilet-in-black-with-a-brass-flush-button": {
+      "slug": "compact-newport-model-toilet-in-black-with-a-brass-flush-button",
+      "url": "https://3ddd.ru/3dmodels/show/compact-newport-model-toilet-in-black-with-a-brass-flush-button",
+      "name": "Compact Newport model toilet in black with a brass flush button",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9449/9449506.6b26957e65ba7.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toilet-and-bidet",
+      "subcatName": "Унитаз и Биде",
+      "firstSeenAt": "2026-12-21T10:01:00.761Z"
+    },
+    "bathroom-furniture-02-31": {
+      "slug": "bathroom-furniture-02-31",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-02-31",
+      "name": "Bathroom furniture 02",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9449/9449457.6b2691af1cdd7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-21T10:01:00.761Z"
     }
   },
   "sampledToday": 5

@@ -2,16 +2,18 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2026-12-20T08:59:45.916Z",
-  "totalModels": 234,
-  "totalWithFavorites": 12,
+  "updatedAt": "2026-12-21T10:02:19.663Z",
+  "totalModels": 245,
+  "totalWithFavorites": 14,
   "topByFavorites": [
+    "playstation_5_digital_edition_1",
     "televizor_samsung_qled_the_frame_4k_ls03b",
     "rozetki_i_vykliuchateli_voltum_seriia_s70",
     "nabor-gladilnykh-sistem-miele-i-laurastar-smart",
     "kotelnaia-polnyi-komplekt",
     "nabor-pylesosov-dreame",
     "stiralnaia-sushilnaia-mashina-i-sushilnyi-shkaf-miele-01",
+    "nabor_proektorov_canon",
     "nabor-pylesosov-6",
     "ochistitel_vozdukha_pritochnyi_ballu_oneair_asp_100_1",
     "nabor-brizerov-tion-ballu",
@@ -264,39 +266,39 @@
       "id": "household-appliances",
       "name": "Бытовая техника",
       "totalFavorites": 899,
-      "modelCount": 72,
+      "modelCount": 74,
       "topFavorites": 241,
       "topSlug": "nabor-gladilnykh-sistem-miele-i-laurastar-smart"
     },
     "tvs": {
       "id": "tvs",
       "name": "Телевизоры",
-      "totalFavorites": 458,
+      "totalFavorites": 459,
       "modelCount": 12,
-      "topFavorites": 458,
+      "topFavorites": 459,
       "topSlug": "televizor_samsung_qled_the_frame_4k_ls03b"
     },
     "miscellaneous-technology": {
       "id": "miscellaneous-technology",
       "name": "Разное",
       "totalFavorites": 553,
-      "modelCount": 53,
+      "modelCount": 59,
       "topFavorites": 279,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
     "pcs-and-electronics": {
       "id": "pcs-and-electronics",
       "name": "Компьютеры, электроника",
-      "totalFavorites": 11,
-      "modelCount": 23,
-      "topFavorites": 11,
-      "topSlug": "proektory-epson-1"
+      "totalFavorites": 678,
+      "modelCount": 24,
+      "topFavorites": 510,
+      "topSlug": "playstation_5_digital_edition_1"
     },
     "audio-tech": {
       "id": "audio-tech",
       "name": "Аудиотехника",
       "totalFavorites": 0,
-      "modelCount": 13,
+      "modelCount": 15,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -1201,8 +1203,8 @@
       "subcat": "tvs",
       "subcatName": "Телевизоры",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 458,
-      "scannedAt": "2026-12-17T09:13:18.549Z",
+      "favorites": 459,
+      "scannedAt": "2026-12-21T10:02:19.663Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:16.406Z",
@@ -1215,6 +1217,10 @@
         {
           "date": "2026-12-17T09:13:18.549Z",
           "value": 458
+        },
+        {
+          "date": "2026-12-21T10:02:19.663Z",
+          "value": 459
         }
       ]
     },
@@ -1402,7 +1408,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 128,
-      "scannedAt": "2026-12-17T09:13:15.372Z",
+      "scannedAt": "2026-12-21T10:02:14.199Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:34:53.402Z",
@@ -1414,6 +1420,10 @@
         },
         {
           "date": "2026-12-17T09:13:15.372Z",
+          "value": 128
+        },
+        {
+          "date": "2026-12-21T10:02:14.199Z",
           "value": 128
         }
       ]
@@ -1448,7 +1458,15 @@
       "isFree": false,
       "subcat": "pcs-and-electronics",
       "subcatName": "Компьютеры, электроника",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 510,
+      "scannedAt": "2026-12-21T10:02:16.914Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-21T10:02:16.914Z",
+          "value": 510
+        }
+      ]
     },
     "proektory-epson": {
       "slug": "proektory-epson",
@@ -1474,7 +1492,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 241,
-      "scannedAt": "2026-12-20T08:59:34.475Z",
+      "scannedAt": "2026-12-21T10:02:11.154Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:54:09.094Z",
@@ -1482,6 +1500,10 @@
         },
         {
           "date": "2026-12-20T08:59:34.475Z",
+          "value": 241
+        },
+        {
+          "date": "2026-12-21T10:02:11.154Z",
           "value": 241
         }
       ]
@@ -1508,7 +1530,15 @@
       "isFree": false,
       "subcat": "pcs-and-electronics",
       "subcatName": "Компьютеры, электроника",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 157,
+      "scannedAt": "2026-12-21T10:02:08.433Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-21T10:02:08.433Z",
+          "value": 157
+        }
+      ]
     },
     "stiralnaia_sushilnaia_mashina_i_sushilnyi_shkaf_asko_02": {
       "slug": "stiralnaia_sushilnaia_mashina_i_sushilnyi_shkaf_asko_02",
@@ -3405,6 +3435,138 @@
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-20T08:59:31.558Z"
+    },
+    "umnyi_pitevoi_fontan_i_avtomaticheskaia_kormushka_petkit": {
+      "slug": "umnyi_pitevoi_fontan_i_avtomaticheskaia_kormushka_petkit",
+      "url": "https://3ddd.ru/3dmodels/show/umnyi_pitevoi_fontan_i_avtomaticheskaia_kormushka_petkit",
+      "name": "Умный питьевой фонтан и автоматическая кормушка Petkit",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7895/7895486.68863c1f30a19.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-21T10:02:05.659Z"
+    },
+    "nabor-pylesosov-9": {
+      "slug": "nabor-pylesosov-9",
+      "url": "https://3ddd.ru/3dmodels/show/nabor-pylesosov-9",
+      "name": "Набор пылесосов 9",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9038/9038432.6a74353061f44.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-21T10:02:05.659Z"
+    },
+    "parogenerator_utiug_philips_perfect_care_elite_plus": {
+      "slug": "parogenerator_utiug_philips_perfect_care_elite_plus",
+      "url": "https://3ddd.ru/3dmodels/show/parogenerator_utiug_philips_perfect_care_elite_plus",
+      "name": "Парогенератор утюг Philips Perfect Care Elite Plus",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2773/2773110.5e8370d4a0d9b.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-21T10:02:05.659Z"
+    },
+    "kompiuter_3": {
+      "slug": "kompiuter_3",
+      "url": "https://3ddd.ru/3dmodels/show/kompiuter_3",
+      "name": "Компьютер",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7839/7839669.686c5d86028ba.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-21T10:02:05.659Z"
+    },
+    "nabor_iandeks_stantsii": {
+      "slug": "nabor_iandeks_stantsii",
+      "url": "https://3ddd.ru/3dmodels/show/nabor_iandeks_stantsii",
+      "name": "Набор Яндекс станций",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7967/7967564.68a6d31e10fd3.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-21T10:02:05.659Z"
+    },
+    "vinyl-records-vol-02": {
+      "slug": "vinyl-records-vol-02",
+      "url": "https://3ddd.ru/3dmodels/show/vinyl-records-vol-02",
+      "name": "Vinyl records vol-02",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9454/9454607.6b28198e7c83d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-21T10:02:05.659Z"
+    },
+    "naruzhnyi-vertikalnyi-podiomnik-dlia-mgn-v-osteklionnoi-shakhte": {
+      "slug": "naruzhnyi-vertikalnyi-podiomnik-dlia-mgn-v-osteklionnoi-shakhte",
+      "url": "https://3ddd.ru/3dmodels/show/naruzhnyi-vertikalnyi-podiomnik-dlia-mgn-v-osteklionnoi-shakhte",
+      "name": "Наружный вертикальный подъёмник для МГН в остеклённой шахте",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9449/9449340.6b268862cf530.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-21T10:02:05.659Z"
+    },
+    "industrial-pipe-system": {
+      "slug": "industrial-pipe-system",
+      "url": "https://3ddd.ru/3dmodels/show/industrial-pipe-system",
+      "name": "Industrial Pipe System",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9450/9450379.6b26da3abaadd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-21T10:02:05.659Z"
+    },
+    "stantsiia-filtratsii-i-avtomaticheskogo-dozirovaniia-basseina-na-rame": {
+      "slug": "stantsiia-filtratsii-i-avtomaticheskogo-dozirovaniia-basseina-na-rame",
+      "url": "https://3ddd.ru/3dmodels/show/stantsiia-filtratsii-i-avtomaticheskogo-dozirovaniia-basseina-na-rame",
+      "name": "Станция фильтрации и автоматического дозирования бассейна на раме",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9449/9449451.6b26918acbd4a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-21T10:02:05.659Z"
+    },
+    "dvukhurovnevyi-gidravlicheskii-avtomobilnyi-parkovochnyi-podemnik": {
+      "slug": "dvukhurovnevyi-gidravlicheskii-avtomobilnyi-parkovochnyi-podemnik",
+      "url": "https://3ddd.ru/3dmodels/show/dvukhurovnevyi-gidravlicheskii-avtomobilnyi-parkovochnyi-podemnik",
+      "name": "Двухуровневый гидравлический автомобильный парковочный подъемник",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9449/9449494.6b26948e1b4d2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-21T10:02:05.659Z"
+    },
+    "sukhoi-silovoi-transformator-1000-kva-s-mednymi-shinami": {
+      "slug": "sukhoi-silovoi-transformator-1000-kva-s-mednymi-shinami",
+      "url": "https://3ddd.ru/3dmodels/show/sukhoi-silovoi-transformator-1000-kva-s-mednymi-shinami",
+      "name": "Сухой силовой трансформатор 1000 кВА с медными шинами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9449/9449470.6b26926bce1b9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-21T10:02:05.659Z"
     }
   },
   "sampledToday": 5
