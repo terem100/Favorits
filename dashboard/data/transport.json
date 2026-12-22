@@ -2,9 +2,9 @@
   "id": "transport",
   "name": "Транспорт",
   "icon": "🚗",
-  "updatedAt": "2026-12-21T10:03:22.808Z",
-  "totalModels": 178,
-  "totalWithFavorites": 13,
+  "updatedAt": "2026-12-22T09:50:18.165Z",
+  "totalModels": 186,
+  "totalWithFavorites": 15,
   "topByFavorites": [
     "cat_forklift_manual_loader_and_warehouse_carts_kit",
     "kamaz_54901_1",
@@ -12,7 +12,9 @@
     "lions_coach_efficient_line_silver",
     "rolls_royce_ghost_ewb",
     "porsche_taycan_1",
+    "scania_p500_lorry_truck_2018",
     "bicycle_s_works_tarmac_sl7_speed_of_light_collection",
+    "kirovets_k_701_sovetskii_koliosnyi_traktor",
     "iakhta_4_1",
     "rolls-royce-cullinan-mid-poly",
     "lixiang_l9_3",
@@ -24,8 +26,8 @@
     "ground-transport": {
       "id": "ground-transport",
       "name": "Наземный транспорт",
-      "totalFavorites": 2310,
-      "modelCount": 158,
+      "totalFavorites": 2484,
+      "modelCount": 166,
       "topFavorites": 668,
       "topSlug": "cat_forklift_manual_loader_and_warehouse_carts_kit"
     },
@@ -211,7 +213,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 351,
-      "scannedAt": "2026-12-17T09:14:37.948Z",
+      "scannedAt": "2026-12-22T09:50:18.164Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:36:14.791Z",
@@ -219,6 +221,10 @@
         },
         {
           "date": "2026-12-17T09:14:37.948Z",
+          "value": 351
+        },
+        {
+          "date": "2026-12-22T09:50:18.164Z",
           "value": 351
         }
       ]
@@ -258,12 +264,16 @@
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
-      "favorites": 33,
-      "scannedAt": "2026-12-17T09:14:34.786Z",
+      "favorites": 34,
+      "scannedAt": "2026-12-22T09:50:12.374Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:14:34.786Z",
           "value": 33
+        },
+        {
+          "date": "2026-12-22T09:50:12.374Z",
+          "value": 34
         }
       ]
     },
@@ -278,8 +288,8 @@
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
-      "favorites": 15,
-      "scannedAt": "2026-12-21T10:03:14.383Z",
+      "favorites": 16,
+      "scannedAt": "2026-12-22T09:50:09.566Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:36:08.202Z",
@@ -304,6 +314,10 @@
         {
           "date": "2026-12-21T10:03:14.383Z",
           "value": 15
+        },
+        {
+          "date": "2026-12-22T09:50:09.566Z",
+          "value": 16
         }
       ]
     },
@@ -405,7 +419,15 @@
       "isFree": false,
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
-      "firstSeenAt": "2026-12-14T11:09:21.920Z"
+      "firstSeenAt": "2026-12-14T11:09:21.920Z",
+      "favorites": 82,
+      "scannedAt": "2026-12-22T09:50:15.198Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-22T09:50:15.198Z",
+          "value": 82
+        }
+      ]
     },
     "food_truck_10": {
       "slug": "food_truck_10",
@@ -765,7 +787,15 @@
       "isFree": false,
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
-      "firstSeenAt": "2026-12-14T11:09:21.920Z"
+      "firstSeenAt": "2026-12-14T11:09:21.920Z",
+      "favorites": 90,
+      "scannedAt": "2026-12-22T09:50:06.754Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-22T09:50:06.754Z",
+          "value": 90
+        }
+      ]
     },
     "cableway": {
       "slug": "cableway",
@@ -2374,6 +2404,102 @@
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-21T10:03:08.947Z"
+    },
+    "voyah-free": {
+      "slug": "voyah-free",
+      "url": "https://3ddd.ru/3dmodels/show/voyah-free",
+      "name": "Voyah Free",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8563/8563219.69a309a2ba640.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-22T09:50:03.599Z"
+    },
+    "cfmoto_cforce_1000": {
+      "slug": "cfmoto_cforce_1000",
+      "url": "https://3ddd.ru/3dmodels/show/cfmoto_cforce_1000",
+      "name": "CFMOTO CFORCE 1000",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3029/3029989.5f5fd3a6e69b9.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-22T09:50:03.599Z"
+    },
+    "scania_s_series": {
+      "slug": "scania_s_series",
+      "url": "https://3ddd.ru/3dmodels/show/scania_s_series",
+      "name": "SCANIA S-series",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3777/3777954.618e1ed644cb0.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-22T09:50:03.599Z"
+    },
+    "f1": {
+      "slug": "f1",
+      "url": "https://3ddd.ru/3dmodels/show/f1",
+      "name": "F1",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3978/3978932.62060f43b9fec.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-22T09:50:03.599Z"
+    },
+    "volkswagen_beetle_2": {
+      "slug": "volkswagen_beetle_2",
+      "url": "https://3ddd.ru/3dmodels/show/volkswagen_beetle_2",
+      "name": "Volkswagen Beetle",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2408/2408081.5ca59e5d083dc.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-22T09:50:03.599Z"
+    },
+    "renault_master_l2h2_panelvan": {
+      "slug": "renault_master_l2h2_panelvan",
+      "url": "https://3ddd.ru/3dmodels/show/renault_master_l2h2_panelvan",
+      "name": "Renault Master L2H2 PanelVan",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3301/3301972.603e342343d2b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-22T09:50:03.599Z"
+    },
+    "hyundai-elantra-2027": {
+      "slug": "hyundai-elantra-2027",
+      "url": "https://3ddd.ru/3dmodels/show/hyundai-elantra-2027",
+      "name": "Hyundai Elantra 2027",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9461/9461850.6b29f0342fb4e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-22T09:50:03.599Z"
+    },
+    "chery-icar-v25": {
+      "slug": "chery-icar-v25",
+      "url": "https://3ddd.ru/3dmodels/show/chery-icar-v25",
+      "name": "Chery iCAR V25",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9459/9459160.6b294668458e2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-22T09:50:03.599Z"
     }
   },
   "sampledToday": 5

@@ -2,11 +2,12 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2026-12-21T10:02:19.663Z",
-  "totalModels": 245,
-  "totalWithFavorites": 14,
+  "updatedAt": "2026-12-22T09:49:09.658Z",
+  "totalModels": 259,
+  "totalWithFavorites": 15,
   "topByFavorites": [
     "playstation_5_digital_edition_1",
+    "proektory-epson",
     "televizor_samsung_qled_the_frame_4k_ls03b",
     "rozetki_i_vykliuchateli_voltum_seriia_s70",
     "nabor-gladilnykh-sistem-miele-i-laurastar-smart",
@@ -265,31 +266,31 @@
     "household-appliances": {
       "id": "household-appliances",
       "name": "Бытовая техника",
-      "totalFavorites": 899,
-      "modelCount": 74,
-      "topFavorites": 241,
+      "totalFavorites": 901,
+      "modelCount": 79,
+      "topFavorites": 242,
       "topSlug": "nabor-gladilnykh-sistem-miele-i-laurastar-smart"
     },
     "tvs": {
       "id": "tvs",
       "name": "Телевизоры",
       "totalFavorites": 459,
-      "modelCount": 12,
+      "modelCount": 13,
       "topFavorites": 459,
       "topSlug": "televizor_samsung_qled_the_frame_4k_ls03b"
     },
     "miscellaneous-technology": {
       "id": "miscellaneous-technology",
       "name": "Разное",
-      "totalFavorites": 553,
-      "modelCount": 59,
+      "totalFavorites": 555,
+      "modelCount": 65,
       "topFavorites": 279,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
     "pcs-and-electronics": {
       "id": "pcs-and-electronics",
       "name": "Компьютеры, электроника",
-      "totalFavorites": 678,
+      "totalFavorites": 1169,
       "modelCount": 24,
       "topFavorites": 510,
       "topSlug": "playstation_5_digital_edition_1"
@@ -298,7 +299,7 @@
       "id": "audio-tech",
       "name": "Аудиотехника",
       "totalFavorites": 0,
-      "modelCount": 15,
+      "modelCount": 17,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -1319,8 +1320,8 @@
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 213,
-      "scannedAt": "2026-12-17T09:13:25.007Z",
+      "favorites": 215,
+      "scannedAt": "2026-12-22T09:49:09.658Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:34:59.985Z",
@@ -1329,6 +1330,10 @@
         {
           "date": "2026-12-17T09:13:25.007Z",
           "value": 213
+        },
+        {
+          "date": "2026-12-22T09:49:09.658Z",
+          "value": 215
         }
       ]
     },
@@ -1367,12 +1372,16 @@
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 70,
-      "scannedAt": "2026-12-17T09:13:21.912Z",
+      "favorites": 71,
+      "scannedAt": "2026-12-22T09:49:03.176Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:13:21.912Z",
           "value": 70
+        },
+        {
+          "date": "2026-12-22T09:49:03.176Z",
+          "value": 71
         }
       ]
     },
@@ -1478,7 +1487,15 @@
       "isFree": false,
       "subcat": "pcs-and-electronics",
       "subcatName": "Компьютеры, электроника",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 491,
+      "scannedAt": "2026-12-22T09:49:06.045Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-22T09:49:06.045Z",
+          "value": 491
+        }
+      ]
     },
     "nabor-gladilnykh-sistem-miele-i-laurastar-smart": {
       "slug": "nabor-gladilnykh-sistem-miele-i-laurastar-smart",
@@ -1491,8 +1508,8 @@
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 241,
-      "scannedAt": "2026-12-21T10:02:11.154Z",
+      "favorites": 242,
+      "scannedAt": "2026-12-22T09:48:57.467Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:54:09.094Z",
@@ -1505,6 +1522,10 @@
         {
           "date": "2026-12-21T10:02:11.154Z",
           "value": 241
+        },
+        {
+          "date": "2026-12-22T09:48:57.467Z",
+          "value": 242
         }
       ]
     },
@@ -1532,10 +1553,14 @@
       "subcatName": "Компьютеры, электроника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 157,
-      "scannedAt": "2026-12-21T10:02:08.433Z",
+      "scannedAt": "2026-12-22T09:49:00.352Z",
       "favoritesHistory": [
         {
           "date": "2026-12-21T10:02:08.433Z",
+          "value": 157
+        },
+        {
+          "date": "2026-12-22T09:49:00.352Z",
           "value": 157
         }
       ]
@@ -3567,6 +3592,174 @@
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-21T10:02:05.659Z"
+    },
+    "kamery-videonabliudeniia": {
+      "slug": "kamery-videonabliudeniia",
+      "url": "https://3ddd.ru/3dmodels/show/kamery-videonabliudeniia",
+      "name": "Камеры видеонаблюдения",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8995/8995003.6a60fe783a193.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-22T09:48:54.642Z"
+    },
+    "samsung-bespoke-ai-washer-and-dryer-ai-home": {
+      "slug": "samsung-bespoke-ai-washer-and-dryer-ai-home",
+      "url": "https://3ddd.ru/3dmodels/show/samsung-bespoke-ai-washer-and-dryer-ai-home",
+      "name": "Samsung Bespoke AI Washer and Dryer AI Home",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8917/8917467.6a407f5606134.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-22T09:48:54.642Z"
+    },
+    "nabor-pylesosov-dreame-set-1": {
+      "slug": "nabor-pylesosov-dreame-set-1",
+      "url": "https://3ddd.ru/3dmodels/show/nabor-pylesosov-dreame-set-1",
+      "name": "Набор пылесосов Dreame. Set-1",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7766/7766916.6849dff013eba.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-22T09:48:54.642Z"
+    },
+    "iandeks_stantsiia_5": {
+      "slug": "iandeks_stantsiia_5",
+      "url": "https://3ddd.ru/3dmodels/show/iandeks_stantsiia_5",
+      "name": "Яндекс Станция",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6612/6612229.665a04a93060c.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-22T09:48:54.642Z"
+    },
+    "gladilnaia_doska_bork_i810": {
+      "slug": "gladilnaia_doska_bork_i810",
+      "url": "https://3ddd.ru/3dmodels/show/gladilnaia_doska_bork_i810",
+      "name": "Гладильная доска BORK i810",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5114/5114920.642d5ea7cff00.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-22T09:48:54.642Z"
+    },
+    "komplekt_sistemy_otopleniia_dlia_doma_2": {
+      "slug": "komplekt_sistemy_otopleniia_dlia_doma_2",
+      "url": "https://3ddd.ru/3dmodels/show/komplekt_sistemy_otopleniia_dlia_doma_2",
+      "name": "Комплект системы отопления для дома 2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6370/6370172.66082f8d42c7d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-22T09:48:54.642Z"
+    },
+    "stiralnaia_sushilnaia_mashina_i_sushilnyi_shkaf_asko_01": {
+      "slug": "stiralnaia_sushilnaia_mashina_i_sushilnyi_shkaf_asko_01",
+      "url": "https://3ddd.ru/3dmodels/show/stiralnaia_sushilnaia_mashina_i_sushilnyi_shkaf_asko_01",
+      "name": "Стиральная, сушильная машина и сушильный шкаф Asko 01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7639/7639580.6814657f692e5.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-22T09:48:54.642Z"
+    },
+    "muzykalnaia-konsol-vinil-s-proigryvatelem": {
+      "slug": "muzykalnaia-konsol-vinil-s-proigryvatelem",
+      "url": "https://3ddd.ru/3dmodels/show/muzykalnaia-konsol-vinil-s-proigryvatelem",
+      "name": "Музыкальная консоль «Винил» с проигрывателем",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9456/9456788.6b28e6be83dbd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-22T09:48:54.642Z"
+    },
+    "apparat-rota-otiz-40-s-mobilnoi-stoikoi-tselnotianutym-lotkom-i-probnoi-opravoi": {
+      "slug": "apparat-rota-otiz-40-s-mobilnoi-stoikoi-tselnotianutym-lotkom-i-probnoi-opravoi",
+      "url": "https://3ddd.ru/3dmodels/show/apparat-rota-otiz-40-s-mobilnoi-stoikoi-tselnotianutym-lotkom-i-probnoi-opravoi",
+      "name": "Аппарат Рота ОТИЗ-40 с мобильной стойкой, цельнотянутым лотком и пробной оправой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9456/9456341.6b28c6a91f4c1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-22T09:48:54.642Z"
+    },
+    "promyshlennyi-roster-dlia-kofe-15-kg-s-tsiklonom": {
+      "slug": "promyshlennyi-roster-dlia-kofe-15-kg-s-tsiklonom",
+      "url": "https://3ddd.ru/3dmodels/show/promyshlennyi-roster-dlia-kofe-15-kg-s-tsiklonom",
+      "name": "Промышленный ростер для кофе 15 кг с циклоном",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9456/9456323.6b28c57f1cb63.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-22T09:48:54.642Z"
+    },
+    "om-rozetka-depp-design-1": {
+      "slug": "om-rozetka-depp-design-1",
+      "url": "https://3ddd.ru/3dmodels/show/om-rozetka-depp-design-1",
+      "name": "ОМ Розетка | Depp Design",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9443/9443146.6b23e6220e8f1.png",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-22T09:48:54.642Z"
+    },
+    "nordic-wooden-ceiling-fan-light": {
+      "slug": "nordic-wooden-ceiling-fan-light",
+      "url": "https://3ddd.ru/3dmodels/show/nordic-wooden-ceiling-fan-light",
+      "name": "Nordic Wooden Ceiling Fan Light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9454/9454396.6b280dfdc4d45.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-22T09:48:54.642Z"
+    },
+    "lg-qned-evo-ai-mini-led-all-size": {
+      "slug": "lg-qned-evo-ai-mini-led-all-size",
+      "url": "https://3ddd.ru/3dmodels/show/lg-qned-evo-ai-mini-led-all-size",
+      "name": "LG QNED evo AI Mini LED all size",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9454/9454082.6b27fddd0a313.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tvs",
+      "subcatName": "Телевизоры",
+      "firstSeenAt": "2026-12-22T09:48:54.642Z"
+    },
+    "gibridnaia-solnechnaia-energeticheskaia-stoika-s-invertorom-12-kvt-i-nakopitelem-lifepo4-20-48-kvtch": {
+      "slug": "gibridnaia-solnechnaia-energeticheskaia-stoika-s-invertorom-12-kvt-i-nakopitelem-lifepo4-20-48-kvtch",
+      "url": "https://3ddd.ru/3dmodels/show/gibridnaia-solnechnaia-energeticheskaia-stoika-s-invertorom-12-kvt-i-nakopitelem-lifepo4-20-48-kvtch",
+      "name": "Гибридная солнечная энергетическая стойка с инвертором 12 кВт и накопителем LiFePO4 20.48 кВтч",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9455/9455137.6b284796097a1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-22T09:48:54.642Z"
     }
   },
   "sampledToday": 5

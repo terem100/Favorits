@@ -2,10 +2,11 @@
   "id": "other",
   "name": "Другие модели",
   "icon": "📦",
-  "updatedAt": "2026-12-21T10:04:26.505Z",
-  "totalModels": 364,
-  "totalWithFavorites": 11,
+  "updatedAt": "2026-12-22T09:51:24.125Z",
+  "totalModels": 382,
+  "totalWithFavorites": 13,
   "topByFavorites": [
+    "kaustika-1",
     "mramornye-mebelnye-ruchki-touchstone",
     "mebelnye-ruchki-s-aliexpress",
     "panoramnye-okna",
@@ -13,6 +14,7 @@
     "nabor-gladilnykh-dosok",
     "nabor_okhranno_pozharnoi_signalizatsii_3",
     "elevator-and-stair-no26",
+    "dveri-fabriki-volkhovets-praim-so-stenovymi-paneliami",
     "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree",
     "technogym-sandstone-gym-collection-set-artis-bike-synchro-run",
     "165-coffee-shop-set-01",
@@ -23,41 +25,41 @@
       "id": "sports",
       "name": "Спорт",
       "totalFavorites": 158,
-      "modelCount": 32,
+      "modelCount": 38,
       "topFavorites": 73,
       "topSlug": "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree"
     },
     "miscellaneous-objects": {
       "id": "miscellaneous-objects",
       "name": "Разное",
-      "totalFavorites": 1255,
-      "modelCount": 52,
-      "topFavorites": 289,
-      "topSlug": "mramornye-mebelnye-ruchki-touchstone"
+      "totalFavorites": 1611,
+      "modelCount": 56,
+      "topFavorites": 356,
+      "topSlug": "kaustika-1"
     },
     "windows": {
       "id": "windows",
       "name": "Окна",
-      "totalFavorites": 241,
-      "modelCount": 39,
-      "topFavorites": 241,
+      "totalFavorites": 243,
+      "modelCount": 41,
+      "topFavorites": 243,
       "topSlug": "panoramnye-okna"
     },
     "restaurants": {
       "id": "restaurants",
       "name": "Ресторан",
-      "totalFavorites": 45,
-      "modelCount": 17,
-      "topFavorites": 45,
+      "totalFavorites": 46,
+      "modelCount": 18,
+      "topFavorites": 46,
       "topSlug": "165-coffee-shop-set-01"
     },
     "doors": {
       "id": "doors",
       "name": "Двери",
-      "totalFavorites": 0,
-      "modelCount": 58,
-      "topFavorites": 0,
-      "topSlug": null
+      "totalFavorites": 81,
+      "modelCount": 59,
+      "topFavorites": 81,
+      "topSlug": "dveri-fabriki-volkhovets-praim-so-stenovymi-paneliami"
     },
     "musical-instruments": {
       "id": "musical-instruments",
@@ -71,7 +73,7 @@
       "id": "beauty-salons",
       "name": "Салон красоты",
       "totalFavorites": 0,
-      "modelCount": 8,
+      "modelCount": 9,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -87,7 +89,7 @@
       "id": "shops",
       "name": "Магазин",
       "totalFavorites": 0,
-      "modelCount": 99,
+      "modelCount": 100,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -95,7 +97,7 @@
       "id": "staircases",
       "name": "Лестницы",
       "totalFavorites": 0,
-      "modelCount": 28,
+      "modelCount": 29,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -103,7 +105,7 @@
       "id": "creatures",
       "name": "Живые существа",
       "totalFavorites": 0,
-      "modelCount": 11,
+      "modelCount": 12,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -145,7 +147,7 @@
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 53,
-      "scannedAt": "2026-12-21T10:04:15.595Z",
+      "scannedAt": "2026-12-22T09:51:12.834Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:37.680Z",
@@ -173,6 +175,10 @@
         },
         {
           "date": "2026-12-21T10:04:15.595Z",
+          "value": 53
+        },
+        {
+          "date": "2026-12-22T09:51:12.834Z",
           "value": 53
         }
       ]
@@ -296,8 +302,8 @@
       "subcat": "windows",
       "subcatName": "Окна",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 241,
-      "scannedAt": "2026-12-19T08:56:31.904Z",
+      "favorites": 243,
+      "scannedAt": "2026-12-22T09:51:18.476Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:49.820Z",
@@ -310,6 +316,10 @@
         {
           "date": "2026-12-19T08:56:31.904Z",
           "value": 241
+        },
+        {
+          "date": "2026-12-22T09:51:18.476Z",
+          "value": 243
         }
       ]
     },
@@ -400,12 +410,16 @@
       "subcat": "restaurants",
       "subcatName": "Ресторан",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 45,
-      "scannedAt": "2026-12-19T08:56:34.863Z",
+      "favorites": 46,
+      "scannedAt": "2026-12-22T09:51:24.125Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:56:34.863Z",
           "value": 45
+        },
+        {
+          "date": "2026-12-22T09:51:24.125Z",
+          "value": 46
         }
       ]
     },
@@ -459,7 +473,15 @@
       "isFree": false,
       "subcat": "doors",
       "subcatName": "Двери",
-      "firstSeenAt": "2026-12-14T11:10:34.672Z"
+      "firstSeenAt": "2026-12-14T11:10:34.672Z",
+      "favorites": 81,
+      "scannedAt": "2026-12-22T09:51:21.309Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-22T09:51:21.309Z",
+          "value": 81
+        }
+      ]
     },
     "sintezator_1": {
       "slug": "sintezator_1",
@@ -483,7 +505,15 @@
       "isFree": false,
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
-      "firstSeenAt": "2026-12-14T11:10:34.672Z"
+      "firstSeenAt": "2026-12-14T11:10:34.672Z",
+      "favorites": 356,
+      "scannedAt": "2026-12-22T09:51:15.639Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-22T09:51:15.639Z",
+          "value": 356
+        }
+      ]
     },
     "massage-table-jt-1237": {
       "slug": "massage-table-jt-1237",
@@ -4684,6 +4714,222 @@
       "subcat": "doors",
       "subcatName": "Двери",
       "firstSeenAt": "2026-12-21T10:04:12.873Z"
+    },
+    "finskaia-sauna": {
+      "slug": "finskaia-sauna",
+      "url": "https://3ddd.ru/3dmodels/show/finskaia-sauna",
+      "name": "Финская сауна",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8578/8578874.69a99b53f119d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "shampoo-chair-for-hair-salon": {
+      "slug": "shampoo-chair-for-hair-salon",
+      "url": "https://3ddd.ru/3dmodels/show/shampoo-chair-for-hair-salon",
+      "name": "Shampoo Chair for Hair Salon",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8963/8963086.6a53cfff0daa8.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "beauty-salons",
+      "subcatName": "Салон красоты",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "technogym-gym-collection-08": {
+      "slug": "technogym-gym-collection-08",
+      "url": "https://3ddd.ru/3dmodels/show/technogym-gym-collection-08",
+      "name": "TECHNOGYM - Gym collection 08",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8954/8954428.6a4fae6f9d95b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "347-restaurant-bar-counter-set-with-shelving": {
+      "slug": "347-restaurant-bar-counter-set-with-shelving",
+      "url": "https://3ddd.ru/3dmodels/show/347-restaurant-bar-counter-set-with-shelving",
+      "name": "347 Restaurant Bar Counter Set with Shelving",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9117/9117224.6a98543996b30.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "technogym-sandstone-leg-extension-biostrength": {
+      "slug": "technogym-sandstone-leg-extension-biostrength",
+      "url": "https://3ddd.ru/3dmodels/show/technogym-sandstone-leg-extension-biostrength",
+      "name": "Technogym Sandstone Leg Extension Biostrength",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9329/9329282.6af42b3c05972.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "sauna_set_sauna_konstruktor": {
+      "slug": "sauna_set_sauna_konstruktor",
+      "url": "https://3ddd.ru/3dmodels/show/sauna_set_sauna_konstruktor",
+      "name": "Sauna set / Сауна конструктор",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4539/4539889.6336bccd88fcc.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "aksessuary_dlia_koshek_ng1": {
+      "slug": "aksessuary_dlia_koshek_ng1",
+      "url": "https://3ddd.ru/3dmodels/show/aksessuary_dlia_koshek_ng1",
+      "name": "Аксессуары для кошек NG1",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5308/5308536.64764db65938e.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "technogym-sand-stone-collection-luxury-fitness-equipment-set-1": {
+      "slug": "technogym-sand-stone-collection-luxury-fitness-equipment-set-1",
+      "url": "https://3ddd.ru/3dmodels/show/technogym-sand-stone-collection-luxury-fitness-equipment-set-1",
+      "name": "Technogym Sand Stone Collection | Luxury Fitness Equipment Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9453/9453650.6b27e8c7726bd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "vitrina-konditerskaia-carboma-k70": {
+      "slug": "vitrina-konditerskaia-carboma-k70",
+      "url": "https://3ddd.ru/3dmodels/show/vitrina-konditerskaia-carboma-k70",
+      "name": "Витрина кондитерская Carboma K70",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9460/9460117.6b295e03b2fb0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "vintovaia-dereviannaia-lestnitsa-s-izognutymi-perilami": {
+      "slug": "vintovaia-dereviannaia-lestnitsa-s-izognutymi-perilami",
+      "url": "https://3ddd.ru/3dmodels/show/vintovaia-dereviannaia-lestnitsa-s-izognutymi-perilami",
+      "name": "Винтовая деревянная лестница с изогнутыми перилами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9453/9453549.6b27e1a8de588.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "zhenshchina-na-konkakh-1": {
+      "slug": "zhenshchina-na-konkakh-1",
+      "url": "https://3ddd.ru/3dmodels/show/zhenshchina-na-konkakh-1",
+      "name": "Женщина на коньках",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9431/9431261.6b20312de32f3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "balanced-body-exo-pilates-chair": {
+      "slug": "balanced-body-exo-pilates-chair",
+      "url": "https://3ddd.ru/3dmodels/show/balanced-body-exo-pilates-chair",
+      "name": "Balanced Body EXO Pilates Chair",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9460/9460418.6b296ce9b2d21.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "balanced-body-allegro-2-reformer-with-tower": {
+      "slug": "balanced-body-allegro-2-reformer-with-tower",
+      "url": "https://3ddd.ru/3dmodels/show/balanced-body-allegro-2-reformer-with-tower",
+      "name": "Balanced Body Allegro 2 Reformer with Tower",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9446/9446771.6b25652ed015b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "razdvizhnaia-peregorodka-meta-liberta-v-l-m": {
+      "slug": "razdvizhnaia-peregorodka-meta-liberta-v-l-m",
+      "url": "https://3ddd.ru/3dmodels/show/razdvizhnaia-peregorodka-meta-liberta-v-l-m",
+      "name": "Раздвижная перегородка META LIBERTA V, L, M",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9456/9456354.6b28c7a1e96f0.png",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "balanced-body-trapeze-table-cadillac": {
+      "slug": "balanced-body-trapeze-table-cadillac",
+      "url": "https://3ddd.ru/3dmodels/show/balanced-body-trapeze-table-cadillac",
+      "name": "Balanced Body Trapeze Table Cadillac",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9453/9453406.6b27dad57b094.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "kollektorno-nasosnaia-rama-otopleniia-s-gidrostrelkoi-dn25": {
+      "slug": "kollektorno-nasosnaia-rama-otopleniia-s-gidrostrelkoi-dn25",
+      "url": "https://3ddd.ru/3dmodels/show/kollektorno-nasosnaia-rama-otopleniia-s-gidrostrelkoi-dn25",
+      "name": "Коллекторно-насосная рама отопления с гидрострелкой DN25",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9455/9455136.6b284793f3550.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "plastikovye-okna-4": {
+      "slug": "plastikovye-okna-4",
+      "url": "https://3ddd.ru/3dmodels/show/plastikovye-okna-4",
+      "name": "Пластиковые окна",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9457/9457662.6b2914d6d903f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
+    },
+    "rehau-upvc-metalloplastikovye-okna-i-dveri-set-8": {
+      "slug": "rehau-upvc-metalloplastikovye-okna-i-dveri-set-8",
+      "url": "https://3ddd.ru/3dmodels/show/rehau-upvc-metalloplastikovye-okna-i-dveri-set-8",
+      "name": "Rehau uPVC Металлопластиковые Окна и Двери Set 8",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9451/9451152.6b2720ad37368.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "windows",
+      "subcatName": "Окна",
+      "firstSeenAt": "2026-12-22T09:51:10.044Z"
     }
   },
   "sampledToday": 5
