@@ -1,6 +1,6 @@
 {
   "startedAt": "2025-01-15T03:00:00.000Z",
-  "finishedAt": "2026-12-22T09:51:24.126Z",
+  "finishedAt": "2026-12-23T09:33:25.985Z",
   "sections_list": [
     {
       "id": "furniture",
@@ -72,9 +72,9 @@
     "furniture": {
       "name": "Мебель",
       "icon": "🛋️",
-      "totalModels": 542,
-      "totalFavorites": 2368,
-      "updatedAt": "2026-12-22T09:46:59.008Z",
+      "totalModels": 603,
+      "totalFavorites": 2518,
+      "updatedAt": "2026-12-23T09:29:09.494Z",
       "sampledToday": 5,
       "topModel": "Гардеробная 1",
       "topFavorites": 597
@@ -82,19 +82,19 @@
     "lighting": {
       "name": "Освещение",
       "icon": "💡",
-      "totalModels": 564,
-      "totalFavorites": 781,
-      "updatedAt": "2026-12-22T09:47:20.431Z",
+      "totalModels": 630,
+      "totalFavorites": 1127,
+      "updatedAt": "2026-12-23T09:29:30.285Z",
       "sampledToday": 5,
-      "topModel": "Vibia Array Pendant lamp",
-      "topFavorites": 155
+      "topModel": "Люстра «Волнение» - Fabric Chandelier 2",
+      "topFavorites": 330
     },
     "decor": {
       "name": "Декор",
       "icon": "🖼️",
-      "totalModels": 496,
-      "totalFavorites": 2330,
-      "updatedAt": "2026-12-22T09:47:42.185Z",
+      "totalModels": 552,
+      "totalFavorites": 2445,
+      "updatedAt": "2026-12-23T09:29:51.501Z",
       "sampledToday": 5,
       "topModel": "Декоративный набор для журнального столика 04",
       "topFavorites": 464
@@ -102,9 +102,9 @@
     "bathroom": {
       "name": "Санузел",
       "icon": "🚿",
-      "totalModels": 301,
-      "totalFavorites": 1382,
-      "updatedAt": "2026-12-22T09:48:03.585Z",
+      "totalModels": 318,
+      "totalFavorites": 1529,
+      "updatedAt": "2026-12-23T09:30:12.329Z",
       "sampledToday": 5,
       "topModel": "Встраиваемые аксессуары для санузла ESS, hansgrohe, Antonio Lupi Sesamo",
       "topFavorites": 342
@@ -112,29 +112,29 @@
     "kitchen": {
       "name": "Кухня",
       "icon": "🍳",
-      "totalModels": 258,
-      "totalFavorites": 2211,
-      "updatedAt": "2026-12-22T09:48:25.300Z",
+      "totalModels": 289,
+      "totalFavorites": 2428,
+      "updatedAt": "2026-12-23T09:30:34.023Z",
       "sampledToday": 5,
       "topModel": "Cookware set NG14",
-      "topFavorites": 500
+      "topFavorites": 504
     },
     "plants": {
       "name": "Растения",
       "icon": "🌿",
-      "totalModels": 386,
-      "totalFavorites": 1817,
-      "updatedAt": "2026-12-22T09:48:46.995Z",
+      "totalModels": 414,
+      "totalFavorites": 1828,
+      "updatedAt": "2026-12-23T09:30:55.980Z",
       "sampledToday": 5,
       "topModel": "Luxury Floral Arrangement62",
-      "topFavorites": 470
+      "topFavorites": 472
     },
     "tech": {
       "name": "Техника",
       "icon": "📱",
-      "totalModels": 259,
-      "totalFavorites": 3084,
-      "updatedAt": "2026-12-22T09:49:09.658Z",
+      "totalModels": 272,
+      "totalFavorites": 3240,
+      "updatedAt": "2026-12-23T09:31:17.696Z",
       "sampledToday": 5,
       "topModel": "Playstation 5 Digital Edition",
       "topFavorites": 510
@@ -142,9 +142,9 @@
     "exterior": {
       "name": "Экстерьер",
       "icon": "🏠",
-      "totalModels": 344,
-      "totalFavorites": 3240,
-      "updatedAt": "2026-12-22T09:49:34.414Z",
+      "totalModels": 384,
+      "totalFavorites": 3442,
+      "updatedAt": "2026-12-23T09:31:38.961Z",
       "sampledToday": 5,
       "topModel": "Sections of road",
       "topFavorites": 767
@@ -152,19 +152,19 @@
     "other": {
       "name": "Другие модели",
       "icon": "📦",
-      "totalModels": 382,
-      "totalFavorites": 2139,
-      "updatedAt": "2026-12-22T09:51:24.125Z",
+      "totalModels": 413,
+      "totalFavorites": 2484,
+      "updatedAt": "2026-12-23T09:33:25.984Z",
       "sampledToday": 5,
       "topModel": "Каустика",
-      "topFavorites": 356
+      "topFavorites": 360
     },
     "children": {
       "name": "Детская",
       "icon": "🧸",
-      "totalModels": 295,
-      "totalFavorites": 1890,
-      "updatedAt": "2026-12-22T09:49:55.919Z",
+      "totalModels": 306,
+      "totalFavorites": 1993,
+      "updatedAt": "2026-12-23T09:31:59.632Z",
       "sampledToday": 5,
       "topModel": "Interactive panel for children room",
       "topFavorites": 944
@@ -172,9 +172,9 @@
     "transport": {
       "name": "Транспорт",
       "icon": "🚗",
-      "totalModels": 186,
-      "totalFavorites": 2546,
-      "updatedAt": "2026-12-22T09:50:18.165Z",
+      "totalModels": 195,
+      "totalFavorites": 2589,
+      "updatedAt": "2026-12-23T09:32:20.998Z",
       "sampledToday": 5,
       "topModel": "CAT Forklift, Manual Loader and Warehouse Carts Kit",
       "topFavorites": 668
@@ -182,9 +182,9 @@
     "materials": {
       "name": "Материалы",
       "icon": "🎨",
-      "totalModels": 265,
-      "totalFavorites": 2370,
-      "updatedAt": "2026-12-22T09:50:40.395Z",
+      "totalModels": 289,
+      "totalFavorites": 2655,
+      "updatedAt": "2026-12-23T09:32:43.216Z",
       "sampledToday": 5,
       "topModel": "Ribbed Glass Set 1 / Рифленое стекло",
       "topFavorites": 415
@@ -192,9 +192,9 @@
     "textures": {
       "name": "Текстуры",
       "icon": "🖼️",
-      "totalModels": 372,
-      "totalFavorites": 3882,
-      "updatedAt": "2026-12-22T09:51:02.272Z",
+      "totalModels": 422,
+      "totalFavorites": 4706,
+      "updatedAt": "2026-12-23T09:33:04.377Z",
       "sampledToday": 5,
       "topModel": "Плитка настенная Equipe Artisan",
       "topFavorites": 1279

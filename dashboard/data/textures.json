@@ -2,17 +2,19 @@
   "id": "textures",
   "name": "Текстуры",
   "icon": "🖼️",
-  "updatedAt": "2026-12-22T09:51:02.272Z",
-  "totalModels": 372,
-  "totalWithFavorites": 13,
+  "updatedAt": "2026-12-23T09:33:04.377Z",
+  "totalModels": 422,
+  "totalWithFavorites": 15,
   "topByFavorites": [
     "plitka_nastennaia_equipe_artisan",
+    "41zero42_spectre",
     "wow-nouvelle",
     "kerama-marazzi-mazhorel",
     "equipe-village",
     "porcelanosa_taranto",
     "equipe-octagon",
     "equipe_kasbah",
+    "equipe_marmoris",
     "equipe-miyako",
     "metlakhskaia-plitka-keramark",
     "dekorativnaia-shtukaturka-shelk",
@@ -24,8 +26,8 @@
     "texture-tile": {
       "id": "texture-tile",
       "name": "Кафель, Плитка",
-      "totalFavorites": 3810,
-      "modelCount": 126,
+      "totalFavorites": 4634,
+      "modelCount": 138,
       "topFavorites": 1279,
       "topSlug": "plitka_nastennaia_equipe_artisan"
     },
@@ -33,7 +35,7 @@
       "id": "wall-covering",
       "name": "Стены, обои",
       "totalFavorites": 60,
-      "modelCount": 74,
+      "modelCount": 76,
       "topFavorites": 60,
       "topSlug": "dekorativnaia-shtukaturka-shelk"
     },
@@ -41,7 +43,7 @@
       "id": "fabric",
       "name": "Ткань",
       "totalFavorites": 12,
-      "modelCount": 72,
+      "modelCount": 87,
       "topFavorites": 12,
       "topSlug": "mebelnaia-obivka-35"
     },
@@ -49,7 +51,7 @@
       "id": "floor-covering",
       "name": "Напольные покрытия",
       "totalFavorites": 0,
-      "modelCount": 36,
+      "modelCount": 49,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -57,7 +59,7 @@
       "id": "texture-stone",
       "name": "Камень",
       "totalFavorites": 0,
-      "modelCount": 13,
+      "modelCount": 14,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -81,7 +83,7 @@
       "id": "texture-metal",
       "name": "Металл",
       "totalFavorites": 0,
-      "modelCount": 2,
+      "modelCount": 3,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -113,7 +115,7 @@
       "id": "natural-materials",
       "name": "Органика",
       "totalFavorites": 0,
-      "modelCount": 3,
+      "modelCount": 4,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -121,7 +123,7 @@
       "id": "panorama",
       "name": "Панорамные изображения",
       "totalFavorites": 0,
-      "modelCount": 21,
+      "modelCount": 26,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -175,7 +177,7 @@
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
       "favorites": 162,
-      "scannedAt": "2026-12-19T08:56:14.327Z",
+      "scannedAt": "2026-12-23T09:32:58.856Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:16.306Z",
@@ -192,6 +194,10 @@
         {
           "date": "2026-12-19T08:56:14.327Z",
           "value": 162
+        },
+        {
+          "date": "2026-12-23T09:32:58.856Z",
+          "value": 162
         }
       ]
     },
@@ -207,7 +213,7 @@
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
       "favorites": 390,
-      "scannedAt": "2026-12-20T09:01:36.528Z",
+      "scannedAt": "2026-12-23T09:33:04.376Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:19.764Z",
@@ -224,6 +230,10 @@
         {
           "date": "2026-12-20T09:01:36.528Z",
           "value": 390
+        },
+        {
+          "date": "2026-12-23T09:33:04.376Z",
+          "value": 390
         }
       ]
     },
@@ -238,8 +248,8 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 34,
-      "scannedAt": "2026-12-22T09:50:50.917Z",
+      "favorites": 36,
+      "scannedAt": "2026-12-23T09:32:53.380Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:22.888Z",
@@ -272,6 +282,10 @@
         {
           "date": "2026-12-22T09:50:50.917Z",
           "value": 34
+        },
+        {
+          "date": "2026-12-23T09:32:53.380Z",
+          "value": 36
         }
       ]
     },
@@ -505,7 +519,15 @@
       "isFree": false,
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
-      "firstSeenAt": "2026-12-14T11:10:10.204Z"
+      "firstSeenAt": "2026-12-14T11:10:10.204Z",
+      "favorites": 611,
+      "scannedAt": "2026-12-23T09:33:01.595Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-23T09:33:01.595Z",
+          "value": 611
+        }
+      ]
     },
     "equipe_marmoris": {
       "slug": "equipe_marmoris",
@@ -517,7 +539,15 @@
       "isFree": false,
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
-      "firstSeenAt": "2026-12-14T11:10:10.204Z"
+      "firstSeenAt": "2026-12-14T11:10:10.204Z",
+      "favorites": 211,
+      "scannedAt": "2026-12-23T09:32:56.129Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-23T09:32:56.129Z",
+          "value": 211
+        }
+      ]
     },
     "wow_aquarelle": {
       "slug": "wow_aquarelle",
@@ -4802,6 +4832,606 @@
       "subcat": "fabric",
       "subcatName": "Ткань",
       "firstSeenAt": "2026-12-22T09:50:48.048Z"
+    },
+    "equipe-bohemian-1": {
+      "slug": "equipe-bohemian-1",
+      "url": "https://3ddd.ru/3dmodels/show/equipe-bohemian-1",
+      "name": "EQUIPE BOHEMIAN",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8809/8809850.6a128d7434a3c.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "metlakhskaia-plitka-metlah-store": {
+      "slug": "metlakhskaia-plitka-metlah-store",
+      "url": "https://3ddd.ru/3dmodels/show/metlakhskaia-plitka-metlah-store",
+      "name": "Метлахская плитка Metlah.Store",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9415/9415062.6b19a9d1a265d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "italon_stellaris_fullpack": {
+      "slug": "italon_stellaris_fullpack",
+      "url": "https://3ddd.ru/3dmodels/show/italon_stellaris_fullpack",
+      "name": "Italon STELLARIS FullPack",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6382/6382111.660c54b4009fe.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "tsvetnaia_tkan_bukle": {
+      "slug": "tsvetnaia_tkan_bukle",
+      "url": "https://3ddd.ru/3dmodels/show/tsvetnaia_tkan_bukle",
+      "name": "Цветная ткань Букле",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8004/8004526.68b6dfbee21f7.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "kerama_marazzi_rialto_monte_tiberio_mozaika": {
+      "slug": "kerama_marazzi_rialto_monte_tiberio_mozaika",
+      "url": "https://3ddd.ru/3dmodels/show/kerama_marazzi_rialto_monte_tiberio_mozaika",
+      "name": "Kerama Marazzi Риальто Монте Тиберио мозаика",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7948/7948002.689db0a72005f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "kerama-marazzi-ifran-marble-tiles-collection": {
+      "slug": "kerama-marazzi-ifran-marble-tiles-collection",
+      "url": "https://3ddd.ru/3dmodels/show/kerama-marazzi-ifran-marble-tiles-collection",
+      "name": "Kerama Marazzi ! IFRAN Marble Tiles Collection",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8659/8659495.69cec7cd35f41.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "dedar-scarabeo": {
+      "slug": "dedar-scarabeo",
+      "url": "https://3ddd.ru/3dmodels/show/dedar-scarabeo",
+      "name": "Dedar Scarabeo",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9466/9466203.6b2ad736840bf.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "kollektsiia-tekstur-kovanogo-metalla-s-iacheistym-relefom": {
+      "slug": "kollektsiia-tekstur-kovanogo-metalla-s-iacheistym-relefom",
+      "url": "https://3ddd.ru/3dmodels/show/kollektsiia-tekstur-kovanogo-metalla-s-iacheistym-relefom",
+      "name": "Коллекция текстур кованого металла с ячеистым рельефом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9465/9465599.6b2aae633fdb8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "olivkovaia-poliana-material-16k-besshovnyi-pbr": {
+      "slug": "olivkovaia-poliana-material-16k-besshovnyi-pbr",
+      "url": "https://3ddd.ru/3dmodels/show/olivkovaia-poliana-material-16k-besshovnyi-pbr",
+      "name": "Оливковая поляна Материал | 16k | Бесшовный | PBR",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9465/9465462.6b2aab6ed2728.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "setka-s-paietkami-pbr-4k-jpeg-seamless": {
+      "slug": "setka-s-paietkami-pbr-4k-jpeg-seamless",
+      "url": "https://3ddd.ru/3dmodels/show/setka-s-paietkami-pbr-4k-jpeg-seamless",
+      "name": "Сетка с пайетками | PBR 4K JPEG Seamless",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9453/9453190.6b27d0ffe4048.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "kerama-marazzi-russilon-matovyi-obreznoi-60x60-multitekstura": {
+      "slug": "kerama-marazzi-russilon-matovyi-obreznoi-60x60-multitekstura",
+      "url": "https://3ddd.ru/3dmodels/show/kerama-marazzi-russilon-matovyi-obreznoi-60x60-multitekstura",
+      "name": "KERAMA MARAZZI Руссильон матовый обрезной 60x60 Мультитекстура",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9454/9454377.6b280d712662a.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "pinpoint-weave-fabric-collection": {
+      "slug": "pinpoint-weave-fabric-collection",
+      "url": "https://3ddd.ru/3dmodels/show/pinpoint-weave-fabric-collection",
+      "name": "Pinpoint Weave – Fabric Collection",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9453/9453275.6b27d4146011f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "herringbone-stripe-fabric-collection": {
+      "slug": "herringbone-stripe-fabric-collection",
+      "url": "https://3ddd.ru/3dmodels/show/herringbone-stripe-fabric-collection",
+      "name": "Herringbone Stripe – Fabric Collection",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9453/9453334.6b27d75501e54.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "decorative-plaster-1730": {
+      "slug": "decorative-plaster-1730",
+      "url": "https://3ddd.ru/3dmodels/show/decorative-plaster-1730",
+      "name": "Decorative Plaster 1730",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9450/9450968.6b270a0361d38.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "dalmatian-animal-fur-fabric-pack": {
+      "slug": "dalmatian-animal-fur-fabric-pack",
+      "url": "https://3ddd.ru/3dmodels/show/dalmatian-animal-fur-fabric-pack",
+      "name": "Dalmatian Animal Fur Fabric Pack",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9450/9450942.6b2702edcd206.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "premium-decorative-fabric-material-pbr-019": {
+      "slug": "premium-decorative-fabric-material-pbr-019",
+      "url": "https://3ddd.ru/3dmodels/show/premium-decorative-fabric-material-pbr-019",
+      "name": "Premium Decorative Fabric Material PBR 019",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9460/9460870.6b29827d1e6fe.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "premium-decorative-fabric-material-pbr-014": {
+      "slug": "premium-decorative-fabric-material-pbr-014",
+      "url": "https://3ddd.ru/3dmodels/show/premium-decorative-fabric-material-pbr-014",
+      "name": "Premium Decorative Fabric Material PBR 014",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9458/9458284.6b292ca9df8c4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "premium-decorative-fabric-material-pbr-012": {
+      "slug": "premium-decorative-fabric-material-pbr-012",
+      "url": "https://3ddd.ru/3dmodels/show/premium-decorative-fabric-material-pbr-012",
+      "name": "Premium Decorative Fabric Material PBR 012",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9457/9457324.6b2906df46e1e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "micro-basketweave-fabric-material-collection": {
+      "slug": "micro-basketweave-fabric-material-collection",
+      "url": "https://3ddd.ru/3dmodels/show/micro-basketweave-fabric-material-collection",
+      "name": "Micro Basketweave – Fabric Material Collection",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9461/9461785.6b29e03a22fac.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "spacer-mesh-knit-fabric-material-collection": {
+      "slug": "spacer-mesh-knit-fabric-material-collection",
+      "url": "https://3ddd.ru/3dmodels/show/spacer-mesh-knit-fabric-material-collection",
+      "name": "Spacer Mesh Knit – Fabric Material Collection",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9461/9461748.6b29dd0e350c9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "wow-design-sabil-pixel-4k-glossy-mosaic-tile-5-colors-4k-pbr": {
+      "slug": "wow-design-sabil-pixel-4k-glossy-mosaic-tile-5-colors-4k-pbr",
+      "url": "https://3ddd.ru/3dmodels/show/wow-design-sabil-pixel-4k-glossy-mosaic-tile-5-colors-4k-pbr",
+      "name": "WOW Design Sabil Pixel 4K Glossy Mosaic Tile - 5 Colors 4K PBR",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9463/9463263.6b2a37968390f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "wow-design-sabil-4k-glossy-ceramic-tile-12-in-1-pbr-wowdesign-4k-12-colors-pack": {
+      "slug": "wow-design-sabil-4k-glossy-ceramic-tile-12-in-1-pbr-wowdesign-4k-12-colors-pack",
+      "url": "https://3ddd.ru/3dmodels/show/wow-design-sabil-4k-glossy-ceramic-tile-12-in-1-pbr-wowdesign-4k-12-colors-pack",
+      "name": "WOW Design Sabil 4K Glossy Ceramic Tile - 12 in 1  PBR WowDesign  4k 12 Colors Pack",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9463/9463214.6b2a363a2ee91.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "winter-panorama-2": {
+      "slug": "winter-panorama-2",
+      "url": "https://3ddd.ru/3dmodels/show/winter-panorama-2",
+      "name": "Winter Panorama",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9463/9463955.6b2a55f8d6fa8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "panorama",
+      "subcatName": "Панорамные изображения",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "natural-light-oak-parquet-flooring": {
+      "slug": "natural-light-oak-parquet-flooring",
+      "url": "https://3ddd.ru/3dmodels/show/natural-light-oak-parquet-flooring",
+      "name": "Natural Light Oak Parquet Flooring",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9462/9462612.6b2a2244a9aa6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "bleached-birch-wood-parquet": {
+      "slug": "bleached-birch-wood-parquet",
+      "url": "https://3ddd.ru/3dmodels/show/bleached-birch-wood-parquet",
+      "name": "Bleached Birch Wood Parquet",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9462/9462590.6b2a218fdabee.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "natural-birch-wood-parquet": {
+      "slug": "natural-birch-wood-parquet",
+      "url": "https://3ddd.ru/3dmodels/show/natural-birch-wood-parquet",
+      "name": "Natural Birch Wood Parquet",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9462/9462586.6b2a2148b2e5c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "natural-walnut-wood-parquet": {
+      "slug": "natural-walnut-wood-parquet",
+      "url": "https://3ddd.ru/3dmodels/show/natural-walnut-wood-parquet",
+      "name": "Natural Walnut Wood Parquet",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9462/9462527.6b2a1f0bcf69a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "smoked-brown-oak-parquet": {
+      "slug": "smoked-brown-oak-parquet",
+      "url": "https://3ddd.ru/3dmodels/show/smoked-brown-oak-parquet",
+      "name": "Smoked Brown Oak Parquet",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9462/9462520.6b2a1ea40b537.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "silver-grey-ash-parquet": {
+      "slug": "silver-grey-ash-parquet",
+      "url": "https://3ddd.ru/3dmodels/show/silver-grey-ash-parquet",
+      "name": "Silver Grey Ash Parquet",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9462/9462510.6b2a1e58b1f7c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "smoked-grey-ash-parquet": {
+      "slug": "smoked-grey-ash-parquet",
+      "url": "https://3ddd.ru/3dmodels/show/smoked-grey-ash-parquet",
+      "name": "Smoked Grey Ash Parquet",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9462/9462449.6b2a1b96d013c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "natural-rustic-oak-wood-texture": {
+      "slug": "natural-rustic-oak-wood-texture",
+      "url": "https://3ddd.ru/3dmodels/show/natural-rustic-oak-wood-texture",
+      "name": "Natural Rustic Oak Wood Texture",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9462/9462404.6b2a19b94af0b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "light-natural-elm-parquet-flooring": {
+      "slug": "light-natural-elm-parquet-flooring",
+      "url": "https://3ddd.ru/3dmodels/show/light-natural-elm-parquet-flooring",
+      "name": "Light Natural Elm Parquet Flooring",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9462/9462377.6b2a17f592c0b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "natural-golden-oak-parquet-flooring": {
+      "slug": "natural-golden-oak-parquet-flooring",
+      "url": "https://3ddd.ru/3dmodels/show/natural-golden-oak-parquet-flooring",
+      "name": "Natural Golden Oak Parquet Flooring",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9462/9462369.6b2a174c0b0c5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "natural-warm-ash-parquet-flooring-1": {
+      "slug": "natural-warm-ash-parquet-flooring-1",
+      "url": "https://3ddd.ru/3dmodels/show/natural-warm-ash-parquet-flooring-1",
+      "name": "Natural Warm Ash Parquet Flooring",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9462/9462361.6b2a16fdb854a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "light-rustic-pine-parquet-flooring": {
+      "slug": "light-rustic-pine-parquet-flooring",
+      "url": "https://3ddd.ru/3dmodels/show/light-rustic-pine-parquet-flooring",
+      "name": "Light Rustic Pine Parquet Flooring",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9462/9462357.6b2a169c5e94c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "light-cream-ash-parquet-flooring": {
+      "slug": "light-cream-ash-parquet-flooring",
+      "url": "https://3ddd.ru/3dmodels/show/light-cream-ash-parquet-flooring",
+      "name": "Light Cream Ash Parquet Flooring",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9462/9462336.6b2a15555d842.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "plaster-material-256": {
+      "slug": "plaster-material-256",
+      "url": "https://3ddd.ru/3dmodels/show/plaster-material-256",
+      "name": "Plaster Material 256",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9460/9460949.6b29880530214.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "beach-panorama": {
+      "slug": "beach-panorama",
+      "url": "https://3ddd.ru/3dmodels/show/beach-panorama",
+      "name": "beach panorama",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9460/9460894.6b2984dfa5d6b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "panorama",
+      "subcatName": "Панорамные изображения",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "dramatic-valley-landscape-panorama-1": {
+      "slug": "dramatic-valley-landscape-panorama-1",
+      "url": "https://3ddd.ru/3dmodels/show/dramatic-valley-landscape-panorama-1",
+      "name": "Dramatic Valley Landscape Panorama",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9460/9460513.6b2970877ab19.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "panorama",
+      "subcatName": "Панорамные изображения",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "cloudy-sky-panorama-at-evening": {
+      "slug": "cloudy-sky-panorama-at-evening",
+      "url": "https://3ddd.ru/3dmodels/show/cloudy-sky-panorama-at-evening",
+      "name": "Cloudy Sky Panorama at evening",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9460/9460337.6b29697bb32bf.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "panorama",
+      "subcatName": "Панорамные изображения",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "set-marble-neolith-06": {
+      "slug": "set-marble-neolith-06",
+      "url": "https://3ddd.ru/3dmodels/show/set-marble-neolith-06",
+      "name": "Set Marble Neolith 06",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9460/9460236.6b2964ba3f0e1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "set-marble-neolith-04": {
+      "slug": "set-marble-neolith-04",
+      "url": "https://3ddd.ru/3dmodels/show/set-marble-neolith-04",
+      "name": "Set Marble Neolith 04",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9460/9460202.6b2963bcb2f7a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "set-marble-neolith-03": {
+      "slug": "set-marble-neolith-03",
+      "url": "https://3ddd.ru/3dmodels/show/set-marble-neolith-03",
+      "name": "Set Marble Neolith 03",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9460/9460196.6b29636080440.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "set-marble-neolith-02": {
+      "slug": "set-marble-neolith-02",
+      "url": "https://3ddd.ru/3dmodels/show/set-marble-neolith-02",
+      "name": "Set Marble Neolith 02",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9460/9460188.6b2962fa31861.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "premium-decorative-fabric-material-pbr-016": {
+      "slug": "premium-decorative-fabric-material-pbr-016",
+      "url": "https://3ddd.ru/3dmodels/show/premium-decorative-fabric-material-pbr-016",
+      "name": "Premium Decorative Fabric Material PBR 016",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9460/9460182.6b2962ecd430f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "set-marble-neolith-01": {
+      "slug": "set-marble-neolith-01",
+      "url": "https://3ddd.ru/3dmodels/show/set-marble-neolith-01",
+      "name": "Set Marble Neolith 01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9460/9460162.6b29627828961.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "cloudy-sky-panorama-31": {
+      "slug": "cloudy-sky-panorama-31",
+      "url": "https://3ddd.ru/3dmodels/show/cloudy-sky-panorama-31",
+      "name": "Cloudy Sky Panorama",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9459/9459909.6b2954667d9bb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "panorama",
+      "subcatName": "Панорамные изображения",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "fabric-pattern-24": {
+      "slug": "fabric-pattern-24",
+      "url": "https://3ddd.ru/3dmodels/show/fabric-pattern-24",
+      "name": "Fabric-Pattern-24",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9456/9456513.6b28d684bb0b0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "herringbone-twill-fabric-collection": {
+      "slug": "herringbone-twill-fabric-collection",
+      "url": "https://3ddd.ru/3dmodels/show/herringbone-twill-fabric-collection",
+      "name": "Herringbone Twill – Fabric Collection",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9453/9453313.6b27d620b5172.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
+    },
+    "premium-decorative-fabric-material-pbr-013": {
+      "slug": "premium-decorative-fabric-material-pbr-013",
+      "url": "https://3ddd.ru/3dmodels/show/premium-decorative-fabric-material-pbr-013",
+      "name": "Premium Decorative Fabric Material PBR 013",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9457/9457753.6b2918d200d42.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-23T09:32:50.593Z"
     }
   },
   "sampledToday": 5

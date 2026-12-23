@@ -2,9 +2,9 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2026-12-22T09:49:09.658Z",
-  "totalModels": 259,
-  "totalWithFavorites": 15,
+  "updatedAt": "2026-12-23T09:31:17.696Z",
+  "totalModels": 272,
+  "totalWithFavorites": 16,
   "topByFavorites": [
     "playstation_5_digital_edition_1",
     "proektory-epson",
@@ -15,6 +15,7 @@
     "nabor-pylesosov-dreame",
     "stiralnaia-sushilnaia-mashina-i-sushilnyi-shkaf-miele-01",
     "nabor_proektorov_canon",
+    "monitory_lg_i_kronshteiny_silverstone",
     "nabor-pylesosov-6",
     "ochistitel_vozdukha_pritochnyi_ballu_oneair_asp_100_1",
     "nabor-brizerov-tion-ballu",
@@ -267,7 +268,7 @@
       "id": "household-appliances",
       "name": "Бытовая техника",
       "totalFavorites": 901,
-      "modelCount": 79,
+      "modelCount": 83,
       "topFavorites": 242,
       "topSlug": "nabor-gladilnykh-sistem-miele-i-laurastar-smart"
     },
@@ -283,15 +284,15 @@
       "id": "miscellaneous-technology",
       "name": "Разное",
       "totalFavorites": 555,
-      "modelCount": 65,
+      "modelCount": 70,
       "topFavorites": 279,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
     "pcs-and-electronics": {
       "id": "pcs-and-electronics",
       "name": "Компьютеры, электроника",
-      "totalFavorites": 1169,
-      "modelCount": 24,
+      "totalFavorites": 1325,
+      "modelCount": 26,
       "topFavorites": 510,
       "topSlug": "playstation_5_digital_edition_1"
     },
@@ -299,7 +300,7 @@
       "id": "audio-tech",
       "name": "Аудиотехника",
       "totalFavorites": 0,
-      "modelCount": 17,
+      "modelCount": 19,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -1165,7 +1166,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 163,
-      "scannedAt": "2026-12-20T08:59:37.303Z",
+      "scannedAt": "2026-12-23T09:31:09.350Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:13.358Z",
@@ -1189,6 +1190,10 @@
         },
         {
           "date": "2026-12-20T08:59:37.303Z",
+          "value": 163
+        },
+        {
+          "date": "2026-12-23T09:31:09.350Z",
           "value": 163
         }
       ]
@@ -1237,7 +1242,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 19,
-      "scannedAt": "2026-12-19T08:54:14.850Z",
+      "scannedAt": "2026-12-23T09:31:12.169Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:19.658Z",
@@ -1249,6 +1254,10 @@
         },
         {
           "date": "2026-12-19T08:54:14.850Z",
+          "value": 19
+        },
+        {
+          "date": "2026-12-23T09:31:12.169Z",
           "value": 19
         }
       ]
@@ -1397,10 +1406,14 @@
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 61,
-      "scannedAt": "2026-12-19T08:54:17.727Z",
+      "scannedAt": "2026-12-23T09:31:17.695Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:54:17.727Z",
+          "value": 61
+        },
+        {
+          "date": "2026-12-23T09:31:17.695Z",
           "value": 61
         }
       ]
@@ -1509,7 +1522,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 242,
-      "scannedAt": "2026-12-22T09:48:57.467Z",
+      "scannedAt": "2026-12-23T09:31:06.612Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:54:09.094Z",
@@ -1526,6 +1539,10 @@
         {
           "date": "2026-12-22T09:48:57.467Z",
           "value": 242
+        },
+        {
+          "date": "2026-12-23T09:31:06.612Z",
+          "value": 242
         }
       ]
     },
@@ -1539,7 +1556,15 @@
       "isFree": false,
       "subcat": "pcs-and-electronics",
       "subcatName": "Компьютеры, электроника",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 156,
+      "scannedAt": "2026-12-23T09:31:14.960Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-23T09:31:14.960Z",
+          "value": 156
+        }
+      ]
     },
     "nabor_proektorov_canon": {
       "slug": "nabor_proektorov_canon",
@@ -3760,6 +3785,162 @@
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-22T09:48:54.642Z"
+    },
+    "proektor_benq_w5700": {
+      "slug": "proektor_benq_w5700",
+      "url": "https://3ddd.ru/3dmodels/show/proektor_benq_w5700",
+      "name": "Проектор BenQ W5700",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2986/2986622.5f36bebfae760.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-23T09:31:03.872Z"
+    },
+    "rozetki-i-vykliuchateli-vectis-1": {
+      "slug": "rozetki-i-vykliuchateli-vectis-1",
+      "url": "https://3ddd.ru/3dmodels/show/rozetki-i-vykliuchateli-vectis-1",
+      "name": "Розетки и выключатели Vectis",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8261/8261735.69249d1c70a60.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-23T09:31:03.872Z"
+    },
+    "a_set_of_equipment_from_the_asko_brand_for_the_laundry_room": {
+      "slug": "a_set_of_equipment_from_the_asko_brand_for_the_laundry_room",
+      "url": "https://3ddd.ru/3dmodels/show/a_set_of_equipment_from_the_asko_brand_for_the_laundry_room",
+      "name": "A set of equipment from the Asko brand for the laundry room",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7376/7376948.679a18aabc3b3.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-23T09:31:03.872Z"
+    },
+    "rozetki_i_vykliuchateli_lezard_rain_2": {
+      "slug": "rozetki_i_vykliuchateli_lezard_rain_2",
+      "url": "https://3ddd.ru/3dmodels/show/rozetki_i_vykliuchateli_lezard_rain_2",
+      "name": "Розетки и выключатели / Lezard Rain.",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5708/5708073.651595486a291.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-23T09:31:03.872Z"
+    },
+    "vertikalnyi_otparivatel_tefal_pro_style_care_4": {
+      "slug": "vertikalnyi_otparivatel_tefal_pro_style_care_4",
+      "url": "https://3ddd.ru/3dmodels/show/vertikalnyi_otparivatel_tefal_pro_style_care_4",
+      "name": "Вертикальный отпариватель Tefal Pro Style Care",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5430/5430305.64a34d821f65e.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-23T09:31:03.872Z"
+    },
+    "logitech_mx_master_3": {
+      "slug": "logitech_mx_master_3",
+      "url": "https://3ddd.ru/3dmodels/show/logitech_mx_master_3",
+      "name": "Logitech MX Master 3",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3697/3697014.615f1996bd5a7.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-23T09:31:03.872Z"
+    },
+    "nasosnaia-stantsiia-pozharotusheniia-na-rame-en-12845-nfpa-20": {
+      "slug": "nasosnaia-stantsiia-pozharotusheniia-na-rame-en-12845-nfpa-20",
+      "url": "https://3ddd.ru/3dmodels/show/nasosnaia-stantsiia-pozharotusheniia-na-rame-en-12845-nfpa-20",
+      "name": "Насосная станция пожаротушения на раме (EN 12845 / NFPA 20)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9456/9456329.6b28c5e11189f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-23T09:31:03.872Z"
+    },
+    "radiopriiomnik-s-chasami-efir": {
+      "slug": "radiopriiomnik-s-chasami-efir",
+      "url": "https://3ddd.ru/3dmodels/show/radiopriiomnik-s-chasami-efir",
+      "name": "Радиоприёмник с часами «Эфир»",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9461/9461393.6b299f2d6b965.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-23T09:31:03.872Z"
+    },
+    "vinyl-records-vol-01": {
+      "slug": "vinyl-records-vol-01",
+      "url": "https://3ddd.ru/3dmodels/show/vinyl-records-vol-01",
+      "name": "Vinyl records vol-01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9454/9454564.6b2816f07bab3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-23T09:31:03.872Z"
+    },
+    "nabor-brizerov-1": {
+      "slug": "nabor-brizerov-1",
+      "url": "https://3ddd.ru/3dmodels/show/nabor-brizerov-1",
+      "name": "Набор бризеров",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9462/9462571.6b2a20b2b3efe.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-23T09:31:03.872Z"
+    },
+    "puf-massazher-dlia-nog-yamaguchi-capsula": {
+      "slug": "puf-massazher-dlia-nog-yamaguchi-capsula",
+      "url": "https://3ddd.ru/3dmodels/show/puf-massazher-dlia-nog-yamaguchi-capsula",
+      "name": "Пуф-массажер для ног Yamaguchi Capsula",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9456/9456560.6b28d96ed0bec.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-23T09:31:03.872Z"
+    },
+    "odnomestnaia-giperbaricheskaia-barokamera-s-akrilovym-korpusom-i-kislorodnym-pultom": {
+      "slug": "odnomestnaia-giperbaricheskaia-barokamera-s-akrilovym-korpusom-i-kislorodnym-pultom",
+      "url": "https://3ddd.ru/3dmodels/show/odnomestnaia-giperbaricheskaia-barokamera-s-akrilovym-korpusom-i-kislorodnym-pultom",
+      "name": "Одноместная гипербарическая барокамера с акриловым корпусом и кислородным пультом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9456/9456314.6b28c51ae889d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-23T09:31:03.872Z"
+    },
+    "atmeex-airnanny-a7-air-purifier-1": {
+      "slug": "atmeex-airnanny-a7-air-purifier-1",
+      "url": "https://3ddd.ru/3dmodels/show/atmeex-airnanny-a7-air-purifier-1",
+      "name": "ATMEEX AIRNANNY A7 Air Purifier",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9461/9461568.6b29c7cb76a09.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-23T09:31:03.872Z"
     }
   },
   "sampledToday": 5

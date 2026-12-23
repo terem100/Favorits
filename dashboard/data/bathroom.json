@@ -2,14 +2,15 @@
   "id": "bathroom",
   "name": "Санузел",
   "icon": "🚿",
-  "updatedAt": "2026-12-22T09:48:03.585Z",
-  "totalModels": 301,
-  "totalWithFavorites": 12,
+  "updatedAt": "2026-12-23T09:30:12.329Z",
+  "totalModels": 318,
+  "totalWithFavorites": 14,
   "topByFavorites": [
     "vstraivaemye-aksessuary-dlia-sanuzla-ess-hansgrohe-antonio-lupi-sesamo",
     "bathroom-set-03",
     "bathroom-furniture-set-09-1",
     "zara-bathroom-set-02",
+    "bathroom-set-42-dekorativnyi-nabor-dlia-sanuzla",
     "prachechnaia-2",
     "boheme-uno-s-redaktiruemymi-shlangami",
     "boheme-medici-aksessuary-dlia-sanuzla-v-klassicheskom-stile",
@@ -17,22 +18,23 @@
     "whitecross-y-s-2-vidami-ruchnogo-dusha-i-redaktiruemymi-shlangami",
     "gessi-venti20-aksessuary-dlia-sanuzla",
     "gigienicheskii-dush-hansgrohe-bidette",
-    "wasserkraft-muritz-s-3-vidami-ruchnogo-dusha-i-redaktiruemymi-shlangami"
+    "wasserkraft-muritz-s-3-vidami-ruchnogo-dusha-i-redaktiruemymi-shlangami",
+    "gessi-aksessuary-dlia-sanuzla"
   ],
   "subcatStats": {
     "faucets": {
       "id": "faucets",
       "name": "Смеситель",
-      "totalFavorites": 221,
-      "modelCount": 59,
-      "topFavorites": 93,
+      "totalFavorites": 224,
+      "modelCount": 61,
+      "topFavorites": 94,
       "topSlug": "boheme-uno-s-redaktiruemymi-shlangami"
     },
     "bathroom-accessories": {
       "id": "bathroom-accessories",
       "name": "Декор для санузла",
-      "totalFavorites": 851,
-      "modelCount": 81,
+      "totalFavorites": 995,
+      "modelCount": 89,
       "topFavorites": 342,
       "topSlug": "vstraivaemye-aksessuary-dlia-sanuzla-ess-hansgrohe-antonio-lupi-sesamo"
     },
@@ -40,7 +42,7 @@
       "id": "bathroom-furniture",
       "name": "Мебель",
       "totalFavorites": 310,
-      "modelCount": 85,
+      "modelCount": 87,
       "topFavorites": 190,
       "topSlug": "bathroom-furniture-set-09-1"
     },
@@ -48,7 +50,7 @@
       "id": "towel-rails",
       "name": "Полотенцесушитель",
       "totalFavorites": 0,
-      "modelCount": 18,
+      "modelCount": 19,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -56,7 +58,7 @@
       "id": "toilet-and-bidet",
       "name": "Унитаз и Биде",
       "totalFavorites": 0,
-      "modelCount": 11,
+      "modelCount": 14,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -80,7 +82,7 @@
       "id": "wash-basins",
       "name": "Умывальники",
       "totalFavorites": 0,
-      "modelCount": 25,
+      "modelCount": 26,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -98,7 +100,7 @@
       "subcatName": "Смеситель",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
       "favorites": 38,
-      "scannedAt": "2026-12-20T08:58:32.955Z",
+      "scannedAt": "2026-12-23T09:30:12.329Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:01.987Z",
@@ -114,6 +116,10 @@
         },
         {
           "date": "2026-12-20T08:58:32.955Z",
+          "value": 38
+        },
+        {
+          "date": "2026-12-23T09:30:12.329Z",
           "value": 38
         }
       ]
@@ -237,8 +243,8 @@
       "subcat": "faucets",
       "subcatName": "Смеситель",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
-      "favorites": 93,
-      "scannedAt": "2026-12-22T09:47:52.205Z",
+      "favorites": 94,
+      "scannedAt": "2026-12-23T09:30:01.368Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:14.265Z",
@@ -271,6 +277,10 @@
         {
           "date": "2026-12-22T09:47:52.205Z",
           "value": 93
+        },
+        {
+          "date": "2026-12-23T09:30:01.368Z",
+          "value": 94
         }
       ]
     },
@@ -313,8 +323,8 @@
       "subcat": "faucets",
       "subcatName": "Смеситель",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
-      "favorites": 58,
-      "scannedAt": "2026-12-19T08:53:13.015Z",
+      "favorites": 60,
+      "scannedAt": "2026-12-23T09:30:06.792Z",
       "favoritesHistory": [
         {
           "date": "2026-12-16T13:56:20.202Z",
@@ -323,6 +333,10 @@
         {
           "date": "2026-12-19T08:53:13.015Z",
           "value": 58
+        },
+        {
+          "date": "2026-12-23T09:30:06.792Z",
+          "value": 60
         }
       ]
     },
@@ -448,7 +462,15 @@
       "isFree": false,
       "subcat": "bathroom-accessories",
       "subcatName": "Декор для санузла",
-      "firstSeenAt": "2026-12-14T11:06:59.023Z"
+      "firstSeenAt": "2026-12-14T11:06:59.023Z",
+      "favorites": 131,
+      "scannedAt": "2026-12-23T09:30:09.582Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-23T09:30:09.582Z",
+          "value": 131
+        }
+      ]
     },
     "163-bathroom-decor-03": {
       "slug": "163-bathroom-decor-03",
@@ -2284,7 +2306,15 @@
       "isFree": false,
       "subcat": "bathroom-accessories",
       "subcatName": "Декор для санузла",
-      "firstSeenAt": "2026-12-17T09:11:56.774Z"
+      "firstSeenAt": "2026-12-17T09:11:56.774Z",
+      "favorites": 13,
+      "scannedAt": "2026-12-23T09:30:04.075Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-23T09:30:04.075Z",
+          "value": 13
+        }
+      ]
     },
     "bathroom-furniture-41-5": {
       "slug": "bathroom-furniture-41-5",
@@ -3905,6 +3935,210 @@
       "subcat": "wash-basins",
       "subcatName": "Умывальники",
       "firstSeenAt": "2026-12-22T09:47:49.382Z"
+    },
+    "aksessuary-dlia-bani-i-sauny": {
+      "slug": "aksessuary-dlia-bani-i-sauny",
+      "url": "https://3ddd.ru/3dmodels/show/aksessuary-dlia-bani-i-sauny",
+      "name": "Аксессуары для бани и сауны",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8103/8103674.68e0e0fe547dd.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "nabor-smesitelei-abber-wasser-kreis": {
+      "slug": "nabor-smesitelei-abber-wasser-kreis",
+      "url": "https://3ddd.ru/3dmodels/show/nabor-smesitelei-abber-wasser-kreis",
+      "name": "Набор смесителей Abber Wasser Kreis",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8205/8205232.690ccd63c6e5f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "006-bathroom-decor": {
+      "slug": "006-bathroom-decor",
+      "url": "https://3ddd.ru/3dmodels/show/006-bathroom-decor",
+      "name": "006 Bathroom Decor",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9151/9151077.6aa804424701f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "decorative-bathroom-set-34-1": {
+      "slug": "decorative-bathroom-set-34-1",
+      "url": "https://3ddd.ru/3dmodels/show/decorative-bathroom-set-34-1",
+      "name": "Decorative bathroom set 34",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9458/9458380.6b2931e0bde39.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "aie-midnight-shampoo-set": {
+      "slug": "aie-midnight-shampoo-set",
+      "url": "https://3ddd.ru/3dmodels/show/aie-midnight-shampoo-set",
+      "name": "AIE Midnight shampoo set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9452/9452858.6b27b8e1d6161.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "aie-obsidian-shampoo-set": {
+      "slug": "aie-obsidian-shampoo-set",
+      "url": "https://3ddd.ru/3dmodels/show/aie-obsidian-shampoo-set",
+      "name": "AIE Obsidian shampoo set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9452/9452801.6b27b404b6ac9.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "toilet-compact-santek-axel": {
+      "slug": "toilet-compact-santek-axel",
+      "url": "https://3ddd.ru/3dmodels/show/toilet-compact-santek-axel",
+      "name": "Toilet compact Santek Axel",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9457/9457777.6b2919f1a6871.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toilet-and-bidet",
+      "subcatName": "Унитаз и Биде",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "bathroom-furniture-04-19": {
+      "slug": "bathroom-furniture-04-19",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-04-19",
+      "name": "Bathroom furniture 04",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9450/9450137.6b26c8086b9ed.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "bathroom-accessories-set-10-by-arvello": {
+      "slug": "bathroom-accessories-set-10-by-arvello",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-accessories-set-10-by-arvello",
+      "name": "Bathroom Accessories Set 10 (by arvello)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9455/9455203.6b284bfb9d680.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "elektricheskii-polotentsesushitel-navin-levante-sensor": {
+      "slug": "elektricheskii-polotentsesushitel-navin-levante-sensor",
+      "url": "https://3ddd.ru/3dmodels/show/elektricheskii-polotentsesushitel-navin-levante-sensor",
+      "name": "Электрический полотенцесушитель Navin Levante Sensor",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9432/9432002.6b205820aa3ef.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "towel-rails",
+      "subcatName": "Полотенцесушитель",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "toto-washlet-g5b": {
+      "slug": "toto-washlet-g5b",
+      "url": "https://3ddd.ru/3dmodels/show/toto-washlet-g5b",
+      "name": "TOTO WASHLET G5B",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464761.6b2a819c9eba6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toilet-and-bidet",
+      "subcatName": "Унитаз и Биде",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "toto-washlet-g5a": {
+      "slug": "toto-washlet-g5a",
+      "url": "https://3ddd.ru/3dmodels/show/toto-washlet-g5a",
+      "name": "TOTO Washlet G5A",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9454/9454077.6b27fdd720d06.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toilet-and-bidet",
+      "subcatName": "Унитаз и Биде",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "aie-cashmere-shampoo-set": {
+      "slug": "aie-cashmere-shampoo-set",
+      "url": "https://3ddd.ru/3dmodels/show/aie-cashmere-shampoo-set",
+      "name": "AIE Cashmere Shampoo set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9452/9452963.6b27c0455e4a9.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "aie-emerald-shampoo-set": {
+      "slug": "aie-emerald-shampoo-set",
+      "url": "https://3ddd.ru/3dmodels/show/aie-emerald-shampoo-set",
+      "name": "AIE Emerald shampoo set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9452/9452938.6b27bd3b9a641.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "mebel-dlia-vannoi-47": {
+      "slug": "mebel-dlia-vannoi-47",
+      "url": "https://3ddd.ru/3dmodels/show/mebel-dlia-vannoi-47",
+      "name": "Мебель для ванной 47",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9453/9453969.6b27f90e801ef.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "nur-alice-ceramica-1": {
+      "slug": "nur-alice-ceramica-1",
+      "url": "https://3ddd.ru/3dmodels/show/nur-alice-ceramica-1",
+      "name": "Nur - Alice Ceramica",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9463/9463894.6b2a52de6e7d8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "dushevaia-sistema-s-termostatami-select-hansgrohe": {
+      "slug": "dushevaia-sistema-s-termostatami-select-hansgrohe",
+      "url": "https://3ddd.ru/3dmodels/show/dushevaia-sistema-s-termostatami-select-hansgrohe",
+      "name": "Душевая система с термостатами Select – Hansgrohe",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9455/9455935.6b2889a54a282.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2026-12-23T09:29:58.647Z"
     }
   },
   "sampledToday": 5

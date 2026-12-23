@@ -2,9 +2,9 @@
   "id": "transport",
   "name": "Транспорт",
   "icon": "🚗",
-  "updatedAt": "2026-12-22T09:50:18.165Z",
-  "totalModels": 186,
-  "totalWithFavorites": 15,
+  "updatedAt": "2026-12-23T09:32:20.998Z",
+  "totalModels": 195,
+  "totalWithFavorites": 17,
   "topByFavorites": [
     "cat_forklift_manual_loader_and_warehouse_carts_kit",
     "kamaz_54901_1",
@@ -18,25 +18,27 @@
     "iakhta_4_1",
     "rolls-royce-cullinan-mid-poly",
     "lixiang_l9_3",
+    "food_truck_10",
     "lada-azimut",
     "sinotruk-sitrak-c7h-max",
+    "lada-granta-fl-2023",
     "volkswagen-t-roc-r-2027"
   ],
   "subcatStats": {
     "ground-transport": {
       "id": "ground-transport",
       "name": "Наземный транспорт",
-      "totalFavorites": 2484,
-      "modelCount": 166,
+      "totalFavorites": 2526,
+      "modelCount": 175,
       "topFavorites": 668,
       "topSlug": "cat_forklift_manual_loader_and_warehouse_carts_kit"
     },
     "water-transport": {
       "id": "water-transport",
       "name": "Водный транспорт",
-      "totalFavorites": 62,
+      "totalFavorites": 63,
       "modelCount": 14,
-      "topFavorites": 62,
+      "topFavorites": 63,
       "topSlug": "iakhta_4_1"
     },
     "air-transport": {
@@ -128,8 +130,8 @@
       "subcat": "water-transport",
       "subcatName": "Водный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
-      "favorites": 62,
-      "scannedAt": "2026-12-19T08:55:23.351Z",
+      "favorites": 63,
+      "scannedAt": "2026-12-23T09:32:15.495Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:31.134Z",
@@ -142,6 +144,10 @@
         {
           "date": "2026-12-19T08:55:23.351Z",
           "value": 62
+        },
+        {
+          "date": "2026-12-23T09:32:15.495Z",
+          "value": 63
         }
       ]
     },
@@ -361,10 +367,14 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 199,
-      "scannedAt": "2026-12-19T08:55:26.411Z",
+      "scannedAt": "2026-12-23T09:32:20.998Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:55:26.411Z",
+          "value": 199
+        },
+        {
+          "date": "2026-12-23T09:32:20.998Z",
           "value": 199
         }
       ]
@@ -439,7 +449,15 @@
       "isFree": false,
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
-      "firstSeenAt": "2026-12-14T11:09:21.920Z"
+      "firstSeenAt": "2026-12-14T11:09:21.920Z",
+      "favorites": 36,
+      "scannedAt": "2026-12-23T09:32:18.292Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-23T09:32:18.292Z",
+          "value": 36
+        }
+      ]
     },
     "porsche-911-turbo-s-2026-1": {
       "slug": "porsche-911-turbo-s-2026-1",
@@ -789,10 +807,14 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 90,
-      "scannedAt": "2026-12-22T09:50:06.754Z",
+      "scannedAt": "2026-12-23T09:32:12.672Z",
       "favoritesHistory": [
         {
           "date": "2026-12-22T09:50:06.754Z",
+          "value": 90
+        },
+        {
+          "date": "2026-12-23T09:32:12.672Z",
           "value": 90
         }
       ]
@@ -2355,7 +2377,15 @@
       "isFree": false,
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
-      "firstSeenAt": "2026-12-21T10:03:08.947Z"
+      "firstSeenAt": "2026-12-21T10:03:08.947Z",
+      "favorites": 6,
+      "scannedAt": "2026-12-23T09:32:09.867Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-23T09:32:09.867Z",
+          "value": 6
+        }
+      ]
     },
     "ship_santa_maria_1": {
       "slug": "ship_santa_maria_1",
@@ -2500,6 +2530,114 @@
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-22T09:50:03.599Z"
+    },
+    "land_rover_defender_octa_explorer_pack": {
+      "slug": "land_rover_defender_octa_explorer_pack",
+      "url": "https://3ddd.ru/3dmodels/show/land_rover_defender_octa_explorer_pack",
+      "name": "Land Rover Defender Octa EXPLORER PACK",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6805/6805193.669f14cedd6bf.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-23T09:32:07.151Z"
+    },
+    "bugatti-tourbillon-2026-interior": {
+      "slug": "bugatti-tourbillon-2026-interior",
+      "url": "https://3ddd.ru/3dmodels/show/bugatti-tourbillon-2026-interior",
+      "name": "bugatti tourbillon 2026 Interior",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8839/8839179.6a1ee0f4048a7.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-23T09:32:07.151Z"
+    },
+    "mercedes_benz_s_class_maybach_2021": {
+      "slug": "mercedes_benz_s_class_maybach_2021",
+      "url": "https://3ddd.ru/3dmodels/show/mercedes_benz_s_class_maybach_2021",
+      "name": "Mercedes-benz S-class Maybach 2021",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3281/3281708.602e593846557.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-23T09:32:07.151Z"
+    },
+    "starbucks-coffe-truck": {
+      "slug": "starbucks-coffe-truck",
+      "url": "https://3ddd.ru/3dmodels/show/starbucks-coffe-truck",
+      "name": "StarBucks Coffe Truck",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6486/6486695.662eb98301024.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-23T09:32:07.151Z"
+    },
+    "vaz_zhiguli_2105_1980": {
+      "slug": "vaz_zhiguli_2105_1980",
+      "url": "https://3ddd.ru/3dmodels/show/vaz_zhiguli_2105_1980",
+      "name": "ВАЗ Жигули 2105 1980",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5935/5935754.6569aa3187045.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-23T09:32:07.151Z"
+    },
+    "nissan_patrol_2025": {
+      "slug": "nissan_patrol_2025",
+      "url": "https://3ddd.ru/3dmodels/show/nissan_patrol_2025",
+      "name": "Nissan Patrol 2025",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7116/7116473.671b066a9256d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-23T09:32:07.151Z"
+    },
+    "dodge_super_bee_1970": {
+      "slug": "dodge_super_bee_1970",
+      "url": "https://3ddd.ru/3dmodels/show/dodge_super_bee_1970",
+      "name": "Dodge Super Bee 1970",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7197/7197728.6740cadb0ab1a.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-23T09:32:07.151Z"
+    },
+    "denza-z-racing-2027": {
+      "slug": "denza-z-racing-2027",
+      "url": "https://3ddd.ru/3dmodels/show/denza-z-racing-2027",
+      "name": "Denza Z Racing 2027",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9467/9467246.6b2b44ca2098f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-23T09:32:07.151Z"
+    },
+    "chevrolet-bolt-euv-2022": {
+      "slug": "chevrolet-bolt-euv-2022",
+      "url": "https://3ddd.ru/3dmodels/show/chevrolet-bolt-euv-2022",
+      "name": "Chevrolet Bolt EUV 2022",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9466/9466355.6b2adf89b28eb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-23T09:32:07.151Z"
     }
   },
   "sampledToday": 5
