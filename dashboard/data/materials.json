@@ -2,13 +2,14 @@
   "id": "materials",
   "name": "Материалы",
   "icon": "🎨",
-  "updatedAt": "2026-12-23T09:32:43.216Z",
-  "totalModels": 289,
-  "totalWithFavorites": 13,
+  "updatedAt": "2026-12-25T09:52:19.219Z",
+  "totalModels": 311,
+  "totalWithFavorites": 14,
   "topByFavorites": [
     "ribbed_glass_set_1_riflenoe_steklo",
     "plitka_medina_kerama_maratstsi",
     "seamless-wood-materials-02-exotica-02",
+    "plitka_akva_alta_ot_kerama_marazzi",
     "metlakhskaia-plitka-petergof-oktagon",
     "41zero42_nok_fullcollections",
     "kollektsiia-plitki-mazhorel-ot-kerama-marazzi",
@@ -24,8 +25,8 @@
     "material-tile": {
       "id": "material-tile",
       "name": "Кафель, плитка",
-      "totalFavorites": 1519,
-      "modelCount": 133,
+      "totalFavorites": 1859,
+      "modelCount": 149,
       "topFavorites": 344,
       "topSlug": "plitka_medina_kerama_maratstsi"
     },
@@ -33,23 +34,23 @@
       "id": "material-wood",
       "name": "Дерево",
       "totalFavorites": 586,
-      "modelCount": 34,
+      "modelCount": 35,
       "topFavorites": 332,
       "topSlug": "seamless-wood-materials-02-exotica-02"
     },
     "material-metal": {
       "id": "material-metal",
       "name": "Металл",
-      "totalFavorites": 117,
-      "modelCount": 37,
-      "topFavorites": 117,
+      "totalFavorites": 118,
+      "modelCount": 39,
+      "topFavorites": 118,
       "topSlug": "brushed-metal-materials-01"
     },
     "material-stone": {
       "id": "material-stone",
       "name": "Камень",
       "totalFavorites": 18,
-      "modelCount": 69,
+      "modelCount": 71,
       "topFavorites": 18,
       "topSlug": "decorative-plaster-134-mikrotsement"
     },
@@ -74,6 +75,14 @@
       "name": "Жидкости",
       "totalFavorites": 0,
       "modelCount": 2,
+      "topFavorites": 0,
+      "topSlug": null
+    },
+    "material-leather": {
+      "id": "material-leather",
+      "name": "Кожа",
+      "totalFavorites": 0,
+      "modelCount": 1,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -214,8 +223,8 @@
       "subcat": "material-tile",
       "subcatName": "Кафель, плитка",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
-      "favorites": 234,
-      "scannedAt": "2026-12-20T09:01:18.984Z",
+      "favorites": 235,
+      "scannedAt": "2026-12-25T09:52:19.219Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:58.141Z",
@@ -232,6 +241,10 @@
         {
           "date": "2026-12-20T09:01:18.984Z",
           "value": 234
+        },
+        {
+          "date": "2026-12-25T09:52:19.219Z",
+          "value": 235
         }
       ]
     },
@@ -246,8 +259,8 @@
       "subcat": "material-tile",
       "subcatName": "Кафель, плитка",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
-      "favorites": 290,
-      "scannedAt": "2026-12-23T09:32:31.075Z",
+      "favorites": 292,
+      "scannedAt": "2026-12-25T09:52:07.322Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:01.153Z",
@@ -276,6 +289,10 @@
         {
           "date": "2026-12-23T09:32:31.075Z",
           "value": 290
+        },
+        {
+          "date": "2026-12-25T09:52:07.322Z",
+          "value": 292
         }
       ]
     },
@@ -290,8 +307,8 @@
       "subcat": "material-metal",
       "subcatName": "Металл",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
-      "favorites": 117,
-      "scannedAt": "2026-12-23T09:32:43.216Z",
+      "favorites": 118,
+      "scannedAt": "2026-12-25T09:52:10.390Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:36:39.504Z",
@@ -308,6 +325,10 @@
         {
           "date": "2026-12-23T09:32:43.216Z",
           "value": 117
+        },
+        {
+          "date": "2026-12-25T09:52:10.390Z",
+          "value": 118
         }
       ]
     },
@@ -398,12 +419,16 @@
       "subcat": "material-tile",
       "subcatName": "Кафель, плитка",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
-      "favorites": 129,
-      "scannedAt": "2026-12-20T09:01:16.116Z",
+      "favorites": 136,
+      "scannedAt": "2026-12-25T09:52:13.284Z",
       "favoritesHistory": [
         {
           "date": "2026-12-20T09:01:16.116Z",
           "value": 129
+        },
+        {
+          "date": "2026-12-25T09:52:13.284Z",
+          "value": 136
         }
       ]
     },
@@ -477,7 +502,15 @@
       "isFree": false,
       "subcat": "material-tile",
       "subcatName": "Кафель, плитка",
-      "firstSeenAt": "2026-12-14T11:09:45.898Z"
+      "firstSeenAt": "2026-12-14T11:09:45.898Z",
+      "favorites": 330,
+      "scannedAt": "2026-12-25T09:52:16.341Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-25T09:52:16.341Z",
+          "value": 330
+        }
+      ]
     },
     "plitka-vanitas-arcus": {
       "slug": "plitka-vanitas-arcus",
@@ -3778,6 +3811,270 @@
       "subcat": "material-wood",
       "subcatName": "Дерево",
       "firstSeenAt": "2026-12-23T09:32:28.376Z"
+    },
+    "marble_set_seamless_13": {
+      "slug": "marble_set_seamless_13",
+      "url": "https://3ddd.ru/3dmodels/show/marble_set_seamless_13",
+      "name": "Marble set (seamless) | 13",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5864/5864181.654fdb07ca9f7.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "mosaic_set": {
+      "slug": "mosaic_set",
+      "url": "https://3ddd.ru/3dmodels/show/mosaic_set",
+      "name": "Mosaic set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6008/6008586.65846498d5df1.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "keramogranit_wow_tesserae_play": {
+      "slug": "keramogranit_wow_tesserae_play",
+      "url": "https://3ddd.ru/3dmodels/show/keramogranit_wow_tesserae_play",
+      "name": "Керамогранит Wow Tesserae Play",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6748/6748496.668bfff152a6b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "metallicheskii_perforirovannyi_riflenyi_list_reshetka_ograzhdenie_metallicheskaia_setka_rabitsa_karkas": {
+      "slug": "metallicheskii_perforirovannyi_riflenyi_list_reshetka_ograzhdenie_metallicheskaia_setka_rabitsa_karkas",
+      "url": "https://3ddd.ru/3dmodels/show/metallicheskii_perforirovannyi_riflenyi_list_reshetka_ograzhdenie_metallicheskaia_setka_rabitsa_karkas",
+      "name": "Металлический перфорированный рифленый лист решетка ограждение металлическая сетка-рабица каркас",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7282/7282219.676ada2354c8b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "cherepitsa-slanets-1": {
+      "slug": "cherepitsa-slanets-1",
+      "url": "https://3ddd.ru/3dmodels/show/cherepitsa-slanets-1",
+      "name": "Черепица Сланец",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8333/8333965.6943335c69af8.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "plitka_arabeski_maiolika": {
+      "slug": "plitka_arabeski_maiolika",
+      "url": "https://3ddd.ru/3dmodels/show/plitka_arabeski_maiolika",
+      "name": "Плитка  АРАБЕСКИ МАЙОЛИКА",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6098/6098786.65aa49307cbec.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "fine-grain-leather-set": {
+      "slug": "fine-grain-leather-set",
+      "url": "https://3ddd.ru/3dmodels/show/fine-grain-leather-set",
+      "name": "Fine Grain Leather Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9463/9463456.6b2a3d91dbc7f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-leather",
+      "subcatName": "Кожа",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "natural-oak-2": {
+      "slug": "natural-oak-2",
+      "url": "https://3ddd.ru/3dmodels/show/natural-oak-2",
+      "name": "Natural Oak",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9467/9467239.6b2b3ef150e85.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "mozaika-loshad-2": {
+      "slug": "mozaika-loshad-2",
+      "url": "https://3ddd.ru/3dmodels/show/mozaika-loshad-2",
+      "name": "Мозайка Лошадь 2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9465/9465177.6b2a9f836d76c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "old-copper-material-set": {
+      "slug": "old-copper-material-set",
+      "url": "https://3ddd.ru/3dmodels/show/old-copper-material-set",
+      "name": "Old Copper Material Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9461/9461968.6b29f680f081c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "grey-cartago-natural-stone-floor-material-herringbone-pattern": {
+      "slug": "grey-cartago-natural-stone-floor-material-herringbone-pattern",
+      "url": "https://3ddd.ru/3dmodels/show/grey-cartago-natural-stone-floor-material-herringbone-pattern",
+      "name": "Grey Cartago Natural Stone Floor Material – Herringbone Pattern",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9465/9465225.6b2aa1f866068.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "mozaika-loshad-3": {
+      "slug": "mozaika-loshad-3",
+      "url": "https://3ddd.ru/3dmodels/show/mozaika-loshad-3",
+      "name": "Мозаика Лошадь 3",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9465/9465793.6b2aba4156adc.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "keramogranit-s-melkim-graficheskim-ornamentom": {
+      "slug": "keramogranit-s-melkim-graficheskim-ornamentom",
+      "url": "https://3ddd.ru/3dmodels/show/keramogranit-s-melkim-graficheskim-ornamentom",
+      "name": "Керамогранит с мелким графическим орнаментом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9465/9465603.6b2aae8a5b332.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "tsvetnaia-kvadratnaia-plitka-s-glubokoi-glazuriu": {
+      "slug": "tsvetnaia-kvadratnaia-plitka-s-glubokoi-glazuriu",
+      "url": "https://3ddd.ru/3dmodels/show/tsvetnaia-kvadratnaia-plitka-s-glubokoi-glazuriu",
+      "name": "Цветная квадратная плитка с глубокой глазурью",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9465/9465498.6b2aac25ac582.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "ovalnaia-keramicheskaia-plitka-s-tsvetnoi-glazuriu": {
+      "slug": "ovalnaia-keramicheskaia-plitka-s-tsvetnoi-glazuriu",
+      "url": "https://3ddd.ru/3dmodels/show/ovalnaia-keramicheskaia-plitka-s-tsvetnoi-glazuriu",
+      "name": "Овальная керамическая плитка с цветной глазурью",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9465/9465645.6b2ab0730303f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "keramicheskaia-plitka-s-miagkoi-ruchnoi-glazuriu": {
+      "slug": "keramicheskaia-plitka-s-miagkoi-ruchnoi-glazuriu",
+      "url": "https://3ddd.ru/3dmodels/show/keramicheskaia-plitka-s-miagkoi-ruchnoi-glazuriu",
+      "name": "Керамическая плитка с мягкой ручной глазурью",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9461/9461961.6b29f58e41d4a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "matovaia-plitka-s-mineralnymi-ottenkami-tsementa": {
+      "slug": "matovaia-plitka-s-mineralnymi-ottenkami-tsementa",
+      "url": "https://3ddd.ru/3dmodels/show/matovaia-plitka-s-mineralnymi-ottenkami-tsementa",
+      "name": "Матовая плитка с минеральными оттенками цемента",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9463/9463669.6b2a420136cbc.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "uzkaia-keramicheskaia-plitka-s-satinovoi-poverkhnostiu": {
+      "slug": "uzkaia-keramicheskaia-plitka-s-satinovoi-poverkhnostiu",
+      "url": "https://3ddd.ru/3dmodels/show/uzkaia-keramicheskaia-plitka-s-satinovoi-poverkhnostiu",
+      "name": "Узкая керамическая плитка с сатиновой поверхностью",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9463/9463648.6b2a413ade6b3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "kvadratnaia-glazurovannaia-plitka-s-zhivoi-poverkhnostiu": {
+      "slug": "kvadratnaia-glazurovannaia-plitka-s-zhivoi-poverkhnostiu",
+      "url": "https://3ddd.ru/3dmodels/show/kvadratnaia-glazurovannaia-plitka-s-zhivoi-poverkhnostiu",
+      "name": "Квадратная глазурованная плитка с живой поверхностью",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9461/9461888.6b29f3331d592.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "uzkaia-matovaia-plitka-s-miagkim-satinovym-blikom": {
+      "slug": "uzkaia-matovaia-plitka-s-miagkim-satinovym-blikom",
+      "url": "https://3ddd.ru/3dmodels/show/uzkaia-matovaia-plitka-s-miagkim-satinovym-blikom",
+      "name": "Узкая матовая плитка с мягким сатиновым бликом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9462/9462017.6b29f9d629db4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "matovaia-plitka-s-geometricheskim-risunkom": {
+      "slug": "matovaia-plitka-s-geometricheskim-risunkom",
+      "url": "https://3ddd.ru/3dmodels/show/matovaia-plitka-s-geometricheskim-risunkom",
+      "name": "Матовая плитка с геометрическим рисунком",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9461/9461989.6b29f79e3369a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
+    },
+    "gliantsevaia-plitka-s-neodnorodnoi-glazuriu": {
+      "slug": "gliantsevaia-plitka-s-neodnorodnoi-glazuriu",
+      "url": "https://3ddd.ru/3dmodels/show/gliantsevaia-plitka-s-neodnorodnoi-glazuriu",
+      "name": "Глянцевая плитка с неоднородной глазурью",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9461/9461947.6b29f517d1382.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-25T09:52:04.422Z"
     }
   },
   "sampledToday": 5

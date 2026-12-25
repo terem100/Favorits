@@ -2,10 +2,11 @@
   "id": "furniture",
   "name": "Мебель",
   "icon": "🛋️",
-  "updatedAt": "2026-12-23T09:29:09.494Z",
-  "totalModels": 603,
-  "totalWithFavorites": 14,
+  "updatedAt": "2026-12-25T09:48:26.970Z",
+  "totalModels": 676,
+  "totalWithFavorites": 16,
   "topByFavorites": [
+    "garderobnaia_28",
     "garderobnaia-1",
     "garderobnaia-sistema-rimadesio-dress-bold-2",
     "furniture-for-the-hallway-jt-1047",
@@ -19,30 +20,31 @@
     "puf-vils",
     "krenston-tumbochka-divan-ru",
     "puf-povorotnyi-vils-divan-ru",
-    "modern-double-bed-150"
+    "modern-double-bed-150",
+    "roli-kreslo-shenill-ot-divan-ru"
   ],
   "subcatStats": {
     "sideboards-and-chests-of-drawers": {
       "id": "sideboards-and-chests-of-drawers",
       "name": "Тумбы, комоды",
       "totalFavorites": 30,
-      "modelCount": 30,
+      "modelCount": 35,
       "topFavorites": 30,
       "topSlug": "krenston-tumbochka-divan-ru"
     },
     "wardrobes-and-display-cabinets": {
       "id": "wardrobes-and-display-cabinets",
       "name": "Шкафы",
-      "totalFavorites": 1146,
-      "modelCount": 41,
-      "topFavorites": 597,
-      "topSlug": "garderobnaia-1"
+      "totalFavorites": 2062,
+      "modelCount": 42,
+      "topFavorites": 916,
+      "topSlug": "garderobnaia_28"
     },
     "armchairs": {
       "id": "armchairs",
       "name": "Кресла",
-      "totalFavorites": 116,
-      "modelCount": 94,
+      "totalFavorites": 127,
+      "modelCount": 107,
       "topFavorites": 116,
       "topSlug": "maison-pierre-favresse-collection-butterfly-armchair"
     },
@@ -50,7 +52,7 @@
       "id": "miscellaneous-soft-seating",
       "name": "Другая мягкая мебель",
       "totalFavorites": 69,
-      "modelCount": 46,
+      "modelCount": 55,
       "topFavorites": 39,
       "topSlug": "puf-vils"
     },
@@ -65,24 +67,24 @@
     "hallway-furniture": {
       "id": "hallway-furniture",
       "name": "Прихожая",
-      "totalFavorites": 291,
+      "totalFavorites": 294,
       "modelCount": 9,
-      "topFavorites": 291,
+      "topFavorites": 294,
       "topSlug": "furniture-for-the-hallway-jt-1047"
     },
     "tv-walls": {
       "id": "tv-walls",
       "name": "ТВ стенка",
       "totalFavorites": 82,
-      "modelCount": 12,
+      "modelCount": 13,
       "topFavorites": 82,
       "topSlug": "modern-curved-tv-wall-with-bioethanol-fireplace"
     },
     "beds": {
       "id": "beds",
       "name": "Кровати",
-      "totalFavorites": 416,
-      "modelCount": 55,
+      "totalFavorites": 433,
+      "modelCount": 60,
       "topFavorites": 195,
       "topSlug": "postelnoe-bele-186"
     },
@@ -90,7 +92,7 @@
       "id": "tables-and-chairs",
       "name": "Стол + стул",
       "totalFavorites": 0,
-      "modelCount": 8,
+      "modelCount": 10,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -98,7 +100,7 @@
       "id": "tables",
       "name": "Столы",
       "totalFavorites": 0,
-      "modelCount": 63,
+      "modelCount": 72,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -106,7 +108,7 @@
       "id": "sofas",
       "name": "Диваны",
       "totalFavorites": 115,
-      "modelCount": 52,
+      "modelCount": 64,
       "topFavorites": 115,
       "topSlug": "uglovoi-divan-krovat-komo"
     },
@@ -114,7 +116,7 @@
       "id": "office-furniture",
       "name": "Офисная мебель",
       "totalFavorites": 0,
-      "modelCount": 45,
+      "modelCount": 48,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -122,7 +124,7 @@
       "id": "racks",
       "name": "Стеллаж",
       "totalFavorites": 0,
-      "modelCount": 16,
+      "modelCount": 18,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -138,7 +140,7 @@
       "id": "chairs",
       "name": "Стулья",
       "totalFavorites": 0,
-      "modelCount": 95,
+      "modelCount": 104,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -154,7 +156,7 @@
       "id": "dressing-tables",
       "name": "Туалетный столик",
       "totalFavorites": 0,
-      "modelCount": 2,
+      "modelCount": 4,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -371,8 +373,8 @@
       "subcat": "hallway-furniture",
       "subcatName": "Прихожая",
       "firstSeenAt": "2026-12-14T11:05:43.719Z",
-      "favorites": 291,
-      "scannedAt": "2026-12-20T08:57:33.387Z",
+      "favorites": 294,
+      "scannedAt": "2026-12-25T09:48:26.969Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:32:33.811Z",
@@ -385,6 +387,10 @@
         {
           "date": "2026-12-20T08:57:33.387Z",
           "value": 291
+        },
+        {
+          "date": "2026-12-25T09:48:26.969Z",
+          "value": 294
         }
       ]
     },
@@ -475,12 +481,16 @@
       "subcat": "beds",
       "subcatName": "Кровати",
       "firstSeenAt": "2026-12-14T11:05:43.719Z",
-      "favorites": 135,
-      "scannedAt": "2026-12-20T08:57:30.551Z",
+      "favorites": 152,
+      "scannedAt": "2026-12-25T09:48:19.338Z",
       "favoritesHistory": [
         {
           "date": "2026-12-20T08:57:30.551Z",
           "value": 135
+        },
+        {
+          "date": "2026-12-25T09:48:19.338Z",
+          "value": 152
         }
       ]
     },
@@ -554,7 +564,15 @@
       "isFree": false,
       "subcat": "wardrobes-and-display-cabinets",
       "subcatName": "Шкафы",
-      "firstSeenAt": "2026-12-14T11:05:43.719Z"
+      "firstSeenAt": "2026-12-14T11:05:43.719Z",
+      "favorites": 916,
+      "scannedAt": "2026-12-25T09:48:22.238Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-25T09:48:22.238Z",
+          "value": 916
+        }
+      ]
     },
     "ferrara-stul-i-obedennyi-stol-torstena": {
       "slug": "ferrara-stul-i-obedennyi-stol-torstena",
@@ -1894,7 +1912,15 @@
       "isFree": false,
       "subcat": "armchairs",
       "subcatName": "Кресла",
-      "firstSeenAt": "2026-12-15T22:32:20.895Z"
+      "firstSeenAt": "2026-12-15T22:32:20.895Z",
+      "favorites": 11,
+      "scannedAt": "2026-12-25T09:48:16.465Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-25T09:48:16.465Z",
+          "value": 11
+        }
+      ]
     },
     "nabor_mebeli_v_prikhozhuiu_4_modulnaia_sovremennaia_kompozitsiia": {
       "slug": "nabor_mebeli_v_prikhozhuiu_4_modulnaia_sovremennaia_kompozitsiia",
@@ -7631,7 +7657,883 @@
       "subcat": "tables",
       "subcatName": "Столы",
       "firstSeenAt": "2026-12-23T09:28:55.723Z"
+    },
+    "pompon-side-table-by-marbera": {
+      "slug": "pompon-side-table-by-marbera",
+      "url": "https://3ddd.ru/3dmodels/show/pompon-side-table-by-marbera",
+      "name": "Pompon Side Table by Marbera",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8905/8905058.6a3a933339e65.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sideboards-and-chests-of-drawers",
+      "subcatName": "Тумбы, комоды",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "stellazh-s-dekorom-mid-century-usm-x-symbol-collection-10": {
+      "slug": "stellazh-s-dekorom-mid-century-usm-x-symbol-collection-10",
+      "url": "https://3ddd.ru/3dmodels/show/stellazh-s-dekorom-mid-century-usm-x-symbol-collection-10",
+      "name": "Стеллаж с декором mid century USM x Symbol Collection 10",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9105/9105262.6a931a3b9d645.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "racks",
+      "subcatName": "Стеллаж",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "kairo-2-divan-ru": {
+      "slug": "kairo-2-divan-ru",
+      "url": "https://3ddd.ru/3dmodels/show/kairo-2-divan-ru",
+      "name": "Кайро-2 Divan.ru",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9339/9339595.6af897e8c9391.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tables",
+      "subcatName": "Столы",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "tumba-prikrovatnaia-greina-divan-ru": {
+      "slug": "tumba-prikrovatnaia-greina-divan-ru",
+      "url": "https://3ddd.ru/3dmodels/show/tumba-prikrovatnaia-greina-divan-ru",
+      "name": "Тумба прикроватная Грейна divan.ru",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9314/9314639.6aedaaa1f28c4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sideboards-and-chests-of-drawers",
+      "subcatName": "Тумбы, комоды",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "soho-dining-chair": {
+      "slug": "soho-dining-chair",
+      "url": "https://3ddd.ru/3dmodels/show/soho-dining-chair",
+      "name": "Soho Dining Chair",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9414/9414462.6b1989726be66.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "chairs",
+      "subcatName": "Стулья",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "vest-tv-tumba-1": {
+      "slug": "vest-tv-tumba-1",
+      "url": "https://3ddd.ru/3dmodels/show/vest-tv-tumba-1",
+      "name": "Вест ТВ-тумба",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8696/8696738.69e0fc3e55f14.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sideboards-and-chests-of-drawers",
+      "subcatName": "Тумбы, комоды",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "marais-bench-1": {
+      "slug": "marais-bench-1",
+      "url": "https://3ddd.ru/3dmodels/show/marais-bench-1",
+      "name": "Marais Bench",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9196/9196964.6abb80e43164a.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-soft-seating",
+      "subcatName": "Другая мягкая мебель",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "kreslo-biart": {
+      "slug": "kreslo-biart",
+      "url": "https://3ddd.ru/3dmodels/show/kreslo-biart",
+      "name": "Кресло Biart",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8932/8932275.6a466cffb68ff.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "armchairs",
+      "subcatName": "Кресла",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "wardrobe-33-2": {
+      "slug": "wardrobe-33-2",
+      "url": "https://3ddd.ru/3dmodels/show/wardrobe-33-2",
+      "name": "Wardrobe 33",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9106/9106045.6a93ce5bd6d65.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wardrobes-and-display-cabinets",
+      "subcatName": "Шкафы",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "skdesign-jarvis-sofy-modular-corner-sofa-3": {
+      "slug": "skdesign-jarvis-sofy-modular-corner-sofa-3",
+      "url": "https://3ddd.ru/3dmodels/show/skdesign-jarvis-sofy-modular-corner-sofa-3",
+      "name": "SKdesign Jarvis Sofy Modular Corner Sofa 3",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9147/9147189.6aa6bab931b7a.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sofas",
+      "subcatName": "Диваны",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "kreslo-oslo-g": {
+      "slug": "kreslo-oslo-g",
+      "url": "https://3ddd.ru/3dmodels/show/kreslo-oslo-g",
+      "name": "Кресло Осло G",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9338/9338956.6af84d54bdc01.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "office-furniture",
+      "subcatName": "Офисная мебель",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "bookcase-shelf-library-14": {
+      "slug": "bookcase-shelf-library-14",
+      "url": "https://3ddd.ru/3dmodels/show/bookcase-shelf-library-14",
+      "name": "Bookcase Shelf - Library 14",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9106/9106858.6a941df56c15f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "racks",
+      "subcatName": "Стеллаж",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "askona-kompiuternoe-kreslo-lumo": {
+      "slug": "askona-kompiuternoe-kreslo-lumo",
+      "url": "https://3ddd.ru/3dmodels/show/askona-kompiuternoe-kreslo-lumo",
+      "name": "Аскона компьютерное кресло Lumo",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9255/9255781.6ad4a1a6c30c8.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "office-furniture",
+      "subcatName": "Офисная мебель",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "oak-and-cane-folding-chair": {
+      "slug": "oak-and-cane-folding-chair",
+      "url": "https://3ddd.ru/3dmodels/show/oak-and-cane-folding-chair",
+      "name": "Oak and Cane Folding Chair",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464812.6b2a84bbc3a20.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "armchairs",
+      "subcatName": "Кресла",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "astrid-fringe-pouf": {
+      "slug": "astrid-fringe-pouf",
+      "url": "https://3ddd.ru/3dmodels/show/astrid-fringe-pouf",
+      "name": "Astrid Fringe pouf",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474377.6b2da245866b0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-soft-seating",
+      "subcatName": "Другая мягкая мебель",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "kreslo-elas-ot-minotti": {
+      "slug": "kreslo-elas-ot-minotti",
+      "url": "https://3ddd.ru/3dmodels/show/kreslo-elas-ot-minotti",
+      "name": "Кресло Elas от Minotti",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470913.6b2c2feedd0c6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "armchairs",
+      "subcatName": "Кресла",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "fastlove-sofa-by-arkepito": {
+      "slug": "fastlove-sofa-by-arkepito",
+      "url": "https://3ddd.ru/3dmodels/show/fastlove-sofa-by-arkepito",
+      "name": "Fastlove Sofa by Arkepito",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9469/9469979.6b2bf75d829a9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sofas",
+      "subcatName": "Диваны",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "tarifa-linen-sofa": {
+      "slug": "tarifa-linen-sofa",
+      "url": "https://3ddd.ru/3dmodels/show/tarifa-linen-sofa",
+      "name": "Tarifa Linen Sofa",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9469/9469871.6b2bedd33edcb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sofas",
+      "subcatName": "Диваны",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "toscane-leather-stool": {
+      "slug": "toscane-leather-stool",
+      "url": "https://3ddd.ru/3dmodels/show/toscane-leather-stool",
+      "name": "Toscane Leather Stool",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472964.6b2d1c3a523ce.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "chairs",
+      "subcatName": "Стулья",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "musa-sideboard-by-bontempi-1": {
+      "slug": "musa-sideboard-by-bontempi-1",
+      "url": "https://3ddd.ru/3dmodels/show/musa-sideboard-by-bontempi-1",
+      "name": "Musa Sideboard by Bontempi",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9469/9469210.6b2bd0fe3927f.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sideboards-and-chests-of-drawers",
+      "subcatName": "Тумбы, комоды",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "furniture-composition-1255": {
+      "slug": "furniture-composition-1255",
+      "url": "https://3ddd.ru/3dmodels/show/furniture-composition-1255",
+      "name": "Furniture Composition 1255",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9467/9467374.6b2b5cab9fab7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "dressing-tables",
+      "subcatName": "Туалетный столик",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "soren-organic-boucle-sofa": {
+      "slug": "soren-organic-boucle-sofa",
+      "url": "https://3ddd.ru/3dmodels/show/soren-organic-boucle-sofa",
+      "name": "SOREN Organic Bouclé Sofa",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9467/9467284.6b2b49482c895.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sofas",
+      "subcatName": "Диваны",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "breslin-dining-chair-1": {
+      "slug": "breslin-dining-chair-1",
+      "url": "https://3ddd.ru/3dmodels/show/breslin-dining-chair-1",
+      "name": "Breslin dining chair",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9468/9468373.6b2baf614c02a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "chairs",
+      "subcatName": "Стулья",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "pouf-erkki-2": {
+      "slug": "pouf-erkki-2",
+      "url": "https://3ddd.ru/3dmodels/show/pouf-erkki-2",
+      "name": "Pouf Erkki 2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9468/9468280.6b2ba98f08458.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-soft-seating",
+      "subcatName": "Другая мягкая мебель",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "hamilton-office-chair-boconcep": {
+      "slug": "hamilton-office-chair-boconcep",
+      "url": "https://3ddd.ru/3dmodels/show/hamilton-office-chair-boconcep",
+      "name": "Hamilton office chair boconcep",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471083.6b2c442a3553e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "chairs",
+      "subcatName": "Стулья",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "astrid-fringe-stool-6": {
+      "slug": "astrid-fringe-stool-6",
+      "url": "https://3ddd.ru/3dmodels/show/astrid-fringe-stool-6",
+      "name": "Astrid Fringe Stool",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470034.6b2bfa8fa6963.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-soft-seating",
+      "subcatName": "Другая мягкая мебель",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "krovat-opus-ot-badesign-ru": {
+      "slug": "krovat-opus-ot-badesign-ru",
+      "url": "https://3ddd.ru/3dmodels/show/krovat-opus-ot-badesign-ru",
+      "name": "Кровать Опус от Badesign.ru",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9467/9467449.6b2b6385aac32.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "beds",
+      "subcatName": "Кровати",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "savonarola-stool": {
+      "slug": "savonarola-stool",
+      "url": "https://3ddd.ru/3dmodels/show/savonarola-stool",
+      "name": "Savonarola Stool",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471277.6b2c68f860432.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "chairs",
+      "subcatName": "Стулья",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "pletionoe-kreslo-duga": {
+      "slug": "pletionoe-kreslo-duga",
+      "url": "https://3ddd.ru/3dmodels/show/pletionoe-kreslo-duga",
+      "name": "Плетёное кресло «Дуга»",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9461/9461399.6b299f5b08d37.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "armchairs",
+      "subcatName": "Кресла",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "fringe-ottoman": {
+      "slug": "fringe-ottoman",
+      "url": "https://3ddd.ru/3dmodels/show/fringe-ottoman",
+      "name": "Fringe Ottoman",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9459/9459130.6b29452d60a05.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-soft-seating",
+      "subcatName": "Другая мягкая мебель",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "baxter-ginevra-sofa": {
+      "slug": "baxter-ginevra-sofa",
+      "url": "https://3ddd.ru/3dmodels/show/baxter-ginevra-sofa",
+      "name": "Baxter Ginevra Sofa",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9456/9456906.6b28ee837a42c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sofas",
+      "subcatName": "Диваны",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "hayce-nave-2-seat-sofa": {
+      "slug": "hayce-nave-2-seat-sofa",
+      "url": "https://3ddd.ru/3dmodels/show/hayce-nave-2-seat-sofa",
+      "name": "Hayce Nave 2 Seat Sofa",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9465/9465162.6b2a9deda60bf.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sofas",
+      "subcatName": "Диваны",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "daybed-dango-sofa": {
+      "slug": "daybed-dango-sofa",
+      "url": "https://3ddd.ru/3dmodels/show/daybed-dango-sofa",
+      "name": "Daybed Dango sofa",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9463/9463716.6b2a451c56d44.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sofas",
+      "subcatName": "Диваны",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "office-set-001-vray": {
+      "slug": "office-set-001-vray",
+      "url": "https://3ddd.ru/3dmodels/show/office-set-001-vray",
+      "name": "office set 001 vray",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9465/9465834.6b2abd85ec430.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "office-furniture",
+      "subcatName": "Офисная мебель",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "arcata-cabinet": {
+      "slug": "arcata-cabinet",
+      "url": "https://3ddd.ru/3dmodels/show/arcata-cabinet",
+      "name": "Arcata Cabinet",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9465/9465813.6b2abb3748fa8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sideboards-and-chests-of-drawers",
+      "subcatName": "Тумбы, комоды",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "lambert-bed-by-cazarina-modern-double-upholstered-bed-3": {
+      "slug": "lambert-bed-by-cazarina-modern-double-upholstered-bed-3",
+      "url": "https://3ddd.ru/3dmodels/show/lambert-bed-by-cazarina-modern-double-upholstered-bed-3",
+      "name": "lambert bed by cazarina modern double upholstered bed",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9452/9452029.6b278072d379c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "beds",
+      "subcatName": "Кровати",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "lara-fabric-armchair": {
+      "slug": "lara-fabric-armchair",
+      "url": "https://3ddd.ru/3dmodels/show/lara-fabric-armchair",
+      "name": "LARA Fabric armchair",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464693.6b2a7d3eb21c5.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "armchairs",
+      "subcatName": "Кресла",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "kreslo-ia-ne-minimalist-2": {
+      "slug": "kreslo-ia-ne-minimalist-2",
+      "url": "https://3ddd.ru/3dmodels/show/kreslo-ia-ne-minimalist-2",
+      "name": "Кресло Я не минималист",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474076.6b2d7ebe92fa8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "armchairs",
+      "subcatName": "Кресла",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "stul-flora": {
+      "slug": "stul-flora",
+      "url": "https://3ddd.ru/3dmodels/show/stul-flora",
+      "name": "Стул Flora",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474152.6b2d821c42845.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "armchairs",
+      "subcatName": "Кресла",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "kreslo-emmi-ot-minotti": {
+      "slug": "kreslo-emmi-ot-minotti",
+      "url": "https://3ddd.ru/3dmodels/show/kreslo-emmi-ot-minotti",
+      "name": "Кресло Emmi от Minotti",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474161.6b2d8284c2a2e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "armchairs",
+      "subcatName": "Кресла",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "abelson-dining-armchair": {
+      "slug": "abelson-dining-armchair",
+      "url": "https://3ddd.ru/3dmodels/show/abelson-dining-armchair",
+      "name": "Abelson Dining Armchair",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474040.6b2d7a918c517.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "chairs",
+      "subcatName": "Стулья",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "bombola-round-coffee-table": {
+      "slug": "bombola-round-coffee-table",
+      "url": "https://3ddd.ru/3dmodels/show/bombola-round-coffee-table",
+      "name": "Bombola Round Coffee Table",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473984.6b2d72c558438.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tables",
+      "subcatName": "Столы",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "wedge-round-side-table": {
+      "slug": "wedge-round-side-table",
+      "url": "https://3ddd.ru/3dmodels/show/wedge-round-side-table",
+      "name": "Wedge Round Side Table",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473955.6b2d704e27a44.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tables",
+      "subcatName": "Столы",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "pristavnoi-stolik-leitmotiv": {
+      "slug": "pristavnoi-stolik-leitmotiv",
+      "url": "https://3ddd.ru/3dmodels/show/pristavnoi-stolik-leitmotiv",
+      "name": "Приставной столик Leitmotiv",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473802.6b2d5e2b4e5dd.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tables",
+      "subcatName": "Столы",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "zhurnalnyi-stol-khalford-4": {
+      "slug": "zhurnalnyi-stol-khalford-4",
+      "url": "https://3ddd.ru/3dmodels/show/zhurnalnyi-stol-khalford-4",
+      "name": "Журнальный стол Халфорд",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474867.6b2df29b83aa6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tables",
+      "subcatName": "Столы",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "porada-bice-armchair": {
+      "slug": "porada-bice-armchair",
+      "url": "https://3ddd.ru/3dmodels/show/porada-bice-armchair",
+      "name": "Porada Bice Armchair",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474737.6b2dc6675941a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "armchairs",
+      "subcatName": "Кресла",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "postelnoe-bele-205": {
+      "slug": "postelnoe-bele-205",
+      "url": "https://3ddd.ru/3dmodels/show/postelnoe-bele-205",
+      "name": "Постельное белье 205",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475027.6b2e08debe26b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "beds",
+      "subcatName": "Кровати",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "stol-razdvizhnoi-veresk-orekh": {
+      "slug": "stol-razdvizhnoi-veresk-orekh",
+      "url": "https://3ddd.ru/3dmodels/show/stol-razdvizhnoi-veresk-orekh",
+      "name": "Стол раздвижной Вереск, орех",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472115.6b2ce33810dff.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "tables",
+      "subcatName": "Столы",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "stul-polubarnyi-rokka": {
+      "slug": "stul-polubarnyi-rokka",
+      "url": "https://3ddd.ru/3dmodels/show/stul-polubarnyi-rokka",
+      "name": "Стул полубарный РОККА",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472338.6b2cf08d71375.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "chairs",
+      "subcatName": "Стулья",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "stul-veresk-rogozhka": {
+      "slug": "stul-veresk-rogozhka",
+      "url": "https://3ddd.ru/3dmodels/show/stul-veresk-rogozhka",
+      "name": "Стул Вереск, рогожка",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472138.6b2ce485173c5.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "chairs",
+      "subcatName": "Стулья",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "stol-kofeinyi-branch-120kh60-sm-orekh": {
+      "slug": "stol-kofeinyi-branch-120kh60-sm-orekh",
+      "url": "https://3ddd.ru/3dmodels/show/stol-kofeinyi-branch-120kh60-sm-orekh",
+      "name": "Стол кофейный Бранч, 120х60 см, орех",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472100.6b2ce21f77f23.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "tables",
+      "subcatName": "Столы",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "divan-malevich-012-13": {
+      "slug": "divan-malevich-012-13",
+      "url": "https://3ddd.ru/3dmodels/show/divan-malevich-012-13",
+      "name": "Диван Малевич 012.13",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471977.6b2cddd6a0dcf.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "sofas",
+      "subcatName": "Диваны",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "divan-saliks-sl2h-2": {
+      "slug": "divan-saliks-sl2h-2",
+      "url": "https://3ddd.ru/3dmodels/show/divan-saliks-sl2h-2",
+      "name": "Диван Саликс SL2H-2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471940.6b2cd829c7cd6.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "sofas",
+      "subcatName": "Диваны",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "om-uniquely-obedennyi-stol-terekhov": {
+      "slug": "om-uniquely-obedennyi-stol-terekhov",
+      "url": "https://3ddd.ru/3dmodels/show/om-uniquely-obedennyi-stol-terekhov",
+      "name": "OM UNIQUELY — Обеденный стол Terekhov",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471883.6b2cd21e31e43.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "tables",
+      "subcatName": "Столы",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "isabella-daybed": {
+      "slug": "isabella-daybed",
+      "url": "https://3ddd.ru/3dmodels/show/isabella-daybed",
+      "name": "Isabella Daybed",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474731.6b2dc5a9f2ebe.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-soft-seating",
+      "subcatName": "Другая мягкая мебель",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "armchair-roli-ot-divan-ru": {
+      "slug": "armchair-roli-ot-divan-ru",
+      "url": "https://3ddd.ru/3dmodels/show/armchair-roli-ot-divan-ru",
+      "name": "Armchair Роли от divan.ru",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464973.6b2a903d90cdb.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "armchairs",
+      "subcatName": "Кресла",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "wendelbo-kin-2": {
+      "slug": "wendelbo-kin-2",
+      "url": "https://3ddd.ru/3dmodels/show/wendelbo-kin-2",
+      "name": "Wendelbo Kin 2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464955.6b2a8e459a89d.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tables",
+      "subcatName": "Столы",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "bombs-pouf-by-hermhaus": {
+      "slug": "bombs-pouf-by-hermhaus",
+      "url": "https://3ddd.ru/3dmodels/show/bombs-pouf-by-hermhaus",
+      "name": "BOMBS Pouf by Hermhaus",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464614.6b2a7a1b52646.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-soft-seating",
+      "subcatName": "Другая мягкая мебель",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "prikhozhaia-34": {
+      "slug": "prikhozhaia-34",
+      "url": "https://3ddd.ru/3dmodels/show/prikhozhaia-34",
+      "name": "Прихожая 34",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472692.6b2d0d0b9394a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "dressing-tables",
+      "subcatName": "Туалетный столик",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "vibes": {
+      "slug": "vibes",
+      "url": "https://3ddd.ru/3dmodels/show/vibes",
+      "name": "VIBES",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464248.6b2a5ffe46da8.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-soft-seating",
+      "subcatName": "Другая мягкая мебель",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "norr11-tribal-corner-sofa-setup-5": {
+      "slug": "norr11-tribal-corner-sofa-setup-5",
+      "url": "https://3ddd.ru/3dmodels/show/norr11-tribal-corner-sofa-setup-5",
+      "name": "NORR11 Tribal Corner Sofa Setup 5",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464159.6b2a5e0695955.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sofas",
+      "subcatName": "Диваны",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "norr11-tribal-sofa-setup-2": {
+      "slug": "norr11-tribal-sofa-setup-2",
+      "url": "https://3ddd.ru/3dmodels/show/norr11-tribal-sofa-setup-2",
+      "name": "NORR11 Tribal Sofa Setup 2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464086.6b2a5c3f4b892.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sofas",
+      "subcatName": "Диваны",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "modern-upholstered-chair-and-table": {
+      "slug": "modern-upholstered-chair-and-table",
+      "url": "https://3ddd.ru/3dmodels/show/modern-upholstered-chair-and-table",
+      "name": "Modern Upholstered Chair and table",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464074.6b2a5b8c973d5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tables-and-chairs",
+      "subcatName": "Стол + стул",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "lambert-bed-by-cazarina-modern-double-upholstered-bed-4": {
+      "slug": "lambert-bed-by-cazarina-modern-double-upholstered-bed-4",
+      "url": "https://3ddd.ru/3dmodels/show/lambert-bed-by-cazarina-modern-double-upholstered-bed-4",
+      "name": "Lambert bed by Cazarina Modern double Upholstered Bed",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464065.6b2a5b4f6f3e9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "beds",
+      "subcatName": "Кровати",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "modern-tv-wall-with-marble-panels-1": {
+      "slug": "modern-tv-wall-with-marble-panels-1",
+      "url": "https://3ddd.ru/3dmodels/show/modern-tv-wall-with-marble-panels-1",
+      "name": "Modern TV Wall with Marble Panels",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464028.6b2a59c0b8f0e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tv-walls",
+      "subcatName": "ТВ стенка",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "lily-armchair-by-karams": {
+      "slug": "lily-armchair-by-karams",
+      "url": "https://3ddd.ru/3dmodels/show/lily-armchair-by-karams",
+      "name": "Lily armchair by karams",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9463/9463344.6b2a39edad0ec.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "armchairs",
+      "subcatName": "Кресла",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "kreslo-utrechtl-ot-brenda-cassina": {
+      "slug": "kreslo-utrechtl-ot-brenda-cassina",
+      "url": "https://3ddd.ru/3dmodels/show/kreslo-utrechtl-ot-brenda-cassina",
+      "name": "Кресло Utrechtl От бренда Cassina",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9463/9463195.6b2a35b4392b7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "armchairs",
+      "subcatName": "Кресла",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "attimo-obedennyi-stul-casale-obedennyi-stol": {
+      "slug": "attimo-obedennyi-stul-casale-obedennyi-stol",
+      "url": "https://3ddd.ru/3dmodels/show/attimo-obedennyi-stul-casale-obedennyi-stol",
+      "name": "ATTIMO Обеденный стул. CASALE Обеденный стол",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474333.6b2d9b52c1a96.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tables-and-chairs",
+      "subcatName": "Стол + стул",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "hb-lounge-chair-1": {
+      "slug": "hb-lounge-chair-1",
+      "url": "https://3ddd.ru/3dmodels/show/hb-lounge-chair-1",
+      "name": "HB lounge chair",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471013.6b2c3a6b59ef9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "armchairs",
+      "subcatName": "Кресла",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "hayes-sofa": {
+      "slug": "hayes-sofa",
+      "url": "https://3ddd.ru/3dmodels/show/hayes-sofa",
+      "name": "Hayes Sofa",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471000.6b2c397f52926.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sofas",
+      "subcatName": "Диваны",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "krovat-forli-2": {
+      "slug": "krovat-forli-2",
+      "url": "https://3ddd.ru/3dmodels/show/krovat-forli-2",
+      "name": "Кровать Forli",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470931.6b2c3077a5a6d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "beds",
+      "subcatName": "Кровати",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "poufs-1": {
+      "slug": "poufs-1",
+      "url": "https://3ddd.ru/3dmodels/show/poufs-1",
+      "name": "Poufs",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470558.6b2c14a1cc6f3.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-soft-seating",
+      "subcatName": "Другая мягкая мебель",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
+    },
+    "alden-dining-chairs": {
+      "slug": "alden-dining-chairs",
+      "url": "https://3ddd.ru/3dmodels/show/alden-dining-chairs",
+      "name": "Alden Dining Chairs",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470483.6b2c10e1dfb98.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "chairs",
+      "subcatName": "Стулья",
+      "firstSeenAt": "2026-12-25T09:48:10.825Z"
     }
   },
-  "sampledToday": 5
+  "sampledToday": 4
 }

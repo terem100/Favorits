@@ -2,15 +2,16 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2026-12-23T09:31:17.696Z",
-  "totalModels": 272,
-  "totalWithFavorites": 16,
+  "updatedAt": "2026-12-25T09:50:45.614Z",
+  "totalModels": 285,
+  "totalWithFavorites": 17,
   "topByFavorites": [
     "playstation_5_digital_edition_1",
     "proektory-epson",
     "televizor_samsung_qled_the_frame_4k_ls03b",
     "rozetki_i_vykliuchateli_voltum_seriia_s70",
     "nabor-gladilnykh-sistem-miele-i-laurastar-smart",
+    "stiralnaia_sushilnaia_mashina_i_sushilnyi_shkaf_asko_02",
     "kotelnaia-polnyi-komplekt",
     "nabor-pylesosov-dreame",
     "stiralnaia-sushilnaia-mashina-i-sushilnyi-shkaf-miele-01",
@@ -267,8 +268,8 @@
     "household-appliances": {
       "id": "household-appliances",
       "name": "Бытовая техника",
-      "totalFavorites": 901,
-      "modelCount": 83,
+      "totalFavorites": 1118,
+      "modelCount": 88,
       "topFavorites": 242,
       "topSlug": "nabor-gladilnykh-sistem-miele-i-laurastar-smart"
     },
@@ -283,9 +284,9 @@
     "miscellaneous-technology": {
       "id": "miscellaneous-technology",
       "name": "Разное",
-      "totalFavorites": 555,
-      "modelCount": 70,
-      "topFavorites": 279,
+      "totalFavorites": 556,
+      "modelCount": 74,
+      "topFavorites": 280,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
     "pcs-and-electronics": {
@@ -300,7 +301,7 @@
       "id": "audio-tech",
       "name": "Аудиотехника",
       "totalFavorites": 0,
-      "modelCount": 19,
+      "modelCount": 23,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -1273,8 +1274,8 @@
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 279,
-      "scannedAt": "2026-12-19T08:54:20.619Z",
+      "favorites": 280,
+      "scannedAt": "2026-12-25T09:50:39.864Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:22.707Z",
@@ -1287,6 +1288,10 @@
         {
           "date": "2026-12-19T08:54:20.619Z",
           "value": 279
+        },
+        {
+          "date": "2026-12-25T09:50:39.864Z",
+          "value": 280
         }
       ]
     },
@@ -1301,8 +1306,8 @@
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 179,
-      "scannedAt": "2026-12-20T08:59:45.915Z",
+      "favorites": 178,
+      "scannedAt": "2026-12-25T09:50:36.984Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:25.687Z",
@@ -1315,6 +1320,10 @@
         {
           "date": "2026-12-20T08:59:45.915Z",
           "value": 179
+        },
+        {
+          "date": "2026-12-25T09:50:36.984Z",
+          "value": 178
         }
       ]
     },
@@ -1358,7 +1367,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 99,
-      "scannedAt": "2026-12-20T08:59:40.213Z",
+      "scannedAt": "2026-12-25T09:50:45.613Z",
       "favoritesHistory": [
         {
           "date": "2026-12-16T13:57:36.779Z",
@@ -1366,6 +1375,10 @@
         },
         {
           "date": "2026-12-20T08:59:40.213Z",
+          "value": 99
+        },
+        {
+          "date": "2026-12-25T09:50:45.613Z",
           "value": 99
         }
       ]
@@ -1522,7 +1535,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 242,
-      "scannedAt": "2026-12-23T09:31:06.612Z",
+      "scannedAt": "2026-12-25T09:50:34.084Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:54:09.094Z",
@@ -1542,6 +1555,10 @@
         },
         {
           "date": "2026-12-23T09:31:06.612Z",
+          "value": 242
+        },
+        {
+          "date": "2026-12-25T09:50:34.084Z",
           "value": 242
         }
       ]
@@ -1600,7 +1617,15 @@
       "isFree": false,
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 218,
+      "scannedAt": "2026-12-25T09:50:42.729Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-25T09:50:42.729Z",
+          "value": 218
+        }
+      ]
     },
     "nabor_domofony_ot_commax": {
       "slug": "nabor_domofony_ot_commax",
@@ -3941,6 +3966,162 @@
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-23T09:31:03.872Z"
+    },
+    "stiralnaia-i-sushilnaia-mashina-samsung-03": {
+      "slug": "stiralnaia-i-sushilnaia-mashina-samsung-03",
+      "url": "https://3ddd.ru/3dmodels/show/stiralnaia-i-sushilnaia-mashina-samsung-03",
+      "name": "Стиральная и сушильная машина Samsung 03",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8075/8075307.68d576195746a.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-25T09:50:31.167Z"
+    },
+    "akusticheskaia-sistema-tads": {
+      "slug": "akusticheskaia-sistema-tads",
+      "url": "https://3ddd.ru/3dmodels/show/akusticheskaia-sistema-tads",
+      "name": "Акустическая система TADS",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8609/8609673.69b7f0a022fc8.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-25T09:50:31.167Z"
+    },
+    "bankomat-sber-v3": {
+      "slug": "bankomat-sber-v3",
+      "url": "https://3ddd.ru/3dmodels/show/bankomat-sber-v3",
+      "name": "Банкомат Sber v3",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8692/8692527.69df51781feec.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-25T09:50:31.167Z"
+    },
+    "xiaomi_mijia_smart_clothes_dryer_pro": {
+      "slug": "xiaomi_mijia_smart_clothes_dryer_pro",
+      "url": "https://3ddd.ru/3dmodels/show/xiaomi_mijia_smart_clothes_dryer_pro",
+      "name": "Xiaomi Mijia Smart Clothes Dryer Pro",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5835/5835330.6544bf413600c.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-25T09:50:31.167Z"
+    },
+    "vstraivaemyi_robot_pylesos_dreame_x50_master": {
+      "slug": "vstraivaemyi_robot_pylesos_dreame_x50_master",
+      "url": "https://3ddd.ru/3dmodels/show/vstraivaemyi_robot_pylesos_dreame_x50_master",
+      "name": "Встраиваемый Робот-пылесос Dreame X50 Master",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7970/7970465.68a80673d85a9.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-25T09:50:31.167Z"
+    },
+    "rozetki_i_vykliuchateli_v_metallicheskom_korpuse": {
+      "slug": "rozetki_i_vykliuchateli_v_metallicheskom_korpuse",
+      "url": "https://3ddd.ru/3dmodels/show/rozetki_i_vykliuchateli_v_metallicheskom_korpuse",
+      "name": "Розетки и выключатели в металлическом корпусе",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6997/6997074.66df42b15d199.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-25T09:50:31.167Z"
+    },
+    "avtomaticheskii_tualet_petkit_pura_max": {
+      "slug": "avtomaticheskii_tualet_petkit_pura_max",
+      "url": "https://3ddd.ru/3dmodels/show/avtomaticheskii_tualet_petkit_pura_max",
+      "name": "Автоматический туалет Petkit Pura Max",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6574/6574615.664d241b089fc.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-25T09:50:31.167Z"
+    },
+    "lg-signature-collection-02": {
+      "slug": "lg-signature-collection-02",
+      "url": "https://3ddd.ru/3dmodels/show/lg-signature-collection-02",
+      "name": "LG SIGNATURE Collection 02",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9469/9469413.6b2bdabeb67b6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-25T09:50:31.167Z"
+    },
+    "proigryvatel-vinilovykh-plastinok-lsa-071si": {
+      "slug": "proigryvatel-vinilovykh-plastinok-lsa-071si",
+      "url": "https://3ddd.ru/3dmodels/show/proigryvatel-vinilovykh-plastinok-lsa-071si",
+      "name": "Проигрыватель виниловых пластинок LSA-071SI",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9469/9469515.6b2bdf0c76263.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-25T09:50:31.167Z"
+    },
+    "audio-kolonki-main-audio-seriia-ma-pt": {
+      "slug": "audio-kolonki-main-audio-seriia-ma-pt",
+      "url": "https://3ddd.ru/3dmodels/show/audio-kolonki-main-audio-seriia-ma-pt",
+      "name": "Аудио колонки Main Audio серия MA-PT",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9469/9469312.6b2bd609ca45d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-25T09:50:31.167Z"
+    },
+    "stiralnaia-mashina-delonghi-alba-la-10754-vi-sushilnaia-mashina-delonghi-dtd-8106-h-emilia": {
+      "slug": "stiralnaia-mashina-delonghi-alba-la-10754-vi-sushilnaia-mashina-delonghi-dtd-8106-h-emilia",
+      "url": "https://3ddd.ru/3dmodels/show/stiralnaia-mashina-delonghi-alba-la-10754-vi-sushilnaia-mashina-delonghi-dtd-8106-h-emilia",
+      "name": "Стиральная машина Delonghi ALBA LA 10754 VI, Сушильная машина Delonghi DTD 8106 H EMILIA",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9459/9459464.6b294cc284e55.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-25T09:50:31.167Z"
+    },
+    "audio-kolonki-main-audio": {
+      "slug": "audio-kolonki-main-audio",
+      "url": "https://3ddd.ru/3dmodels/show/audio-kolonki-main-audio",
+      "name": "Аудио колонки Main Audio",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9458/9458766.6b293e6965135.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-25T09:50:31.167Z"
+    },
+    "apparat-mrt-s-shirokoi-aperturoi-70-sm-stol-patsienta-i-konsol-upravleniia": {
+      "slug": "apparat-mrt-s-shirokoi-aperturoi-70-sm-stol-patsienta-i-konsol-upravleniia",
+      "url": "https://3ddd.ru/3dmodels/show/apparat-mrt-s-shirokoi-aperturoi-70-sm-stol-patsienta-i-konsol-upravleniia",
+      "name": "Аппарат МРТ с широкой апертурой 70 см, стол пациента и консоль управления",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9456/9456335.6b28c63f87f82.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-25T09:50:31.167Z"
     }
   },
   "sampledToday": 5

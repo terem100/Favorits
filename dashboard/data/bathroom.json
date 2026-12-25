@@ -2,14 +2,15 @@
   "id": "bathroom",
   "name": "Санузел",
   "icon": "🚿",
-  "updatedAt": "2026-12-23T09:30:12.329Z",
-  "totalModels": 318,
-  "totalWithFavorites": 14,
+  "updatedAt": "2026-12-25T09:49:35.646Z",
+  "totalModels": 383,
+  "totalWithFavorites": 15,
   "topByFavorites": [
     "vstraivaemye-aksessuary-dlia-sanuzla-ess-hansgrohe-antonio-lupi-sesamo",
     "bathroom-set-03",
     "bathroom-furniture-set-09-1",
     "zara-bathroom-set-02",
+    "163-bathroom-decor-03",
     "bathroom-set-42-dekorativnyi-nabor-dlia-sanuzla",
     "prachechnaia-2",
     "boheme-uno-s-redaktiruemymi-shlangami",
@@ -26,31 +27,31 @@
       "id": "faucets",
       "name": "Смеситель",
       "totalFavorites": 224,
-      "modelCount": 61,
+      "modelCount": 68,
       "topFavorites": 94,
       "topSlug": "boheme-uno-s-redaktiruemymi-shlangami"
     },
     "bathroom-accessories": {
       "id": "bathroom-accessories",
       "name": "Декор для санузла",
-      "totalFavorites": 995,
-      "modelCount": 89,
+      "totalFavorites": 1161,
+      "modelCount": 101,
       "topFavorites": 342,
       "topSlug": "vstraivaemye-aksessuary-dlia-sanuzla-ess-hansgrohe-antonio-lupi-sesamo"
     },
     "bathroom-furniture": {
       "id": "bathroom-furniture",
       "name": "Мебель",
-      "totalFavorites": 310,
-      "modelCount": 87,
-      "topFavorites": 190,
+      "totalFavorites": 315,
+      "modelCount": 94,
+      "topFavorites": 195,
       "topSlug": "bathroom-furniture-set-09-1"
     },
     "towel-rails": {
       "id": "towel-rails",
       "name": "Полотенцесушитель",
       "totalFavorites": 0,
-      "modelCount": 19,
+      "modelCount": 20,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -58,7 +59,7 @@
       "id": "toilet-and-bidet",
       "name": "Унитаз и Биде",
       "totalFavorites": 0,
-      "modelCount": 14,
+      "modelCount": 17,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -66,7 +67,7 @@
       "id": "showers",
       "name": "Душевая кабина",
       "totalFavorites": 0,
-      "modelCount": 16,
+      "modelCount": 21,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -74,7 +75,7 @@
       "id": "bathtubs",
       "name": "Ванна",
       "totalFavorites": 0,
-      "modelCount": 6,
+      "modelCount": 13,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -82,7 +83,7 @@
       "id": "wash-basins",
       "name": "Умывальники",
       "totalFavorites": 0,
-      "modelCount": 26,
+      "modelCount": 49,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -244,7 +245,7 @@
       "subcatName": "Смеситель",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
       "favorites": 94,
-      "scannedAt": "2026-12-23T09:30:01.368Z",
+      "scannedAt": "2026-12-25T09:49:23.856Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:14.265Z",
@@ -281,6 +282,10 @@
         {
           "date": "2026-12-23T09:30:01.368Z",
           "value": 94
+        },
+        {
+          "date": "2026-12-25T09:49:23.856Z",
+          "value": 94
         }
       ]
     },
@@ -295,8 +300,8 @@
       "subcat": "bathroom-furniture",
       "subcatName": "Мебель",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
-      "favorites": 190,
-      "scannedAt": "2026-12-20T08:58:38.688Z",
+      "favorites": 195,
+      "scannedAt": "2026-12-25T09:49:35.645Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:33:45.923Z",
@@ -309,6 +314,10 @@
         {
           "date": "2026-12-20T08:58:38.688Z",
           "value": 190
+        },
+        {
+          "date": "2026-12-25T09:49:35.645Z",
+          "value": 195
         }
       ]
     },
@@ -351,8 +360,8 @@
       "subcat": "bathroom-accessories",
       "subcatName": "Декор для санузла",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
-      "favorites": 66,
-      "scannedAt": "2026-12-22T09:47:55.034Z",
+      "favorites": 68,
+      "scannedAt": "2026-12-25T09:49:26.756Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:12:09.314Z",
@@ -365,6 +374,10 @@
         {
           "date": "2026-12-22T09:47:55.034Z",
           "value": 66
+        },
+        {
+          "date": "2026-12-25T09:49:26.756Z",
+          "value": 68
         }
       ]
     },
@@ -403,12 +416,16 @@
       "subcat": "bathroom-accessories",
       "subcatName": "Декор для санузла",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
-      "favorites": 183,
-      "scannedAt": "2026-12-20T08:58:35.833Z",
+      "favorites": 191,
+      "scannedAt": "2026-12-25T09:49:29.750Z",
       "favoritesHistory": [
         {
           "date": "2026-12-20T08:58:35.833Z",
           "value": 183
+        },
+        {
+          "date": "2026-12-25T09:49:29.750Z",
+          "value": 191
         }
       ]
     },
@@ -482,7 +499,15 @@
       "isFree": false,
       "subcat": "bathroom-accessories",
       "subcatName": "Декор для санузла",
-      "firstSeenAt": "2026-12-14T11:06:59.023Z"
+      "firstSeenAt": "2026-12-14T11:06:59.023Z",
+      "favorites": 156,
+      "scannedAt": "2026-12-25T09:49:32.650Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-25T09:49:32.650Z",
+          "value": 156
+        }
+      ]
     },
     "bathroom-accessories-59-3": {
       "slug": "bathroom-accessories-59-3",
@@ -4139,6 +4164,786 @@
       "subcat": "faucets",
       "subcatName": "Смеситель",
       "firstSeenAt": "2026-12-23T09:29:58.647Z"
+    },
+    "loundry-room-06-corona": {
+      "slug": "loundry-room-06-corona",
+      "url": "https://3ddd.ru/3dmodels/show/loundry-room-06-corona",
+      "name": "Loundry room 06 corona",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9025/9025235.6a6ee109aa2bd.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "sunerzha_polotentsesushitel_elektricheskii": {
+      "slug": "sunerzha_polotentsesushitel_elektricheskii",
+      "url": "https://3ddd.ru/3dmodels/show/sunerzha_polotentsesushitel_elektricheskii",
+      "name": "Сунержа Полотенцесушитель электрический",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7758/7758574.6846b02851850.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "towel-rails",
+      "subcatName": "Полотенцесушитель",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "aksessuary_dlia_obshchestvennogo_sanuzla_003": {
+      "slug": "aksessuary_dlia_obshchestvennogo_sanuzla_003",
+      "url": "https://3ddd.ru/3dmodels/show/aksessuary_dlia_obshchestvennogo_sanuzla_003",
+      "name": "Аксессуары для общественного санузла 003",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7680/7680694.6824f2c3437ad.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "dekorativnyi-nabor-dlia-sanuzla-i-vannoi-komnaty-310-1": {
+      "slug": "dekorativnyi-nabor-dlia-sanuzla-i-vannoi-komnaty-310-1",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnyi-nabor-dlia-sanuzla-i-vannoi-komnaty-310-1",
+      "name": "Декоративный набор для санузла и ванной комнаты 310",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8209/8209280.690e5dbfba190.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "arochnyi-portal-v-dushevuiu-5-tipov": {
+      "slug": "arochnyi-portal-v-dushevuiu-5-tipov",
+      "url": "https://3ddd.ru/3dmodels/show/arochnyi-portal-v-dushevuiu-5-tipov",
+      "name": "Арочный портал в душевую 5 типов",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9062/9062604.6a7f38b3531b2.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "showers",
+      "subcatName": "Душевая кабина",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "bathroom-furniture-set-51-1": {
+      "slug": "bathroom-furniture-set-51-1",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-set-51-1",
+      "name": "Bathroom Furniture Set 51",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9272/9272665.6adb1aa499c49.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "bathroom-accessories-07": {
+      "slug": "bathroom-accessories-07",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-accessories-07",
+      "name": "Bathroom accessories 07",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464012.6b2a595a5a7fd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "modern-whirlpool-bathtub001": {
+      "slug": "modern-whirlpool-bathtub001",
+      "url": "https://3ddd.ru/3dmodels/show/modern-whirlpool-bathtub001",
+      "name": "Modern Whirlpool Bathtub001",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9463/9463754.6b2a49bb7579f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathtubs",
+      "subcatName": "Ванна",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "bathroom-accessories-14-4": {
+      "slug": "bathroom-accessories-14-4",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-accessories-14-4",
+      "name": "Bathroom Accessories 14",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9469/9469392.6b2bd9f629665.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "aksessuary-dlia-vannoi-komnaty-hansgrohe-3": {
+      "slug": "aksessuary-dlia-vannoi-komnaty-hansgrohe-3",
+      "url": "https://3ddd.ru/3dmodels/show/aksessuary-dlia-vannoi-komnaty-hansgrohe-3",
+      "name": "Аксессуары для ванной комнаты Hansgrohe",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9462/9462643.6b2a243d0524b.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-costoso": {
+      "slug": "altrobagno-costoso",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-costoso",
+      "name": "Altrobagno Costoso",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470635.6b2c159d81ec2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "bathroom-accessories-06-1": {
+      "slug": "bathroom-accessories-06-1",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-accessories-06-1",
+      "name": "Bathroom accessories 06",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9463/9463349.6b2a3a012b8b8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "simas-vignoni-pissuar": {
+      "slug": "simas-vignoni-pissuar",
+      "url": "https://3ddd.ru/3dmodels/show/simas-vignoni-pissuar",
+      "name": "Simas - Vignoni Писсуар",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475567.6b2e30f718526.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toilet-and-bidet",
+      "subcatName": "Унитаз и Биде",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "wasserkraft-rur-30w39-mr": {
+      "slug": "wasserkraft-rur-30w39-mr",
+      "url": "https://3ddd.ru/3dmodels/show/wasserkraft-rur-30w39-mr",
+      "name": "Wasserkraft. Rur 30W39-MR",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472236.6b2ce9a5c8794.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "showers",
+      "subcatName": "Душевая кабина",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "wasserkraft-rur-30w39-mg": {
+      "slug": "wasserkraft-rur-30w39-mg",
+      "url": "https://3ddd.ru/3dmodels/show/wasserkraft-rur-30w39-mg",
+      "name": "Wasserkraft. Rur 30W39-MG",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472209.6b2ce941d6ebe.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "showers",
+      "subcatName": "Душевая кабина",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "om-smesiteli-boheme-kollektsiia-zodiac-s-ruchkami-iz-mramora": {
+      "slug": "om-smesiteli-boheme-kollektsiia-zodiac-s-ruchkami-iz-mramora",
+      "url": "https://3ddd.ru/3dmodels/show/om-smesiteli-boheme-kollektsiia-zodiac-s-ruchkami-iz-mramora",
+      "name": "(OM) Смесители BOHEME коллекция ZODIAC с ручками из мрамора",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9463/9463758.6b2a49bfea657.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "om-bide-agger-at03310": {
+      "slug": "om-bide-agger-at03310",
+      "url": "https://3ddd.ru/3dmodels/show/om-bide-agger-at03310",
+      "name": "ОМ Биде Agger AT03310",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474781.6b2dd60721562.png",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "toilet-and-bidet",
+      "subcatName": "Унитаз и Биде",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "om-unitaz-agger-at07000": {
+      "slug": "om-unitaz-agger-at07000",
+      "url": "https://3ddd.ru/3dmodels/show/om-unitaz-agger-at07000",
+      "name": "ОМ Унитаз Agger AT07000",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474768.6b2dcb22d63e7.png",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "toilet-and-bidet",
+      "subcatName": "Унитаз и Биде",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "bathroom-accessories-and-woven-baskets": {
+      "slug": "bathroom-accessories-and-woven-baskets",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-accessories-and-woven-baskets",
+      "name": "Bathroom Accessories and Woven Baskets",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464312.6b2a66b01b7c8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "gessi-pelle-tresse-nabor-smesitelei": {
+      "slug": "gessi-pelle-tresse-nabor-smesitelei",
+      "url": "https://3ddd.ru/3dmodels/show/gessi-pelle-tresse-nabor-smesitelei",
+      "name": "Gessi Pelle Tresse набор смесителей",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9468/9468939.6b2bc68a036c0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "dushevaia-sistema-s-termostatami-ecostat-hansgrohe-1": {
+      "slug": "dushevaia-sistema-s-termostatami-ecostat-hansgrohe-1",
+      "url": "https://3ddd.ru/3dmodels/show/dushevaia-sistema-s-termostatami-ecostat-hansgrohe-1",
+      "name": "Душевая система с термостатами Ecostat – Hansgrohe",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9467/9467256.6b2b45ee65b10.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "santekhnicheskie-peregorodki-flotiliia": {
+      "slug": "santekhnicheskie-peregorodki-flotiliia",
+      "url": "https://3ddd.ru/3dmodels/show/santekhnicheskie-peregorodki-flotiliia",
+      "name": "Сантехнические перегородки «Флотилия»",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9467/9467168.6b2b2af8d22a0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "bathroom-furniture-1256": {
+      "slug": "bathroom-furniture-1256",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-1256",
+      "name": "Bathroom furniture 1256",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9469/9469004.6b2bc8b5850d5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "gessi-pelle-laccetto-nabor-smesitelei-1": {
+      "slug": "gessi-pelle-laccetto-nabor-smesitelei-1",
+      "url": "https://3ddd.ru/3dmodels/show/gessi-pelle-laccetto-nabor-smesitelei-1",
+      "name": "Gessi Pelle Laccetto набор смесителей",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9468/9468932.6b2bc68959dc5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "bathroom-vanity-set-01": {
+      "slug": "bathroom-vanity-set-01",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-vanity-set-01",
+      "name": "Bathroom vanity Set 01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9468/9468913.6b2bc62e138c8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "decorative-bathroom-set-35-1": {
+      "slug": "decorative-bathroom-set-35-1",
+      "url": "https://3ddd.ru/3dmodels/show/decorative-bathroom-set-35-1",
+      "name": "Decorative bathroom set 35",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470927.6b2c305a7a4f5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "moen-ronan-matte-black-double-faucet": {
+      "slug": "moen-ronan-matte-black-double-faucet",
+      "url": "https://3ddd.ru/3dmodels/show/moen-ronan-matte-black-double-faucet",
+      "name": "Moen Ronan Matte Black Double Faucet",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470574.6b2c15019a2f2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "asymmetrical-artificial-stone-countertop-basin-canyon": {
+      "slug": "asymmetrical-artificial-stone-countertop-basin-canyon",
+      "url": "https://3ddd.ru/3dmodels/show/asymmetrical-artificial-stone-countertop-basin-canyon",
+      "name": "Asymmetrical Artificial Stone Countertop Basin  Canyon",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9467/9467749.6b2b851c4bbe9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "massicci-agape-wash-basin-i-rakovina-nakladnaia-agape-massici": {
+      "slug": "massicci-agape-wash-basin-i-rakovina-nakladnaia-agape-massici",
+      "url": "https://3ddd.ru/3dmodels/show/massicci-agape-wash-basin-i-rakovina-nakladnaia-agape-massici",
+      "name": "Massicci Agape Wash basin I Раковина накладная Agape Massici",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9467/9467236.6b2b3eee87986.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "tumba-s-tremia-rakovinami-briz": {
+      "slug": "tumba-s-tremia-rakovinami-briz",
+      "url": "https://3ddd.ru/3dmodels/show/tumba-s-tremia-rakovinami-briz",
+      "name": "Тумба с тремя раковинами «Бриз»",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9467/9467159.6b2b2ad129805.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "podvesnaia-rakovina-kaplia": {
+      "slug": "podvesnaia-rakovina-kaplia",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnaia-rakovina-kaplia",
+      "name": "Подвесная раковина «Капля»",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9467/9467147.6b2b2a511b38e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "bathroom-furniture-set-010": {
+      "slug": "bathroom-furniture-set-010",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-set-010",
+      "name": "Bathroom Furniture Set 010",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471564.6b2cad2e10a3b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "stekliannaia-polka-dlia-vannoi-wonzon-woghand-lotte-khrom-ww-8327a-ww-8327a-bg-ww-8327a-bgm-ww-8327a-mb": {
+      "slug": "stekliannaia-polka-dlia-vannoi-wonzon-woghand-lotte-khrom-ww-8327a-ww-8327a-bg-ww-8327a-bgm-ww-8327a-mb",
+      "url": "https://3ddd.ru/3dmodels/show/stekliannaia-polka-dlia-vannoi-wonzon-woghand-lotte-khrom-ww-8327a-ww-8327a-bg-ww-8327a-bgm-ww-8327a-mb",
+      "name": "Стеклянная полка для ванной WONZON & WOGHAND LOTTE, Хром (WW-8327A, WW-8327A-BG, WW-8327A-BGM, WW-8327A-MB)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471060.6b2c3df8845ea.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "wasserkraft-rur-30w39-fl": {
+      "slug": "wasserkraft-rur-30w39-fl",
+      "url": "https://3ddd.ru/3dmodels/show/wasserkraft-rur-30w39-fl",
+      "name": "Wasserkraft. Rur 30W39-FL",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9465/9465055.6b2a95a9b0fce.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "showers",
+      "subcatName": "Душевая кабина",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "wasserkraft-rur-30w39": {
+      "slug": "wasserkraft-rur-30w39",
+      "url": "https://3ddd.ru/3dmodels/show/wasserkraft-rur-30w39",
+      "name": "Wasserkraft. Rur 30W39",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9465/9465049.6b2a951dbf9f7.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "showers",
+      "subcatName": "Душевая кабина",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "fima-carlo-frattini-slide-2": {
+      "slug": "fima-carlo-frattini-slide-2",
+      "url": "https://3ddd.ru/3dmodels/show/fima-carlo-frattini-slide-2",
+      "name": "Fima. Carlo Frattini. Slide #2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9457/9457276.6b2901c5ed504.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "bathroom-furniture-91-1": {
+      "slug": "bathroom-furniture-91-1",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-91-1",
+      "name": "Bathroom Furniture 91",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9460/9460834.6b29805c0b94e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "postirochnaia-1500-s-gladilnoi-doskoi": {
+      "slug": "postirochnaia-1500-s-gladilnoi-doskoi",
+      "url": "https://3ddd.ru/3dmodels/show/postirochnaia-1500-s-gladilnoi-doskoi",
+      "name": "Постирочная 1500 с гладильной доской",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9456/9456850.6b28eb3559401.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "nabor-dlia-vannoi-priliv": {
+      "slug": "nabor-dlia-vannoi-priliv",
+      "url": "https://3ddd.ru/3dmodels/show/nabor-dlia-vannoi-priliv",
+      "name": "Набор для ванной Прилив",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9456/9456410.6b28d148c2117.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-unione-mixer-collection": {
+      "slug": "altrobagno-unione-mixer-collection",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-unione-mixer-collection",
+      "name": "Altrobagno Unione Mixer Collection",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470640.6b2c15b219eb6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-accordo": {
+      "slug": "altrobagno-accordo",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-accordo",
+      "name": "Altrobagno Accordo",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470630.6b2c159ce5280.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-astro": {
+      "slug": "altrobagno-astro",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-astro",
+      "name": "Altrobagno Astro",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470615.6b2c1586b71dd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-futuro": {
+      "slug": "altrobagno-futuro",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-futuro",
+      "name": "Altrobagno Futuro",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470625.6b2c159c24279.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-solido": {
+      "slug": "altrobagno-solido",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-solido",
+      "name": "Altrobagno Solido",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470610.6b2c15867f5ee.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-eterno": {
+      "slug": "altrobagno-eterno",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-eterno",
+      "name": "Altrobagno Eterno",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470620.6b2c1586c9bf7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-basetti": {
+      "slug": "altrobagno-basetti",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-basetti",
+      "name": "Altrobagno Basetti",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470590.6b2c1504bd517.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-chiara": {
+      "slug": "altrobagno-chiara",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-chiara",
+      "name": "Altrobagno Chiara",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470583.6b2c15048f588.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-fortezza": {
+      "slug": "altrobagno-fortezza",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-fortezza",
+      "name": "Altrobagno Fortezza",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470596.6b2c151a6d62e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-cropani": {
+      "slug": "altrobagno-cropani",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-cropani",
+      "name": "Altrobagno Cropani",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470563.6b2c14da42fa9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-felicita": {
+      "slug": "altrobagno-felicita",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-felicita",
+      "name": "Altrobagno Felicita",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470576.6b2c15045da1f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-ricadi": {
+      "slug": "altrobagno-ricadi",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-ricadi",
+      "name": "Altrobagno Ricadi",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470566.6b2c14dabd9f8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-positano-150": {
+      "slug": "altrobagno-positano-150",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-positano-150",
+      "name": "Altrobagno Positano 150",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470570.6b2c14db2f2dd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-positano-300": {
+      "slug": "altrobagno-positano-300",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-positano-300",
+      "name": "Altrobagno Positano 300",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470546.6b2c13618898a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-lavoro": {
+      "slug": "altrobagno-lavoro",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-lavoro",
+      "name": "Altrobagno Lavoro",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470533.6b2c134288110.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-lerici": {
+      "slug": "altrobagno-lerici",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-lerici",
+      "name": "Altrobagno Lerici",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470539.6b2c1346ca042.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-tiziana": {
+      "slug": "altrobagno-tiziana",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-tiziana",
+      "name": "Altrobagno Tiziana",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470513.6b2c130d34595.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-martina": {
+      "slug": "altrobagno-martina",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-martina",
+      "name": "Altrobagno Martina",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470525.6b2c130fb2aa3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-paolina": {
+      "slug": "altrobagno-paolina",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-paolina",
+      "name": "Altrobagno Paolina",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470518.6b2c130d3c8ca.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-luna": {
+      "slug": "altrobagno-luna",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-luna",
+      "name": "Altrobagno Luna",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470528.6b2c1317a0b58.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-fabiana": {
+      "slug": "altrobagno-fabiana",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-fabiana",
+      "name": "Altrobagno Fabiana",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470482.6b2c10df716a8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathtubs",
+      "subcatName": "Ванна",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-luciana": {
+      "slug": "altrobagno-luciana",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-luciana",
+      "name": "Altrobagno Luciana",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470480.6b2c10df70cfa.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathtubs",
+      "subcatName": "Ванна",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-gianni": {
+      "slug": "altrobagno-gianni",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-gianni",
+      "name": "Altrobagno Gianni",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470481.6b2c10df70cfa.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathtubs",
+      "subcatName": "Ванна",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-francesca": {
+      "slug": "altrobagno-francesca",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-francesca",
+      "name": "Altrobagno Francesca",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470478.6b2c10dda5df2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathtubs",
+      "subcatName": "Ванна",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-cinzia": {
+      "slug": "altrobagno-cinzia",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-cinzia",
+      "name": "Altrobagno Cinzia",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470477.6b2c10dda5dd2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathtubs",
+      "subcatName": "Ванна",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "altrobagno-fiorina": {
+      "slug": "altrobagno-fiorina",
+      "url": "https://3ddd.ru/3dmodels/show/altrobagno-fiorina",
+      "name": "Altrobagno Fiorina",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470479.6b2c10dda70b9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathtubs",
+      "subcatName": "Ванна",
+      "firstSeenAt": "2026-12-25T09:49:20.914Z"
     }
   },
   "sampledToday": 5
