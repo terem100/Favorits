@@ -2,9 +2,9 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2026-12-25T09:50:45.614Z",
-  "totalModels": 285,
-  "totalWithFavorites": 17,
+  "updatedAt": "2026-12-26T09:22:46.744Z",
+  "totalModels": 304,
+  "totalWithFavorites": 18,
   "topByFavorites": [
     "playstation_5_digital_edition_1",
     "proektory-epson",
@@ -19,6 +19,7 @@
     "monitory_lg_i_kronshteiny_silverstone",
     "nabor-pylesosov-6",
     "ochistitel_vozdukha_pritochnyi_ballu_oneair_asp_100_1",
+    "nabor_domofony_ot_commax",
     "nabor-brizerov-tion-ballu",
     "rozetki-i-vykliuchateli-systeme-electric-infinity",
     "nabor-pylesosov-dreame-2",
@@ -269,7 +270,7 @@
       "id": "household-appliances",
       "name": "Бытовая техника",
       "totalFavorites": 1118,
-      "modelCount": 88,
+      "modelCount": 90,
       "topFavorites": 242,
       "topSlug": "nabor-gladilnykh-sistem-miele-i-laurastar-smart"
     },
@@ -284,16 +285,16 @@
     "miscellaneous-technology": {
       "id": "miscellaneous-technology",
       "name": "Разное",
-      "totalFavorites": 556,
-      "modelCount": 74,
+      "totalFavorites": 649,
+      "modelCount": 87,
       "topFavorites": 280,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
     "pcs-and-electronics": {
       "id": "pcs-and-electronics",
       "name": "Компьютеры, электроника",
-      "totalFavorites": 1325,
-      "modelCount": 26,
+      "totalFavorites": 1326,
+      "modelCount": 29,
       "topFavorites": 510,
       "topSlug": "playstation_5_digital_edition_1"
     },
@@ -309,7 +310,7 @@
       "id": "phones",
       "name": "Телефоны",
       "totalFavorites": 0,
-      "modelCount": 1,
+      "modelCount": 2,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -1307,7 +1308,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 178,
-      "scannedAt": "2026-12-25T09:50:36.984Z",
+      "scannedAt": "2026-12-26T09:22:38.594Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:25.687Z",
@@ -1323,6 +1324,10 @@
         },
         {
           "date": "2026-12-25T09:50:36.984Z",
+          "value": 178
+        },
+        {
+          "date": "2026-12-26T09:22:38.594Z",
           "value": 178
         }
       ]
@@ -1443,7 +1448,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 128,
-      "scannedAt": "2026-12-21T10:02:14.199Z",
+      "scannedAt": "2026-12-26T09:22:46.744Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:34:53.402Z",
@@ -1460,6 +1465,10 @@
         {
           "date": "2026-12-21T10:02:14.199Z",
           "value": 128
+        },
+        {
+          "date": "2026-12-26T09:22:46.744Z",
+          "value": 128
         }
       ]
     },
@@ -1474,12 +1483,16 @@
       "subcat": "pcs-and-electronics",
       "subcatName": "Компьютеры, электроника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 11,
-      "scannedAt": "2026-12-20T08:59:43.043Z",
+      "favorites": 12,
+      "scannedAt": "2026-12-26T09:22:41.302Z",
       "favoritesHistory": [
         {
           "date": "2026-12-20T08:59:43.043Z",
           "value": 11
+        },
+        {
+          "date": "2026-12-26T09:22:41.302Z",
+          "value": 12
         }
       ]
     },
@@ -1535,7 +1548,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 242,
-      "scannedAt": "2026-12-25T09:50:34.084Z",
+      "scannedAt": "2026-12-26T09:22:35.882Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:54:09.094Z",
@@ -1559,6 +1572,10 @@
         },
         {
           "date": "2026-12-25T09:50:34.084Z",
+          "value": 242
+        },
+        {
+          "date": "2026-12-26T09:22:35.882Z",
           "value": 242
         }
       ]
@@ -1637,7 +1654,15 @@
       "isFree": false,
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 93,
+      "scannedAt": "2026-12-26T09:22:44.041Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-26T09:22:44.041Z",
+          "value": 93
+        }
+      ]
     },
     "nabor-kassetnykh-konditsionerov": {
       "slug": "nabor-kassetnykh-konditsionerov",
@@ -4122,6 +4147,234 @@
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-25T09:50:31.167Z"
+    },
+    "rabochaia-stantsiia": {
+      "slug": "rabochaia-stantsiia",
+      "url": "https://3ddd.ru/3dmodels/show/rabochaia-stantsiia",
+      "name": "Рабочая станция",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8726/8726421.69ef478f6be8c.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "alr_screen_vividstorm_and_formovie_laser_projector": {
+      "slug": "alr_screen_vividstorm_and_formovie_laser_projector",
+      "url": "https://3ddd.ru/3dmodels/show/alr_screen_vividstorm_and_formovie_laser_projector",
+      "name": "ALR Screen Vividstorm and Formovie Laser Projector",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6674/6674544.6670b84ee95f2.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "panasonic_phone_kx_tpa": {
+      "slug": "panasonic_phone_kx_tpa",
+      "url": "https://3ddd.ru/3dmodels/show/panasonic_phone_kx_tpa",
+      "name": "Panasonic Phone. KX-TPA.",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6703/6703126.667b1897c07c6.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "phones",
+      "subcatName": "Телефоны",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "3d_printer_bambulab_p1s": {
+      "slug": "3d_printer_bambulab_p1s",
+      "url": "https://3ddd.ru/3dmodels/show/3d_printer_bambulab_p1s",
+      "name": "3Д принтер BambuLab P1S",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6739/6739084.6688e39b70853.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "domofony_vimar_elvox_set_1": {
+      "slug": "domofony_vimar_elvox_set_1",
+      "url": "https://3ddd.ru/3dmodels/show/domofony_vimar_elvox_set_1",
+      "name": "Домофоны Vimar Elvox set 1",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7448/7448102.67b986fd27414.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "nabor-kassetnykh-konditsionerov-1": {
+      "slug": "nabor-kassetnykh-konditsionerov-1",
+      "url": "https://3ddd.ru/3dmodels/show/nabor-kassetnykh-konditsionerov-1",
+      "name": "Набор кассетных кондиционеров",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8168/8168198.68fbc97cbb66c.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "apple-set-112": {
+      "slug": "apple-set-112",
+      "url": "https://3ddd.ru/3dmodels/show/apple-set-112",
+      "name": "Apple set 112",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474307.6b2d980f05694.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "stiralno-sushilnaia-mashina-hyundai-proxima-wmd9424-1": {
+      "slug": "stiralno-sushilnaia-mashina-hyundai-proxima-wmd9424-1",
+      "url": "https://3ddd.ru/3dmodels/show/stiralno-sushilnaia-mashina-hyundai-proxima-wmd9424-1",
+      "name": "Стирально-сушильная машина Hyundai Proxima WMD9424",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473918.6b2d6b645ab62.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "dvukhbalochnye-mostovye-krany-shesti-proliotov": {
+      "slug": "dvukhbalochnye-mostovye-krany-shesti-proliotov",
+      "url": "https://3ddd.ru/3dmodels/show/dvukhbalochnye-mostovye-krany-shesti-proliotov",
+      "name": "Двухбалочные мостовые краны шести пролётов",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475604.6b2e34fd4935e.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "vanna-odnofaznogo-immersionnogo-okhlazhdeniia-ii-serverov-s-cdu-modulem": {
+      "slug": "vanna-odnofaznogo-immersionnogo-okhlazhdeniia-ii-serverov-s-cdu-modulem",
+      "url": "https://3ddd.ru/3dmodels/show/vanna-odnofaznogo-immersionnogo-okhlazhdeniia-ii-serverov-s-cdu-modulem",
+      "name": "Ванна однофазного иммерсионного охлаждения ИИ-серверов с CDU-модулем",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475142.6b2e0e60900bd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "stomatologicheskii-kompiuternyi-tomograf-klkt-cbct-s-konsoliu-operatora": {
+      "slug": "stomatologicheskii-kompiuternyi-tomograf-klkt-cbct-s-konsoliu-operatora",
+      "url": "https://3ddd.ru/3dmodels/show/stomatologicheskii-kompiuternyi-tomograf-klkt-cbct-s-konsoliu-operatora",
+      "name": "Стоматологический компьютерный томограф КЛКТ (CBCT) с консолью оператора",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475129.6b2e0dedb5047.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "dvukhiarusnaia-pritochno-vytiazhnaia-ventustanovka-s-rotornym-rekuperatorom": {
+      "slug": "dvukhiarusnaia-pritochno-vytiazhnaia-ventustanovka-s-rotornym-rekuperatorom",
+      "url": "https://3ddd.ru/3dmodels/show/dvukhiarusnaia-pritochno-vytiazhnaia-ventustanovka-s-rotornym-rekuperatorom",
+      "name": "Двухъярусная приточно-вытяжная вентустановка с роторным рекуператором",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475095.6b2e0c924483a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "portalnaia-kim-na-granitnoi-plite-s-rabochei-stantsiei": {
+      "slug": "portalnaia-kim-na-granitnoi-plite-s-rabochei-stantsiei",
+      "url": "https://3ddd.ru/3dmodels/show/portalnaia-kim-na-granitnoi-plite-s-rabochei-stantsiei",
+      "name": "Портальная КИМ на гранитной плите с рабочей станцией",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477714.6b2f57212f190.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "avariinyi-dush-s-fontanom-dlia-glaz-i-shkafom-siz-en-15154": {
+      "slug": "avariinyi-dush-s-fontanom-dlia-glaz-i-shkafom-siz-en-15154",
+      "url": "https://3ddd.ru/3dmodels/show/avariinyi-dush-s-fontanom-dlia-glaz-i-shkafom-siz-en-15154",
+      "name": "Аварийный душ с фонтаном для глаз и шкафом СИЗ (EN 15154)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476749.6b2eb809ac1e8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "om-rozetki-i-vykliuchateli-serii-a07-wave": {
+      "slug": "om-rozetki-i-vykliuchateli-serii-a07-wave",
+      "url": "https://3ddd.ru/3dmodels/show/om-rozetki-i-vykliuchateli-serii-a07-wave",
+      "name": "ОМ Розетки и выключатели серии A07 wave",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477236.6b2ee4af482fe.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "om-rozetki-i-vykliuchateli-serii-a07": {
+      "slug": "om-rozetki-i-vykliuchateli-serii-a07",
+      "url": "https://3ddd.ru/3dmodels/show/om-rozetki-i-vykliuchateli-serii-a07",
+      "name": "ОМ Розетки и выключатели серии A07",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477210.6b2ee17446f4e.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "om-termoreguliator-depp-design": {
+      "slug": "om-termoreguliator-depp-design",
+      "url": "https://3ddd.ru/3dmodels/show/om-termoreguliator-depp-design",
+      "name": "ОМ Терморегулятор | Depp Design",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473542.6b2d4a2282daf.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "om-tumbler-depp-design": {
+      "slug": "om-tumbler-depp-design",
+      "url": "https://3ddd.ru/3dmodels/show/om-tumbler-depp-design",
+      "name": "ОМ Тумблер | Depp Design",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473365.6b2d3e938303e.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "vytiazhnoi-laboratornyi-shkaf-en-14175-s-ventiliruemoi-tumboi": {
+      "slug": "vytiazhnoi-laboratornyi-shkaf-en-14175-s-ventiliruemoi-tumboi",
+      "url": "https://3ddd.ru/3dmodels/show/vytiazhnoi-laboratornyi-shkaf-en-14175-s-ventiliruemoi-tumboi",
+      "name": "Вытяжной лабораторный шкаф EN 14175 с вентилируемой тумбой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475061.6b2e0b3676a2e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-26T09:22:33.144Z"
     }
   },
   "sampledToday": 5

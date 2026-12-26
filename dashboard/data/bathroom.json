@@ -2,9 +2,9 @@
   "id": "bathroom",
   "name": "Санузел",
   "icon": "🚿",
-  "updatedAt": "2026-12-25T09:49:35.646Z",
-  "totalModels": 383,
-  "totalWithFavorites": 15,
+  "updatedAt": "2026-12-26T09:21:44.334Z",
+  "totalModels": 407,
+  "totalWithFavorites": 16,
   "topByFavorites": [
     "vstraivaemye-aksessuary-dlia-sanuzla-ess-hansgrohe-antonio-lupi-sesamo",
     "bathroom-set-03",
@@ -13,6 +13,7 @@
     "163-bathroom-decor-03",
     "bathroom-set-42-dekorativnyi-nabor-dlia-sanuzla",
     "prachechnaia-2",
+    "bathroom-accessories-59-3",
     "boheme-uno-s-redaktiruemymi-shlangami",
     "boheme-medici-aksessuary-dlia-sanuzla-v-klassicheskom-stile",
     "smesiteli-gessi-via-tortona-s-redaktiruemymi-shlangami",
@@ -26,24 +27,24 @@
     "faucets": {
       "id": "faucets",
       "name": "Смеситель",
-      "totalFavorites": 224,
+      "totalFavorites": 228,
       "modelCount": 68,
-      "topFavorites": 94,
+      "topFavorites": 95,
       "topSlug": "boheme-uno-s-redaktiruemymi-shlangami"
     },
     "bathroom-accessories": {
       "id": "bathroom-accessories",
       "name": "Декор для санузла",
-      "totalFavorites": 1161,
-      "modelCount": 101,
-      "topFavorites": 342,
+      "totalFavorites": 1265,
+      "modelCount": 105,
+      "topFavorites": 347,
       "topSlug": "vstraivaemye-aksessuary-dlia-sanuzla-ess-hansgrohe-antonio-lupi-sesamo"
     },
     "bathroom-furniture": {
       "id": "bathroom-furniture",
       "name": "Мебель",
-      "totalFavorites": 315,
-      "modelCount": 94,
+      "totalFavorites": 318,
+      "modelCount": 96,
       "topFavorites": 195,
       "topSlug": "bathroom-furniture-set-09-1"
     },
@@ -59,7 +60,7 @@
       "id": "toilet-and-bidet",
       "name": "Унитаз и Биде",
       "totalFavorites": 0,
-      "modelCount": 17,
+      "modelCount": 20,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -67,7 +68,7 @@
       "id": "showers",
       "name": "Душевая кабина",
       "totalFavorites": 0,
-      "modelCount": 21,
+      "modelCount": 23,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -83,7 +84,7 @@
       "id": "wash-basins",
       "name": "Умывальники",
       "totalFavorites": 0,
-      "modelCount": 49,
+      "modelCount": 62,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -136,8 +137,8 @@
       "subcat": "bathroom-accessories",
       "subcatName": "Декор для санузла",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
-      "favorites": 342,
-      "scannedAt": "2026-12-22T09:47:57.867Z",
+      "favorites": 347,
+      "scannedAt": "2026-12-26T09:21:36.198Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:05.102Z",
@@ -158,6 +159,10 @@
         {
           "date": "2026-12-22T09:47:57.867Z",
           "value": 342
+        },
+        {
+          "date": "2026-12-26T09:21:36.198Z",
+          "value": 347
         }
       ]
     },
@@ -172,8 +177,8 @@
       "subcat": "faucets",
       "subcatName": "Смеситель",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
-      "favorites": 13,
-      "scannedAt": "2026-12-21T10:01:06.217Z",
+      "favorites": 16,
+      "scannedAt": "2026-12-26T09:21:38.917Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:08.090Z",
@@ -198,6 +203,10 @@
         {
           "date": "2026-12-21T10:01:06.217Z",
           "value": 13
+        },
+        {
+          "date": "2026-12-26T09:21:38.917Z",
+          "value": 16
         }
       ]
     },
@@ -244,8 +253,8 @@
       "subcat": "faucets",
       "subcatName": "Смеситель",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
-      "favorites": 94,
-      "scannedAt": "2026-12-25T09:49:23.856Z",
+      "favorites": 95,
+      "scannedAt": "2026-12-26T09:21:33.485Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:14.265Z",
@@ -286,6 +295,10 @@
         {
           "date": "2026-12-25T09:49:23.856Z",
           "value": 94
+        },
+        {
+          "date": "2026-12-26T09:21:33.485Z",
+          "value": 95
         }
       ]
     },
@@ -440,12 +453,16 @@
       "subcat": "bathroom-furniture",
       "subcatName": "Мебель",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
-      "favorites": 120,
-      "scannedAt": "2026-12-21T10:01:12.646Z",
+      "favorites": 123,
+      "scannedAt": "2026-12-26T09:21:44.334Z",
       "favoritesHistory": [
         {
           "date": "2026-12-21T10:01:12.646Z",
           "value": 120
+        },
+        {
+          "date": "2026-12-26T09:21:44.334Z",
+          "value": 123
         }
       ]
     },
@@ -519,7 +536,15 @@
       "isFree": false,
       "subcat": "bathroom-accessories",
       "subcatName": "Декор для санузла",
-      "firstSeenAt": "2026-12-14T11:06:59.023Z"
+      "firstSeenAt": "2026-12-14T11:06:59.023Z",
+      "favorites": 99,
+      "scannedAt": "2026-12-26T09:21:41.631Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-26T09:21:41.631Z",
+          "value": 99
+        }
+      ]
     },
     "bathroom-accessories-set-021": {
       "slug": "bathroom-accessories-set-021",
@@ -4944,6 +4969,294 @@
       "subcat": "bathtubs",
       "subcatName": "Ванна",
       "firstSeenAt": "2026-12-25T09:49:20.914Z"
+    },
+    "aksessuary_dlia_sanuzla_set_71_jofel_brabantia_bxg_katrin_viega": {
+      "slug": "aksessuary_dlia_sanuzla_set_71_jofel_brabantia_bxg_katrin_viega",
+      "url": "https://3ddd.ru/3dmodels/show/aksessuary_dlia_sanuzla_set_71_jofel_brabantia_bxg_katrin_viega",
+      "name": "Аксессуары для санузла set 71 (Jofel, Brabantia, BXG, Katrin, Viega)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2635/2635259.5ded719d353c4.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "bathroom-decorative-set-1-dekor-dlia-vannoi-komnaty-1": {
+      "slug": "bathroom-decorative-set-1-dekor-dlia-vannoi-komnaty-1",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-decorative-set-1-dekor-dlia-vannoi-komnaty-1",
+      "name": "Bathroom decorative set 1 / Декор для ванной комнаты 1",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473215.6b2d3493616ea.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "toto-aurora-washlet-s7a-thu6568": {
+      "slug": "toto-aurora-washlet-s7a-thu6568",
+      "url": "https://3ddd.ru/3dmodels/show/toto-aurora-washlet-s7a-thu6568",
+      "name": "TOTO Aurora WASHLET S7A THU6568",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472080.6b2ce1c3b758b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toilet-and-bidet",
+      "subcatName": "Унитаз и Биде",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "madera-pulsus-120-i-140": {
+      "slug": "madera-pulsus-120-i-140",
+      "url": "https://3ddd.ru/3dmodels/show/madera-pulsus-120-i-140",
+      "name": "MADERA Pulsus 120 и 140",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478124.6b2f80598596c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "madera-modul-65-120": {
+      "slug": "madera-modul-65-120",
+      "url": "https://3ddd.ru/3dmodels/show/madera-modul-65-120",
+      "name": "MADERA Modul 65–120",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478128.6b2f805c4f355.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "madera-modul-slim-60-80": {
+      "slug": "madera-modul-slim-60-80",
+      "url": "https://3ddd.ru/3dmodels/show/madera-modul-slim-60-80",
+      "name": "MADERA Modul Slim 60–80",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478119.6b2f8058d6e15.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "madera-solo-60-120": {
+      "slug": "madera-solo-60-120",
+      "url": "https://3ddd.ru/3dmodels/show/madera-solo-60-120",
+      "name": "MADERA Solo 60–120",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478135.6b2f808f616ac.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "madera-pulsus-60-100": {
+      "slug": "madera-pulsus-60-100",
+      "url": "https://3ddd.ru/3dmodels/show/madera-pulsus-60-100",
+      "name": "MADERA Pulsus 60–100",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478141.6b2f809261f43.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "madera-classica-80-120": {
+      "slug": "madera-classica-80-120",
+      "url": "https://3ddd.ru/3dmodels/show/madera-classica-80-120",
+      "name": "MADERA Classica 80–120",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478097.6b2f8009d9014.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "madera-classica-slim-60-80": {
+      "slug": "madera-classica-slim-60-80",
+      "url": "https://3ddd.ru/3dmodels/show/madera-classica-slim-60-80",
+      "name": "MADERA Classica Slim 60–80",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478092.6b2f8008532a3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "madera-kamilla-100-130-l": {
+      "slug": "madera-kamilla-100-130-l",
+      "url": "https://3ddd.ru/3dmodels/show/madera-kamilla-100-130-l",
+      "name": "MADERA Kamilla 100–130 L",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478113.6b2f8034270e9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "madera-modul-50-i-60": {
+      "slug": "madera-modul-50-i-60",
+      "url": "https://3ddd.ru/3dmodels/show/madera-modul-50-i-60",
+      "name": "MADERA Modul 50 и 60",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478103.6b2f80324575a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "madera-malta-60-90": {
+      "slug": "madera-malta-60-90",
+      "url": "https://3ddd.ru/3dmodels/show/madera-malta-60-90",
+      "name": "MADERA Malta 60–90",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478107.6b2f803411d94.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "madera-classica-50-70": {
+      "slug": "madera-classica-50-70",
+      "url": "https://3ddd.ru/3dmodels/show/madera-classica-50-70",
+      "name": "MADERA Classica 50–70",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478082.6b2f7fb43be53.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "laundry-set-112": {
+      "slug": "laundry-set-112",
+      "url": "https://3ddd.ru/3dmodels/show/laundry-set-112",
+      "name": "Laundry set 112",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476781.6b2eba16a03b1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "hansgrohe-addstoris-q-aksessuary-dlia-sanuzla": {
+      "slug": "hansgrohe-addstoris-q-aksessuary-dlia-sanuzla",
+      "url": "https://3ddd.ru/3dmodels/show/hansgrohe-addstoris-q-aksessuary-dlia-sanuzla",
+      "name": "Hansgrohe AddStoris Q аксессуары для санузла",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477079.6b2ed19f4faa1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "wasserkraft-rur-30w39-txg": {
+      "slug": "wasserkraft-rur-30w39-txg",
+      "url": "https://3ddd.ru/3dmodels/show/wasserkraft-rur-30w39-txg",
+      "name": "Wasserkraft. Rur 30W39-TXG",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475470.6b2e26b02f2a6.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "showers",
+      "subcatName": "Душевая кабина",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "shui-ceramica-cielo": {
+      "slug": "shui-ceramica-cielo",
+      "url": "https://3ddd.ru/3dmodels/show/shui-ceramica-cielo",
+      "name": "Shui - Ceramica Cielo",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476874.6b2ec075ad91f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "schwarn-bruckner-pissuar": {
+      "slug": "schwarn-bruckner-pissuar",
+      "url": "https://3ddd.ru/3dmodels/show/schwarn-bruckner-pissuar",
+      "name": "SCHWARN - Bruckner Писсуар",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476059.6b2e6f64883df.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "caprino-laufen-pissuar": {
+      "slug": "caprino-laufen-pissuar",
+      "url": "https://3ddd.ru/3dmodels/show/caprino-laufen-pissuar",
+      "name": "Caprino - Laufen Писсуар",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475786.6b2e4eacbeabf.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toilet-and-bidet",
+      "subcatName": "Унитаз и Биде",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "podvesnaia-tumba-s-rakovinoi-1000-1": {
+      "slug": "podvesnaia-tumba-s-rakovinoi-1000-1",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnaia-tumba-s-rakovinoi-1000-1",
+      "name": "Подвесная тумба с раковиной 1000",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472734.6b2d0e3455ebb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "vittoria-furniture-bathroom-set": {
+      "slug": "vittoria-furniture-bathroom-set",
+      "url": "https://3ddd.ru/3dmodels/show/vittoria-furniture-bathroom-set",
+      "name": "Vittoria Furniture/ Bathroom set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9460/9460071.6b295c69cddb5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "wasserkraft-rur-30w39-tg": {
+      "slug": "wasserkraft-rur-30w39-tg",
+      "url": "https://3ddd.ru/3dmodels/show/wasserkraft-rur-30w39-tg",
+      "name": "Wasserkraft. Rur 30W39-TG",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475454.6b2e26529a06a.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "showers",
+      "subcatName": "Душевая кабина",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "om-bide-agger-at04310": {
+      "slug": "om-bide-agger-at04310",
+      "url": "https://3ddd.ru/3dmodels/show/om-bide-agger-at04310",
+      "name": "ОМ Биде Agger AT04310",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475367.6b2e1ef853566.png",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "toilet-and-bidet",
+      "subcatName": "Унитаз и Биде",
+      "firstSeenAt": "2026-12-26T09:21:30.773Z"
     }
   },
   "sampledToday": 5

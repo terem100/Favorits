@@ -2,11 +2,12 @@
   "id": "textures",
   "name": "Текстуры",
   "icon": "🖼️",
-  "updatedAt": "2026-12-25T09:52:42.032Z",
-  "totalModels": 488,
-  "totalWithFavorites": 16,
+  "updatedAt": "2026-12-26T09:24:32.379Z",
+  "totalModels": 512,
+  "totalWithFavorites": 17,
   "topByFavorites": [
     "plitka_nastennaia_equipe_artisan",
+    "parketnaia_doska_boen",
     "wow_aquarelle",
     "41zero42_spectre",
     "wow-nouvelle",
@@ -27,34 +28,34 @@
     "texture-tile": {
       "id": "texture-tile",
       "name": "Кафель, Плитка",
-      "totalFavorites": 5418,
-      "modelCount": 147,
+      "totalFavorites": 5419,
+      "modelCount": 154,
       "topFavorites": 1281,
       "topSlug": "plitka_nastennaia_equipe_artisan"
     },
     "wall-covering": {
       "id": "wall-covering",
       "name": "Стены, обои",
-      "totalFavorites": 60,
-      "modelCount": 80,
-      "topFavorites": 60,
+      "totalFavorites": 61,
+      "modelCount": 85,
+      "topFavorites": 61,
       "topSlug": "dekorativnaia-shtukaturka-shelk"
     },
     "fabric": {
       "id": "fabric",
       "name": "Ткань",
       "totalFavorites": 12,
-      "modelCount": 102,
+      "modelCount": 105,
       "topFavorites": 12,
       "topSlug": "mebelnaia-obivka-35"
     },
     "floor-covering": {
       "id": "floor-covering",
       "name": "Напольные покрытия",
-      "totalFavorites": 0,
-      "modelCount": 72,
-      "topFavorites": 0,
-      "topSlug": null
+      "totalFavorites": 1161,
+      "modelCount": 74,
+      "topFavorites": 1161,
+      "topSlug": "parketnaia_doska_boen"
     },
     "texture-stone": {
       "id": "texture-stone",
@@ -84,7 +85,7 @@
       "id": "texture-metal",
       "name": "Металл",
       "totalFavorites": 0,
-      "modelCount": 14,
+      "modelCount": 16,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -100,7 +101,7 @@
       "id": "rug",
       "name": "Ковры",
       "totalFavorites": 0,
-      "modelCount": 1,
+      "modelCount": 2,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -108,7 +109,7 @@
       "id": "brick",
       "name": "Кирпич",
       "totalFavorites": 0,
-      "modelCount": 8,
+      "modelCount": 12,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -250,7 +251,7 @@
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
       "favorites": 37,
-      "scannedAt": "2026-12-25T09:52:30.315Z",
+      "scannedAt": "2026-12-26T09:24:21.357Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:22.888Z",
@@ -291,6 +292,10 @@
         {
           "date": "2026-12-25T09:52:30.315Z",
           "value": 37
+        },
+        {
+          "date": "2026-12-26T09:24:21.357Z",
+          "value": 37
         }
       ]
     },
@@ -305,8 +310,8 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 24,
-      "scannedAt": "2026-12-21T10:03:56.798Z",
+      "favorites": 25,
+      "scannedAt": "2026-12-26T09:24:26.862Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:26.033Z",
@@ -327,6 +332,10 @@
         {
           "date": "2026-12-21T10:03:56.798Z",
           "value": 24
+        },
+        {
+          "date": "2026-12-26T09:24:26.862Z",
+          "value": 25
         }
       ]
     },
@@ -401,8 +410,8 @@
       "subcat": "wall-covering",
       "subcatName": "Стены, обои",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 60,
-      "scannedAt": "2026-12-21T10:03:59.632Z",
+      "favorites": 61,
+      "scannedAt": "2026-12-26T09:24:32.378Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:15:24.080Z",
@@ -411,6 +420,10 @@
         {
           "date": "2026-12-21T10:03:59.632Z",
           "value": 60
+        },
+        {
+          "date": "2026-12-26T09:24:32.378Z",
+          "value": 61
         }
       ]
     },
@@ -514,7 +527,7 @@
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
       "favorites": 1281,
-      "scannedAt": "2026-12-25T09:52:33.276Z",
+      "scannedAt": "2026-12-26T09:24:24.109Z",
       "favoritesHistory": [
         {
           "date": "2026-12-22T09:50:53.727Z",
@@ -522,6 +535,10 @@
         },
         {
           "date": "2026-12-25T09:52:33.276Z",
+          "value": 1281
+        },
+        {
+          "date": "2026-12-26T09:24:24.109Z",
           "value": 1281
         }
       ]
@@ -596,7 +613,15 @@
       "isFree": false,
       "subcat": "floor-covering",
       "subcatName": "Напольные покрытия",
-      "firstSeenAt": "2026-12-14T11:10:10.204Z"
+      "firstSeenAt": "2026-12-14T11:10:10.204Z",
+      "favorites": 1161,
+      "scannedAt": "2026-12-26T09:24:29.594Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-26T09:24:29.594Z",
+          "value": 1161
+        }
+      ]
     },
     "kerama_marazzi_fes": {
       "slug": "kerama_marazzi_fes",
@@ -6249,6 +6274,294 @@
       "subcat": "floor-covering",
       "subcatName": "Напольные покрытия",
       "firstSeenAt": "2026-12-25T09:52:27.379Z"
+    },
+    "material-dekorativnaia-shtukaturka-besshovnaia-16": {
+      "slug": "material-dekorativnaia-shtukaturka-besshovnaia-16",
+      "url": "https://3ddd.ru/3dmodels/show/material-dekorativnaia-shtukaturka-besshovnaia-16",
+      "name": "Материал декоративная штукатурка бесшовная 16",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8568/8568636.69a58bea71618.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "equipe-lanse": {
+      "slug": "equipe-lanse",
+      "url": "https://3ddd.ru/3dmodels/show/equipe-lanse",
+      "name": "Equipe LANSE",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8969/8969214.6a561f11e4d48.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "florim-creative-design-tonalia": {
+      "slug": "florim-creative-design-tonalia",
+      "url": "https://3ddd.ru/3dmodels/show/florim-creative-design-tonalia",
+      "name": "Florim Creative Design Tonalia",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9400/9400778.6b13511e97dab.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "equipe-kota": {
+      "slug": "equipe-kota",
+      "url": "https://3ddd.ru/3dmodels/show/equipe-kota",
+      "name": "Equipe KOTA",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9370/9370702.6b07043e61b35.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "parket_12_tsvetov_lineinyi_elochka_shevron_setmulti2": {
+      "slug": "parket_12_tsvetov_lineinyi_elochka_shevron_setmulti2",
+      "url": "https://3ddd.ru/3dmodels/show/parket_12_tsvetov_lineinyi_elochka_shevron_setmulti2",
+      "name": "Паркет 12 цветов Линейный, елочка, шеврон setmulti2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4413/4413120.62f9540658b50.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "equipe_hopp_2": {
+      "slug": "equipe_hopp_2",
+      "url": "https://3ddd.ru/3dmodels/show/equipe_hopp_2",
+      "name": "Equipe Hopp",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6252/6252406.65de4f1ca4bbf.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "platochnaia-viazka-material-viazanoi-tkani": {
+      "slug": "platochnaia-viazka-material-viazanoi-tkani",
+      "url": "https://3ddd.ru/3dmodels/show/platochnaia-viazka-material-viazanoi-tkani",
+      "name": "Платочная вязка Материал вязаной ткани",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472277.6b2cec67eb829.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "creativille-wallpapers-3808-ink-strokes": {
+      "slug": "creativille-wallpapers-3808-ink-strokes",
+      "url": "https://3ddd.ru/3dmodels/show/creativille-wallpapers-3808-ink-strokes",
+      "name": "Creativille | Wallpapers | 3808 Ink Strokes",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475570.6b2e318db6a00.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "miataia-metallicheskaia-folga": {
+      "slug": "miataia-metallicheskaia-folga",
+      "url": "https://3ddd.ru/3dmodels/show/miataia-metallicheskaia-folga",
+      "name": "Мятая металлическая фольга",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473514.6b2d4780eb424.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "gorizontalnyi-reechnyi-metall": {
+      "slug": "gorizontalnyi-reechnyi-metall",
+      "url": "https://3ddd.ru/3dmodels/show/gorizontalnyi-reechnyi-metall",
+      "name": "Горизонтальный реечный металл",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473450.6b2d440e6d367.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "parket-dub-165": {
+      "slug": "parket-dub-165",
+      "url": "https://3ddd.ru/3dmodels/show/parket-dub-165",
+      "name": "Паркет Дуб",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473147.6b2d2ee3ec0d2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "dekorativnaia-shtukaturka-nordic-steel-smooth": {
+      "slug": "dekorativnaia-shtukaturka-nordic-steel-smooth",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnaia-shtukaturka-nordic-steel-smooth",
+      "name": "Декоративная штукатурка Nordic Steel Smooth",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471614.6b2cb514bb36c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "dekorativnaia-shtukaturka-nordic-steel-olive-edge": {
+      "slug": "dekorativnaia-shtukaturka-nordic-steel-olive-edge",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnaia-shtukaturka-nordic-steel-olive-edge",
+      "name": "Декоративная штукатурка Nordic Steel Olive Edge",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471610.6b2cb4f1964fd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "brick-wall": {
+      "slug": "brick-wall",
+      "url": "https://3ddd.ru/3dmodels/show/brick-wall",
+      "name": "Brick Wall",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9466/9466185.6b2ad5b300b7f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "brick",
+      "subcatName": "Кирпич",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "kovrolin-9": {
+      "slug": "kovrolin-9",
+      "url": "https://3ddd.ru/3dmodels/show/kovrolin-9",
+      "name": "ковролин",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477138.6b2ed813b2bd0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "rug",
+      "subcatName": "Ковры",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "tekstura-kovrolina-05-1": {
+      "slug": "tekstura-kovrolina-05-1",
+      "url": "https://3ddd.ru/3dmodels/show/tekstura-kovrolina-05-1",
+      "name": "Текстура ковролина 05",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9466/9466668.6b2aee75c17fd.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "interernaia-tkan-pbr-4k-jpeg-seamless-2": {
+      "slug": "interernaia-tkan-pbr-4k-jpeg-seamless-2",
+      "url": "https://3ddd.ru/3dmodels/show/interernaia-tkan-pbr-4k-jpeg-seamless-2",
+      "name": "Интерьерная ткань  | PBR 4K JPEG Seamless",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470248.6b2c06166a84a.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "wood-effect-ceramic-tile-french-herringbone-seamless-texture": {
+      "slug": "wood-effect-ceramic-tile-french-herringbone-seamless-texture",
+      "url": "https://3ddd.ru/3dmodels/show/wood-effect-ceramic-tile-french-herringbone-seamless-texture",
+      "name": "Wood Effect Ceramic Tile – French Herringbone – Seamless Texture",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470453.6b2c1071a3b20.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "tile-textures-210": {
+      "slug": "tile-textures-210",
+      "url": "https://3ddd.ru/3dmodels/show/tile-textures-210",
+      "name": "Tile Textures 210",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9468/9468122.6b2ba0b9ad5ff.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "tile-textures-209": {
+      "slug": "tile-textures-209",
+      "url": "https://3ddd.ru/3dmodels/show/tile-textures-209",
+      "name": "Tile Textures 209",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9468/9468114.6b2ba0207d455.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "6-textures-4k-in-wall-covering-352-seamless": {
+      "slug": "6-textures-4k-in-wall-covering-352-seamless",
+      "url": "https://3ddd.ru/3dmodels/show/6-textures-4k-in-wall-covering-352-seamless",
+      "name": "6 textures 4k in wall covering 352 seamless",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474314.6b2d9874935c6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "antitailing-kirpich-tonkii-klinkernyi-500x40-mm-priamaia-kladka-set02-warm-clay-rustic-stack-6-ottenkov-corona-v-ray": {
+      "slug": "antitailing-kirpich-tonkii-klinkernyi-500x40-mm-priamaia-kladka-set02-warm-clay-rustic-stack-6-ottenkov-corona-v-ray",
+      "url": "https://3ddd.ru/3dmodels/show/antitailing-kirpich-tonkii-klinkernyi-500x40-mm-priamaia-kladka-set02-warm-clay-rustic-stack-6-ottenkov-corona-v-ray",
+      "name": "Антитайлинг Кирпич тонкий клинкерный 500×40 мм прямая кладка (Set02: Warm Clay & Rustic Stack) — 6 оттенков (Corona + V-Ray)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472400.6b2cf5df966c1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "brick",
+      "subcatName": "Кирпич",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "antitailing-kirpich-tonkii-klinkernyi-500x40-mm-vnakhliost-set02-terracotta-kiln-clinker-6-ottenkov-corona-v-ray": {
+      "slug": "antitailing-kirpich-tonkii-klinkernyi-500x40-mm-vnakhliost-set02-terracotta-kiln-clinker-6-ottenkov-corona-v-ray",
+      "url": "https://3ddd.ru/3dmodels/show/antitailing-kirpich-tonkii-klinkernyi-500x40-mm-vnakhliost-set02-terracotta-kiln-clinker-6-ottenkov-corona-v-ray",
+      "name": "Антитайлинг Кирпич тонкий клинкерный 500×40 мм внахлёст (Set02: Terracotta & Kiln Clinker) — 6 оттенков (Corona + V-Ray)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472248.6b2cea297cce8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "brick",
+      "subcatName": "Кирпич",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "antitailing-kirpich-tonkii-klinkernyi-500x40-mm-priamaia-kladka-set01-minimal-nordic-stack-6-ottenkov-corona-v-ray": {
+      "slug": "antitailing-kirpich-tonkii-klinkernyi-500x40-mm-priamaia-kladka-set01-minimal-nordic-stack-6-ottenkov-corona-v-ray",
+      "url": "https://3ddd.ru/3dmodels/show/antitailing-kirpich-tonkii-klinkernyi-500x40-mm-priamaia-kladka-set01-minimal-nordic-stack-6-ottenkov-corona-v-ray",
+      "name": "Антитайлинг Кирпич тонкий клинкерный 500×40 мм прямая кладка (Set01: Minimal Nordic Stack) — 6 оттенков (Corona + V-Ray)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471783.6b2ccacd1c5c4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "brick",
+      "subcatName": "Кирпич",
+      "firstSeenAt": "2026-12-26T09:24:18.515Z"
     }
   },
   "sampledToday": 5
