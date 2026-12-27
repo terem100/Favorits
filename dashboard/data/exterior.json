@@ -2,9 +2,9 @@
   "id": "exterior",
   "name": "Экстерьер",
   "icon": "🏠",
-  "updatedAt": "2026-12-26T09:23:07.991Z",
-  "totalModels": 440,
-  "totalWithFavorites": 18,
+  "updatedAt": "2026-12-27T09:47:36.609Z",
+  "totalModels": 446,
+  "totalWithFavorites": 20,
   "topByFavorites": [
     "landscape_furniture_stairs_set_100",
     "sections_of_road_3",
@@ -15,7 +15,9 @@
     "truby_ventiliatsii_i_dymokhody_na_kryshe",
     "paola_lenti_outdoor_ombrelloni_ombra",
     "gabion_gabion_1",
+    "profilirovannyi_brus",
     "sektsionnye_garazhnye_vorota_1",
+    "ulichnyi_sportivnyi_inventar",
     "svetofor_3",
     "rh-ulichnaia-chast-5-pliazhnyi-nabor",
     "vysokovoltnaia_opora_lep_u35_2t",
@@ -213,8 +215,8 @@
     "miscellaneous-exterior-elements": {
       "id": "miscellaneous-exterior-elements",
       "name": "Разное",
-      "totalFavorites": 1379,
-      "modelCount": 70,
+      "totalFavorites": 1380,
+      "modelCount": 74,
       "topFavorites": 790,
       "topSlug": "landscape_furniture_stairs_set_100"
     },
@@ -277,7 +279,7 @@
     "urban-environment": {
       "id": "urban-environment",
       "name": "Городская среда",
-      "totalFavorites": 2219,
+      "totalFavorites": 2385,
       "modelCount": 57,
       "topFavorites": 767,
       "topSlug": "sections_of_road_3"
@@ -293,7 +295,7 @@
     "facade-elements": {
       "id": "facade-elements",
       "name": "Элемент фасада",
-      "totalFavorites": 565,
+      "totalFavorites": 804,
       "modelCount": 36,
       "topFavorites": 362,
       "topSlug": "truby_ventiliatsii_i_dymokhody_na_kryshe"
@@ -318,7 +320,7 @@
       "id": "paving",
       "name": "Брусчатка",
       "totalFavorites": 0,
-      "modelCount": 30,
+      "modelCount": 32,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -1267,8 +1269,8 @@
       "subcat": "miscellaneous-exterior-elements",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
-      "favorites": 147,
-      "scannedAt": "2026-12-21T10:02:41.017Z",
+      "favorites": 148,
+      "scannedAt": "2026-12-27T09:47:31.187Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:43.639Z",
@@ -1293,6 +1295,10 @@
         {
           "date": "2026-12-21T10:02:41.017Z",
           "value": 147
+        },
+        {
+          "date": "2026-12-27T09:47:31.187Z",
+          "value": 148
         }
       ]
     },
@@ -1308,7 +1314,7 @@
       "subcatName": "Барбекю и гриль",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
       "favorites": 423,
-      "scannedAt": "2026-12-26T09:23:02.578Z",
+      "scannedAt": "2026-12-27T09:47:25.788Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:46.702Z",
@@ -1328,6 +1334,10 @@
         },
         {
           "date": "2026-12-26T09:23:02.578Z",
+          "value": 423
+        },
+        {
+          "date": "2026-12-27T09:47:25.788Z",
           "value": 423
         }
       ]
@@ -1424,7 +1434,7 @@
       "subcatName": "Здание",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
       "favorites": 27,
-      "scannedAt": "2026-12-22T09:49:27.246Z",
+      "scannedAt": "2026-12-27T09:47:36.609Z",
       "favoritesHistory": [
         {
           "date": "2026-12-16T13:58:04.413Z",
@@ -1436,6 +1446,10 @@
         },
         {
           "date": "2026-12-22T09:49:27.246Z",
+          "value": 27
+        },
+        {
+          "date": "2026-12-27T09:47:36.609Z",
           "value": 27
         }
       ]
@@ -1630,7 +1644,15 @@
       "isFree": false,
       "subcat": "facade-elements",
       "subcatName": "Элемент фасада",
-      "firstSeenAt": "2026-12-14T11:08:34.560Z"
+      "firstSeenAt": "2026-12-14T11:08:34.560Z",
+      "favorites": 239,
+      "scannedAt": "2026-12-27T09:47:33.896Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-27T09:47:33.896Z",
+          "value": 239
+        }
+      ]
     },
     "elementy-krovli-i-6-vidov-metallocherepitsy": {
       "slug": "elementy-krovli-i-6-vidov-metallocherepitsy",
@@ -4406,7 +4428,15 @@
       "isFree": false,
       "subcat": "urban-environment",
       "subcatName": "Городская среда",
-      "firstSeenAt": "2026-12-21T10:02:27.340Z"
+      "firstSeenAt": "2026-12-21T10:02:27.340Z",
+      "favorites": 166,
+      "scannedAt": "2026-12-27T09:47:28.495Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-27T09:47:28.495Z",
+          "value": 166
+        }
+      ]
     },
     "foreman_mnogofunktsionalnaia_rama_fy_1917": {
       "slug": "foreman_mnogofunktsionalnaia_rama_fy_1917",
@@ -6023,6 +6053,78 @@
       "subcat": "urban-environment",
       "subcatName": "Городская среда",
       "firstSeenAt": "2026-12-26T09:22:54.409Z"
+    },
+    "pergola_06": {
+      "slug": "pergola_06",
+      "url": "https://3ddd.ru/3dmodels/show/pergola_06",
+      "name": "pergola 06",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5361/5361092.6489a4f17e64e.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-27T09:47:23.079Z"
+    },
+    "bruschatka_tip_1_set_6": {
+      "slug": "bruschatka_tip_1_set_6",
+      "url": "https://3ddd.ru/3dmodels/show/bruschatka_tip_1_set_6",
+      "name": "Брусчатка Тип 1 Сет 6",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3274/3274230.6028dfad57b26.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "paving",
+      "subcatName": "Брусчатка",
+      "firstSeenAt": "2026-12-27T09:47:23.079Z"
+    },
+    "koleso_obozreniia_1": {
+      "slug": "koleso_obozreniia_1",
+      "url": "https://3ddd.ru/3dmodels/show/koleso_obozreniia_1",
+      "name": "Колесо обозрения",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3768/3768652.618910fe3d088.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-27T09:47:23.079Z"
+    },
+    "paving-decor-n111": {
+      "slug": "paving-decor-n111",
+      "url": "https://3ddd.ru/3dmodels/show/paving-decor-n111",
+      "name": "Paving decor n111",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481600.6b30586f7b5ae.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "paving",
+      "subcatName": "Брусчатка",
+      "firstSeenAt": "2026-12-27T09:47:23.079Z"
+    },
+    "backyard-set-bush-pool-set-5220": {
+      "slug": "backyard-set-bush-pool-set-5220",
+      "url": "https://3ddd.ru/3dmodels/show/backyard-set-bush-pool-set-5220",
+      "name": "Backyard Set Bush Pool_Set 5220",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481051.6b3028fbc8dca.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-27T09:47:23.079Z"
+    },
+    "parametric-becnch-n18": {
+      "slug": "parametric-becnch-n18",
+      "url": "https://3ddd.ru/3dmodels/show/parametric-becnch-n18",
+      "name": "Parametric becnch n18",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480529.6b301057ccc8f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-27T09:47:23.079Z"
     }
   },
   "sampledToday": 5

@@ -2,9 +2,9 @@
   "id": "materials",
   "name": "Материалы",
   "icon": "🎨",
-  "updatedAt": "2026-12-26T09:24:11.328Z",
-  "totalModels": 323,
-  "totalWithFavorites": 15,
+  "updatedAt": "2026-12-27T09:48:39.802Z",
+  "totalModels": 331,
+  "totalWithFavorites": 17,
   "topByFavorites": [
     "ribbed_glass_set_1_riflenoe_steklo",
     "plitka_medina_kerama_maratstsi",
@@ -13,11 +13,13 @@
     "metlakhskaia-plitka-petergof-oktagon",
     "41zero42_nok_fullcollections",
     "kollektsiia-plitki-mazhorel-ot-kerama-marazzi",
+    "gimalaiskaia_sol_s_podsvetkoi_besshovnaia",
     "marble-chess-tile",
     "plitka-vanitas-arcus",
     "dub-kazella-egger",
     "adex-pavimento",
     "brushed-metal-materials-01",
+    "keramogranit-forum-stone-italon",
     "egger-dub-kasella",
     "scallop-mood-breccia-stone-mosaic",
     "decorative-plaster-134-mikrotsement"
@@ -26,17 +28,17 @@
     "material-tile": {
       "id": "material-tile",
       "name": "Кафель, плитка",
-      "totalFavorites": 2012,
-      "modelCount": 153,
-      "topFavorites": 344,
+      "totalFavorites": 2127,
+      "modelCount": 155,
+      "topFavorites": 348,
       "topSlug": "plitka_medina_kerama_maratstsi"
     },
     "material-wood": {
       "id": "material-wood",
       "name": "Дерево",
-      "totalFavorites": 586,
+      "totalFavorites": 590,
       "modelCount": 37,
-      "topFavorites": 332,
+      "topFavorites": 336,
       "topSlug": "seamless-wood-materials-02-exotica-02"
     },
     "material-metal": {
@@ -50,10 +52,10 @@
     "material-stone": {
       "id": "material-stone",
       "name": "Камень",
-      "totalFavorites": 18,
-      "modelCount": 74,
-      "topFavorites": 18,
-      "topSlug": "decorative-plaster-134-mikrotsement"
+      "totalFavorites": 230,
+      "modelCount": 79,
+      "topFavorites": 212,
+      "topSlug": "gimalaiskaia_sol_s_podsvetkoi_besshovnaia"
     },
     "glass": {
       "id": "glass",
@@ -86,6 +88,14 @@
       "modelCount": 1,
       "topFavorites": 0,
       "topSlug": null
+    },
+    "plastic": {
+      "id": "plastic",
+      "name": "Пластик",
+      "totalFavorites": 0,
+      "modelCount": 1,
+      "topFavorites": 0,
+      "topSlug": null
     }
   },
   "models": {
@@ -100,8 +110,8 @@
       "subcat": "material-tile",
       "subcatName": "Кафель, плитка",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
-      "favorites": 344,
-      "scannedAt": "2026-12-21T10:03:43.832Z",
+      "favorites": 348,
+      "scannedAt": "2026-12-27T09:48:34.348Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:48.916Z",
@@ -122,6 +132,10 @@
         {
           "date": "2026-12-21T10:03:43.832Z",
           "value": 344
+        },
+        {
+          "date": "2026-12-27T09:48:34.348Z",
+          "value": 348
         }
       ]
     },
@@ -260,8 +274,8 @@
       "subcat": "material-tile",
       "subcatName": "Кафель, плитка",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
-      "favorites": 292,
-      "scannedAt": "2026-12-26T09:24:00.342Z",
+      "favorites": 294,
+      "scannedAt": "2026-12-27T09:48:28.934Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:01.153Z",
@@ -298,6 +312,10 @@
         {
           "date": "2026-12-26T09:24:00.342Z",
           "value": 292
+        },
+        {
+          "date": "2026-12-27T09:48:28.934Z",
+          "value": 294
         }
       ]
     },
@@ -352,8 +370,8 @@
       "subcat": "material-wood",
       "subcatName": "Дерево",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
-      "favorites": 332,
-      "scannedAt": "2026-12-22T09:50:34.765Z",
+      "favorites": 336,
+      "scannedAt": "2026-12-27T09:48:39.801Z",
       "favoritesHistory": [
         {
           "date": "2026-12-16T13:59:20.090Z",
@@ -366,6 +384,10 @@
         {
           "date": "2026-12-22T09:50:34.765Z",
           "value": 332
+        },
+        {
+          "date": "2026-12-27T09:48:39.801Z",
+          "value": 336
         }
       ]
     },
@@ -559,7 +581,15 @@
       "isFree": false,
       "subcat": "material-tile",
       "subcatName": "Кафель, плитка",
-      "firstSeenAt": "2026-12-14T11:09:45.898Z"
+      "firstSeenAt": "2026-12-14T11:09:45.898Z",
+      "favorites": 109,
+      "scannedAt": "2026-12-27T09:48:37.067Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-27T09:48:37.067Z",
+          "value": 109
+        }
+      ]
     },
     "150-seamless-wood-materials-01-exotica-01": {
       "slug": "150-seamless-wood-materials-01-exotica-01",
@@ -619,7 +649,15 @@
       "isFree": false,
       "subcat": "material-stone",
       "subcatName": "Камень",
-      "firstSeenAt": "2026-12-14T11:09:45.898Z"
+      "firstSeenAt": "2026-12-14T11:09:45.898Z",
+      "favorites": 212,
+      "scannedAt": "2026-12-27T09:48:31.660Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-27T09:48:31.660Z",
+          "value": 212
+        }
+      ]
     },
     "wooden_plank_and_beam_vol_02": {
       "slug": "wooden_plank_and_beam_vol_02",
@@ -4244,6 +4282,102 @@
       "subcat": "material-stone",
       "subcatName": "Камень",
       "firstSeenAt": "2026-12-26T09:23:57.599Z"
+    },
+    "marble-rosso-levanto-sleb-seamless": {
+      "slug": "marble-rosso-levanto-sleb-seamless",
+      "url": "https://3ddd.ru/3dmodels/show/marble-rosso-levanto-sleb-seamless",
+      "name": "Marble Rosso Levanto Sleb+Seamless",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9143/9143166.6aa46f57719cb.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-27T09:48:26.237Z"
+    },
+    "mramor-bezhevyi-travertin-besshovnaia-tekstura-8k-i-4k": {
+      "slug": "mramor-bezhevyi-travertin-besshovnaia-tekstura-8k-i-4k",
+      "url": "https://3ddd.ru/3dmodels/show/mramor-bezhevyi-travertin-besshovnaia-tekstura-8k-i-4k",
+      "name": "Мрамор бежевый травертин (бесшовная текстура 8k и 4k)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9057/9057613.6a7ccdf3d18ac.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-27T09:48:26.237Z"
+    },
+    "mozaichnoe-panno-kover-s-ornamentom-arabeska": {
+      "slug": "mozaichnoe-panno-kover-s-ornamentom-arabeska",
+      "url": "https://3ddd.ru/3dmodels/show/mozaichnoe-panno-kover-s-ornamentom-arabeska",
+      "name": "Мозаичное панно ковер с орнаментом арабеска",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476691.6b2eb3f0869fd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-27T09:48:26.237Z"
+    },
+    "stone-wall": {
+      "slug": "stone-wall",
+      "url": "https://3ddd.ru/3dmodels/show/stone-wall",
+      "name": "Stone wall",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473485.6b2d456fe9ede.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-27T09:48:26.237Z"
+    },
+    "tile-45-square-tile-8k": {
+      "slug": "tile-45-square-tile-8k",
+      "url": "https://3ddd.ru/3dmodels/show/tile-45-square-tile-8k",
+      "name": "Tile 45-square tile (8K)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473966.6b2d70ee3af73.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-27T09:48:26.237Z"
+    },
+    "dark-rustic-stone-paving-floor-cobblestone-texture": {
+      "slug": "dark-rustic-stone-paving-floor-cobblestone-texture",
+      "url": "https://3ddd.ru/3dmodels/show/dark-rustic-stone-paving-floor-cobblestone-texture",
+      "name": "Dark Rustic Stone Paving Floor – Cobblestone Texture",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473926.6b2d6c9d12394.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-27T09:48:26.237Z"
+    },
+    "weathered-pvc-tank-surface-texture": {
+      "slug": "weathered-pvc-tank-surface-texture",
+      "url": "https://3ddd.ru/3dmodels/show/weathered-pvc-tank-surface-texture",
+      "name": "Weathered PVC Tank Surface Texture",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473837.6b2d626242a6f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "plastic",
+      "subcatName": "Пластик",
+      "firstSeenAt": "2026-12-27T09:48:26.237Z"
+    },
+    "arkhitekturnyi-beton": {
+      "slug": "arkhitekturnyi-beton",
+      "url": "https://3ddd.ru/3dmodels/show/arkhitekturnyi-beton",
+      "name": "Архитектурный бетон",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9451/9451576.6b2761928b003.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-27T09:48:26.237Z"
     }
   },
   "sampledToday": 5

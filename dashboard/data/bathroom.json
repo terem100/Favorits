@@ -2,11 +2,12 @@
   "id": "bathroom",
   "name": "Санузел",
   "icon": "🚿",
-  "updatedAt": "2026-12-26T09:21:44.334Z",
-  "totalModels": 407,
-  "totalWithFavorites": 16,
+  "updatedAt": "2026-12-27T09:46:12.798Z",
+  "totalModels": 417,
+  "totalWithFavorites": 18,
   "topByFavorites": [
     "vstraivaemye-aksessuary-dlia-sanuzla-ess-hansgrohe-antonio-lupi-sesamo",
+    "zara-home-dekor-dlia-sanuzla-ng9",
     "bathroom-set-03",
     "bathroom-furniture-set-09-1",
     "zara-bathroom-set-02",
@@ -18,6 +19,7 @@
     "boheme-medici-aksessuary-dlia-sanuzla-v-klassicheskom-stile",
     "smesiteli-gessi-via-tortona-s-redaktiruemymi-shlangami",
     "whitecross-y-s-2-vidami-ruchnogo-dusha-i-redaktiruemymi-shlangami",
+    "bathroom-accessories-set-021",
     "gessi-venti20-aksessuary-dlia-sanuzla",
     "gigienicheskii-dush-hansgrohe-bidette",
     "wasserkraft-muritz-s-3-vidami-ruchnogo-dusha-i-redaktiruemymi-shlangami",
@@ -35,8 +37,8 @@
     "bathroom-accessories": {
       "id": "bathroom-accessories",
       "name": "Декор для санузла",
-      "totalFavorites": 1265,
-      "modelCount": 105,
+      "totalFavorites": 1627,
+      "modelCount": 108,
       "topFavorites": 347,
       "topSlug": "vstraivaemye-aksessuary-dlia-sanuzla-ess-hansgrohe-antonio-lupi-sesamo"
     },
@@ -44,7 +46,7 @@
       "id": "bathroom-furniture",
       "name": "Мебель",
       "totalFavorites": 318,
-      "modelCount": 96,
+      "modelCount": 100,
       "topFavorites": 195,
       "topSlug": "bathroom-furniture-set-09-1"
     },
@@ -60,7 +62,7 @@
       "id": "toilet-and-bidet",
       "name": "Унитаз и Биде",
       "totalFavorites": 0,
-      "modelCount": 20,
+      "modelCount": 21,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -76,7 +78,7 @@
       "id": "bathtubs",
       "name": "Ванна",
       "totalFavorites": 0,
-      "modelCount": 13,
+      "modelCount": 14,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -84,7 +86,7 @@
       "id": "wash-basins",
       "name": "Умывальники",
       "totalFavorites": 0,
-      "modelCount": 62,
+      "modelCount": 63,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -222,7 +224,7 @@
       "subcatName": "Декор для санузла",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
       "favorites": 25,
-      "scannedAt": "2026-12-21T10:01:15.539Z",
+      "scannedAt": "2026-12-27T09:46:07.337Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:11.242Z",
@@ -239,6 +241,10 @@
         {
           "date": "2026-12-21T10:01:15.539Z",
           "value": 25
+        },
+        {
+          "date": "2026-12-27T09:46:07.337Z",
+          "value": 25
         }
       ]
     },
@@ -254,7 +260,7 @@
       "subcatName": "Смеситель",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
       "favorites": 95,
-      "scannedAt": "2026-12-26T09:21:33.485Z",
+      "scannedAt": "2026-12-27T09:46:01.862Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:14.265Z",
@@ -298,6 +304,10 @@
         },
         {
           "date": "2026-12-26T09:21:33.485Z",
+          "value": 95
+        },
+        {
+          "date": "2026-12-27T09:46:01.862Z",
           "value": 95
         }
       ]
@@ -477,12 +487,16 @@
       "subcat": "bathroom-accessories",
       "subcatName": "Декор для санузла",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
-      "favorites": 235,
-      "scannedAt": "2026-12-22T09:48:00.695Z",
+      "favorites": 240,
+      "scannedAt": "2026-12-27T09:46:12.798Z",
       "favoritesHistory": [
         {
           "date": "2026-12-22T09:48:00.695Z",
           "value": 235
+        },
+        {
+          "date": "2026-12-27T09:46:12.798Z",
+          "value": 240
         }
       ]
     },
@@ -556,7 +570,15 @@
       "isFree": false,
       "subcat": "bathroom-accessories",
       "subcatName": "Декор для санузла",
-      "firstSeenAt": "2026-12-14T11:06:59.023Z"
+      "firstSeenAt": "2026-12-14T11:06:59.023Z",
+      "favorites": 26,
+      "scannedAt": "2026-12-27T09:46:10.034Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-27T09:46:10.034Z",
+          "value": 26
+        }
+      ]
     },
     "mebel_dlia_vannoi_komnaty_34_v_stile_neoklassika": {
       "slug": "mebel_dlia_vannoi_komnaty_34_v_stile_neoklassika",
@@ -592,7 +614,15 @@
       "isFree": false,
       "subcat": "bathroom-accessories",
       "subcatName": "Декор для санузла",
-      "firstSeenAt": "2026-12-14T11:06:59.023Z"
+      "firstSeenAt": "2026-12-14T11:06:59.023Z",
+      "favorites": 331,
+      "scannedAt": "2026-12-27T09:46:04.648Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-27T09:46:04.648Z",
+          "value": 331
+        }
+      ]
     },
     "mebel-dlia-vannoi-39": {
       "slug": "mebel-dlia-vannoi-39",
@@ -5257,6 +5287,126 @@
       "subcat": "toilet-and-bidet",
       "subcatName": "Унитаз и Биде",
       "firstSeenAt": "2026-12-26T09:21:30.773Z"
+    },
+    "laundry_room_0005": {
+      "slug": "laundry_room_0005",
+      "url": "https://3ddd.ru/3dmodels/show/laundry_room_0005",
+      "name": "Laundry Room _ 0005",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3663/3663281.614b275f75285.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-27T09:45:59.140Z"
+    },
+    "dyson_hairdryer_set": {
+      "slug": "dyson_hairdryer_set",
+      "url": "https://3ddd.ru/3dmodels/show/dyson_hairdryer_set",
+      "name": "Dyson Hairdryer Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3828/3828923.61abaea377f5f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-27T09:45:59.140Z"
+    },
+    "shtorka_na_vannu_vincea_vsb_1e100clgm": {
+      "slug": "shtorka_na_vannu_vincea_vsb_1e100clgm",
+      "url": "https://3ddd.ru/3dmodels/show/shtorka_na_vannu_vincea_vsb_1e100clgm",
+      "name": "Шторка на ванну Vincea VSB-1E100CLGM",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7469/7469668.67c3530f9eb31.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathtubs",
+      "subcatName": "Ванна",
+      "firstSeenAt": "2026-12-27T09:45:59.140Z"
+    },
+    "bathroom_accessories_set_007": {
+      "slug": "bathroom_accessories_set_007",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom_accessories_set_007",
+      "name": "Bathroom accessories set 007",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7913/7913184.688dee26a84a5.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2026-12-27T09:45:59.140Z"
+    },
+    "bathroom-set-143": {
+      "slug": "bathroom-set-143",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-set-143",
+      "name": "bathroom set 143",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476738.6b2eb7016ccad.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-27T09:45:59.140Z"
+    },
+    "antoniolupi-ago-washbasin-set-02": {
+      "slug": "antoniolupi-ago-washbasin-set-02",
+      "url": "https://3ddd.ru/3dmodels/show/antoniolupi-ago-washbasin-set-02",
+      "name": "ANTONIOLUPI AGO washbasin set 02",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9448/9448459.6b26045f8798c.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2026-12-27T09:45:59.140Z"
+    },
+    "bathroom-furniture-1258": {
+      "slug": "bathroom-furniture-1258",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-1258",
+      "name": "Bathroom furniture 1258",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474833.6b2de6685f89e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-27T09:45:59.140Z"
+    },
+    "luxury-marble-bathroom-vanity-set-1": {
+      "slug": "luxury-marble-bathroom-vanity-set-1",
+      "url": "https://3ddd.ru/3dmodels/show/luxury-marble-bathroom-vanity-set-1",
+      "name": "Luxury Marble Bathroom Vanity Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9470/9470189.6b2c0074f24bf.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-27T09:45:59.140Z"
+    },
+    "meishida-820-lumina-oval": {
+      "slug": "meishida-820-lumina-oval",
+      "url": "https://3ddd.ru/3dmodels/show/meishida-820-lumina-oval",
+      "name": "MEISHIDA 820 Lumina Oval",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478716.6b2f9f095dbb4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toilet-and-bidet",
+      "subcatName": "Унитаз и Биде",
+      "firstSeenAt": "2026-12-27T09:45:59.140Z"
+    },
+    "ikea-godmorgon-washbasin-cabinet-2": {
+      "slug": "ikea-godmorgon-washbasin-cabinet-2",
+      "url": "https://3ddd.ru/3dmodels/show/ikea-godmorgon-washbasin-cabinet-2",
+      "name": "Ikea Godmorgon Washbasin & Cabinet",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9468/9468172.6b2ba31b9b703.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2026-12-27T09:45:59.140Z"
     }
   },
   "sampledToday": 5

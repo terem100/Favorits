@@ -2,9 +2,9 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2026-12-26T09:22:46.744Z",
-  "totalModels": 304,
-  "totalWithFavorites": 18,
+  "updatedAt": "2026-12-27T09:47:15.441Z",
+  "totalModels": 308,
+  "totalWithFavorites": 19,
   "topByFavorites": [
     "playstation_5_digital_edition_1",
     "proektory-epson",
@@ -19,6 +19,7 @@
     "monitory_lg_i_kronshteiny_silverstone",
     "nabor-pylesosov-6",
     "ochistitel_vozdukha_pritochnyi_ballu_oneair_asp_100_1",
+    "nabor-kassetnykh-konditsionerov",
     "nabor_domofony_ot_commax",
     "nabor-brizerov-tion-ballu",
     "rozetki-i-vykliuchateli-systeme-electric-infinity",
@@ -269,7 +270,7 @@
     "household-appliances": {
       "id": "household-appliances",
       "name": "Бытовая техника",
-      "totalFavorites": 1118,
+      "totalFavorites": 1212,
       "modelCount": 90,
       "topFavorites": 242,
       "topSlug": "nabor-gladilnykh-sistem-miele-i-laurastar-smart"
@@ -277,16 +278,16 @@
     "tvs": {
       "id": "tvs",
       "name": "Телевизоры",
-      "totalFavorites": 459,
+      "totalFavorites": 460,
       "modelCount": 13,
-      "topFavorites": 459,
+      "topFavorites": 460,
       "topSlug": "televizor_samsung_qled_the_frame_4k_ls03b"
     },
     "miscellaneous-technology": {
       "id": "miscellaneous-technology",
       "name": "Разное",
       "totalFavorites": 649,
-      "modelCount": 87,
+      "modelCount": 90,
       "topFavorites": 280,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
@@ -294,7 +295,7 @@
       "id": "pcs-and-electronics",
       "name": "Компьютеры, электроника",
       "totalFavorites": 1326,
-      "modelCount": 29,
+      "modelCount": 30,
       "topFavorites": 510,
       "topSlug": "playstation_5_digital_edition_1"
     },
@@ -1211,8 +1212,8 @@
       "subcat": "tvs",
       "subcatName": "Телевизоры",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 459,
-      "scannedAt": "2026-12-21T10:02:19.663Z",
+      "favorites": 460,
+      "scannedAt": "2026-12-27T09:47:15.441Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:16.406Z",
@@ -1229,6 +1230,10 @@
         {
           "date": "2026-12-21T10:02:19.663Z",
           "value": 459
+        },
+        {
+          "date": "2026-12-27T09:47:15.441Z",
+          "value": 460
         }
       ]
     },
@@ -1308,7 +1313,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 178,
-      "scannedAt": "2026-12-26T09:22:38.594Z",
+      "scannedAt": "2026-12-27T09:47:07.307Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:25.687Z",
@@ -1328,6 +1333,10 @@
         },
         {
           "date": "2026-12-26T09:22:38.594Z",
+          "value": 178
+        },
+        {
+          "date": "2026-12-27T09:47:07.307Z",
           "value": 178
         }
       ]
@@ -1508,10 +1517,14 @@
       "subcatName": "Компьютеры, электроника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 510,
-      "scannedAt": "2026-12-21T10:02:16.914Z",
+      "scannedAt": "2026-12-27T09:47:10.008Z",
       "favoritesHistory": [
         {
           "date": "2026-12-21T10:02:16.914Z",
+          "value": 510
+        },
+        {
+          "date": "2026-12-27T09:47:10.008Z",
           "value": 510
         }
       ]
@@ -1548,7 +1561,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 242,
-      "scannedAt": "2026-12-26T09:22:35.882Z",
+      "scannedAt": "2026-12-27T09:47:04.577Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:54:09.094Z",
@@ -1576,6 +1589,10 @@
         },
         {
           "date": "2026-12-26T09:22:35.882Z",
+          "value": 242
+        },
+        {
+          "date": "2026-12-27T09:47:04.577Z",
           "value": 242
         }
       ]
@@ -1674,7 +1691,15 @@
       "isFree": false,
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 94,
+      "scannedAt": "2026-12-27T09:47:12.711Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-27T09:47:12.711Z",
+          "value": 94
+        }
+      ]
     },
     "lazernyi-proektor-samsung-lsp9t": {
       "slug": "lazernyi-proektor-samsung-lsp9t",
@@ -4375,6 +4400,54 @@
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-26T09:22:33.144Z"
+    },
+    "playstation_5_collection_1": {
+      "slug": "playstation_5_collection_1",
+      "url": "https://3ddd.ru/3dmodels/show/playstation_5_collection_1",
+      "name": "PlayStation 5 collection",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7048/7048934.66fab9ca08edc.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-27T09:47:01.856Z"
+    },
+    "shinomontazhnyi-i-balansirovochnyi-stanki-komplekt-dlia-avtoservisa": {
+      "slug": "shinomontazhnyi-i-balansirovochnyi-stanki-komplekt-dlia-avtoservisa",
+      "url": "https://3ddd.ru/3dmodels/show/shinomontazhnyi-i-balansirovochnyi-stanki-komplekt-dlia-avtoservisa",
+      "name": "Шиномонтажный и балансировочный станки (комплект для автосервиса)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478650.6b2f99c903c98.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-27T09:47:01.856Z"
+    },
+    "avtonomnyi-dron-port-s-kvadrokopterom-i-meteomachtoi": {
+      "slug": "avtonomnyi-dron-port-s-kvadrokopterom-i-meteomachtoi",
+      "url": "https://3ddd.ru/3dmodels/show/avtonomnyi-dron-port-s-kvadrokopterom-i-meteomachtoi",
+      "name": "Автономный дрон-порт с квадрокоптером и метеомачтой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476774.6b2eb9b836f1d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-27T09:47:01.856Z"
+    },
+    "jung-ls-flat-design-socket-set": {
+      "slug": "jung-ls-flat-design-socket-set",
+      "url": "https://3ddd.ru/3dmodels/show/jung-ls-flat-design-socket-set",
+      "name": "JUNG LS Flat Design Socket Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476647.6b2eb04c1727e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-27T09:47:01.856Z"
     }
   },
   "sampledToday": 5

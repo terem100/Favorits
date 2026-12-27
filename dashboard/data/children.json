@@ -2,9 +2,9 @@
   "id": "children",
   "name": "Детская",
   "icon": "🧸",
-  "updatedAt": "2026-12-26T09:23:28.902Z",
-  "totalModels": 342,
-  "totalWithFavorites": 17,
+  "updatedAt": "2026-12-27T09:47:57.550Z",
+  "totalModels": 347,
+  "totalWithFavorites": 18,
   "topByFavorites": [
     "interactive_panel_for_children_room",
     "134-interactive-panel-for-children-room-03",
@@ -17,6 +17,7 @@
     "lego-panno",
     "detskoe-rabochee-mesto-wf02",
     "detskii-stol-i-stulia-38-1",
+    "montessori-detskii-ugolok-dlia-tvorchestva-ng5",
     "komplekt_detskoi_mebeli_happy_baby_liten",
     "zara-kids-wooden-desk-and-kids-metal-chair",
     "bookcase-and-shelves-for-children-04",
@@ -60,8 +61,8 @@
     "children-beds": {
       "id": "children-beds",
       "name": "Кровати",
-      "totalFavorites": 392,
-      "modelCount": 95,
+      "totalFavorites": 394,
+      "modelCount": 97,
       "topFavorites": 159,
       "topSlug": "detskaia_krovat_kidi_soft"
     },
@@ -252,8 +253,8 @@
     "miscellaneous-children-room-objects": {
       "id": "miscellaneous-children-room-objects",
       "name": "Другие предметы для детской",
-      "totalFavorites": 1575,
-      "modelCount": 70,
+      "totalFavorites": 1639,
+      "modelCount": 72,
       "topFavorites": 944,
       "topSlug": "interactive_panel_for_children_room"
     },
@@ -277,7 +278,7 @@
       "id": "wardrobes",
       "name": "Шкафы",
       "totalFavorites": 109,
-      "modelCount": 52,
+      "modelCount": 53,
       "topFavorites": 85,
       "topSlug": "detskoe-rabochee-mesto-wf02"
     },
@@ -1162,7 +1163,7 @@
       "subcatName": "Игрушки",
       "firstSeenAt": "2026-12-14T11:08:57.820Z",
       "favorites": 86,
-      "scannedAt": "2026-12-26T09:23:17.836Z",
+      "scannedAt": "2026-12-27T09:47:46.542Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:01.028Z",
@@ -1198,6 +1199,10 @@
         },
         {
           "date": "2026-12-26T09:23:17.836Z",
+          "value": 86
+        },
+        {
+          "date": "2026-12-27T09:47:46.542Z",
           "value": 86
         }
       ]
@@ -1249,8 +1254,8 @@
       "subcat": "children-beds",
       "subcatName": "Кровати",
       "firstSeenAt": "2026-12-14T11:08:57.820Z",
-      "favorites": 19,
-      "scannedAt": "2026-12-22T09:49:50.162Z",
+      "favorites": 21,
+      "scannedAt": "2026-12-27T09:47:57.549Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:07.021Z",
@@ -1267,6 +1272,10 @@
         {
           "date": "2026-12-22T09:49:50.162Z",
           "value": 19
+        },
+        {
+          "date": "2026-12-27T09:47:57.549Z",
+          "value": 21
         }
       ]
     },
@@ -1430,7 +1439,7 @@
       "subcatName": "Столы и стулья",
       "firstSeenAt": "2026-12-14T11:08:57.820Z",
       "favorites": 19,
-      "scannedAt": "2026-12-21T10:03:01.627Z",
+      "scannedAt": "2026-12-27T09:47:52.007Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:14:10.318Z",
@@ -1438,6 +1447,10 @@
         },
         {
           "date": "2026-12-21T10:03:01.627Z",
+          "value": 19
+        },
+        {
+          "date": "2026-12-27T09:47:52.007Z",
           "value": 19
         }
       ]
@@ -1501,12 +1514,16 @@
       "subcat": "miscellaneous-children-room-objects",
       "subcatName": "Другие предметы для детской",
       "firstSeenAt": "2026-12-14T11:08:57.820Z",
-      "favorites": 141,
-      "scannedAt": "2026-12-21T10:02:58.919Z",
+      "favorites": 142,
+      "scannedAt": "2026-12-27T09:47:49.259Z",
       "favoritesHistory": [
         {
           "date": "2026-12-21T10:02:58.919Z",
           "value": 141
+        },
+        {
+          "date": "2026-12-27T09:47:49.259Z",
+          "value": 142
         }
       ]
     },
@@ -1600,7 +1617,15 @@
       "isFree": false,
       "subcat": "miscellaneous-children-room-objects",
       "subcatName": "Другие предметы для детской",
-      "firstSeenAt": "2026-12-14T11:08:57.820Z"
+      "firstSeenAt": "2026-12-14T11:08:57.820Z",
+      "favorites": 63,
+      "scannedAt": "2026-12-27T09:47:54.848Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-27T09:47:54.848Z",
+          "value": 63
+        }
+      ]
     },
     "kid-furniture-composition-19": {
       "slug": "kid-furniture-composition-19",
@@ -4801,6 +4826,66 @@
       "subcat": "wardrobes",
       "subcatName": "Шкафы",
       "firstSeenAt": "2026-12-26T09:23:15.107Z"
+    },
+    "ikea-trofast-furniture-and-toys-for-childrens-room-01": {
+      "slug": "ikea-trofast-furniture-and-toys-for-childrens-room-01",
+      "url": "https://3ddd.ru/3dmodels/show/ikea-trofast-furniture-and-toys-for-childrens-room-01",
+      "name": "IKEA TROFAST Furniture and Toys for Childrens Room 01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8517/8517818.6992dc91e1a49.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-children-room-objects",
+      "subcatName": "Другие предметы для детской",
+      "firstSeenAt": "2026-12-27T09:47:43.769Z"
+    },
+    "shkaf-detskii-modulnyi-s-pismennym-stolom-sovremennyi-42": {
+      "slug": "shkaf-detskii-modulnyi-s-pismennym-stolom-sovremennyi-42",
+      "url": "https://3ddd.ru/3dmodels/show/shkaf-detskii-modulnyi-s-pismennym-stolom-sovremennyi-42",
+      "name": "Шкаф детский модульный с письменным столом современный 42",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8705/8705082.69e5d570936e7.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wardrobes",
+      "subcatName": "Шкафы",
+      "firstSeenAt": "2026-12-27T09:47:43.769Z"
+    },
+    "study_desk_decor_and_shelf_for_teenager02_2": {
+      "slug": "study_desk_decor_and_shelf_for_teenager02_2",
+      "url": "https://3ddd.ru/3dmodels/show/study_desk_decor_and_shelf_for_teenager02_2",
+      "name": "Study Desk Decor and shelf For Teenager02",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7043/7043256.66f78b5daab44.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-children-room-objects",
+      "subcatName": "Другие предметы для детской",
+      "firstSeenAt": "2026-12-27T09:47:43.769Z"
+    },
+    "immi-90": {
+      "slug": "immi-90",
+      "url": "https://3ddd.ru/3dmodels/show/immi-90",
+      "name": "Имми 90",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8361/8361604.695056e1621d7.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "children-beds",
+      "subcatName": "Кровати",
+      "firstSeenAt": "2026-12-27T09:47:43.769Z"
+    },
+    "miagkaia-uglovaia-detskaia-krovat-so-skruglennoi-spinkoi": {
+      "slug": "miagkaia-uglovaia-detskaia-krovat-so-skruglennoi-spinkoi",
+      "url": "https://3ddd.ru/3dmodels/show/miagkaia-uglovaia-detskaia-krovat-so-skruglennoi-spinkoi",
+      "name": "Мягкая угловая детская кровать со скругленной спинкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476436.6b2e9ae9efb16.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "children-beds",
+      "subcatName": "Кровати",
+      "firstSeenAt": "2026-12-27T09:47:43.769Z"
     }
   },
   "sampledToday": 5

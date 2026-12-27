@@ -2,9 +2,9 @@
   "id": "other",
   "name": "Другие модели",
   "icon": "📦",
-  "updatedAt": "2026-12-26T09:24:53.400Z",
-  "totalModels": 507,
-  "totalWithFavorites": 17,
+  "updatedAt": "2026-12-27T09:49:22.317Z",
+  "totalModels": 518,
+  "totalWithFavorites": 18,
   "topByFavorites": [
     "kaustika-1",
     "sintezator_1",
@@ -21,6 +21,7 @@
     "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree",
     "technogym-sandstone-gym-collection-set-artis-bike-synchro-run",
     "165-coffee-shop-set-01",
+    "dveri-esse-ot-volkhovets-1",
     "technogym-sandstone-gym-collection-set-artis-vario-climb-reform",
     "technogym-personal-collection-sand-stone-luxury-gym-equipment"
   ],
@@ -29,16 +30,16 @@
       "id": "sports",
       "name": "Спорт",
       "totalFavorites": 174,
-      "modelCount": 50,
+      "modelCount": 51,
       "topFavorites": 73,
       "topSlug": "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree"
     },
     "miscellaneous-objects": {
       "id": "miscellaneous-objects",
       "name": "Разное",
-      "totalFavorites": 1624,
-      "modelCount": 79,
-      "topFavorites": 363,
+      "totalFavorites": 1632,
+      "modelCount": 81,
+      "topFavorites": 365,
       "topSlug": "kaustika-1"
     },
     "windows": {
@@ -53,15 +54,15 @@
       "id": "restaurants",
       "name": "Ресторан",
       "totalFavorites": 46,
-      "modelCount": 23,
+      "modelCount": 25,
       "topFavorites": 46,
       "topSlug": "165-coffee-shop-set-01"
     },
     "doors": {
       "id": "doors",
       "name": "Двери",
-      "totalFavorites": 82,
-      "modelCount": 104,
+      "totalFavorites": 123,
+      "modelCount": 108,
       "topFavorites": 82,
       "topSlug": "dveri-fabriki-volkhovets-praim-so-stenovymi-paneliami"
     },
@@ -109,7 +110,7 @@
       "id": "creatures",
       "name": "Живые существа",
       "totalFavorites": 0,
-      "modelCount": 18,
+      "modelCount": 20,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -350,8 +351,8 @@
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 281,
-      "scannedAt": "2026-12-21T10:04:26.505Z",
+      "favorites": 286,
+      "scannedAt": "2026-12-27T09:49:22.317Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:37:28.975Z",
@@ -364,6 +365,10 @@
         {
           "date": "2026-12-21T10:04:26.505Z",
           "value": 281
+        },
+        {
+          "date": "2026-12-27T09:49:22.317Z",
+          "value": 286
         }
       ]
     },
@@ -482,12 +487,16 @@
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 117,
-      "scannedAt": "2026-12-21T10:04:23.791Z",
+      "favorites": 118,
+      "scannedAt": "2026-12-27T09:49:16.863Z",
       "favoritesHistory": [
         {
           "date": "2026-12-21T10:04:23.791Z",
           "value": 117
+        },
+        {
+          "date": "2026-12-27T09:49:16.863Z",
+          "value": 118
         }
       ]
     },
@@ -550,8 +559,8 @@
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 363,
-      "scannedAt": "2026-12-26T09:24:42.591Z",
+      "favorites": 365,
+      "scannedAt": "2026-12-27T09:49:11.447Z",
       "favoritesHistory": [
         {
           "date": "2026-12-22T09:51:15.639Z",
@@ -568,6 +577,10 @@
         {
           "date": "2026-12-26T09:24:42.591Z",
           "value": 363
+        },
+        {
+          "date": "2026-12-27T09:49:11.447Z",
+          "value": 365
         }
       ]
     },
@@ -621,7 +634,15 @@
       "isFree": false,
       "subcat": "doors",
       "subcatName": "Двери",
-      "firstSeenAt": "2026-12-14T11:10:34.672Z"
+      "firstSeenAt": "2026-12-14T11:10:34.672Z",
+      "favorites": 41,
+      "scannedAt": "2026-12-27T09:49:19.578Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-27T09:49:19.578Z",
+          "value": 41
+        }
+      ]
     },
     "stomatologicheskie_kresla": {
       "slug": "stomatologicheskie_kresla",
@@ -1187,10 +1208,14 @@
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 16,
-      "scannedAt": "2026-12-26T09:24:45.294Z",
+      "scannedAt": "2026-12-27T09:49:14.143Z",
       "favoritesHistory": [
         {
           "date": "2026-12-26T09:24:45.294Z",
+          "value": 16
+        },
+        {
+          "date": "2026-12-27T09:49:14.143Z",
           "value": 16
         }
       ]
@@ -6510,6 +6535,138 @@
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-26T09:24:39.851Z"
+    },
+    "iandeks_rover_v3": {
+      "slug": "iandeks_rover_v3",
+      "url": "https://3ddd.ru/3dmodels/show/iandeks_rover_v3",
+      "name": "Яндекс ровер v3",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4766/4766464.63a9567f31ffc.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-27T09:49:08.756Z"
+    },
+    "pent-luxury-fitness-equipment-set-irena-curve-treadmill-visla-rowing-machine-hania-indoor-bike": {
+      "slug": "pent-luxury-fitness-equipment-set-irena-curve-treadmill-visla-rowing-machine-hania-indoor-bike",
+      "url": "https://3ddd.ru/3dmodels/show/pent-luxury-fitness-equipment-set-irena-curve-treadmill-visla-rowing-machine-hania-indoor-bike",
+      "name": "Pent Luxury Fitness Equipment Set — Irena Curve Treadmill, Visla Rowing Machine, Hania Indoor Bike",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8325/8325264.693fec1718508.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-27T09:49:08.756Z"
+    },
+    "paris_volhovec_sliding_door_interior_door_232": {
+      "slug": "paris_volhovec_sliding_door_interior_door_232",
+      "url": "https://3ddd.ru/3dmodels/show/paris_volhovec_sliding_door_interior_door_232",
+      "name": "Paris Volhovec sliding door - interior door 232",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6142/6142026.65b892fd79384.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-27T09:49:08.756Z"
+    },
+    "para-brodilnykh-tankov-tskt-500-l-iz-nerzhaveiushchei-stali-s-obviazkoi": {
+      "slug": "para-brodilnykh-tankov-tskt-500-l-iz-nerzhaveiushchei-stali-s-obviazkoi",
+      "url": "https://3ddd.ru/3dmodels/show/para-brodilnykh-tankov-tskt-500-l-iz-nerzhaveiushchei-stali-s-obviazkoi",
+      "name": "Пара бродильных танков ЦКТ 500 л из нержавеющей стали с обвязкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475164.6b2e0ec76e513.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-27T09:49:08.756Z"
+    },
+    "doors-mio": {
+      "slug": "doors-mio",
+      "url": "https://3ddd.ru/3dmodels/show/doors-mio",
+      "name": "Doors MIO",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476725.6b2eb62d9a6bf.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-27T09:49:08.756Z"
+    },
+    "nova-doors-marc-1": {
+      "slug": "nova-doors-marc-1",
+      "url": "https://3ddd.ru/3dmodels/show/nova-doors-marc-1",
+      "name": "Nova Doors Marc",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476706.6b2eb4a1e9854.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-27T09:49:08.756Z"
+    },
+    "french-firefighters-rescue-team": {
+      "slug": "french-firefighters-rescue-team",
+      "url": "https://3ddd.ru/3dmodels/show/french-firefighters-rescue-team",
+      "name": "French firefighters rescue team",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476454.6b2e9b793486a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-27T09:49:08.756Z"
+    },
+    "male-business-suit-model": {
+      "slug": "male-business-suit-model",
+      "url": "https://3ddd.ru/3dmodels/show/male-business-suit-model",
+      "name": "Male Business Suit Model",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476438.6b2e9afe13e48.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-27T09:49:08.756Z"
+    },
+    "podvesnoi-metallicheskii-potolochnyi-stellazh-s-konteinerami-dlia-garazha": {
+      "slug": "podvesnoi-metallicheskii-potolochnyi-stellazh-s-konteinerami-dlia-garazha",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnoi-metallicheskii-potolochnyi-stellazh-s-konteinerami-dlia-garazha",
+      "name": "Подвесной металлический потолочный стеллаж с контейнерами для гаража",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476255.6b2e89037b680.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-27T09:49:08.756Z"
+    },
+    "centro-volhovec-door-interior-door-1": {
+      "slug": "centro-volhovec-door-interior-door-1",
+      "url": "https://3ddd.ru/3dmodels/show/centro-volhovec-door-interior-door-1",
+      "name": "Centro volhovec door - Interior door",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476714.6b2eb54880994.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-27T09:49:08.756Z"
+    },
+    "komplekt-oborudovaniia-dlia-pekarni-spiralnyi-testomes-rotatsionnaia-pech-i-shpilka": {
+      "slug": "komplekt-oborudovaniia-dlia-pekarni-spiralnyi-testomes-rotatsionnaia-pech-i-shpilka",
+      "url": "https://3ddd.ru/3dmodels/show/komplekt-oborudovaniia-dlia-pekarni-spiralnyi-testomes-rotatsionnaia-pech-i-shpilka",
+      "name": "Комплект оборудования для пекарни: спиральный тестомес, ротационная печь и шпилька",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475107.6b2e0d0e56e99.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-27T09:49:08.756Z"
     }
   },
   "sampledToday": 5

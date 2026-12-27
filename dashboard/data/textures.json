@@ -2,9 +2,9 @@
   "id": "textures",
   "name": "Текстуры",
   "icon": "🖼️",
-  "updatedAt": "2026-12-26T09:24:32.379Z",
-  "totalModels": 512,
-  "totalWithFavorites": 17,
+  "updatedAt": "2026-12-27T09:49:01.214Z",
+  "totalModels": 540,
+  "totalWithFavorites": 19,
   "topByFavorites": [
     "plitka_nastennaia_equipe_artisan",
     "parketnaia_doska_boen",
@@ -14,6 +14,7 @@
     "kerama-marazzi-mazhorel",
     "equipe-village",
     "porcelanosa_taranto",
+    "kerama_marazzi_fes",
     "equipe-octagon",
     "equipe_kasbah",
     "equipe_marmoris",
@@ -22,14 +23,15 @@
     "dekorativnaia-shtukaturka-shelk",
     "equipe-sabine",
     "wow-micare",
+    "wow-terra-ignota",
     "mebelnaia-obivka-35"
   ],
   "subcatStats": {
     "texture-tile": {
       "id": "texture-tile",
       "name": "Кафель, Плитка",
-      "totalFavorites": 5419,
-      "modelCount": 154,
+      "totalFavorites": 5831,
+      "modelCount": 157,
       "topFavorites": 1281,
       "topSlug": "plitka_nastennaia_equipe_artisan"
     },
@@ -37,7 +39,7 @@
       "id": "wall-covering",
       "name": "Стены, обои",
       "totalFavorites": 61,
-      "modelCount": 85,
+      "modelCount": 86,
       "topFavorites": 61,
       "topSlug": "dekorativnaia-shtukaturka-shelk"
     },
@@ -45,7 +47,7 @@
       "id": "fabric",
       "name": "Ткань",
       "totalFavorites": 12,
-      "modelCount": 105,
+      "modelCount": 109,
       "topFavorites": 12,
       "topSlug": "mebelnaia-obivka-35"
     },
@@ -53,7 +55,7 @@
       "id": "floor-covering",
       "name": "Напольные покрытия",
       "totalFavorites": 1161,
-      "modelCount": 74,
+      "modelCount": 76,
       "topFavorites": 1161,
       "topSlug": "parketnaia_doska_boen"
     },
@@ -61,7 +63,7 @@
       "id": "texture-stone",
       "name": "Камень",
       "totalFavorites": 0,
-      "modelCount": 16,
+      "modelCount": 17,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -69,7 +71,7 @@
       "id": "texture-wood",
       "name": "Дерево",
       "totalFavorites": 0,
-      "modelCount": 15,
+      "modelCount": 16,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -85,7 +87,7 @@
       "id": "texture-metal",
       "name": "Металл",
       "totalFavorites": 0,
-      "modelCount": 16,
+      "modelCount": 28,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -109,7 +111,7 @@
       "id": "brick",
       "name": "Кирпич",
       "totalFavorites": 0,
-      "modelCount": 12,
+      "modelCount": 15,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -117,7 +119,7 @@
       "id": "natural-materials",
       "name": "Органика",
       "totalFavorites": 0,
-      "modelCount": 4,
+      "modelCount": 5,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -142,8 +144,8 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 295,
-      "scannedAt": "2026-12-21T10:04:05.296Z",
+      "favorites": 301,
+      "scannedAt": "2026-12-27T09:49:01.213Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:13.275Z",
@@ -164,6 +166,10 @@
         {
           "date": "2026-12-21T10:04:05.296Z",
           "value": 295
+        },
+        {
+          "date": "2026-12-27T09:49:01.213Z",
+          "value": 301
         }
       ]
     },
@@ -250,8 +256,8 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 37,
-      "scannedAt": "2026-12-26T09:24:21.357Z",
+      "favorites": 40,
+      "scannedAt": "2026-12-27T09:48:49.957Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:22.888Z",
@@ -296,6 +302,10 @@
         {
           "date": "2026-12-26T09:24:21.357Z",
           "value": 37
+        },
+        {
+          "date": "2026-12-27T09:48:49.957Z",
+          "value": 40
         }
       ]
     },
@@ -486,12 +496,16 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 382,
-      "scannedAt": "2026-12-21T10:04:02.543Z",
+      "favorites": 385,
+      "scannedAt": "2026-12-27T09:48:55.690Z",
       "favoritesHistory": [
         {
           "date": "2026-12-21T10:04:02.543Z",
           "value": 382
+        },
+        {
+          "date": "2026-12-27T09:48:55.690Z",
+          "value": 385
         }
       ]
     },
@@ -633,7 +647,15 @@
       "isFree": false,
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
-      "firstSeenAt": "2026-12-14T11:10:10.204Z"
+      "firstSeenAt": "2026-12-14T11:10:10.204Z",
+      "favorites": 385,
+      "scannedAt": "2026-12-27T09:48:58.458Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-27T09:48:58.458Z",
+          "value": 385
+        }
+      ]
     },
     "finex_dereviannaia_plitka_uzor_vinetto": {
       "slug": "finex_dereviannaia_plitka_uzor_vinetto",
@@ -1461,7 +1483,15 @@
       "isFree": false,
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
-      "firstSeenAt": "2026-12-14T11:10:10.204Z"
+      "firstSeenAt": "2026-12-14T11:10:10.204Z",
+      "favorites": 15,
+      "scannedAt": "2026-12-27T09:48:52.706Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-27T09:48:52.706Z",
+          "value": 15
+        }
+      ]
     },
     "fresc-016": {
       "slug": "fresc-016",
@@ -6562,6 +6592,342 @@
       "subcat": "brick",
       "subcatName": "Кирпич",
       "firstSeenAt": "2026-12-26T09:24:18.515Z"
+    },
+    "kamennaia-kladka-stena-nabor-03": {
+      "slug": "kamennaia-kladka-stena-nabor-03",
+      "url": "https://3ddd.ru/3dmodels/show/kamennaia-kladka-stena-nabor-03",
+      "name": "Каменная Кладка Стена Набор 03",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9023/9023457.6a6dd8abb94c9.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "8k-egger-brighton-chestnut-wood-texture": {
+      "slug": "8k-egger-brighton-chestnut-wood-texture",
+      "url": "https://3ddd.ru/3dmodels/show/8k-egger-brighton-chestnut-wood-texture",
+      "name": "8K Egger Brighton Chestnut wood texture",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9312/9312621.6aec8ec83eb88.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "equipe-marea": {
+      "slug": "equipe-marea",
+      "url": "https://3ddd.ru/3dmodels/show/equipe-marea",
+      "name": "Equipe MAREA",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9386/9386693.6b0de78d22756.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "tkan-besshovnaia-204": {
+      "slug": "tkan-besshovnaia-204",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-besshovnaia-204",
+      "name": "Ткань бесшовная 204",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9405/9405188.6b15abdd81bd6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "fb1287-spanish-terracotta-roof-cladding-pastel-multicolor-weathered-orange-dark-aged-3-materials-seamless-pbr-4k": {
+      "slug": "fb1287-spanish-terracotta-roof-cladding-pastel-multicolor-weathered-orange-dark-aged-3-materials-seamless-pbr-4k",
+      "url": "https://3ddd.ru/3dmodels/show/fb1287-spanish-terracotta-roof-cladding-pastel-multicolor-weathered-orange-dark-aged-3-materials-seamless-pbr-4k",
+      "name": "fb1287 Spanish Terracotta Roof Cladding | Pastel Multicolor, Weathered Orange & Dark Aged | 3 Materials | Seamless PBR 4K",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475060.6b2e0b25260f7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "premium-decorative-fabric-material-pbr-021": {
+      "slug": "premium-decorative-fabric-material-pbr-021",
+      "url": "https://3ddd.ru/3dmodels/show/premium-decorative-fabric-material-pbr-021",
+      "name": "Premium Decorative Fabric Material PBR 021",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476154.6b2e7a49aca48.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "riflenyi-list-kvintet": {
+      "slug": "riflenyi-list-kvintet",
+      "url": "https://3ddd.ru/3dmodels/show/riflenyi-list-kvintet",
+      "name": "Рифленый лист квинтет",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475032.6b2e090dd6d6a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "metall-vodnaia-riab": {
+      "slug": "metall-vodnaia-riab",
+      "url": "https://3ddd.ru/3dmodels/show/metall-vodnaia-riab",
+      "name": "Металл водная рябь",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475210.6b2e133939b6a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "gorizontalnyi-saiding-metall": {
+      "slug": "gorizontalnyi-saiding-metall",
+      "url": "https://3ddd.ru/3dmodels/show/gorizontalnyi-saiding-metall",
+      "name": "Горизонтальный сайдинг металл",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475124.6b2e0ddb75ed0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "piramidalnyi-kvadratnyi-metall": {
+      "slug": "piramidalnyi-kvadratnyi-metall",
+      "url": "https://3ddd.ru/3dmodels/show/piramidalnyi-kvadratnyi-metall",
+      "name": "Пирамидальный квадратный металл",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475006.6b2e069e1a0b6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "granenyi-shestiugolnyi-metall": {
+      "slug": "granenyi-shestiugolnyi-metall",
+      "url": "https://3ddd.ru/3dmodels/show/granenyi-shestiugolnyi-metall",
+      "name": "Граненый шестиугольный металл",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474952.6b2e030266313.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "piatnistyi-lug-material-16k-besshovnyi-pbr": {
+      "slug": "piatnistyi-lug-material-16k-besshovnyi-pbr",
+      "url": "https://3ddd.ru/3dmodels/show/piatnistyi-lug-material-16k-besshovnyi-pbr",
+      "name": "Пятнистый Луг Материал | 16k | Бесшовный | PBR",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473284.6b2d38245dd6c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "betonnaia-plitka-s-tsarapinami-v10-3-varianta-4k-pbr": {
+      "slug": "betonnaia-plitka-s-tsarapinami-v10-3-varianta-4k-pbr",
+      "url": "https://3ddd.ru/3dmodels/show/betonnaia-plitka-s-tsarapinami-v10-3-varianta-4k-pbr",
+      "name": "Бетонная плитка с царапинами V10 - 3 варианта | 4K | PBR",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473264.6b2d35f3d8d19.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "fabric-pattern-28": {
+      "slug": "fabric-pattern-28",
+      "url": "https://3ddd.ru/3dmodels/show/fabric-pattern-28",
+      "name": "Fabric-Pattern-28",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473163.6b2d2fc16133d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "parket-dub-166": {
+      "slug": "parket-dub-166",
+      "url": "https://3ddd.ru/3dmodels/show/parket-dub-166",
+      "name": "Паркет Дуб",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473157.6b2d2f2f623f5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "parket-dub-163": {
+      "slug": "parket-dub-163",
+      "url": "https://3ddd.ru/3dmodels/show/parket-dub-163",
+      "name": "Паркет Дуб",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473128.6b2d2e43d11da.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "antitailing-kirpich-tonkii-klinkernyi-500x40-mm-priamaia-kladka-set04-mineral-ochre-linen-stack-6-ottenkov-corona-v-ray": {
+      "slug": "antitailing-kirpich-tonkii-klinkernyi-500x40-mm-priamaia-kladka-set04-mineral-ochre-linen-stack-6-ottenkov-corona-v-ray",
+      "url": "https://3ddd.ru/3dmodels/show/antitailing-kirpich-tonkii-klinkernyi-500x40-mm-priamaia-kladka-set04-mineral-ochre-linen-stack-6-ottenkov-corona-v-ray",
+      "name": "Антитайлинг Кирпич тонкий клинкерный 500×40 мм прямая кладка (Set04: Mineral Ochre & Linen Stack) — 6 оттенков (Corona + V-Ray)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472409.6b2cf84e2d39e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "brick",
+      "subcatName": "Кирпич",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "antitailing-kirpich-tonkii-klinkernyi-500x40-mm-vnakhliost-set04-sandstone-bronze-clinker-6-ottenkov-corona-v-ray": {
+      "slug": "antitailing-kirpich-tonkii-klinkernyi-500x40-mm-vnakhliost-set04-sandstone-bronze-clinker-6-ottenkov-corona-v-ray",
+      "url": "https://3ddd.ru/3dmodels/show/antitailing-kirpich-tonkii-klinkernyi-500x40-mm-vnakhliost-set04-sandstone-bronze-clinker-6-ottenkov-corona-v-ray",
+      "name": "Антитайлинг Кирпич тонкий клинкерный 500×40 мм внахлёст (Set04: Sandstone & Bronze Clinker) — 6 оттенков (Corona + V-Ray)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471903.6b2cd3e782993.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "brick",
+      "subcatName": "Кирпич",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "antitailing-kirpich-tonkii-klinkernyi-500x40-mm-priamaia-kladka-set03-charcoal-slate-stack-6-ottenkov-corona-v-ray": {
+      "slug": "antitailing-kirpich-tonkii-klinkernyi-500x40-mm-priamaia-kladka-set03-charcoal-slate-stack-6-ottenkov-corona-v-ray",
+      "url": "https://3ddd.ru/3dmodels/show/antitailing-kirpich-tonkii-klinkernyi-500x40-mm-priamaia-kladka-set03-charcoal-slate-stack-6-ottenkov-corona-v-ray",
+      "name": "Антитайлинг Кирпич тонкий клинкерный 500×40 мм прямая кладка (Set03: Charcoal & Slate Stack) — 6 оттенков (Corona + V-Ray)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471897.6b2cd34b0fb2c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "brick",
+      "subcatName": "Кирпич",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "d366-floral-ornate-wallpaper-pbr-material-seamless": {
+      "slug": "d366-floral-ornate-wallpaper-pbr-material-seamless",
+      "url": "https://3ddd.ru/3dmodels/show/d366-floral-ornate-wallpaper-pbr-material-seamless",
+      "name": "D366- Floral Ornate Wallpaper PBR Material - Seamless",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471250.6b2c60ab59b16.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "velvet-bukle": {
+      "slug": "velvet-bukle",
+      "url": "https://3ddd.ru/3dmodels/show/velvet-bukle",
+      "name": "вельвет букле",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479909.6b2ff58629a81.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "rombovidnyi-relefnyi-metall": {
+      "slug": "rombovidnyi-relefnyi-metall",
+      "url": "https://3ddd.ru/3dmodels/show/rombovidnyi-relefnyi-metall",
+      "name": "Ромбовидный рельефный металл",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475234.6b2e14bf8b301.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "metall-cheshuia-veer": {
+      "slug": "metall-cheshuia-veer",
+      "url": "https://3ddd.ru/3dmodels/show/metall-cheshuia-veer",
+      "name": "Металл чешуя веер",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475206.6b2e1236c6dcb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "chekannyi-kovanyi-metall": {
+      "slug": "chekannyi-kovanyi-metall",
+      "url": "https://3ddd.ru/3dmodels/show/chekannyi-kovanyi-metall",
+      "name": "Чеканный кованый металл",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475188.6b2e110d502c6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "geometricheskii-granenyi-metall": {
+      "slug": "geometricheskii-granenyi-metall",
+      "url": "https://3ddd.ru/3dmodels/show/geometricheskii-granenyi-metall",
+      "name": "Геометрический граненый металл",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475174.6b2e100149a3e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "trapetsievidnyi-profil-metall": {
+      "slug": "trapetsievidnyi-profil-metall",
+      "url": "https://3ddd.ru/3dmodels/show/trapetsievidnyi-profil-metall",
+      "name": "Трапециевидный профиль металл",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475072.6b2e0bb1350b7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "sostarennyi-metall-patina": {
+      "slug": "sostarennyi-metall-patina",
+      "url": "https://3ddd.ru/3dmodels/show/sostarennyi-metall-patina",
+      "name": "Состаренный металл патина",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475019.6b2e07c9ce77e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
+    },
+    "relefnyi-metall-v-tochku": {
+      "slug": "relefnyi-metall-v-tochku",
+      "url": "https://3ddd.ru/3dmodels/show/relefnyi-metall-v-tochku",
+      "name": "Рельефный металл в точку",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474977.6b2e042b2960c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-metal",
+      "subcatName": "Металл",
+      "firstSeenAt": "2026-12-27T09:48:47.233Z"
     }
   },
   "sampledToday": 5

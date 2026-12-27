@@ -2,9 +2,9 @@
   "id": "transport",
   "name": "Транспорт",
   "icon": "🚗",
-  "updatedAt": "2026-12-26T09:23:50.292Z",
-  "totalModels": 220,
-  "totalWithFavorites": 20,
+  "updatedAt": "2026-12-27T09:48:19.010Z",
+  "totalModels": 226,
+  "totalWithFavorites": 21,
   "topByFavorites": [
     "cat_forklift_manual_loader_and_warehouse_carts_kit",
     "kamaz_54901_1",
@@ -24,6 +24,7 @@
     "lada_granta_liftback_2018",
     "porsche-911-turbo-s-2026-1",
     "sinotruk-sitrak-c7h-max",
+    "quad-bike-motorcycle-04",
     "lada-granta-fl-2023",
     "volkswagen-t-roc-r-2027"
   ],
@@ -31,8 +32,8 @@
     "ground-transport": {
       "id": "ground-transport",
       "name": "Наземный транспорт",
-      "totalFavorites": 2604,
-      "modelCount": 196,
+      "totalFavorites": 2615,
+      "modelCount": 202,
       "topFavorites": 668,
       "topSlug": "cat_forklift_manual_loader_and_warehouse_carts_kit"
     },
@@ -66,7 +67,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 297,
-      "scannedAt": "2026-12-21T10:03:17.351Z",
+      "scannedAt": "2026-12-27T09:48:19.010Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:25.071Z",
@@ -86,6 +87,10 @@
         },
         {
           "date": "2026-12-21T10:03:17.351Z",
+          "value": 297
+        },
+        {
+          "date": "2026-12-27T09:48:19.010Z",
           "value": 297
         }
       ]
@@ -285,8 +290,8 @@
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
-      "favorites": 34,
-      "scannedAt": "2026-12-26T09:23:39.265Z",
+      "favorites": 35,
+      "scannedAt": "2026-12-27T09:48:10.530Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:14:34.786Z",
@@ -303,6 +308,10 @@
         {
           "date": "2026-12-26T09:23:39.265Z",
           "value": 34
+        },
+        {
+          "date": "2026-12-27T09:48:10.530Z",
+          "value": 35
         }
       ]
     },
@@ -362,7 +371,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 668,
-      "scannedAt": "2026-12-21T10:03:11.671Z",
+      "scannedAt": "2026-12-27T09:48:13.262Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:55:17.150Z",
@@ -374,6 +383,10 @@
         },
         {
           "date": "2026-12-21T10:03:11.671Z",
+          "value": 668
+        },
+        {
+          "date": "2026-12-27T09:48:13.262Z",
           "value": 668
         }
       ]
@@ -536,7 +549,15 @@
       "isFree": false,
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
-      "firstSeenAt": "2026-12-14T11:09:21.920Z"
+      "firstSeenAt": "2026-12-14T11:09:21.920Z",
+      "favorites": 10,
+      "scannedAt": "2026-12-27T09:48:15.971Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-27T09:48:15.971Z",
+          "value": 10
+        }
+      ]
     },
     "cupra-formentor-vz5-2026": {
       "slug": "cupra-formentor-vz5-2026",
@@ -2122,7 +2143,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-19T08:55:14.272Z",
       "favorites": 26,
-      "scannedAt": "2026-12-26T09:23:42.031Z",
+      "scannedAt": "2026-12-27T09:48:07.818Z",
       "favoritesHistory": [
         {
           "date": "2026-12-25T09:51:44.927Z",
@@ -2130,6 +2151,10 @@
         },
         {
           "date": "2026-12-26T09:23:42.031Z",
+          "value": 26
+        },
+        {
+          "date": "2026-12-27T09:48:07.818Z",
           "value": 26
         }
       ]
@@ -2993,6 +3018,78 @@
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-26T09:23:36.542Z"
+    },
+    "avtobus_nefaz_5299_40": {
+      "slug": "avtobus_nefaz_5299_40",
+      "url": "https://3ddd.ru/3dmodels/show/avtobus_nefaz_5299_40",
+      "name": "Автобус НефАЗ-5299-40",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3358/3358995.6068b82904c80.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-27T09:48:05.112Z"
+    },
+    "porsche_911_turbo_s_2021": {
+      "slug": "porsche_911_turbo_s_2021",
+      "url": "https://3ddd.ru/3dmodels/show/porsche_911_turbo_s_2021",
+      "name": "Porsche 911 Turbo S 2021",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3032/3032549.5f624f9ee56fd.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-27T09:48:05.112Z"
+    },
+    "srednepoligonalnyi_avtomobil_volkswagen_caddy_2022": {
+      "slug": "srednepoligonalnyi_avtomobil_volkswagen_caddy_2022",
+      "url": "https://3ddd.ru/3dmodels/show/srednepoligonalnyi_avtomobil_volkswagen_caddy_2022",
+      "name": "Среднеполигональный автомобиль Volkswagen Caddy 2022",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4000/4000857.6211377f86b8d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-27T09:48:05.112Z"
+    },
+    "velosiped_detskii_stern": {
+      "slug": "velosiped_detskii_stern",
+      "url": "https://3ddd.ru/3dmodels/show/velosiped_detskii_stern",
+      "name": "Велосипед детский. STERN",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3866/3866826.61c203902f128.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-27T09:48:05.112Z"
+    },
+    "hyundai-elantra-2027-1": {
+      "slug": "hyundai-elantra-2027-1",
+      "url": "https://3ddd.ru/3dmodels/show/hyundai-elantra-2027-1",
+      "name": "Hyundai Elantra 2027",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481839.6b3092bd90c3d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-27T09:48:05.112Z"
+    },
+    "lamborghini-temerario-spyder-2027-1": {
+      "slug": "lamborghini-temerario-spyder-2027-1",
+      "url": "https://3ddd.ru/3dmodels/show/lamborghini-temerario-spyder-2027-1",
+      "name": "Lamborghini Temerario Spyder 2027",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481826.6b3091e8c9710.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-27T09:48:05.112Z"
     }
   },
   "sampledToday": 5

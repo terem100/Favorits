@@ -2,11 +2,12 @@
   "id": "plants",
   "name": "Растения",
   "icon": "🌿",
-  "updatedAt": "2026-12-26T09:22:25.910Z",
-  "totalModels": 506,
-  "totalWithFavorites": 17,
+  "updatedAt": "2026-12-27T09:46:54.560Z",
+  "totalModels": 516,
+  "totalWithFavorites": 18,
   "topByFavorites": [
     "luxury-floral-arrangement62",
+    "pine_26",
     "signature-hydrangea-and-anthurium-floral",
     "timian_obyknovennyi_thymus_vulgaris",
     "dioren_belyi_cornus_alba_variegata_1",
@@ -28,32 +29,32 @@
     "bouquets": {
       "id": "bouquets",
       "name": "Букеты",
-      "totalFavorites": 1340,
-      "modelCount": 153,
-      "topFavorites": 476,
+      "totalFavorites": 1349,
+      "modelCount": 155,
+      "topFavorites": 477,
       "topSlug": "luxury-floral-arrangement62"
     },
     "bushes": {
       "id": "bushes",
       "name": "Кусты",
       "totalFavorites": 470,
-      "modelCount": 44,
+      "modelCount": 46,
       "topFavorites": 247,
       "topSlug": "timian_obyknovennyi_thymus_vulgaris"
     },
     "trees": {
       "id": "trees",
       "name": "Деревья",
-      "totalFavorites": 81,
-      "modelCount": 65,
-      "topFavorites": 46,
-      "topSlug": "klion-ostrolistnyi"
+      "totalFavorites": 406,
+      "modelCount": 68,
+      "topFavorites": 325,
+      "topSlug": "pine_26"
     },
     "indoor-plants": {
       "id": "indoor-plants",
       "name": "Комнатные",
       "totalFavorites": 28,
-      "modelCount": 177,
+      "modelCount": 178,
       "topFavorites": 11,
       "topSlug": "hanging-plant-box-in-a-dirty-metal-pot-indoor-plants-917"
     },
@@ -69,7 +70,7 @@
       "id": "outdoor-plants",
       "name": "Уличные",
       "totalFavorites": 0,
-      "modelCount": 45,
+      "modelCount": 47,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -94,8 +95,8 @@
       "subcat": "bouquets",
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
-      "favorites": 476,
-      "scannedAt": "2026-12-26T09:22:15.027Z",
+      "favorites": 477,
+      "scannedAt": "2026-12-27T09:46:43.671Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:49.636Z",
@@ -140,6 +141,10 @@
         {
           "date": "2026-12-26T09:22:15.027Z",
           "value": 476
+        },
+        {
+          "date": "2026-12-27T09:46:43.671Z",
+          "value": 477
         }
       ]
     },
@@ -154,8 +159,8 @@
       "subcat": "bouquets",
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
-      "favorites": 78,
-      "scannedAt": "2026-12-26T09:22:17.721Z",
+      "favorites": 79,
+      "scannedAt": "2026-12-27T09:46:46.421Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:52.635Z",
@@ -184,6 +189,10 @@
         {
           "date": "2026-12-26T09:22:17.721Z",
           "value": 78
+        },
+        {
+          "date": "2026-12-27T09:46:46.421Z",
+          "value": 79
         }
       ]
     },
@@ -294,8 +303,8 @@
       "subcat": "bouquets",
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
-      "favorites": 111,
-      "scannedAt": "2026-12-21T10:01:52.893Z",
+      "favorites": 115,
+      "scannedAt": "2026-12-27T09:46:49.115Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:34:34.870Z",
@@ -308,6 +317,10 @@
         {
           "date": "2026-12-21T10:01:52.893Z",
           "value": 111
+        },
+        {
+          "date": "2026-12-27T09:46:49.115Z",
+          "value": 115
         }
       ]
     },
@@ -462,12 +475,16 @@
       "subcat": "bouquets",
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
-      "favorites": 93,
-      "scannedAt": "2026-12-21T10:01:55.601Z",
+      "favorites": 96,
+      "scannedAt": "2026-12-27T09:46:54.560Z",
       "favoritesHistory": [
         {
           "date": "2026-12-21T10:01:55.601Z",
           "value": 93
+        },
+        {
+          "date": "2026-12-27T09:46:54.560Z",
+          "value": 96
         }
       ]
     },
@@ -561,7 +578,15 @@
       "isFree": false,
       "subcat": "trees",
       "subcatName": "Деревья",
-      "firstSeenAt": "2026-12-14T11:07:46.423Z"
+      "firstSeenAt": "2026-12-14T11:07:46.423Z",
+      "favorites": 325,
+      "scannedAt": "2026-12-27T09:46:51.859Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-27T09:46:51.859Z",
+          "value": 325
+        }
+      ]
     },
     "komnatnye_rasteniia_01": {
       "slug": "komnatnye_rasteniia_01",
@@ -6442,6 +6467,126 @@
       "subcat": "bushes",
       "subcatName": "Кусты",
       "firstSeenAt": "2026-12-26T09:22:12.311Z"
+    },
+    "betula_utilis_1": {
+      "slug": "betula_utilis_1",
+      "url": "https://3ddd.ru/3dmodels/show/betula_utilis_1",
+      "name": "Betula Utilis",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7898/7898583.6887882b251e4.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "trees",
+      "subcatName": "Деревья",
+      "firstSeenAt": "2026-12-27T09:46:40.883Z"
+    },
+    "ogorod-griadki-h-45sm-kitchen-garden-vol-8": {
+      "slug": "ogorod-griadki-h-45sm-kitchen-garden-vol-8",
+      "url": "https://3ddd.ru/3dmodels/show/ogorod-griadki-h-45sm-kitchen-garden-vol-8",
+      "name": "Огород грядки H 45см. | Kitchen garden.vol 8",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9097/9097814.6a8f486ff035c.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "outdoor-plants",
+      "subcatName": "Уличные",
+      "firstSeenAt": "2026-12-27T09:46:40.883Z"
+    },
+    "indoor-plants-collection-2930": {
+      "slug": "indoor-plants-collection-2930",
+      "url": "https://3ddd.ru/3dmodels/show/indoor-plants-collection-2930",
+      "name": "indoor Plants Collection 2930",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480550.6b30117c4c700.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-27T09:46:40.883Z"
+    },
+    "gravilat-rechnoi-tsvety-geum-tales-of-hex": {
+      "slug": "gravilat-rechnoi-tsvety-geum-tales-of-hex",
+      "url": "https://3ddd.ru/3dmodels/show/gravilat-rechnoi-tsvety-geum-tales-of-hex",
+      "name": "Гравилат речной цветы | Geum Tales of Hex",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479243.6b2fcf7770dd7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bushes",
+      "subcatName": "Кусты",
+      "firstSeenAt": "2026-12-27T09:46:40.883Z"
+    },
+    "buket-iagody-na-vetke-shipovnik-v-keramicheskoi-vaze-03": {
+      "slug": "buket-iagody-na-vetke-shipovnik-v-keramicheskoi-vaze-03",
+      "url": "https://3ddd.ru/3dmodels/show/buket-iagody-na-vetke-shipovnik-v-keramicheskoi-vaze-03",
+      "name": "Букет ягоды на ветке Шиповник в керамической вазе 03",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476878.6b2ec1e01d134.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-27T09:46:40.883Z"
+    },
+    "natural-ornamental-tree-set007": {
+      "slug": "natural-ornamental-tree-set007",
+      "url": "https://3ddd.ru/3dmodels/show/natural-ornamental-tree-set007",
+      "name": "natural Ornamental Tree set007",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475632.6b2e379913585.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "trees",
+      "subcatName": "Деревья",
+      "firstSeenAt": "2026-12-27T09:46:40.883Z"
+    },
+    "natural-ornamental-tree-set006": {
+      "slug": "natural-ornamental-tree-set006",
+      "url": "https://3ddd.ru/3dmodels/show/natural-ornamental-tree-set006",
+      "name": "natural Ornamental Tree set006",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475593.6b2e340502166.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "trees",
+      "subcatName": "Деревья",
+      "firstSeenAt": "2026-12-27T09:46:40.883Z"
+    },
+    "outdoor-plants-bush-bush-set-5219": {
+      "slug": "outdoor-plants-bush-bush-set-5219",
+      "url": "https://3ddd.ru/3dmodels/show/outdoor-plants-bush-bush-set-5219",
+      "name": "Outdoor Plants Bush_Bush Set 5219",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480480.6b300b941069b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bushes",
+      "subcatName": "Кусты",
+      "firstSeenAt": "2026-12-27T09:46:40.883Z"
+    },
+    "outdoor-garden-set-bush-and-tree-garden-set-5218": {
+      "slug": "outdoor-garden-set-bush-and-tree-garden-set-5218",
+      "url": "https://3ddd.ru/3dmodels/show/outdoor-garden-set-bush-and-tree-garden-set-5218",
+      "name": "Outdoor Garden Set Bush and Tree_Garden Set 5218",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479384.6b2fd7a316bad.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "outdoor-plants",
+      "subcatName": "Уличные",
+      "firstSeenAt": "2026-12-27T09:46:40.883Z"
+    },
+    "white-blossom-bouquet": {
+      "slug": "white-blossom-bouquet",
+      "url": "https://3ddd.ru/3dmodels/show/white-blossom-bouquet",
+      "name": "White blossom bouquet",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9468/9468863.6b2bc4a89864e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-27T09:46:40.883Z"
     }
   },
   "sampledToday": 5
