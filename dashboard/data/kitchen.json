@@ -2,9 +2,9 @@
   "id": "kitchen",
   "name": "Кухня",
   "icon": "🍳",
-  "updatedAt": "2026-12-27T09:46:33.584Z",
-  "totalModels": 348,
-  "totalWithFavorites": 17,
+  "updatedAt": "2026-12-28T10:47:10.580Z",
+  "totalModels": 364,
+  "totalWithFavorites": 18,
   "topByFavorites": [
     "cookware-set-ng14",
     "set_of_kitchen_appliances_smeg",
@@ -12,6 +12,7 @@
     "cookware-set-ng15",
     "nabor_varochnykh_panelei_so_vstroennoi_vytiazhkoi_03",
     "tableware-vintage-luxe-set31",
+    "kitchen_set27",
     "iabloki-v-chashakh-krasnye-zelionye-nabor-stv024",
     "nabor_varochnykh_panelei_01",
     "kukhnia-43",
@@ -29,15 +30,15 @@
       "id": "miscellaneous-kitchen-accessories",
       "name": "Мелочь для кухни",
       "totalFavorites": 279,
-      "modelCount": 40,
+      "modelCount": 41,
       "topFavorites": 279,
       "topSlug": "cookware-set-ng15"
     },
     "food-and-drinks": {
       "id": "food-and-drinks",
       "name": "Еда и напитки",
-      "totalFavorites": 479,
-      "modelCount": 32,
+      "totalFavorites": 480,
+      "modelCount": 37,
       "topFavorites": 316,
       "topSlug": "grapes-in-bowls"
     },
@@ -45,22 +46,22 @@
       "id": "kitchen-furniture-sets",
       "name": "Кухни",
       "totalFavorites": 296,
-      "modelCount": 123,
+      "modelCount": 124,
       "topFavorites": 120,
       "topSlug": "kukhnia-43"
     },
     "kitchen-appliances": {
       "id": "kitchen-appliances",
       "name": "Техника",
-      "totalFavorites": 977,
-      "modelCount": 89,
+      "totalFavorites": 978,
+      "modelCount": 96,
       "topFavorites": 420,
       "topSlug": "set_of_kitchen_appliances_smeg"
     },
     "tableware": {
       "id": "tableware",
       "name": "Посуда",
-      "totalFavorites": 694,
+      "totalFavorites": 861,
       "modelCount": 35,
       "topFavorites": 507,
       "topSlug": "cookware-set-ng14"
@@ -69,7 +70,7 @@
       "id": "kitchen-faucets",
       "name": "Смеситель",
       "totalFavorites": 0,
-      "modelCount": 24,
+      "modelCount": 25,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -77,7 +78,7 @@
       "id": "sinks",
       "name": "Мойка",
       "totalFavorites": 0,
-      "modelCount": 5,
+      "modelCount": 6,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -142,8 +143,8 @@
       "subcat": "food-and-drinks",
       "subcatName": "Еда и напитки",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
-      "favorites": 163,
-      "scannedAt": "2026-12-27T09:46:22.713Z",
+      "favorites": 164,
+      "scannedAt": "2026-12-28T10:46:59.030Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:28.773Z",
@@ -192,6 +193,10 @@
         {
           "date": "2026-12-27T09:46:22.713Z",
           "value": 163
+        },
+        {
+          "date": "2026-12-28T10:46:59.030Z",
+          "value": 164
         }
       ]
     },
@@ -278,8 +283,8 @@
       "subcat": "kitchen-appliances",
       "subcatName": "Техника",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
-      "favorites": 84,
-      "scannedAt": "2026-12-22T09:48:19.674Z",
+      "favorites": 85,
+      "scannedAt": "2026-12-28T10:47:04.913Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:37.946Z",
@@ -296,6 +301,10 @@
         {
           "date": "2026-12-22T09:48:19.674Z",
           "value": 84
+        },
+        {
+          "date": "2026-12-28T10:47:04.913Z",
+          "value": 85
         }
       ]
     },
@@ -471,10 +480,14 @@
       "subcatName": "Кухни",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
       "favorites": 120,
-      "scannedAt": "2026-12-22T09:48:22.497Z",
+      "scannedAt": "2026-12-28T10:47:10.580Z",
       "favoritesHistory": [
         {
           "date": "2026-12-22T09:48:22.497Z",
+          "value": 120
+        },
+        {
+          "date": "2026-12-28T10:47:10.580Z",
           "value": 120
         }
       ]
@@ -571,7 +584,7 @@
       "subcatName": "Посуда",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
       "favorites": 507,
-      "scannedAt": "2026-12-27T09:46:25.466Z",
+      "scannedAt": "2026-12-28T10:47:02.011Z",
       "favoritesHistory": [
         {
           "date": "2026-12-22T09:48:16.734Z",
@@ -592,6 +605,10 @@
         {
           "date": "2026-12-27T09:46:25.466Z",
           "value": 507
+        },
+        {
+          "date": "2026-12-28T10:47:02.011Z",
+          "value": 507
         }
       ]
     },
@@ -605,7 +622,15 @@
       "isFree": false,
       "subcat": "tableware",
       "subcatName": "Посуда",
-      "firstSeenAt": "2026-12-14T11:07:22.775Z"
+      "firstSeenAt": "2026-12-14T11:07:22.775Z",
+      "favorites": 167,
+      "scannedAt": "2026-12-28T10:47:07.707Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-28T10:47:07.707Z",
+          "value": 167
+        }
+      ]
     },
     "servirovka-prazdnichnogo-stola": {
       "slug": "servirovka-prazdnichnogo-stola",
@@ -4566,6 +4591,198 @@
       "subcat": "kitchen-furniture-sets",
       "subcatName": "Кухни",
       "firstSeenAt": "2026-12-27T09:46:20.012Z"
+    },
+    "gaggenau-expressive-series-76-set": {
+      "slug": "gaggenau-expressive-series-76-set",
+      "url": "https://3ddd.ru/3dmodels/show/gaggenau-expressive-series-76-set",
+      "name": "Gaggenau Expressive Series - 76 Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9235/9235774.6acc5e84c2eb2.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-28T10:46:56.153Z"
+    },
+    "granat_i_granatovyi_sok": {
+      "slug": "granat_i_granatovyi_sok",
+      "url": "https://3ddd.ru/3dmodels/show/granat_i_granatovyi_sok",
+      "name": "Гранат и Гранатовый сок",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2765/2765089.5e7cee1686bc2.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "food-and-drinks",
+      "subcatName": "Еда и напитки",
+      "firstSeenAt": "2026-12-28T10:46:56.153Z"
+    },
+    "haier_kitchen_set_white": {
+      "slug": "haier_kitchen_set_white",
+      "url": "https://3ddd.ru/3dmodels/show/haier_kitchen_set_white",
+      "name": "HAIER - kitchen set white",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4616/4616557.6360ff53c68ee.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-28T10:46:56.153Z"
+    },
+    "gessi-pelle-kukhonnye-smesiteli": {
+      "slug": "gessi-pelle-kukhonnye-smesiteli",
+      "url": "https://3ddd.ru/3dmodels/show/gessi-pelle-kukhonnye-smesiteli",
+      "name": "Gessi Pelle Кухонные смесители",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472929.6b2d1913d60aa.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2026-12-28T10:46:56.153Z"
+    },
+    "lynx-professional-built-in-grill": {
+      "slug": "lynx-professional-built-in-grill",
+      "url": "https://3ddd.ru/3dmodels/show/lynx-professional-built-in-grill",
+      "name": "Lynx Professional Built-In Grill",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9486/9486218.6b317f4438dff.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-28T10:46:56.153Z"
+    },
+    "bowl-of-fruit-1": {
+      "slug": "bowl-of-fruit-1",
+      "url": "https://3ddd.ru/3dmodels/show/bowl-of-fruit-1",
+      "name": "bowl of fruit",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478682.6b2f9cc10337b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "food-and-drinks",
+      "subcatName": "Еда и напитки",
+      "firstSeenAt": "2026-12-28T10:46:56.153Z"
+    },
+    "whirlpool-appliance-set": {
+      "slug": "whirlpool-appliance-set",
+      "url": "https://3ddd.ru/3dmodels/show/whirlpool-appliance-set",
+      "name": "whirlpool appliance set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478875.6b2fb3847dd52.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-28T10:46:56.153Z"
+    },
+    "catering-set": {
+      "slug": "catering-set",
+      "url": "https://3ddd.ru/3dmodels/show/catering-set",
+      "name": "Catering Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475897.6b2e588b7575d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "food-and-drinks",
+      "subcatName": "Еда и напитки",
+      "firstSeenAt": "2026-12-28T10:46:56.153Z"
+    },
+    "table-setting-007": {
+      "slug": "table-setting-007",
+      "url": "https://3ddd.ru/3dmodels/show/table-setting-007",
+      "name": "Table setting 007",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475889.6b2e567a254d8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "food-and-drinks",
+      "subcatName": "Еда и напитки",
+      "firstSeenAt": "2026-12-28T10:46:56.153Z"
+    },
+    "nabor-zakusok-s-sardinami": {
+      "slug": "nabor-zakusok-s-sardinami",
+      "url": "https://3ddd.ru/3dmodels/show/nabor-zakusok-s-sardinami",
+      "name": "Набор закусок с сардинами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9467/9467640.6b2b76d9aca8f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "food-and-drinks",
+      "subcatName": "Еда и напитки",
+      "firstSeenAt": "2026-12-28T10:46:56.153Z"
+    },
+    "kitchen-nik-41": {
+      "slug": "kitchen-nik-41",
+      "url": "https://3ddd.ru/3dmodels/show/kitchen-nik-41",
+      "name": "Kitchen nik 41",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9486/9486562.6b31ad1ebffe1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-furniture-sets",
+      "subcatName": "Кухни",
+      "firstSeenAt": "2026-12-28T10:46:56.153Z"
+    },
+    "alfresco-alxe-42-built-in-grill": {
+      "slug": "alfresco-alxe-42-built-in-grill",
+      "url": "https://3ddd.ru/3dmodels/show/alfresco-alxe-42-built-in-grill",
+      "name": "Alfresco ALXE-42 Built-In Grill",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9486/9486393.6b318dcea808d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-28T10:46:56.153Z"
+    },
+    "ruvati-03-parmi-kitchen-sink-11": {
+      "slug": "ruvati-03-parmi-kitchen-sink-11",
+      "url": "https://3ddd.ru/3dmodels/show/ruvati-03-parmi-kitchen-sink-11",
+      "name": "RUVATI 03 Parmi - Kitchen Sink 11",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473734.6b2d57424f2ac.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sinks",
+      "subcatName": "Мойка",
+      "firstSeenAt": "2026-12-28T10:46:56.153Z"
+    },
+    "smeg-portofino-anthracite-5-piece-collection": {
+      "slug": "smeg-portofino-anthracite-5-piece-collection",
+      "url": "https://3ddd.ru/3dmodels/show/smeg-portofino-anthracite-5-piece-collection",
+      "name": "Smeg Portofino Anthracite 5 Piece Collection",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473605.6b2d50af94767.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-28T10:46:56.153Z"
+    },
+    "zwilling-enfinigy-black-kitchen-collection": {
+      "slug": "zwilling-enfinigy-black-kitchen-collection",
+      "url": "https://3ddd.ru/3dmodels/show/zwilling-enfinigy-black-kitchen-collection",
+      "name": "ZWILLING Enfinigy Black Kitchen Collection",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480875.6b3023c785ac2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-28T10:46:56.153Z"
+    },
+    "kitchen-towels-5": {
+      "slug": "kitchen-towels-5",
+      "url": "https://3ddd.ru/3dmodels/show/kitchen-towels-5",
+      "name": "Kitchen towels 5",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471064.6b2c4006e8a4b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-kitchen-accessories",
+      "subcatName": "Мелочь для кухни",
+      "firstSeenAt": "2026-12-28T10:46:56.153Z"
     }
   },
   "sampledToday": 5

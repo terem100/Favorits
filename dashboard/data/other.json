@@ -2,10 +2,11 @@
   "id": "other",
   "name": "Другие модели",
   "icon": "📦",
-  "updatedAt": "2026-12-27T09:49:22.317Z",
-  "totalModels": 518,
-  "totalWithFavorites": 18,
+  "updatedAt": "2026-12-28T10:50:08.138Z",
+  "totalModels": 569,
+  "totalWithFavorites": 19,
   "topByFavorites": [
+    "stomatologicheskie_kresla",
     "kaustika-1",
     "sintezator_1",
     "mramornye-mebelnye-ruchki-touchstone",
@@ -29,32 +30,32 @@
     "sports": {
       "id": "sports",
       "name": "Спорт",
-      "totalFavorites": 174,
-      "modelCount": 51,
+      "totalFavorites": 175,
+      "modelCount": 54,
       "topFavorites": 73,
       "topSlug": "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree"
     },
     "miscellaneous-objects": {
       "id": "miscellaneous-objects",
       "name": "Разное",
-      "totalFavorites": 1632,
-      "modelCount": 81,
-      "topFavorites": 365,
-      "topSlug": "kaustika-1"
+      "totalFavorites": 2209,
+      "modelCount": 90,
+      "topFavorites": 576,
+      "topSlug": "stomatologicheskie_kresla"
     },
     "windows": {
       "id": "windows",
       "name": "Окна",
-      "totalFavorites": 243,
+      "totalFavorites": 246,
       "modelCount": 51,
-      "topFavorites": 243,
+      "topFavorites": 246,
       "topSlug": "panoramnye-okna"
     },
     "restaurants": {
       "id": "restaurants",
       "name": "Ресторан",
       "totalFavorites": 46,
-      "modelCount": 25,
+      "modelCount": 29,
       "topFavorites": 46,
       "topSlug": "165-coffee-shop-set-01"
     },
@@ -62,7 +63,7 @@
       "id": "doors",
       "name": "Двери",
       "totalFavorites": 123,
-      "modelCount": 108,
+      "modelCount": 111,
       "topFavorites": 82,
       "topSlug": "dveri-fabriki-volkhovets-praim-so-stenovymi-paneliami"
     },
@@ -78,7 +79,7 @@
       "id": "beauty-salons",
       "name": "Салон красоты",
       "totalFavorites": 84,
-      "modelCount": 10,
+      "modelCount": 11,
       "topFavorites": 84,
       "topSlug": "massage-table-jt-1237"
     },
@@ -94,7 +95,7 @@
       "id": "shops",
       "name": "Магазин",
       "totalFavorites": 0,
-      "modelCount": 109,
+      "modelCount": 127,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -102,7 +103,7 @@
       "id": "staircases",
       "name": "Лестницы",
       "totalFavorites": 0,
-      "modelCount": 32,
+      "modelCount": 45,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -152,7 +153,7 @@
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 53,
-      "scannedAt": "2026-12-22T09:51:12.834Z",
+      "scannedAt": "2026-12-28T10:50:02.226Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:37.680Z",
@@ -184,6 +185,10 @@
         },
         {
           "date": "2026-12-22T09:51:12.834Z",
+          "value": 53
+        },
+        {
+          "date": "2026-12-28T10:50:02.226Z",
           "value": 53
         }
       ]
@@ -319,8 +324,8 @@
       "subcat": "windows",
       "subcatName": "Окна",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 243,
-      "scannedAt": "2026-12-22T09:51:18.476Z",
+      "favorites": 246,
+      "scannedAt": "2026-12-28T10:50:08.138Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:49.820Z",
@@ -337,6 +342,10 @@
         {
           "date": "2026-12-22T09:51:18.476Z",
           "value": 243
+        },
+        {
+          "date": "2026-12-28T10:50:08.138Z",
+          "value": 246
         }
       ]
     },
@@ -559,8 +568,8 @@
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 365,
-      "scannedAt": "2026-12-27T09:49:11.447Z",
+      "favorites": 366,
+      "scannedAt": "2026-12-28T10:49:56.594Z",
       "favoritesHistory": [
         {
           "date": "2026-12-22T09:51:15.639Z",
@@ -581,6 +590,10 @@
         {
           "date": "2026-12-27T09:49:11.447Z",
           "value": 365
+        },
+        {
+          "date": "2026-12-28T10:49:56.594Z",
+          "value": 366
         }
       ]
     },
@@ -654,7 +667,15 @@
       "isFree": false,
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
-      "firstSeenAt": "2026-12-14T11:10:34.672Z"
+      "firstSeenAt": "2026-12-14T11:10:34.672Z",
+      "favorites": 576,
+      "scannedAt": "2026-12-28T10:50:05.179Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-28T10:50:05.179Z",
+          "value": 576
+        }
+      ]
     },
     "nabor-oborudovaniia-dlia-kafe-i-restoranov-3": {
       "slug": "nabor-oborudovaniia-dlia-kafe-i-restoranov-3",
@@ -1207,8 +1228,8 @@
       "subcat": "sports",
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 16,
-      "scannedAt": "2026-12-27T09:49:14.143Z",
+      "favorites": 17,
+      "scannedAt": "2026-12-28T10:49:59.439Z",
       "favoritesHistory": [
         {
           "date": "2026-12-26T09:24:45.294Z",
@@ -1217,6 +1238,10 @@
         {
           "date": "2026-12-27T09:49:14.143Z",
           "value": 16
+        },
+        {
+          "date": "2026-12-28T10:49:59.439Z",
+          "value": 17
         }
       ]
     },
@@ -6667,6 +6692,618 @@
       "subcat": "restaurants",
       "subcatName": "Ресторан",
       "firstSeenAt": "2026-12-27T09:49:08.756Z"
+    },
+    "modern-minimalistic-door-02": {
+      "slug": "modern-minimalistic-door-02",
+      "url": "https://3ddd.ru/3dmodels/show/modern-minimalistic-door-02",
+      "name": "Modern Minimalistic Door 02",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9348/9348987.6afc5afea5890.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "khoziaistvennye_tovary_1": {
+      "slug": "khoziaistvennye_tovary_1",
+      "url": "https://3ddd.ru/3dmodels/show/khoziaistvennye_tovary_1",
+      "name": "Хозяйственные товары",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6400/6400223.661249697fb42.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "volhovec-freedom-wooden-door-door-293-modern-single-door-minimal": {
+      "slug": "volhovec-freedom-wooden-door-door-293-modern-single-door-minimal",
+      "url": "https://3ddd.ru/3dmodels/show/volhovec-freedom-wooden-door-door-293-modern-single-door-minimal",
+      "name": "Volhovec freedom wooden door - door 293 - modern single door - minimal",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8107/8107316.68e2a14aa3102.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "designer-double-door-set-029-interior-door": {
+      "slug": "designer-double-door-set-029-interior-door",
+      "url": "https://3ddd.ru/3dmodels/show/designer-double-door-set-029-interior-door",
+      "name": "Designer double door set 029 interior door.",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8706/8706684.69e64a302c868.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "barnaia-stantsiia-s-mednym-vinnym-dispenserom-na-8-butylok": {
+      "slug": "barnaia-stantsiia-s-mednym-vinnym-dispenserom-na-8-butylok",
+      "url": "https://3ddd.ru/3dmodels/show/barnaia-stantsiia-s-mednym-vinnym-dispenserom-na-8-butylok",
+      "name": "Барная станция с медным винным диспенсером на 8 бутылок",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480640.6b301a8702c94.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "gruzovoi-lift-s-teleskopicheskimi-dveriami": {
+      "slug": "gruzovoi-lift-s-teleskopicheskimi-dveriami",
+      "url": "https://3ddd.ru/3dmodels/show/gruzovoi-lift-s-teleskopicheskimi-dveriami",
+      "name": "Грузовой лифт с телескопическими дверями",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480735.6b30208b5d892.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "shkaf-ognestoikii-en-14470-1-type-90-poddon-i-bochki-200-l-nabor-6-predmetov": {
+      "slug": "shkaf-ognestoikii-en-14470-1-type-90-poddon-i-bochki-200-l-nabor-6-predmetov",
+      "url": "https://3ddd.ru/3dmodels/show/shkaf-ognestoikii-en-14470-1-type-90-poddon-i-bochki-200-l-nabor-6-predmetov",
+      "name": "Шкаф огнестойкий EN 14470-1 Type 90, поддон и бочки 200 л (набор 6 предметов)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477650.6b2f3fb2c8bde.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "stroitelnyi-lift-s-reshiotchatoi-machtoi": {
+      "slug": "stroitelnyi-lift-s-reshiotchatoi-machtoi",
+      "url": "https://3ddd.ru/3dmodels/show/stroitelnyi-lift-s-reshiotchatoi-machtoi",
+      "name": "Строительный лифт с решётчатой мачтой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480027.6b2ff9dc425af.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "dvukhvannovaia-fritiurnitsa-pod-davleniem-s-telezhkoi-filtratsii-masla": {
+      "slug": "dvukhvannovaia-fritiurnitsa-pod-davleniem-s-telezhkoi-filtratsii-masla",
+      "url": "https://3ddd.ru/3dmodels/show/dvukhvannovaia-fritiurnitsa-pod-davleniem-s-telezhkoi-filtratsii-masla",
+      "name": "Двухванновая фритюрница под давлением с тележкой фильтрации масла",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477616.6b2f3e1e72152.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "elektricheskaia-kriokamera-dlia-vsego-tela-s-chillerom-i-stupenkoi": {
+      "slug": "elektricheskaia-kriokamera-dlia-vsego-tela-s-chillerom-i-stupenkoi",
+      "url": "https://3ddd.ru/3dmodels/show/elektricheskaia-kriokamera-dlia-vsego-tela-s-chillerom-i-stupenkoi",
+      "name": "Электрическая криокамера для всего тела с чиллером и ступенькой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481910.6b30a869a1b93.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "beauty-salons",
+      "subcatName": "Салон красоты",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "oftalmologicheskii-kombain-so-shchelevoi-lampoi-foropterom-i-kreslom-patsienta": {
+      "slug": "oftalmologicheskii-kombain-so-shchelevoi-lampoi-foropterom-i-kreslom-patsienta",
+      "url": "https://3ddd.ru/3dmodels/show/oftalmologicheskii-kombain-so-shchelevoi-lampoi-foropterom-i-kreslom-patsienta",
+      "name": "Офтальмологический комбайн со щелевой лампой, фороптером и креслом пациента",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9486/9486374.6b318d4dd3710.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "coffee-shop-counter-02": {
+      "slug": "coffee-shop-counter-02",
+      "url": "https://3ddd.ru/3dmodels/show/coffee-shop-counter-02",
+      "name": "Coffee Shop Counter 02",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9485/9485892.6b31661a0753d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "pharmacy-drugstore-showcase-04": {
+      "slug": "pharmacy-drugstore-showcase-04",
+      "url": "https://3ddd.ru/3dmodels/show/pharmacy-drugstore-showcase-04",
+      "name": "Pharmacy - Drugstore Showcase 04",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482305.6b30e8f9cf07b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "stantsiia-vozvrata-sharov-dlia-boulinga-s-sharami-i-konsoliu-podschiota-ochkov": {
+      "slug": "stantsiia-vozvrata-sharov-dlia-boulinga-s-sharami-i-konsoliu-podschiota-ochkov",
+      "url": "https://3ddd.ru/3dmodels/show/stantsiia-vozvrata-sharov-dlia-boulinga-s-sharami-i-konsoliu-podschiota-ochkov",
+      "name": "Станция возврата шаров для боулинга с шарами и консолью подсчёта очков",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481916.6b30a8c5ca8c9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "fandomat-s-bokovym-nakopitelem-dlia-priioma-pet-butylok-i-aliuminievykh-banok": {
+      "slug": "fandomat-s-bokovym-nakopitelem-dlia-priioma-pet-butylok-i-aliuminievykh-banok",
+      "url": "https://3ddd.ru/3dmodels/show/fandomat-s-bokovym-nakopitelem-dlia-priioma-pet-butylok-i-aliuminievykh-banok",
+      "name": "Фандомат с боковым накопителем для приёма ПЭТ-бутылок и алюминиевых банок",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481904.6b30a7ff9dcf7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "commercial-kitchen-equipment-set-linea": {
+      "slug": "commercial-kitchen-equipment-set-linea",
+      "url": "https://3ddd.ru/3dmodels/show/commercial-kitchen-equipment-set-linea",
+      "name": "Commercial Kitchen Equipment Set – Linea",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9469/9469941.6b2bf36093e46.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "balanced-body-pilates-accessories-set": {
+      "slug": "balanced-body-pilates-accessories-set",
+      "url": "https://3ddd.ru/3dmodels/show/balanced-body-pilates-accessories-set",
+      "name": "Balanced Body Pilates Accessories Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9486/9486632.6b31ceb35a36c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "balanced-body-pilates-springboard-wall-unit": {
+      "slug": "balanced-body-pilates-springboard-wall-unit",
+      "url": "https://3ddd.ru/3dmodels/show/balanced-body-pilates-springboard-wall-unit",
+      "name": "Balanced Body Pilates Springboard Wall Unit",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9486/9486599.6b31c3ab6cd2a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "dubovaia-lestnitsa-s-vydvizhnoi-stupeniu": {
+      "slug": "dubovaia-lestnitsa-s-vydvizhnoi-stupeniu",
+      "url": "https://3ddd.ru/3dmodels/show/dubovaia-lestnitsa-s-vydvizhnoi-stupeniu",
+      "name": "Дубовая лестница с выдвижной ступенью",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481467.6b303c3e18c46.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "nastennyi-stend-dlia-plitki-s-ukladkoi-vertushka": {
+      "slug": "nastennyi-stend-dlia-plitki-s-ukladkoi-vertushka",
+      "url": "https://3ddd.ru/3dmodels/show/nastennyi-stend-dlia-plitki-s-ukladkoi-vertushka",
+      "name": "Настенный стенд для плитки с укладкой «вертушка»",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481030.6b3028d89f73a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "aeroportovaia-stoika-registratsii-s-bagazhnym-vesovym-konveierom-self-drop": {
+      "slug": "aeroportovaia-stoika-registratsii-s-bagazhnym-vesovym-konveierom-self-drop",
+      "url": "https://3ddd.ru/3dmodels/show/aeroportovaia-stoika-registratsii-s-bagazhnym-vesovym-konveierom-self-drop",
+      "name": "Аэропортовая стойка регистрации с багажным весовым конвейером Self-Drop",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480622.6b30198c08bb9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "povorotnaia-bashnia-dlia-obraztsov-plitki": {
+      "slug": "povorotnaia-bashnia-dlia-obraztsov-plitki",
+      "url": "https://3ddd.ru/3dmodels/show/povorotnaia-bashnia-dlia-obraztsov-plitki",
+      "name": "Поворотная башня для образцов плитки",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480434.6b3008cb46278.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "eskalatory-v-prozrachnoi-galeree": {
+      "slug": "eskalatory-v-prozrachnoi-galeree",
+      "url": "https://3ddd.ru/3dmodels/show/eskalatory-v-prozrachnoi-galeree",
+      "name": "Эскалаторы в прозрачной галерее",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481492.6b303d1eb6e86.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "lift-s-raspashnoi-dubovoi-dveriu": {
+      "slug": "lift-s-raspashnoi-dubovoi-dveriu",
+      "url": "https://3ddd.ru/3dmodels/show/lift-s-raspashnoi-dubovoi-dveriu",
+      "name": "Лифт с распашной дубовой дверью",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481499.6b303d8586bf3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "vitrina-magazina-nizhnego-belia-s-manekenami": {
+      "slug": "vitrina-magazina-nizhnego-belia-s-manekenami",
+      "url": "https://3ddd.ru/3dmodels/show/vitrina-magazina-nizhnego-belia-s-manekenami",
+      "name": "Витрина магазина нижнего белья с манекенами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472759.6b2d0f7ecde4a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "mebelnye-ruchki-proizvoditelia-giusti-italiia-2": {
+      "slug": "mebelnye-ruchki-proizvoditelia-giusti-italiia-2",
+      "url": "https://3ddd.ru/3dmodels/show/mebelnye-ruchki-proizvoditelia-giusti-italiia-2",
+      "name": "Мебельные ручки производителя Giusti (Италия)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480476.6b300b26deea2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "mebelnaia-ruchka-koltso-nabor-2": {
+      "slug": "mebelnaia-ruchka-koltso-nabor-2",
+      "url": "https://3ddd.ru/3dmodels/show/mebelnaia-ruchka-koltso-nabor-2",
+      "name": "Мебельная ручка кольцо, набор 2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479617.6b2fdef4733bd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "lestnitsa-iz-blokov": {
+      "slug": "lestnitsa-iz-blokov",
+      "url": "https://3ddd.ru/3dmodels/show/lestnitsa-iz-blokov",
+      "name": "Лестница из блоков",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478598.6b2f95d4d1bc0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "dugovaia-lestnitsa-s-konturnoi-podsvetkoi": {
+      "slug": "dugovaia-lestnitsa-s-konturnoi-podsvetkoi",
+      "url": "https://3ddd.ru/3dmodels/show/dugovaia-lestnitsa-s-konturnoi-podsvetkoi",
+      "name": "Дуговая лестница с контурной подсветкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478377.6b2f8b7f7b5f9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "nastennyi-stend-dlia-plitki-s-semiu-shestigrannymi-moduliami": {
+      "slug": "nastennyi-stend-dlia-plitki-s-semiu-shestigrannymi-moduliami",
+      "url": "https://3ddd.ru/3dmodels/show/nastennyi-stend-dlia-plitki-s-semiu-shestigrannymi-moduliami",
+      "name": "Настенный стенд для плитки с семью шестигранными модулями",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478213.6b2f85caadf0f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "konsolnyi-stend-dlia-plitki-s-tremia-povorotnymi-paneliami": {
+      "slug": "konsolnyi-stend-dlia-plitki-s-tremia-povorotnymi-paneliami",
+      "url": "https://3ddd.ru/3dmodels/show/konsolnyi-stend-dlia-plitki-s-tremia-povorotnymi-paneliami",
+      "name": "Консольный стенд для плитки с тремя поворотными панелями",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478206.6b2f854b1fefe.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "napolnyi-stend-dlia-plitki-s-tremia-povorotnymi-lameliami": {
+      "slug": "napolnyi-stend-dlia-plitki-s-tremia-povorotnymi-lameliami",
+      "url": "https://3ddd.ru/3dmodels/show/napolnyi-stend-dlia-plitki-s-tremia-povorotnymi-lameliami",
+      "name": "Напольный стенд для плитки с тремя поворотными ламелями",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478174.6b2f83fa9fdfd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "stol-dlia-plitki-s-naklonnymi-planshetami-i-vydvizhnymi-lotkami": {
+      "slug": "stol-dlia-plitki-s-naklonnymi-planshetami-i-vydvizhnymi-lotkami",
+      "url": "https://3ddd.ru/3dmodels/show/stol-dlia-plitki-s-naklonnymi-planshetami-i-vydvizhnymi-lotkami",
+      "name": "Стол для плитки с наклонными планшетами и выдвижными лотками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477782.6b2f62f4a7412.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "napolnyi-stend-dlia-plitki-kabanchik-s-shestiu-planshetami": {
+      "slug": "napolnyi-stend-dlia-plitki-kabanchik-s-shestiu-planshetami",
+      "url": "https://3ddd.ru/3dmodels/show/napolnyi-stend-dlia-plitki-kabanchik-s-shestiu-planshetami",
+      "name": "Напольный стенд для плитки «кабанчик» с шестью планшетами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477775.6b2f6278e5b56.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "parnye-lifty-s-mramornymi-portalami": {
+      "slug": "parnye-lifty-s-mramornymi-portalami",
+      "url": "https://3ddd.ru/3dmodels/show/parnye-lifty-s-mramornymi-portalami",
+      "name": "Парные лифты с мраморными порталами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480034.6b2ffa3077fb4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "nastennyi-stend-dlia-plitki-s-piatiu-rombovidnymi-kassetami": {
+      "slug": "nastennyi-stend-dlia-plitki-s-piatiu-rombovidnymi-kassetami",
+      "url": "https://3ddd.ru/3dmodels/show/nastennyi-stend-dlia-plitki-s-piatiu-rombovidnymi-kassetami",
+      "name": "Настенный стенд для плитки с пятью ромбовидными кассетами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479991.6b2ff8ef192cc.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "dubovaia-lestnitsa-s-reechnoi-peregorodkoi": {
+      "slug": "dubovaia-lestnitsa-s-reechnoi-peregorodkoi",
+      "url": "https://3ddd.ru/3dmodels/show/dubovaia-lestnitsa-s-reechnoi-peregorodkoi",
+      "name": "Дубовая лестница с реечной перегородкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479937.6b2ff703d3198.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "perekhodnoi-mostik-s-dvumia-lestnitsami": {
+      "slug": "perekhodnoi-mostik-s-dvumia-lestnitsami",
+      "url": "https://3ddd.ru/3dmodels/show/perekhodnoi-mostik-s-dvumia-lestnitsami",
+      "name": "Переходной мостик с двумя лестницами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479476.6b2fda1ed9fd7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "minimalistichnaia-lestnitsa-s-dereviannymi-paneliami": {
+      "slug": "minimalistichnaia-lestnitsa-s-dereviannymi-paneliami",
+      "url": "https://3ddd.ru/3dmodels/show/minimalistichnaia-lestnitsa-s-dereviannymi-paneliami",
+      "name": "Минималистичная лестница с деревянными панелями",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477206.6b2edf79498b7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "veernaia-stoika-s-piatiu-planshetami-plitki": {
+      "slug": "veernaia-stoika-s-piatiu-planshetami-plitki",
+      "url": "https://3ddd.ru/3dmodels/show/veernaia-stoika-s-piatiu-planshetami-plitki",
+      "name": "Веерная стойка с пятью планшетами плитки",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479414.6b2fd858154ec.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "lestnitsa-basseina-s-dugovymi-poruchniami": {
+      "slug": "lestnitsa-basseina-s-dugovymi-poruchniami",
+      "url": "https://3ddd.ru/3dmodels/show/lestnitsa-basseina-s-dugovymi-poruchniami",
+      "name": "Лестница бассейна с дуговыми поручнями",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479389.6b2fd7c010161.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "stupenchatyi-stend-s-plitkoi-na-piati-kubakh": {
+      "slug": "stupenchatyi-stend-s-plitkoi-na-piati-kubakh",
+      "url": "https://3ddd.ru/3dmodels/show/stupenchatyi-stend-s-plitkoi-na-piati-kubakh",
+      "name": "Ступенчатый стенд с плиткой на пяти кубах",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481108.6b302a6edc6d9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "stend-s-obraztsami-shestiugolnoi-plitki": {
+      "slug": "stend-s-obraztsami-shestiugolnoi-plitki",
+      "url": "https://3ddd.ru/3dmodels/show/stend-s-obraztsami-shestiugolnoi-plitki",
+      "name": "Стенд с образцами шестиугольной плитки",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481082.6b3029d62a94f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "napolnyi-stend-dlia-plitki-s-ovalnymi-kassetami": {
+      "slug": "napolnyi-stend-dlia-plitki-s-ovalnymi-kassetami",
+      "url": "https://3ddd.ru/3dmodels/show/napolnyi-stend-dlia-plitki-s-ovalnymi-kassetami",
+      "name": "Напольный стенд для плитки с овальными кассетами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480955.6b3025bc3dede.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "eskalatory-pod-ploskim-stekliannym-navesom": {
+      "slug": "eskalatory-pod-ploskim-stekliannym-navesom",
+      "url": "https://3ddd.ru/3dmodels/show/eskalatory-pod-ploskim-stekliannym-navesom",
+      "name": "Эскалаторы под плоским стеклянным навесом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480857.6b30238af418f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "krovelnaia-lestnitsa-s-zashchitnymi-dugami": {
+      "slug": "krovelnaia-lestnitsa-s-zashchitnymi-dugami",
+      "url": "https://3ddd.ru/3dmodels/show/krovelnaia-lestnitsa-s-zashchitnymi-dugami",
+      "name": "Кровельная лестница с защитными дугами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480837.6b30232845483.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "nastennyi-stend-s-tremia-keramicheskimi-rozetkami": {
+      "slug": "nastennyi-stend-s-tremia-keramicheskimi-rozetkami",
+      "url": "https://3ddd.ru/3dmodels/show/nastennyi-stend-s-tremia-keramicheskimi-rozetkami",
+      "name": "Настенный стенд с тремя керамическими розетками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480449.6b300936c04ff.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "granitnaia-lestnitsa-s-podsvetkoi": {
+      "slug": "granitnaia-lestnitsa-s-podsvetkoi",
+      "url": "https://3ddd.ru/3dmodels/show/granitnaia-lestnitsa-s-podsvetkoi",
+      "name": "Гранитная лестница с подсветкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479707.6b2fe3b17acd4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "osteklionnaia-podiomnaia-platforma-s-kalitkoi": {
+      "slug": "osteklionnaia-podiomnaia-platforma-s-kalitkoi",
+      "url": "https://3ddd.ru/3dmodels/show/osteklionnaia-podiomnaia-platforma-s-kalitkoi",
+      "name": "Остеклённая подъёмная платформа с калиткой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479559.6b2fdc176c78d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "eskalatory-s-parallelnoi-lestnitsei": {
+      "slug": "eskalatory-s-parallelnoi-lestnitsei",
+      "url": "https://3ddd.ru/3dmodels/show/eskalatory-s-parallelnoi-lestnitsei",
+      "name": "Эскалаторы с параллельной лестницей",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479539.6b2fdb2407f70.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "vlozhennye-konsoli-dlia-demonstratsii-napolnoi-plitki": {
+      "slug": "vlozhennye-konsoli-dlia-demonstratsii-napolnoi-plitki",
+      "url": "https://3ddd.ru/3dmodels/show/vlozhennye-konsoli-dlia-demonstratsii-napolnoi-plitki",
+      "name": "Вложенные консоли для демонстрации напольной плитки",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479526.6b2fdaeea4d49.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-28T10:49:53.655Z"
     }
   },
   "sampledToday": 5

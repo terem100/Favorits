@@ -2,11 +2,12 @@
   "id": "plants",
   "name": "Растения",
   "icon": "🌿",
-  "updatedAt": "2026-12-27T09:46:54.560Z",
-  "totalModels": 516,
-  "totalWithFavorites": 18,
+  "updatedAt": "2026-12-28T10:47:32.248Z",
+  "totalModels": 542,
+  "totalWithFavorites": 19,
   "topByFavorites": [
     "luxury-floral-arrangement62",
+    "komnatnye_rasteniia_01",
     "pine_26",
     "signature-hydrangea-and-anthurium-floral",
     "timian_obyknovennyi_thymus_vulgaris",
@@ -30,7 +31,7 @@
       "id": "bouquets",
       "name": "Букеты",
       "totalFavorites": 1349,
-      "modelCount": 155,
+      "modelCount": 164,
       "topFavorites": 477,
       "topSlug": "luxury-floral-arrangement62"
     },
@@ -38,7 +39,7 @@
       "id": "bushes",
       "name": "Кусты",
       "totalFavorites": 470,
-      "modelCount": 46,
+      "modelCount": 47,
       "topFavorites": 247,
       "topSlug": "timian_obyknovennyi_thymus_vulgaris"
     },
@@ -46,17 +47,17 @@
       "id": "trees",
       "name": "Деревья",
       "totalFavorites": 406,
-      "modelCount": 68,
+      "modelCount": 70,
       "topFavorites": 325,
       "topSlug": "pine_26"
     },
     "indoor-plants": {
       "id": "indoor-plants",
       "name": "Комнатные",
-      "totalFavorites": 28,
-      "modelCount": 178,
-      "topFavorites": 11,
-      "topSlug": "hanging-plant-box-in-a-dirty-metal-pot-indoor-plants-917"
+      "totalFavorites": 499,
+      "modelCount": 192,
+      "topFavorites": 471,
+      "topSlug": "komnatnye_rasteniia_01"
     },
     "grass": {
       "id": "grass",
@@ -96,7 +97,7 @@
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
       "favorites": 477,
-      "scannedAt": "2026-12-27T09:46:43.671Z",
+      "scannedAt": "2026-12-28T10:47:20.903Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:49.636Z",
@@ -145,6 +146,10 @@
         {
           "date": "2026-12-27T09:46:43.671Z",
           "value": 477
+        },
+        {
+          "date": "2026-12-28T10:47:20.903Z",
+          "value": 477
         }
       ]
     },
@@ -160,7 +165,7 @@
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
       "favorites": 79,
-      "scannedAt": "2026-12-27T09:46:46.421Z",
+      "scannedAt": "2026-12-28T10:47:23.698Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:52.635Z",
@@ -193,6 +198,10 @@
         {
           "date": "2026-12-27T09:46:46.421Z",
           "value": 79
+        },
+        {
+          "date": "2026-12-28T10:47:23.698Z",
+          "value": 79
         }
       ]
     },
@@ -208,7 +217,7 @@
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
       "favorites": 122,
-      "scannedAt": "2026-12-22T09:48:41.417Z",
+      "scannedAt": "2026-12-28T10:47:32.247Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:55.672Z",
@@ -224,6 +233,10 @@
         },
         {
           "date": "2026-12-22T09:48:41.417Z",
+          "value": 122
+        },
+        {
+          "date": "2026-12-28T10:47:32.247Z",
           "value": 122
         }
       ]
@@ -368,7 +381,7 @@
       "subcatName": "Деревья",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
       "favorites": 35,
-      "scannedAt": "2026-12-21T10:01:58.315Z",
+      "scannedAt": "2026-12-28T10:47:26.508Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:12:57.390Z",
@@ -376,6 +389,10 @@
         },
         {
           "date": "2026-12-21T10:01:58.315Z",
+          "value": 35
+        },
+        {
+          "date": "2026-12-28T10:47:26.508Z",
           "value": 35
         }
       ]
@@ -598,7 +615,15 @@
       "isFree": false,
       "subcat": "indoor-plants",
       "subcatName": "Комнатные",
-      "firstSeenAt": "2026-12-14T11:07:46.423Z"
+      "firstSeenAt": "2026-12-14T11:07:46.423Z",
+      "favorites": 471,
+      "scannedAt": "2026-12-28T10:47:29.301Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-28T10:47:29.301Z",
+          "value": 471
+        }
+      ]
     },
     "komnatnye_rasteniia_v_kvadratnykh_kashpo": {
       "slug": "komnatnye_rasteniia_v_kvadratnykh_kashpo",
@@ -6587,6 +6612,318 @@
       "subcat": "bouquets",
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-27T09:46:40.883Z"
+    },
+    "physocarpus-3": {
+      "slug": "physocarpus-3",
+      "url": "https://3ddd.ru/3dmodels/show/physocarpus-3",
+      "name": "Physocarpus",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8878/8878661.6a2f9fc4bec58.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bushes",
+      "subcatName": "Кусты",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "indoor_plants_51_1": {
+      "slug": "indoor_plants_51_1",
+      "url": "https://3ddd.ru/3dmodels/show/indoor_plants_51_1",
+      "name": "Indoor plants 51",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5482/5482535.64b822722cf6c.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "flower-set-191-green-snapdragon-chrysanthemum-bouquet-ceramic-vase": {
+      "slug": "flower-set-191-green-snapdragon-chrysanthemum-bouquet-ceramic-vase",
+      "url": "https://3ddd.ru/3dmodels/show/flower-set-191-green-snapdragon-chrysanthemum-bouquet-ceramic-vase",
+      "name": "Flower Set 191 Green Snapdragon Chrysanthemum Bouquet Ceramic Vase",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9133/9133997.6aa0429ca7b53.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "evergreen-oak-tree-vol-05": {
+      "slug": "evergreen-oak-tree-vol-05",
+      "url": "https://3ddd.ru/3dmodels/show/evergreen-oak-tree-vol-05",
+      "name": "Evergreen Oak Tree Vol 05",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476031.6b2e6a2a97058.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "trees",
+      "subcatName": "Деревья",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "big-leaf-monstera-plant-set-5222": {
+      "slug": "big-leaf-monstera-plant-set-5222",
+      "url": "https://3ddd.ru/3dmodels/show/big-leaf-monstera-plant-set-5222",
+      "name": "Big Leaf Monstera Plant_Set 5222",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9485/9485666.6b3156d7d0a26.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "bouquet-plants-set-551": {
+      "slug": "bouquet-plants-set-551",
+      "url": "https://3ddd.ru/3dmodels/show/bouquet-plants-set-551",
+      "name": "Bouquet Plants Set 551",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479587.6b2fdd53249b1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "plants-set-549": {
+      "slug": "plants-set-549",
+      "url": "https://3ddd.ru/3dmodels/show/plants-set-549",
+      "name": "Plants Set 549",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478640.6b2f99552fb42.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "big-leaf-monstera-plant-set-5221": {
+      "slug": "big-leaf-monstera-plant-set-5221",
+      "url": "https://3ddd.ru/3dmodels/show/big-leaf-monstera-plant-set-5221",
+      "name": "Big Leaf Monstera Plant_Set 5221",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482718.6b310d9c4c7a7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "bouquet-plants-set-552": {
+      "slug": "bouquet-plants-set-552",
+      "url": "https://3ddd.ru/3dmodels/show/bouquet-plants-set-552",
+      "name": "Bouquet Plants Set 552",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479646.6b2fdfa598fc7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "bouquet-plants-set-545": {
+      "slug": "bouquet-plants-set-545",
+      "url": "https://3ddd.ru/3dmodels/show/bouquet-plants-set-545",
+      "name": "Bouquet Plants Set 545",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478450.6b2f8d726f301.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "bnana-in-pot-indoor-plant-set-088": {
+      "slug": "bnana-in-pot-indoor-plant-set-088",
+      "url": "https://3ddd.ru/3dmodels/show/bnana-in-pot-indoor-plant-set-088",
+      "name": "bnana-in pot-indoor-plant set 088",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482231.6b30dc3748484.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "indoor-plant-a811-1": {
+      "slug": "indoor-plant-a811-1",
+      "url": "https://3ddd.ru/3dmodels/show/indoor-plant-a811-1",
+      "name": "Indoor plant A811",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482135.6b30cc05c7f67.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "indoor-plant-a810": {
+      "slug": "indoor-plant-a810",
+      "url": "https://3ddd.ru/3dmodels/show/indoor-plant-a810",
+      "name": "Indoor plant A810",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482126.6b30c9a08cdc8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "deciduous-hardwood-tree-set-513": {
+      "slug": "deciduous-hardwood-tree-set-513",
+      "url": "https://3ddd.ru/3dmodels/show/deciduous-hardwood-tree-set-513",
+      "name": "Deciduous Hardwood Tree Set 513",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9485/9485328.6b3140ceb0d2b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "trees",
+      "subcatName": "Деревья",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "indoor-plant-a809": {
+      "slug": "indoor-plant-a809",
+      "url": "https://3ddd.ru/3dmodels/show/indoor-plant-a809",
+      "name": "Indoor plant A809",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482116.6b30c77a00480.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "buket-belykh-tsvetov-georgin-v-keramicheskoi-vaze-06": {
+      "slug": "buket-belykh-tsvetov-georgin-v-keramicheskoi-vaze-06",
+      "url": "https://3ddd.ru/3dmodels/show/buket-belykh-tsvetov-georgin-v-keramicheskoi-vaze-06",
+      "name": "Букет белых цветов Георгин в керамической вазе 06",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481576.6b304e90f1bf7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "eucalyptus-vase": {
+      "slug": "eucalyptus-vase",
+      "url": "https://3ddd.ru/3dmodels/show/eucalyptus-vase",
+      "name": "Eucalyptus vase",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474845.6b2de9f2ea6da.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "bnana-in-pot-indoor-plant-set-085": {
+      "slug": "bnana-in-pot-indoor-plant-set-085",
+      "url": "https://3ddd.ru/3dmodels/show/bnana-in-pot-indoor-plant-set-085",
+      "name": "bnana in pot indoor plant set 085",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474805.6b2dd85bcd18c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "bouquet14-1": {
+      "slug": "bouquet14-1",
+      "url": "https://3ddd.ru/3dmodels/show/bouquet14-1",
+      "name": "Bouquet14",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473826.6b2d6146bba75.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "plant-bouquet-29": {
+      "slug": "plant-bouquet-29",
+      "url": "https://3ddd.ru/3dmodels/show/plant-bouquet-29",
+      "name": "Plant Bouquet 29",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481371.6b3035e47cc34.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "big-leaf-monstera-plant-set-5223": {
+      "slug": "big-leaf-monstera-plant-set-5223",
+      "url": "https://3ddd.ru/3dmodels/show/big-leaf-monstera-plant-set-5223",
+      "name": "Big Leaf Monstera Plant_Set 5223",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9485/9485917.6b31689e923a3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "plants-set-548": {
+      "slug": "plants-set-548",
+      "url": "https://3ddd.ru/3dmodels/show/plants-set-548",
+      "name": "Plants Set 548",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478612.6b2f9683f268b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "monstera-plants-set-546": {
+      "slug": "monstera-plants-set-546",
+      "url": "https://3ddd.ru/3dmodels/show/monstera-plants-set-546",
+      "name": "Monstera Plants Set 546",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478488.6b2f8febf3a91.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "flower-bouquet-88": {
+      "slug": "flower-bouquet-88",
+      "url": "https://3ddd.ru/3dmodels/show/flower-bouquet-88",
+      "name": "Flower Bouquet 88",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477185.6b2ed9bc65a41.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "plants-set-550": {
+      "slug": "plants-set-550",
+      "url": "https://3ddd.ru/3dmodels/show/plants-set-550",
+      "name": "Plants Set 550",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478672.6b2f9c5a39f2e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
+    },
+    "monstera-plants-set-547": {
+      "slug": "monstera-plants-set-547",
+      "url": "https://3ddd.ru/3dmodels/show/monstera-plants-set-547",
+      "name": "Monstera Plants Set 547",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478568.6b2f931b34471.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-28T10:47:17.967Z"
     }
   },
   "sampledToday": 5

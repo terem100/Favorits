@@ -2,15 +2,16 @@
   "id": "children",
   "name": "Детская",
   "icon": "🧸",
-  "updatedAt": "2026-12-27T09:47:57.550Z",
-  "totalModels": 347,
-  "totalWithFavorites": 18,
+  "updatedAt": "2026-12-28T10:48:39.062Z",
+  "totalModels": 359,
+  "totalWithFavorites": 19,
   "topByFavorites": [
     "interactive_panel_for_children_room",
     "134-interactive-panel-for-children-room-03",
     "detskaia_krovat_kidi_soft",
     "set-dekora-v-komnatu-podrostka-malchika",
     "oliver-kids-bed-detskaia-krovat-oliver",
+    "kid-furniture-composition-19",
     "bruni-childrens-bed-detskaia-krovat-bruni",
     "detskaia-igrovaia-zona-08",
     "igrushki-dekor-i-aksessuary-dlia-detskoi-173",
@@ -62,7 +63,7 @@
       "id": "children-beds",
       "name": "Кровати",
       "totalFavorites": 394,
-      "modelCount": 97,
+      "modelCount": 100,
       "topFavorites": 159,
       "topSlug": "detskaia_krovat_kidi_soft"
     },
@@ -118,7 +119,7 @@
       "id": "toys",
       "name": "Игрушки",
       "totalFavorites": 86,
-      "modelCount": 41,
+      "modelCount": 45,
       "topFavorites": 86,
       "topSlug": "lego-panno"
     },
@@ -253,8 +254,8 @@
     "miscellaneous-children-room-objects": {
       "id": "miscellaneous-children-room-objects",
       "name": "Другие предметы для детской",
-      "totalFavorites": 1639,
-      "modelCount": 72,
+      "totalFavorites": 1638,
+      "modelCount": 74,
       "topFavorites": 944,
       "topSlug": "interactive_panel_for_children_room"
     },
@@ -277,10 +278,10 @@
     "wardrobes": {
       "id": "wardrobes",
       "name": "Шкафы",
-      "totalFavorites": 109,
-      "modelCount": 53,
-      "topFavorites": 85,
-      "topSlug": "detskoe-rabochee-mesto-wf02"
+      "totalFavorites": 209,
+      "modelCount": 56,
+      "topFavorites": 100,
+      "topSlug": "kid-furniture-composition-19"
     },
     "children-room-furniture-sets": {
       "id": "children-room-furniture-sets",
@@ -1163,7 +1164,7 @@
       "subcatName": "Игрушки",
       "firstSeenAt": "2026-12-14T11:08:57.820Z",
       "favorites": 86,
-      "scannedAt": "2026-12-27T09:47:46.542Z",
+      "scannedAt": "2026-12-28T10:48:30.315Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:01.028Z",
@@ -1203,6 +1204,10 @@
         },
         {
           "date": "2026-12-27T09:47:46.542Z",
+          "value": 86
+        },
+        {
+          "date": "2026-12-28T10:48:30.315Z",
           "value": 86
         }
       ]
@@ -1290,8 +1295,8 @@
       "subcat": "miscellaneous-children-room-objects",
       "subcatName": "Другие предметы для детской",
       "firstSeenAt": "2026-12-14T11:08:57.820Z",
-      "favorites": 43,
-      "scannedAt": "2026-12-22T09:49:55.919Z",
+      "favorites": 42,
+      "scannedAt": "2026-12-28T10:48:39.062Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:09.982Z",
@@ -1308,6 +1313,10 @@
         {
           "date": "2026-12-22T09:49:55.919Z",
           "value": 43
+        },
+        {
+          "date": "2026-12-28T10:48:39.062Z",
+          "value": 42
         }
       ]
     },
@@ -1515,7 +1524,7 @@
       "subcatName": "Другие предметы для детской",
       "firstSeenAt": "2026-12-14T11:08:57.820Z",
       "favorites": 142,
-      "scannedAt": "2026-12-27T09:47:49.259Z",
+      "scannedAt": "2026-12-28T10:48:27.413Z",
       "favoritesHistory": [
         {
           "date": "2026-12-21T10:02:58.919Z",
@@ -1523,6 +1532,10 @@
         },
         {
           "date": "2026-12-27T09:47:49.259Z",
+          "value": 142
+        },
+        {
+          "date": "2026-12-28T10:48:27.413Z",
           "value": 142
         }
       ]
@@ -1539,10 +1552,14 @@
       "subcatName": "Другие предметы для детской",
       "firstSeenAt": "2026-12-14T11:08:57.820Z",
       "favorites": 257,
-      "scannedAt": "2026-12-22T09:49:52.990Z",
+      "scannedAt": "2026-12-28T10:48:33.278Z",
       "favoritesHistory": [
         {
           "date": "2026-12-22T09:49:52.990Z",
+          "value": 257
+        },
+        {
+          "date": "2026-12-28T10:48:33.278Z",
           "value": 257
         }
       ]
@@ -1637,7 +1654,15 @@
       "isFree": false,
       "subcat": "wardrobes",
       "subcatName": "Шкафы",
-      "firstSeenAt": "2026-12-14T11:08:57.820Z"
+      "firstSeenAt": "2026-12-14T11:08:57.820Z",
+      "favorites": 100,
+      "scannedAt": "2026-12-28T10:48:36.148Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-28T10:48:36.148Z",
+          "value": 100
+        }
+      ]
     },
     "romashka-daisy-kids-bed": {
       "slug": "romashka-daisy-kids-bed",
@@ -4886,6 +4911,150 @@
       "subcat": "children-beds",
       "subcatName": "Кровати",
       "firstSeenAt": "2026-12-27T09:47:43.769Z"
+    },
+    "shkaf_detskii_modulnyi_s_pismennym_stolom_sovremennyi_35": {
+      "slug": "shkaf_detskii_modulnyi_s_pismennym_stolom_sovremennyi_35",
+      "url": "https://3ddd.ru/3dmodels/show/shkaf_detskii_modulnyi_s_pismennym_stolom_sovremennyi_35",
+      "name": "Шкаф детский модульный с письменным столом современный 35",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7889/7889467.6883451871c58.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wardrobes",
+      "subcatName": "Шкафы",
+      "firstSeenAt": "2026-12-28T10:48:24.500Z"
+    },
+    "igrovaia-stenka-s-tematicheskimi-otdelami-v-vide-arok": {
+      "slug": "igrovaia-stenka-s-tematicheskimi-otdelami-v-vide-arok",
+      "url": "https://3ddd.ru/3dmodels/show/igrovaia-stenka-s-tematicheskimi-otdelami-v-vide-arok",
+      "name": "Игровая стенка с тематическими отделами в виде арок",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8151/8151610.68f54000c3303.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-children-room-objects",
+      "subcatName": "Другие предметы для детской",
+      "firstSeenAt": "2026-12-28T10:48:24.500Z"
+    },
+    "furniture-composition-ghs-2841": {
+      "slug": "furniture-composition-ghs-2841",
+      "url": "https://3ddd.ru/3dmodels/show/furniture-composition-ghs-2841",
+      "name": "Furniture composition GHS-2841",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9284/9284540.6ae0574ca8254.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wardrobes",
+      "subcatName": "Шкафы",
+      "firstSeenAt": "2026-12-28T10:48:24.500Z"
+    },
+    "decoration-shelves-4-2016": {
+      "slug": "decoration-shelves-4-2016",
+      "url": "https://3ddd.ru/3dmodels/show/decoration-shelves-4-2016",
+      "name": "Decoration-shelves-(4)-2016",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471818.6b2ccd2d40453.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-children-room-objects",
+      "subcatName": "Другие предметы для детской",
+      "firstSeenAt": "2026-12-28T10:48:24.500Z"
+    },
+    "tender-leaf-gardening-set": {
+      "slug": "tender-leaf-gardening-set",
+      "url": "https://3ddd.ru/3dmodels/show/tender-leaf-gardening-set",
+      "name": "Tender Leaf Gardening Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471588.6b2cb3c4740ef.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toys",
+      "subcatName": "Игрушки",
+      "firstSeenAt": "2026-12-28T10:48:24.500Z"
+    },
+    "cats-sculpture-67": {
+      "slug": "cats-sculpture-67",
+      "url": "https://3ddd.ru/3dmodels/show/cats-sculpture-67",
+      "name": "Cats sculpture 67",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480604.6b3018f38ff1a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toys",
+      "subcatName": "Игрушки",
+      "firstSeenAt": "2026-12-28T10:48:24.500Z"
+    },
+    "single-bed-betti-with-2-options-by-fillsdesign-ru": {
+      "slug": "single-bed-betti-with-2-options-by-fillsdesign-ru",
+      "url": "https://3ddd.ru/3dmodels/show/single-bed-betti-with-2-options-by-fillsdesign-ru",
+      "name": "Single bed Betti with 2 options by Fillsdesign.ru",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482472.6b30fc96abbd5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "children-beds",
+      "subcatName": "Кровати",
+      "firstSeenAt": "2026-12-28T10:48:24.500Z"
+    },
+    "childrens-furniture-set-38": {
+      "slug": "childrens-furniture-set-38",
+      "url": "https://3ddd.ru/3dmodels/show/childrens-furniture-set-38",
+      "name": "Childrens Furniture Set 38",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482199.6b30d8e4eb7ae.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wardrobes",
+      "subcatName": "Шкафы",
+      "firstSeenAt": "2026-12-28T10:48:24.500Z"
+    },
+    "mouse-toy": {
+      "slug": "mouse-toy",
+      "url": "https://3ddd.ru/3dmodels/show/mouse-toy",
+      "name": "Mouse Toy",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9473/9473369.6b2d3f236ace6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toys",
+      "subcatName": "Игрушки",
+      "firstSeenAt": "2026-12-28T10:48:24.500Z"
+    },
+    "colorful-building-blocks-toy-set": {
+      "slug": "colorful-building-blocks-toy-set",
+      "url": "https://3ddd.ru/3dmodels/show/colorful-building-blocks-toy-set",
+      "name": "Colorful Building Blocks Toy Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478908.6b2fb84891a8d.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toys",
+      "subcatName": "Игрушки",
+      "firstSeenAt": "2026-12-28T10:48:24.500Z"
+    },
+    "cindy-childrens-furniture-beds": {
+      "slug": "cindy-childrens-furniture-beds",
+      "url": "https://3ddd.ru/3dmodels/show/cindy-childrens-furniture-beds",
+      "name": "Cindy Childrens furniture Beds",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9447/9447198.6b2575374bb98.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "children-beds",
+      "subcatName": "Кровати",
+      "firstSeenAt": "2026-12-28T10:48:24.500Z"
+    },
+    "amalia-90-kids-bed-5": {
+      "slug": "amalia-90-kids-bed-5",
+      "url": "https://3ddd.ru/3dmodels/show/amalia-90-kids-bed-5",
+      "name": "Amalia 90 Kids Bed",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464130.6b2a5d7033c46.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "children-beds",
+      "subcatName": "Кровати",
+      "firstSeenAt": "2026-12-28T10:48:24.500Z"
     }
   },
   "sampledToday": 5

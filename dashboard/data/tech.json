@@ -2,9 +2,9 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2026-12-27T09:47:15.441Z",
-  "totalModels": 308,
-  "totalWithFavorites": 19,
+  "updatedAt": "2026-12-28T10:47:54.304Z",
+  "totalModels": 325,
+  "totalWithFavorites": 20,
   "topByFavorites": [
     "playstation_5_digital_edition_1",
     "proektory-epson",
@@ -13,6 +13,7 @@
     "nabor-gladilnykh-sistem-miele-i-laurastar-smart",
     "stiralnaia_sushilnaia_mashina_i_sushilnyi_shkaf_asko_02",
     "kotelnaia-polnyi-komplekt",
+    "lazernyi-proektor-samsung-lsp9t",
     "nabor-pylesosov-dreame",
     "stiralnaia-sushilnaia-mashina-i-sushilnyi-shkaf-miele-01",
     "nabor_proektorov_canon",
@@ -271,15 +272,15 @@
       "id": "household-appliances",
       "name": "Бытовая техника",
       "totalFavorites": 1212,
-      "modelCount": 90,
+      "modelCount": 92,
       "topFavorites": 242,
       "topSlug": "nabor-gladilnykh-sistem-miele-i-laurastar-smart"
     },
     "tvs": {
       "id": "tvs",
       "name": "Телевизоры",
-      "totalFavorites": 460,
-      "modelCount": 13,
+      "totalFavorites": 648,
+      "modelCount": 14,
       "topFavorites": 460,
       "topSlug": "televizor_samsung_qled_the_frame_4k_ls03b"
     },
@@ -287,15 +288,15 @@
       "id": "miscellaneous-technology",
       "name": "Разное",
       "totalFavorites": 649,
-      "modelCount": 90,
+      "modelCount": 101,
       "topFavorites": 280,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
     "pcs-and-electronics": {
       "id": "pcs-and-electronics",
       "name": "Компьютеры, электроника",
-      "totalFavorites": 1326,
-      "modelCount": 30,
+      "totalFavorites": 1327,
+      "modelCount": 31,
       "topFavorites": 510,
       "topSlug": "playstation_5_digital_edition_1"
     },
@@ -303,7 +304,7 @@
       "id": "audio-tech",
       "name": "Аудиотехника",
       "totalFavorites": 0,
-      "modelCount": 23,
+      "modelCount": 25,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -1409,7 +1410,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 71,
-      "scannedAt": "2026-12-22T09:49:03.176Z",
+      "scannedAt": "2026-12-28T10:47:54.303Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:13:21.912Z",
@@ -1417,6 +1418,10 @@
         },
         {
           "date": "2026-12-22T09:49:03.176Z",
+          "value": 71
+        },
+        {
+          "date": "2026-12-28T10:47:54.303Z",
           "value": 71
         }
       ]
@@ -1457,7 +1462,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 128,
-      "scannedAt": "2026-12-26T09:22:46.744Z",
+      "scannedAt": "2026-12-28T10:47:45.602Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:34:53.402Z",
@@ -1477,6 +1482,10 @@
         },
         {
           "date": "2026-12-26T09:22:46.744Z",
+          "value": 128
+        },
+        {
+          "date": "2026-12-28T10:47:45.602Z",
           "value": 128
         }
       ]
@@ -1561,7 +1570,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 242,
-      "scannedAt": "2026-12-27T09:47:04.577Z",
+      "scannedAt": "2026-12-28T10:47:42.804Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:54:09.094Z",
@@ -1593,6 +1602,10 @@
         },
         {
           "date": "2026-12-27T09:47:04.577Z",
+          "value": 242
+        },
+        {
+          "date": "2026-12-28T10:47:42.804Z",
           "value": 242
         }
       ]
@@ -1628,8 +1641,8 @@
       "subcat": "pcs-and-electronics",
       "subcatName": "Компьютеры, электроника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 157,
-      "scannedAt": "2026-12-22T09:49:00.352Z",
+      "favorites": 158,
+      "scannedAt": "2026-12-28T10:47:48.490Z",
       "favoritesHistory": [
         {
           "date": "2026-12-21T10:02:08.433Z",
@@ -1638,6 +1651,10 @@
         {
           "date": "2026-12-22T09:49:00.352Z",
           "value": 157
+        },
+        {
+          "date": "2026-12-28T10:47:48.490Z",
+          "value": 158
         }
       ]
     },
@@ -1711,7 +1728,15 @@
       "isFree": false,
       "subcat": "tvs",
       "subcatName": "Телевизоры",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 188,
+      "scannedAt": "2026-12-28T10:47:51.413Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-28T10:47:51.413Z",
+          "value": 188
+        }
+      ]
     },
     "rozetki_i_vykliuchateli_donel_ceriia_s08": {
       "slug": "rozetki_i_vykliuchateli_donel_ceriia_s08",
@@ -4448,6 +4473,210 @@
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-27T09:47:01.856Z"
+    },
+    "fen-meyvel-mf10-1600": {
+      "slug": "fen-meyvel-mf10-1600",
+      "url": "https://3ddd.ru/3dmodels/show/fen-meyvel-mf10-1600",
+      "name": "Фен MEYVEL MF10 1600",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8850/8850070.6a233fdd6bf22.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "boiler": {
+      "slug": "boiler",
+      "url": "https://3ddd.ru/3dmodels/show/boiler",
+      "name": "Boiler",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4109/4109511.624ee58431bab.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "bang_olufsen_beolab_8_1": {
+      "slug": "bang_olufsen_beolab_8_1",
+      "url": "https://3ddd.ru/3dmodels/show/bang_olufsen_beolab_8_1",
+      "name": "Bang & Olufsen Beolab 8",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5896/5896687.655c28b0aef2d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "dvukhstoechnyi-podiomnik-s-povorotnymi-lapami": {
+      "slug": "dvukhstoechnyi-podiomnik-s-povorotnymi-lapami",
+      "url": "https://3ddd.ru/3dmodels/show/dvukhstoechnyi-podiomnik-s-povorotnymi-lapami",
+      "name": "Двухстоечный подъёмник с поворотными лапами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480890.6b30242674d55.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "protsessornyi-kuler-intel-e97379-003-s-animatsiei": {
+      "slug": "protsessornyi-kuler-intel-e97379-003-s-animatsiei",
+      "url": "https://3ddd.ru/3dmodels/show/protsessornyi-kuler-intel-e97379-003-s-animatsiei",
+      "name": "Процессорный кулер Intel E97379-003 с анимацией",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474355.6b2d9e8726aca.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "studio-tv-set": {
+      "slug": "studio-tv-set",
+      "url": "https://3ddd.ru/3dmodels/show/studio-tv-set",
+      "name": "Studio TV set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478307.6b2f89dc5a5a3.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tvs",
+      "subcatName": "Телевизоры",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "gidravlicheskii-listogibochnyi-press-s-chpu-100t-2000": {
+      "slug": "gidravlicheskii-listogibochnyi-press-s-chpu-100t-2000",
+      "url": "https://3ddd.ru/3dmodels/show/gidravlicheskii-listogibochnyi-press-s-chpu-100t-2000",
+      "name": "Гидравлический листогибочный пресс с ЧПУ 100T / 2000",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477610.6b2f3d9fe8f95.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "zakrytaia-stantsiia-lazernoi-svarki-class-1-s-chillerom-i-dymoulovitelem": {
+      "slug": "zakrytaia-stantsiia-lazernoi-svarki-class-1-s-chillerom-i-dymoulovitelem",
+      "url": "https://3ddd.ru/3dmodels/show/zakrytaia-stantsiia-lazernoi-svarki-class-1-s-chillerom-i-dymoulovitelem",
+      "name": "Закрытая станция лазерной сварки Class 1 с чиллером и дымоуловителем",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477644.6b2f3f5866cb9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "industrial-pipe-system-05": {
+      "slug": "industrial-pipe-system-05",
+      "url": "https://3ddd.ru/3dmodels/show/industrial-pipe-system-05",
+      "name": "Industrial Pipe System 05",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479952.6b2ff7a8821ba.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "tsifrovoi-4k-lazernyi-kinoproektor-na-servernom-pedestale": {
+      "slug": "tsifrovoi-4k-lazernyi-kinoproektor-na-servernom-pedestale",
+      "url": "https://3ddd.ru/3dmodels/show/tsifrovoi-4k-lazernyi-kinoproektor-na-servernom-pedestale",
+      "name": "Цифровой 4K лазерный кинопроектор на серверном пьедестале",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481928.6b30a9717d6f6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "studiinaia-televizionnaia-kamera-na-pnevmopedestale-s-telesufliorom": {
+      "slug": "studiinaia-televizionnaia-kamera-na-pnevmopedestale-s-telesufliorom",
+      "url": "https://3ddd.ru/3dmodels/show/studiinaia-televizionnaia-kamera-na-pnevmopedestale-s-telesufliorom",
+      "name": "Студийная телевизионная камера на пневмопьедестале с телесуфлёром",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9486/9486420.6b318eaaa5f64.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "promyshlennaia-polomoechnaia-mashina-s-sidenem-operatora": {
+      "slug": "promyshlennaia-polomoechnaia-mashina-s-sidenem-operatora",
+      "url": "https://3ddd.ru/3dmodels/show/promyshlennaia-polomoechnaia-mashina-s-sidenem-operatora",
+      "name": "Промышленная поломоечная машина с сиденьем оператора",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9486/9486399.6b318e0046dae.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "laboratornyi-parovoi-avtoklav-sterilizator-s-telezhkoi-i-korzinami": {
+      "slug": "laboratornyi-parovoi-avtoklav-sterilizator-s-telezhkoi-i-korzinami",
+      "url": "https://3ddd.ru/3dmodels/show/laboratornyi-parovoi-avtoklav-sterilizator-s-telezhkoi-i-korzinami",
+      "name": "Лабораторный паровой автоклав-стерилизатор с тележкой и корзинами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481922.6b30a91519e08.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "vintovaia-kompressornaia-stantsiia-500-l-s-osushitelem-i-filtrami": {
+      "slug": "vintovaia-kompressornaia-stantsiia-500-l-s-osushitelem-i-filtrami",
+      "url": "https://3ddd.ru/3dmodels/show/vintovaia-kompressornaia-stantsiia-500-l-s-osushitelem-i-filtrami",
+      "name": "Винтовая компрессорная станция 500 л с осушителем и фильтрами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9486/9486426.6b318f14cd163.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "chetyriokhstoechnyi-avtomobilnyi-podiomnik": {
+      "slug": "chetyriokhstoechnyi-avtomobilnyi-podiomnik",
+      "url": "https://3ddd.ru/3dmodels/show/chetyriokhstoechnyi-avtomobilnyi-podiomnik",
+      "name": "Четырёхстоечный автомобильный подъёмник",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479051.6b2fc11a133fa.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "vertikalnyi-podiomnik-s-otkidnym-pandusom": {
+      "slug": "vertikalnyi-podiomnik-s-otkidnym-pandusom",
+      "url": "https://3ddd.ru/3dmodels/show/vertikalnyi-podiomnik-s-otkidnym-pandusom",
+      "name": "Вертикальный подъёмник с откидным пандусом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480877.6b3023f0af3de.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "bticino-living-now-socket-set": {
+      "slug": "bticino-living-now-socket-set",
+      "url": "https://3ddd.ru/3dmodels/show/bticino-living-now-socket-set",
+      "name": "BTicino Living Now Socket Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477468.6b2f13ec4aa6d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-28T10:47:39.810Z"
     }
   },
   "sampledToday": 5
