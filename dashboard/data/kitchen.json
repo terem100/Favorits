@@ -2,9 +2,9 @@
   "id": "kitchen",
   "name": "Кухня",
   "icon": "🍳",
-  "updatedAt": "2026-12-28T10:47:10.580Z",
-  "totalModels": 364,
-  "totalWithFavorites": 18,
+  "updatedAt": "2026-12-29T10:23:51.423Z",
+  "totalModels": 380,
+  "totalWithFavorites": 19,
   "topByFavorites": [
     "cookware-set-ng14",
     "set_of_kitchen_appliances_smeg",
@@ -12,6 +12,7 @@
     "cookware-set-ng15",
     "nabor_varochnykh_panelei_so_vstroennoi_vytiazhkoi_03",
     "tableware-vintage-luxe-set31",
+    "servirovka-prazdnichnogo-stola",
     "kitchen_set27",
     "iabloki-v-chashakh-krasnye-zelionye-nabor-stv024",
     "nabor_varochnykh_panelei_01",
@@ -30,7 +31,7 @@
       "id": "miscellaneous-kitchen-accessories",
       "name": "Мелочь для кухни",
       "totalFavorites": 279,
-      "modelCount": 41,
+      "modelCount": 42,
       "topFavorites": 279,
       "topSlug": "cookware-set-ng15"
     },
@@ -38,15 +39,15 @@
       "id": "food-and-drinks",
       "name": "Еда и напитки",
       "totalFavorites": 480,
-      "modelCount": 37,
+      "modelCount": 39,
       "topFavorites": 316,
       "topSlug": "grapes-in-bowls"
     },
     "kitchen-furniture-sets": {
       "id": "kitchen-furniture-sets",
       "name": "Кухни",
-      "totalFavorites": 296,
-      "modelCount": 124,
+      "totalFavorites": 297,
+      "modelCount": 128,
       "topFavorites": 120,
       "topSlug": "kukhnia-43"
     },
@@ -54,15 +55,15 @@
       "id": "kitchen-appliances",
       "name": "Техника",
       "totalFavorites": 978,
-      "modelCount": 96,
+      "modelCount": 104,
       "topFavorites": 420,
       "topSlug": "set_of_kitchen_appliances_smeg"
     },
     "tableware": {
       "id": "tableware",
       "name": "Посуда",
-      "totalFavorites": 861,
-      "modelCount": 35,
+      "totalFavorites": 1040,
+      "modelCount": 36,
       "topFavorites": 507,
       "topSlug": "cookware-set-ng14"
     },
@@ -144,7 +145,7 @@
       "subcatName": "Еда и напитки",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
       "favorites": 164,
-      "scannedAt": "2026-12-28T10:46:59.030Z",
+      "scannedAt": "2026-12-29T10:23:40.176Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:28.773Z",
@@ -196,6 +197,10 @@
         },
         {
           "date": "2026-12-28T10:46:59.030Z",
+          "value": 164
+        },
+        {
+          "date": "2026-12-29T10:23:40.176Z",
           "value": 164
         }
       ]
@@ -351,8 +356,8 @@
       "subcat": "tableware",
       "subcatName": "Посуда",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
-      "favorites": 187,
-      "scannedAt": "2026-12-23T09:30:28.589Z",
+      "favorites": 191,
+      "scannedAt": "2026-12-29T10:23:51.422Z",
       "favoritesHistory": [
         {
           "date": "2026-12-16T13:56:45.027Z",
@@ -365,6 +370,10 @@
         {
           "date": "2026-12-23T09:30:28.589Z",
           "value": 187
+        },
+        {
+          "date": "2026-12-29T10:23:51.422Z",
+          "value": 191
         }
       ]
     },
@@ -407,8 +416,8 @@
       "subcat": "kitchen-furniture-sets",
       "subcatName": "Кухни",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
-      "favorites": 29,
-      "scannedAt": "2026-12-22T09:48:25.300Z",
+      "favorites": 30,
+      "scannedAt": "2026-12-29T10:23:45.794Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:53:32.373Z",
@@ -417,6 +426,10 @@
         {
           "date": "2026-12-22T09:48:25.300Z",
           "value": 29
+        },
+        {
+          "date": "2026-12-29T10:23:45.794Z",
+          "value": 30
         }
       ]
     },
@@ -584,7 +597,7 @@
       "subcatName": "Посуда",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
       "favorites": 507,
-      "scannedAt": "2026-12-28T10:47:02.011Z",
+      "scannedAt": "2026-12-29T10:23:43.013Z",
       "favoritesHistory": [
         {
           "date": "2026-12-22T09:48:16.734Z",
@@ -608,6 +621,10 @@
         },
         {
           "date": "2026-12-28T10:47:02.011Z",
+          "value": 507
+        },
+        {
+          "date": "2026-12-29T10:23:43.013Z",
           "value": 507
         }
       ]
@@ -642,7 +659,15 @@
       "isFree": false,
       "subcat": "tableware",
       "subcatName": "Посуда",
-      "firstSeenAt": "2026-12-14T11:07:22.775Z"
+      "firstSeenAt": "2026-12-14T11:07:22.775Z",
+      "favorites": 175,
+      "scannedAt": "2026-12-29T10:23:48.607Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-29T10:23:48.607Z",
+          "value": 175
+        }
+      ]
     },
     "vstraivaemaia-kukhonnaia-tekhnika-korting-01": {
       "slug": "vstraivaemaia-kukhonnaia-tekhnika-korting-01",
@@ -4783,6 +4808,198 @@
       "subcat": "miscellaneous-kitchen-accessories",
       "subcatName": "Мелочь для кухни",
       "firstSeenAt": "2026-12-28T10:46:56.153Z"
+    },
+    "plato-s-moreproduktami-na-ldu": {
+      "slug": "plato-s-moreproduktami-na-ldu",
+      "url": "https://3ddd.ru/3dmodels/show/plato-s-moreproduktami-na-ldu",
+      "name": "Плато с морепродуктами на льду",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9485/9485637.6b31550d9a7fb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "food-and-drinks",
+      "subcatName": "Еда и напитки",
+      "firstSeenAt": "2026-12-29T10:23:37.291Z"
+    },
+    "aerogril-tefal-s-sochnoi-kuritsei": {
+      "slug": "aerogril-tefal-s-sochnoi-kuritsei",
+      "url": "https://3ddd.ru/3dmodels/show/aerogril-tefal-s-sochnoi-kuritsei",
+      "name": "Аэрогриль Tefal с сочной курицей",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477340.6b2ef98a1a717.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-29T10:23:37.291Z"
+    },
+    "kukhnia-mariia-tokio-tokio": {
+      "slug": "kukhnia-mariia-tokio-tokio",
+      "url": "https://3ddd.ru/3dmodels/show/kukhnia-mariia-tokio-tokio",
+      "name": "Кухня Мария Токио (Tokio)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487084.6b32043290833.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-furniture-sets",
+      "subcatName": "Кухни",
+      "firstSeenAt": "2026-12-29T10:23:37.291Z"
+    },
+    "kitchen-essentials-edition-03": {
+      "slug": "kitchen-essentials-edition-03",
+      "url": "https://3ddd.ru/3dmodels/show/kitchen-essentials-edition-03",
+      "name": "Kitchen Essentials Edition 03",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489458.6b32aa1319a3b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-kitchen-accessories",
+      "subcatName": "Мелочь для кухни",
+      "firstSeenAt": "2026-12-29T10:23:37.291Z"
+    },
+    "kukhnia-s-arkoi-i-ostrovom-tri-tsveta": {
+      "slug": "kukhnia-s-arkoi-i-ostrovom-tri-tsveta",
+      "url": "https://3ddd.ru/3dmodels/show/kukhnia-s-arkoi-i-ostrovom-tri-tsveta",
+      "name": "Кухня с аркой и островом, три цвета",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490192.6b32e04f6feb7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-furniture-sets",
+      "subcatName": "Кухни",
+      "firstSeenAt": "2026-12-29T10:23:37.291Z"
+    },
+    "bertazzoni-master-series-range-cooker": {
+      "slug": "bertazzoni-master-series-range-cooker",
+      "url": "https://3ddd.ru/3dmodels/show/bertazzoni-master-series-range-cooker",
+      "name": "Bertazzoni Master Series Range Cooker",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490087.6b32d84582b8d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-29T10:23:37.291Z"
+    },
+    "bora-black-collection-kitchen-appliances-set-002": {
+      "slug": "bora-black-collection-kitchen-appliances-set-002",
+      "url": "https://3ddd.ru/3dmodels/show/bora-black-collection-kitchen-appliances-set-002",
+      "name": "BORA Black Collection – Kitchen Appliances Set 002",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487599.6b3238d71c7c3.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-29T10:23:37.291Z"
+    },
+    "kitchen07-1": {
+      "slug": "kitchen07-1",
+      "url": "https://3ddd.ru/3dmodels/show/kitchen07-1",
+      "name": "kitchen07",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487250.6b3214bc5d223.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-furniture-sets",
+      "subcatName": "Кухни",
+      "firstSeenAt": "2026-12-29T10:23:37.291Z"
+    },
+    "chainik-japandi-i-chainaia-chashka-cuptone": {
+      "slug": "chainik-japandi-i-chainaia-chashka-cuptone",
+      "url": "https://3ddd.ru/3dmodels/show/chainik-japandi-i-chainaia-chashka-cuptone",
+      "name": "Чайник Japandi и чайная чашка Cuptone",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9472/9472480.6b2d00056e292.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "food-and-drinks",
+      "subcatName": "Еда и напитки",
+      "firstSeenAt": "2026-12-29T10:23:37.291Z"
+    },
+    "kitchen-design-39": {
+      "slug": "kitchen-design-39",
+      "url": "https://3ddd.ru/3dmodels/show/kitchen-design-39",
+      "name": "Kitchen Design 39",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9486/9486265.6b31812e014ae.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-furniture-sets",
+      "subcatName": "Кухни",
+      "firstSeenAt": "2026-12-29T10:23:37.291Z"
+    },
+    "bertazzoni-master-series-induction-cooker": {
+      "slug": "bertazzoni-master-series-induction-cooker",
+      "url": "https://3ddd.ru/3dmodels/show/bertazzoni-master-series-induction-cooker",
+      "name": "Bertazzoni Master Series Induction Cooker",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9485/9485726.6b315b86768a1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-29T10:23:37.291Z"
+    },
+    "alessi-plisse-black-kitchen-collection": {
+      "slug": "alessi-plisse-black-kitchen-collection",
+      "url": "https://3ddd.ru/3dmodels/show/alessi-plisse-black-kitchen-collection",
+      "name": "Alessi Plisse Black Kitchen Collection",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476005.6b2e67a9aa897.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-29T10:23:37.291Z"
+    },
+    "wolf-og42-gas-grill": {
+      "slug": "wolf-og42-gas-grill",
+      "url": "https://3ddd.ru/3dmodels/show/wolf-og42-gas-grill",
+      "name": "Wolf OG42 Gas Grill",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489020.6b328c42baabb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-29T10:23:37.291Z"
+    },
+    "coyote-flat-top-grill": {
+      "slug": "coyote-flat-top-grill",
+      "url": "https://3ddd.ru/3dmodels/show/coyote-flat-top-grill",
+      "name": "Coyote Flat Top Grill",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488982.6b32897683ac4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-29T10:23:37.291Z"
+    },
+    "42-hestan-outdoor-built-in-grill": {
+      "slug": "42-hestan-outdoor-built-in-grill",
+      "url": "https://3ddd.ru/3dmodels/show/42-hestan-outdoor-built-in-grill",
+      "name": "42 Hestan Outdoor Built-In Grill",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488591.6b32776648463.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-29T10:23:37.291Z"
+    },
+    "breakfast-table-setting-1": {
+      "slug": "breakfast-table-setting-1",
+      "url": "https://3ddd.ru/3dmodels/show/breakfast-table-setting-1",
+      "name": "Breakfast table setting",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9471/9471688.6b2cc398c869d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tableware",
+      "subcatName": "Посуда",
+      "firstSeenAt": "2026-12-29T10:23:37.291Z"
     }
   },
   "sampledToday": 5

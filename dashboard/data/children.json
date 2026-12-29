@@ -2,9 +2,9 @@
   "id": "children",
   "name": "Детская",
   "icon": "🧸",
-  "updatedAt": "2026-12-28T10:48:39.062Z",
-  "totalModels": 359,
-  "totalWithFavorites": 19,
+  "updatedAt": "2026-12-29T10:25:18.606Z",
+  "totalModels": 373,
+  "totalWithFavorites": 20,
   "topByFavorites": [
     "interactive_panel_for_children_room",
     "134-interactive-panel-for-children-room-03",
@@ -22,6 +22,7 @@
     "komplekt_detskoi_mebeli_happy_baby_liten",
     "zara-kids-wooden-desk-and-kids-metal-chair",
     "bookcase-and-shelves-for-children-04",
+    "romashka-daisy-kids-bed",
     "detskaia-shkaf-27-2",
     "kids-bed-06-1",
     "childrens-table-and-chairs-1"
@@ -62,8 +63,8 @@
     "children-beds": {
       "id": "children-beds",
       "name": "Кровати",
-      "totalFavorites": 394,
-      "modelCount": 100,
+      "totalFavorites": 420,
+      "modelCount": 102,
       "topFavorites": 159,
       "topSlug": "detskaia_krovat_kidi_soft"
     },
@@ -119,7 +120,7 @@
       "id": "toys",
       "name": "Игрушки",
       "totalFavorites": 86,
-      "modelCount": 45,
+      "modelCount": 53,
       "topFavorites": 86,
       "topSlug": "lego-panno"
     },
@@ -255,7 +256,7 @@
       "id": "miscellaneous-children-room-objects",
       "name": "Другие предметы для детской",
       "totalFavorites": 1638,
-      "modelCount": 74,
+      "modelCount": 75,
       "topFavorites": 944,
       "topSlug": "interactive_panel_for_children_room"
     },
@@ -271,15 +272,15 @@
       "id": "children-tables-and-chairs",
       "name": "Столы и стулья",
       "totalFavorites": 188,
-      "modelCount": 22,
+      "modelCount": 23,
       "topFavorites": 79,
       "topSlug": "detskii-stol-i-stulia-38-1"
     },
     "wardrobes": {
       "id": "wardrobes",
       "name": "Шкафы",
-      "totalFavorites": 209,
-      "modelCount": 56,
+      "totalFavorites": 210,
+      "modelCount": 57,
       "topFavorites": 100,
       "topSlug": "kid-furniture-composition-19"
     },
@@ -287,7 +288,7 @@
       "id": "children-room-furniture-sets",
       "name": "Детские",
       "totalFavorites": 0,
-      "modelCount": 8,
+      "modelCount": 9,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -1164,7 +1165,7 @@
       "subcatName": "Игрушки",
       "firstSeenAt": "2026-12-14T11:08:57.820Z",
       "favorites": 86,
-      "scannedAt": "2026-12-28T10:48:30.315Z",
+      "scannedAt": "2026-12-29T10:25:10.048Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:01.028Z",
@@ -1208,6 +1209,10 @@
         },
         {
           "date": "2026-12-28T10:48:30.315Z",
+          "value": 86
+        },
+        {
+          "date": "2026-12-29T10:25:10.048Z",
           "value": 86
         }
       ]
@@ -1475,8 +1480,8 @@
       "subcat": "wardrobes",
       "subcatName": "Шкафы",
       "firstSeenAt": "2026-12-14T11:08:57.820Z",
-      "favorites": 24,
-      "scannedAt": "2026-12-23T09:31:54.043Z",
+      "favorites": 25,
+      "scannedAt": "2026-12-29T10:25:12.908Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:55:03.580Z",
@@ -1485,6 +1490,10 @@
         {
           "date": "2026-12-23T09:31:54.043Z",
           "value": 24
+        },
+        {
+          "date": "2026-12-29T10:25:12.908Z",
+          "value": 25
         }
       ]
     },
@@ -1524,7 +1533,7 @@
       "subcatName": "Другие предметы для детской",
       "firstSeenAt": "2026-12-14T11:08:57.820Z",
       "favorites": 142,
-      "scannedAt": "2026-12-28T10:48:27.413Z",
+      "scannedAt": "2026-12-29T10:25:07.215Z",
       "favoritesHistory": [
         {
           "date": "2026-12-21T10:02:58.919Z",
@@ -1536,6 +1545,10 @@
         },
         {
           "date": "2026-12-28T10:48:27.413Z",
+          "value": 142
+        },
+        {
+          "date": "2026-12-29T10:25:07.215Z",
           "value": 142
         }
       ]
@@ -1576,10 +1589,14 @@
       "subcatName": "Другие предметы для детской",
       "firstSeenAt": "2026-12-14T11:08:57.820Z",
       "favorites": 98,
-      "scannedAt": "2026-12-23T09:31:56.872Z",
+      "scannedAt": "2026-12-29T10:25:18.606Z",
       "favoritesHistory": [
         {
           "date": "2026-12-23T09:31:56.872Z",
+          "value": 98
+        },
+        {
+          "date": "2026-12-29T10:25:18.606Z",
           "value": 98
         }
       ]
@@ -1674,7 +1691,15 @@
       "isFree": false,
       "subcat": "children-beds",
       "subcatName": "Кровати",
-      "firstSeenAt": "2026-12-14T11:08:57.820Z"
+      "firstSeenAt": "2026-12-14T11:08:57.820Z",
+      "favorites": 26,
+      "scannedAt": "2026-12-29T10:25:15.741Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-29T10:25:15.741Z",
+          "value": 26
+        }
+      ]
     },
     "bruni-childrens-bed-detskaia-krovat-bruni-1": {
       "slug": "bruni-childrens-bed-detskaia-krovat-bruni-1",
@@ -5055,6 +5080,174 @@
       "subcat": "children-beds",
       "subcatName": "Кровати",
       "firstSeenAt": "2026-12-28T10:48:24.500Z"
+    },
+    "baghera-rider-mercedes-w25": {
+      "slug": "baghera-rider-mercedes-w25",
+      "url": "https://3ddd.ru/3dmodels/show/baghera-rider-mercedes-w25",
+      "name": "Baghera Rider Mercedes W25",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9485/9485471.6b31490eea79d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toys",
+      "subcatName": "Игрушки",
+      "firstSeenAt": "2026-12-29T10:25:04.406Z"
+    },
+    "brick-birds-collection-21301": {
+      "slug": "brick-birds-collection-21301",
+      "url": "https://3ddd.ru/3dmodels/show/brick-birds-collection-21301",
+      "name": "Brick Birds Collection 21301",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479878.6b2ff3178da32.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toys",
+      "subcatName": "Игрушки",
+      "firstSeenAt": "2026-12-29T10:25:04.406Z"
+    },
+    "nursery-decor-set03-kids-room-shelf-accessories-and-toys": {
+      "slug": "nursery-decor-set03-kids-room-shelf-accessories-and-toys",
+      "url": "https://3ddd.ru/3dmodels/show/nursery-decor-set03-kids-room-shelf-accessories-and-toys",
+      "name": "Nursery Decor Set03- Kids Room Shelf Accessories and toys",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478588.6b2f952a2812f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toys",
+      "subcatName": "Игрушки",
+      "firstSeenAt": "2026-12-29T10:25:04.406Z"
+    },
+    "stul-detskii-denguinho-1": {
+      "slug": "stul-detskii-denguinho-1",
+      "url": "https://3ddd.ru/3dmodels/show/stul-detskii-denguinho-1",
+      "name": "Стул Детский Denguinho",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481226.6b3030c14d080.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "children-tables-and-chairs",
+      "subcatName": "Столы и стулья",
+      "firstSeenAt": "2026-12-29T10:25:04.406Z"
+    },
+    "handmade-fabric-dolls-collection-fantasy-character-plush-toys-001": {
+      "slug": "handmade-fabric-dolls-collection-fantasy-character-plush-toys-001",
+      "url": "https://3ddd.ru/3dmodels/show/handmade-fabric-dolls-collection-fantasy-character-plush-toys-001",
+      "name": "Handmade Fabric Dolls Collection Fantasy & Character Plush Toys 001",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489056.6b328dc19be58.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toys",
+      "subcatName": "Игрушки",
+      "firstSeenAt": "2026-12-29T10:25:04.406Z"
+    },
+    "dekor-igrushki-i-aksessuary-dlia-detskoi-8-kukhnia": {
+      "slug": "dekor-igrushki-i-aksessuary-dlia-detskoi-8-kukhnia",
+      "url": "https://3ddd.ru/3dmodels/show/dekor-igrushki-i-aksessuary-dlia-detskoi-8-kukhnia",
+      "name": "Декор, игрушки и аксессуары для детской #8 Кухня",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488788.6b3282c6931d8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toys",
+      "subcatName": "Игрушки",
+      "firstSeenAt": "2026-12-29T10:25:04.406Z"
+    },
+    "childrens-furniture-set-39": {
+      "slug": "childrens-furniture-set-39",
+      "url": "https://3ddd.ru/3dmodels/show/childrens-furniture-set-39",
+      "name": "Childrens Furniture Set 39",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490327.6b32edeba53c5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "children-room-furniture-sets",
+      "subcatName": "Детские",
+      "firstSeenAt": "2026-12-29T10:25:04.406Z"
+    },
+    "handmade-fabric-and-plaster-dolls-collection-fantasy-character-plush-toys-02": {
+      "slug": "handmade-fabric-and-plaster-dolls-collection-fantasy-character-plush-toys-02",
+      "url": "https://3ddd.ru/3dmodels/show/handmade-fabric-and-plaster-dolls-collection-fantasy-character-plush-toys-02",
+      "name": "Handmade Fabric and Plaster Dolls Collection Fantasy & Character Plush Toys 02",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489966.6b32cbc0955c0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toys",
+      "subcatName": "Игрушки",
+      "firstSeenAt": "2026-12-29T10:25:04.406Z"
+    },
+    "detskii-shkaf-4": {
+      "slug": "detskii-shkaf-4",
+      "url": "https://3ddd.ru/3dmodels/show/detskii-shkaf-4",
+      "name": "Детский шкаф",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487126.6b3205f70bae2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wardrobes",
+      "subcatName": "Шкафы",
+      "firstSeenAt": "2026-12-29T10:25:04.406Z"
+    },
+    "kids-scooter": {
+      "slug": "kids-scooter",
+      "url": "https://3ddd.ru/3dmodels/show/kids-scooter",
+      "name": "Kids Scooter",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477171.6b2ed8d1cc69b.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toys",
+      "subcatName": "Игрушки",
+      "firstSeenAt": "2026-12-29T10:25:04.406Z"
+    },
+    "lorens-twin-kids-bed": {
+      "slug": "lorens-twin-kids-bed",
+      "url": "https://3ddd.ru/3dmodels/show/lorens-twin-kids-bed",
+      "name": "Lorens Twin Kids Bed",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464147.6b2a5dc3aaefa.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "children-beds",
+      "subcatName": "Кровати",
+      "firstSeenAt": "2026-12-29T10:25:04.406Z"
+    },
+    "tasia-kids-bed": {
+      "slug": "tasia-kids-bed",
+      "url": "https://3ddd.ru/3dmodels/show/tasia-kids-bed",
+      "name": "Tasia Kids Bed",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9464/9464142.6b2a5d95edc02.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "children-beds",
+      "subcatName": "Кровати",
+      "firstSeenAt": "2026-12-29T10:25:04.406Z"
+    },
+    "japanese-red-maple-bonsai-tree-10348": {
+      "slug": "japanese-red-maple-bonsai-tree-10348",
+      "url": "https://3ddd.ru/3dmodels/show/japanese-red-maple-bonsai-tree-10348",
+      "name": "Japanese Red Maple Bonsai Tree 10348",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488328.6b3265b71392d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toys",
+      "subcatName": "Игрушки",
+      "firstSeenAt": "2026-12-29T10:25:04.406Z"
+    },
+    "baby-care-set-sterilizer-bottle-warmer-breast-pump-baby-monitor-night-light": {
+      "slug": "baby-care-set-sterilizer-bottle-warmer-breast-pump-baby-monitor-night-light",
+      "url": "https://3ddd.ru/3dmodels/show/baby-care-set-sterilizer-bottle-warmer-breast-pump-baby-monitor-night-light",
+      "name": "Baby care set (sterilizer, bottle warmer, breast pump, baby monitor, night light)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487812.6b324995d04ad.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-children-room-objects",
+      "subcatName": "Другие предметы для детской",
+      "firstSeenAt": "2026-12-29T10:25:04.406Z"
     }
   },
   "sampledToday": 5

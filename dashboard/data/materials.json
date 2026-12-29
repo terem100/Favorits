@@ -2,9 +2,9 @@
   "id": "materials",
   "name": "Материалы",
   "icon": "🎨",
-  "updatedAt": "2026-12-28T10:49:23.234Z",
-  "totalModels": 346,
-  "totalWithFavorites": 19,
+  "updatedAt": "2026-12-29T10:26:02.457Z",
+  "totalModels": 355,
+  "totalWithFavorites": 20,
   "topByFavorites": [
     "ribbed_glass_set_1_riflenoe_steklo",
     "plitka_medina_kerama_maratstsi",
@@ -21,25 +21,26 @@
     "dub-kazella-egger",
     "adex-pavimento",
     "brushed-metal-materials-01",
-    "keramogranit-forum-stone-italon",
     "egger-dub-kasella",
+    "keramogranit-forum-stone-italon",
     "scallop-mood-breccia-stone-mosaic",
+    "material-keramicheskaia-plitka-besshovnyi-1",
     "decorative-plaster-134-mikrotsement"
   ],
   "subcatStats": {
     "material-tile": {
       "id": "material-tile",
       "name": "Кафель, плитка",
-      "totalFavorites": 2438,
-      "modelCount": 163,
+      "totalFavorites": 2472,
+      "modelCount": 165,
       "topFavorites": 348,
       "topSlug": "plitka_medina_kerama_maratstsi"
     },
     "material-wood": {
       "id": "material-wood",
       "name": "Дерево",
-      "totalFavorites": 875,
-      "modelCount": 39,
+      "totalFavorites": 878,
+      "modelCount": 40,
       "topFavorites": 336,
       "topSlug": "seamless-wood-materials-02-exotica-02"
     },
@@ -55,7 +56,7 @@
       "id": "material-stone",
       "name": "Камень",
       "totalFavorites": 230,
-      "modelCount": 83,
+      "modelCount": 84,
       "topFavorites": 212,
       "topSlug": "gimalaiskaia_sol_s_podsvetkoi_besshovnaia"
     },
@@ -71,7 +72,7 @@
       "id": "miscellaneous-materials",
       "name": "Разное",
       "totalFavorites": 0,
-      "modelCount": 12,
+      "modelCount": 16,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -95,7 +96,7 @@
       "id": "plastic",
       "name": "Пластик",
       "totalFavorites": 0,
-      "modelCount": 1,
+      "modelCount": 2,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -152,8 +153,8 @@
       "subcat": "material-wood",
       "subcatName": "Дерево",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
-      "favorites": 146,
-      "scannedAt": "2026-12-23T09:32:33.891Z",
+      "favorites": 148,
+      "scannedAt": "2026-12-29T10:25:56.823Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:52.109Z",
@@ -190,6 +191,10 @@
         {
           "date": "2026-12-23T09:32:33.891Z",
           "value": 146
+        },
+        {
+          "date": "2026-12-29T10:25:56.823Z",
+          "value": 148
         }
       ]
     },
@@ -204,8 +209,8 @@
       "subcat": "material-wood",
       "subcatName": "Дерево",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
-      "favorites": 108,
-      "scannedAt": "2026-12-23T09:32:36.626Z",
+      "favorites": 109,
+      "scannedAt": "2026-12-29T10:26:02.457Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:55.128Z",
@@ -226,6 +231,10 @@
         {
           "date": "2026-12-23T09:32:36.626Z",
           "value": 108
+        },
+        {
+          "date": "2026-12-29T10:26:02.457Z",
+          "value": 109
         }
       ]
     },
@@ -277,7 +286,7 @@
       "subcatName": "Кафель, плитка",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
       "favorites": 294,
-      "scannedAt": "2026-12-28T10:49:11.584Z",
+      "scannedAt": "2026-12-29T10:25:51.138Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:01.153Z",
@@ -321,6 +330,10 @@
         },
         {
           "date": "2026-12-28T10:49:11.584Z",
+          "value": 294
+        },
+        {
+          "date": "2026-12-29T10:25:51.138Z",
           "value": 294
         }
       ]
@@ -635,7 +648,15 @@
       "isFree": false,
       "subcat": "material-tile",
       "subcatName": "Кафель, плитка",
-      "firstSeenAt": "2026-12-14T11:09:45.898Z"
+      "firstSeenAt": "2026-12-14T11:09:45.898Z",
+      "favorites": 34,
+      "scannedAt": "2026-12-29T10:25:59.662Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-29T10:25:59.662Z",
+          "value": 34
+        }
+      ]
     },
     "equipe-piccola": {
       "slug": "equipe-piccola",
@@ -789,10 +810,14 @@
       "subcatName": "Кафель, плитка",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
       "favorites": 308,
-      "scannedAt": "2026-12-28T10:49:14.510Z",
+      "scannedAt": "2026-12-29T10:25:54.027Z",
       "favoritesHistory": [
         {
           "date": "2026-12-28T10:49:14.510Z",
+          "value": 308
+        },
+        {
+          "date": "2026-12-29T10:25:54.027Z",
           "value": 308
         }
       ]
@@ -4588,6 +4613,114 @@
       "subcat": "material-tile",
       "subcatName": "Кафель, плитка",
       "firstSeenAt": "2026-12-28T10:49:08.692Z"
+    },
+    "ekzoticheskii-shpon-kapa-burl-wood-veneer-12-v-1-4k-pbr": {
+      "slug": "ekzoticheskii-shpon-kapa-burl-wood-veneer-12-v-1-4k-pbr",
+      "url": "https://3ddd.ru/3dmodels/show/ekzoticheskii-shpon-kapa-burl-wood-veneer-12-v-1-4k-pbr",
+      "name": "Экзотический шпон капа / Burl Wood Veneer - 12 в 1 4K PBR",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482289.6b30e679b28b7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2026-12-29T10:25:48.271Z"
+    },
+    "cloth-with-tropic-pattern": {
+      "slug": "cloth-with-tropic-pattern",
+      "url": "https://3ddd.ru/3dmodels/show/cloth-with-tropic-pattern",
+      "name": "Cloth with tropic pattern",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488359.6b326848f075a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-materials",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:25:48.271Z"
+    },
+    "cloth-with-peacock-feather-pattern": {
+      "slug": "cloth-with-peacock-feather-pattern",
+      "url": "https://3ddd.ru/3dmodels/show/cloth-with-peacock-feather-pattern",
+      "name": "Cloth with peacock feather pattern",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487963.6b32572a17f24.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-materials",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:25:48.271Z"
+    },
+    "cloth-with-pattern-1": {
+      "slug": "cloth-with-pattern-1",
+      "url": "https://3ddd.ru/3dmodels/show/cloth-with-pattern-1",
+      "name": "Cloth with pattern 1",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487714.6b324572d634a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-materials",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:25:48.271Z"
+    },
+    "kvadratnoe-mozaichnoe-panno-kover": {
+      "slug": "kvadratnoe-mozaichnoe-panno-kover",
+      "url": "https://3ddd.ru/3dmodels/show/kvadratnoe-mozaichnoe-panno-kover",
+      "name": "Квадратное мозаичное панно - ковер",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490055.6b32d2b7f0cb3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-29T10:25:48.271Z"
+    },
+    "granatovaia-mebelnaia-rogozhka-iz-tkani-shenill": {
+      "slug": "granatovaia-mebelnaia-rogozhka-iz-tkani-shenill",
+      "url": "https://3ddd.ru/3dmodels/show/granatovaia-mebelnaia-rogozhka-iz-tkani-shenill",
+      "name": "Гранатовая Мебельная Рогожка из Ткани Шенилл",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489958.6b32cb4fc1ddf.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-materials",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:25:48.271Z"
+    },
+    "mramor-water-lilies-magic-green": {
+      "slug": "mramor-water-lilies-magic-green",
+      "url": "https://3ddd.ru/3dmodels/show/mramor-water-lilies-magic-green",
+      "name": "Мрамор Water Lilies Magic Green",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480417.6b3008208a68d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-29T10:25:48.271Z"
+    },
+    "mozaichnyi-kovior-panno-v-klassicheskom-stile": {
+      "slug": "mozaichnyi-kovior-panno-v-klassicheskom-stile",
+      "url": "https://3ddd.ru/3dmodels/show/mozaichnyi-kovior-panno-v-klassicheskom-stile",
+      "name": "Мозаичный ковёр-панно в классическом стиле",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480924.6b3024a1e037a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2026-12-29T10:25:48.271Z"
+    },
+    "polystyrene-material-corona-renderer": {
+      "slug": "polystyrene-material-corona-renderer",
+      "url": "https://3ddd.ru/3dmodels/show/polystyrene-material-corona-renderer",
+      "name": "Polystyrene Material – Corona Renderer",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480565.6b3012e63711d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "plastic",
+      "subcatName": "Пластик",
+      "firstSeenAt": "2026-12-29T10:25:48.271Z"
     }
   },
   "sampledToday": 5

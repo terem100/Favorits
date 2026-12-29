@@ -2,9 +2,9 @@
   "id": "exterior",
   "name": "Экстерьер",
   "icon": "🏠",
-  "updatedAt": "2026-12-28T10:48:16.785Z",
-  "totalModels": 483,
-  "totalWithFavorites": 21,
+  "updatedAt": "2026-12-29T10:24:57.031Z",
+  "totalModels": 492,
+  "totalWithFavorites": 22,
   "topByFavorites": [
     "landscape_furniture_stairs_set_100",
     "sections_of_road_3",
@@ -16,6 +16,7 @@
     "paola_lenti_outdoor_ombrelloni_ombra",
     "gabion_gabion_1",
     "profilirovannyi_brus",
+    "light_modules_set_105",
     "sektsionnye_garazhnye_vorota_1",
     "ulichnyi_sportivnyi_inventar",
     "svetofor_3",
@@ -217,7 +218,7 @@
       "id": "miscellaneous-exterior-elements",
       "name": "Разное",
       "totalFavorites": 1380,
-      "modelCount": 79,
+      "modelCount": 80,
       "topFavorites": 790,
       "topSlug": "landscape_furniture_stairs_set_100"
     },
@@ -272,15 +273,15 @@
     "barbecue-and-grill": {
       "id": "barbecue-and-grill",
       "name": "Барбекю и гриль",
-      "totalFavorites": 942,
-      "modelCount": 11,
+      "totalFavorites": 943,
+      "modelCount": 17,
       "topFavorites": 432,
       "topSlug": "zona_barbekiu"
     },
     "urban-environment": {
       "id": "urban-environment",
       "name": "Городская среда",
-      "totalFavorites": 2385,
+      "totalFavorites": 2614,
       "modelCount": 64,
       "topFavorites": 767,
       "topSlug": "sections_of_road_3"
@@ -289,7 +290,7 @@
       "id": "buildings",
       "name": "Здание",
       "totalFavorites": 27,
-      "modelCount": 158,
+      "modelCount": 160,
       "topFavorites": 27,
       "topSlug": "zhiloi-dom-khrushchevka-seriia-ii-14-modifikatsiia"
     },
@@ -1187,7 +1188,7 @@
       "subcatName": "Барбекю и гриль",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
       "favorites": 46,
-      "scannedAt": "2026-12-23T09:31:28.038Z",
+      "scannedAt": "2026-12-29T10:24:51.353Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:37.621Z",
@@ -1220,6 +1221,10 @@
         {
           "date": "2026-12-23T09:31:28.038Z",
           "value": 46
+        },
+        {
+          "date": "2026-12-29T10:24:51.353Z",
+          "value": 46
         }
       ]
     },
@@ -1235,7 +1240,7 @@
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
       "favorites": 48,
-      "scannedAt": "2026-12-23T09:31:33.497Z",
+      "scannedAt": "2026-12-29T10:24:57.031Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:40.646Z",
@@ -1255,6 +1260,10 @@
         },
         {
           "date": "2026-12-23T09:31:33.497Z",
+          "value": 48
+        },
+        {
+          "date": "2026-12-29T10:24:57.031Z",
           "value": 48
         }
       ]
@@ -1314,8 +1323,8 @@
       "subcat": "barbecue-and-grill",
       "subcatName": "Барбекю и гриль",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
-      "favorites": 423,
-      "scannedAt": "2026-12-28T10:48:05.301Z",
+      "favorites": 424,
+      "scannedAt": "2026-12-29T10:24:45.794Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:46.702Z",
@@ -1344,6 +1353,10 @@
         {
           "date": "2026-12-28T10:48:05.301Z",
           "value": 423
+        },
+        {
+          "date": "2026-12-29T10:24:45.794Z",
+          "value": 424
         }
       ]
     },
@@ -1697,7 +1710,15 @@
       "isFree": false,
       "subcat": "urban-environment",
       "subcatName": "Городская среда",
-      "firstSeenAt": "2026-12-14T11:08:34.560Z"
+      "firstSeenAt": "2026-12-14T11:08:34.560Z",
+      "favorites": 229,
+      "scannedAt": "2026-12-29T10:24:54.139Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-29T10:24:54.139Z",
+          "value": 229
+        }
+      ]
     },
     "mesto_dlia_otdykha_u_kostra_1": {
       "slug": "mesto_dlia_otdykha_u_kostra_1",
@@ -4451,7 +4472,7 @@
       "subcatName": "Городская среда",
       "firstSeenAt": "2026-12-21T10:02:27.340Z",
       "favorites": 166,
-      "scannedAt": "2026-12-28T10:48:08.192Z",
+      "scannedAt": "2026-12-29T10:24:48.574Z",
       "favoritesHistory": [
         {
           "date": "2026-12-27T09:47:28.495Z",
@@ -4459,6 +4480,10 @@
         },
         {
           "date": "2026-12-28T10:48:08.192Z",
+          "value": 166
+        },
+        {
+          "date": "2026-12-29T10:24:48.574Z",
           "value": 166
         }
       ]
@@ -6594,6 +6619,114 @@
       "subcat": "buildings",
       "subcatName": "Здание",
       "firstSeenAt": "2026-12-28T10:48:02.460Z"
+    },
+    "dome-xl-gen-2": {
+      "slug": "dome-xl-gen-2",
+      "url": "https://3ddd.ru/3dmodels/show/dome-xl-gen-2",
+      "name": "Dome XL Gen 2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490385.6b32f9c78acc0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "barbecue-and-grill",
+      "subcatName": "Барбекю и гриль",
+      "firstSeenAt": "2026-12-29T10:24:42.968Z"
+    },
+    "ooni-koda-2-max-gas-powered-pizza-oven": {
+      "slug": "ooni-koda-2-max-gas-powered-pizza-oven",
+      "url": "https://3ddd.ru/3dmodels/show/ooni-koda-2-max-gas-powered-pizza-oven",
+      "name": "Ooni Koda 2 Max Gas Powered Pizza Oven",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489754.6b32bc7b1edce.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "barbecue-and-grill",
+      "subcatName": "Барбекю и гриль",
+      "firstSeenAt": "2026-12-29T10:24:42.968Z"
+    },
+    "hub-ii-ultimate-charcoal-grill": {
+      "slug": "hub-ii-ultimate-charcoal-grill",
+      "url": "https://3ddd.ru/3dmodels/show/hub-ii-ultimate-charcoal-grill",
+      "name": "HUB II Ultimate Charcoal Grill",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489723.6b32b9f9368a2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "barbecue-and-grill",
+      "subcatName": "Барбекю и гриль",
+      "firstSeenAt": "2026-12-29T10:24:42.968Z"
+    },
+    "kamado-joe-classic-joe-iii-grill": {
+      "slug": "kamado-joe-classic-joe-iii-grill",
+      "url": "https://3ddd.ru/3dmodels/show/kamado-joe-classic-joe-iii-grill",
+      "name": "Kamado Joe Classic Joe III Grill",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489324.6b32a239477cd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "barbecue-and-grill",
+      "subcatName": "Барбекю и гриль",
+      "firstSeenAt": "2026-12-29T10:24:42.968Z"
+    },
+    "traeger-timberline-xl-wifi-pellet-grill": {
+      "slug": "traeger-timberline-xl-wifi-pellet-grill",
+      "url": "https://3ddd.ru/3dmodels/show/traeger-timberline-xl-wifi-pellet-grill",
+      "name": "Traeger Timberline XL WiFi Pellet Grill",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489281.6b329c2e191e3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "barbecue-and-grill",
+      "subcatName": "Барбекю и гриль",
+      "firstSeenAt": "2026-12-29T10:24:42.968Z"
+    },
+    "spectra-cantilever-umbrella": {
+      "slug": "spectra-cantilever-umbrella",
+      "url": "https://3ddd.ru/3dmodels/show/spectra-cantilever-umbrella",
+      "name": "Spectra cantilever umbrella",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490473.6b330a26cb02c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:24:42.968Z"
+    },
+    "glowen-raptor-1-black-multi-fuel-pizza-oven": {
+      "slug": "glowen-raptor-1-black-multi-fuel-pizza-oven",
+      "url": "https://3ddd.ru/3dmodels/show/glowen-raptor-1-black-multi-fuel-pizza-oven",
+      "name": "Glowen Raptor 1 Black Multi-Fuel Pizza Oven",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490447.6b33054360e43.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "barbecue-and-grill",
+      "subcatName": "Барбекю и гриль",
+      "firstSeenAt": "2026-12-29T10:24:42.968Z"
+    },
+    "house-dbt-490": {
+      "slug": "house-dbt-490",
+      "url": "https://3ddd.ru/3dmodels/show/house-dbt-490",
+      "name": "House DBT 490",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9484/9484068.6b31336c5b366.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "buildings",
+      "subcatName": "Здание",
+      "firstSeenAt": "2026-12-29T10:24:42.968Z"
+    },
+    "house-u62el": {
+      "slug": "house-u62el",
+      "url": "https://3ddd.ru/3dmodels/show/house-u62el",
+      "name": "House U62EL",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475238.6b2e14ece8f10.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "buildings",
+      "subcatName": "Здание",
+      "firstSeenAt": "2026-12-29T10:24:42.968Z"
     }
   },
   "sampledToday": 5

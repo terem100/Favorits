@@ -2,17 +2,17 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2026-12-28T10:47:54.304Z",
-  "totalModels": 325,
-  "totalWithFavorites": 20,
+  "updatedAt": "2026-12-29T10:24:35.129Z",
+  "totalModels": 343,
+  "totalWithFavorites": 21,
   "topByFavorites": [
     "playstation_5_digital_edition_1",
     "proektory-epson",
     "televizor_samsung_qled_the_frame_4k_ls03b",
     "rozetki_i_vykliuchateli_voltum_seriia_s70",
     "nabor-gladilnykh-sistem-miele-i-laurastar-smart",
-    "stiralnaia_sushilnaia_mashina_i_sushilnyi_shkaf_asko_02",
     "kotelnaia-polnyi-komplekt",
+    "stiralnaia_sushilnaia_mashina_i_sushilnyi_shkaf_asko_02",
     "lazernyi-proektor-samsung-lsp9t",
     "nabor-pylesosov-dreame",
     "stiralnaia-sushilnaia-mashina-i-sushilnyi-shkaf-miele-01",
@@ -22,6 +22,7 @@
     "ochistitel_vozdukha_pritochnyi_ballu_oneair_asp_100_1",
     "nabor-kassetnykh-konditsionerov",
     "nabor_domofony_ot_commax",
+    "rozetki_i_vykliuchateli_donel_ceriia_s08",
     "nabor-brizerov-tion-ballu",
     "rozetki-i-vykliuchateli-systeme-electric-infinity",
     "nabor-pylesosov-dreame-2",
@@ -272,7 +273,7 @@
       "id": "household-appliances",
       "name": "Бытовая техника",
       "totalFavorites": 1212,
-      "modelCount": 92,
+      "modelCount": 95,
       "topFavorites": 242,
       "topSlug": "nabor-gladilnykh-sistem-miele-i-laurastar-smart"
     },
@@ -280,15 +281,15 @@
       "id": "tvs",
       "name": "Телевизоры",
       "totalFavorites": 648,
-      "modelCount": 14,
+      "modelCount": 15,
       "topFavorites": 460,
       "topSlug": "televizor_samsung_qled_the_frame_4k_ls03b"
     },
     "miscellaneous-technology": {
       "id": "miscellaneous-technology",
       "name": "Разное",
-      "totalFavorites": 649,
-      "modelCount": 101,
+      "totalFavorites": 744,
+      "modelCount": 112,
       "topFavorites": 280,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
@@ -296,7 +297,7 @@
       "id": "pcs-and-electronics",
       "name": "Компьютеры, электроника",
       "totalFavorites": 1327,
-      "modelCount": 31,
+      "modelCount": 32,
       "topFavorites": 510,
       "topSlug": "playstation_5_digital_edition_1"
     },
@@ -304,7 +305,7 @@
       "id": "audio-tech",
       "name": "Аудиотехника",
       "totalFavorites": 0,
-      "modelCount": 25,
+      "modelCount": 27,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -1353,8 +1354,8 @@
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 215,
-      "scannedAt": "2026-12-22T09:49:09.658Z",
+      "favorites": 218,
+      "scannedAt": "2026-12-29T10:24:35.129Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:34:59.985Z",
@@ -1367,6 +1368,10 @@
         {
           "date": "2026-12-22T09:49:09.658Z",
           "value": 215
+        },
+        {
+          "date": "2026-12-29T10:24:35.129Z",
+          "value": 218
         }
       ]
     },
@@ -1462,7 +1467,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 128,
-      "scannedAt": "2026-12-28T10:47:45.602Z",
+      "scannedAt": "2026-12-29T10:24:26.563Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:34:53.402Z",
@@ -1486,6 +1491,10 @@
         },
         {
           "date": "2026-12-28T10:47:45.602Z",
+          "value": 128
+        },
+        {
+          "date": "2026-12-29T10:24:26.563Z",
           "value": 128
         }
       ]
@@ -1550,10 +1559,14 @@
       "subcatName": "Компьютеры, электроника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 491,
-      "scannedAt": "2026-12-22T09:49:06.045Z",
+      "scannedAt": "2026-12-29T10:24:29.400Z",
       "favoritesHistory": [
         {
           "date": "2026-12-22T09:49:06.045Z",
+          "value": 491
+        },
+        {
+          "date": "2026-12-29T10:24:29.400Z",
           "value": 491
         }
       ]
@@ -1570,7 +1583,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 242,
-      "scannedAt": "2026-12-28T10:47:42.804Z",
+      "scannedAt": "2026-12-29T10:24:23.770Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:54:09.094Z",
@@ -1606,6 +1619,10 @@
         },
         {
           "date": "2026-12-28T10:47:42.804Z",
+          "value": 242
+        },
+        {
+          "date": "2026-12-29T10:24:23.770Z",
           "value": 242
         }
       ]
@@ -1748,7 +1765,15 @@
       "isFree": false,
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 92,
+      "scannedAt": "2026-12-29T10:24:32.345Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-29T10:24:32.345Z",
+          "value": 92
+        }
+      ]
     },
     "proigryvatel-vinila-audio-technica-at-lp60x-s-kolonkami-i-plastinkami": {
       "slug": "proigryvatel-vinila-audio-technica-at-lp60x-s-kolonkami-i-plastinkami",
@@ -4677,6 +4702,222 @@
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-28T10:47:39.810Z"
+    },
+    "rozetki-i-vykliuchateli-ardero-soft-elektrofurnitura": {
+      "slug": "rozetki-i-vykliuchateli-ardero-soft-elektrofurnitura",
+      "url": "https://3ddd.ru/3dmodels/show/rozetki-i-vykliuchateli-ardero-soft-elektrofurnitura",
+      "name": "Розетки и выключатели Ardero Soft, электрофурнитура",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9486/9486538.6b31a3fa3b17d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "peredvizhnoi-aerodromnyi-istochnik-pitaniia-400-gts-gpu-na-pritsepe": {
+      "slug": "peredvizhnoi-aerodromnyi-istochnik-pitaniia-400-gts-gpu-na-pritsepe",
+      "url": "https://3ddd.ru/3dmodels/show/peredvizhnoi-aerodromnyi-istochnik-pitaniia-400-gts-gpu-na-pritsepe",
+      "name": "Передвижной аэродромный источник питания 400 Гц (GPU на прицепе)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480665.6b301b50610cd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "keramicheskaia-masterskaia-mufelnaia-pech-obzhiga-goncharnyi-krug-i-taburet": {
+      "slug": "keramicheskaia-masterskaia-mufelnaia-pech-obzhiga-goncharnyi-krug-i-taburet",
+      "url": "https://3ddd.ru/3dmodels/show/keramicheskaia-masterskaia-mufelnaia-pech-obzhiga-goncharnyi-krug-i-taburet",
+      "name": "Керамическая мастерская: муфельная печь обжига, гончарный круг и табурет",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480652.6b301aec84282.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "podvizhnyi-gonochnyi-avtosimuliator-6dof-s-tremia-izognutymi-monitorami": {
+      "slug": "podvizhnyi-gonochnyi-avtosimuliator-6dof-s-tremia-izognutymi-monitorami",
+      "url": "https://3ddd.ru/3dmodels/show/podvizhnyi-gonochnyi-avtosimuliator-6dof-s-tremia-izognutymi-monitorami",
+      "name": "Подвижный гоночный автосимулятор 6DOF с тремя изогнутыми мониторами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480864.6b302390622a4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "analogovaia-studiinaia-mikshernaia-konsol-32-kanala-s-rekovoi-tumboi-i-monitorami": {
+      "slug": "analogovaia-studiinaia-mikshernaia-konsol-32-kanala-s-rekovoi-tumboi-i-monitorami",
+      "url": "https://3ddd.ru/3dmodels/show/analogovaia-studiinaia-mikshernaia-konsol-32-kanala-s-rekovoi-tumboi-i-monitorami",
+      "name": "Аналоговая студийная микшерная консоль 32 канала с рэковой тумбой и мониторами",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9480/9480609.6b301903e7a3c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "servernyi-shkaf-42u-s-serverami-i-pretsizionnyi-konditsioner-tsod": {
+      "slug": "servernyi-shkaf-42u-s-serverami-i-pretsizionnyi-konditsioner-tsod",
+      "url": "https://3ddd.ru/3dmodels/show/servernyi-shkaf-42u-s-serverami-i-pretsizionnyi-konditsioner-tsod",
+      "name": "Серверный шкаф 42U с серверами и прецизионный кондиционер ЦОД",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475114.6b2e0d7e3c040.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "kompaktnyi-3-osevoi-obrabatyvaiushchii-tsentr-s-chpu-vmc-500": {
+      "slug": "kompaktnyi-3-osevoi-obrabatyvaiushchii-tsentr-s-chpu-vmc-500",
+      "url": "https://3ddd.ru/3dmodels/show/kompaktnyi-3-osevoi-obrabatyvaiushchii-tsentr-s-chpu-vmc-500",
+      "name": "Компактный 3-осевой обрабатывающий центр с ЧПУ VMC-500",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475054.6b2e0abb17955.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "napolnye-retro-kolonki-braun-l2-i-heliradio-vs1-32": {
+      "slug": "napolnye-retro-kolonki-braun-l2-i-heliradio-vs1-32",
+      "url": "https://3ddd.ru/3dmodels/show/napolnye-retro-kolonki-braun-l2-i-heliradio-vs1-32",
+      "name": "Напольные ретро колонки Braun L2 и Heliradio VS1-32",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476557.6b2ea40575059.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "promyshlennyi-kartridzhnyi-pyleulovitel": {
+      "slug": "promyshlennyi-kartridzhnyi-pyleulovitel",
+      "url": "https://3ddd.ru/3dmodels/show/promyshlennyi-kartridzhnyi-pyleulovitel",
+      "name": "Промышленный картриджный пылеуловитель",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476786.6b2eba212f992.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "smart-home-panel-and-socket-set": {
+      "slug": "smart-home-panel-and-socket-set",
+      "url": "https://3ddd.ru/3dmodels/show/smart-home-panel-and-socket-set",
+      "name": "Smart Home Panel and Socket Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477562.6b2f34ba6de22.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "promyshlennyi-6-osevoi-robot-manipuliator-s-kontrollerom-i-zashchitnoi-iacheikoi": {
+      "slug": "promyshlennyi-6-osevoi-robot-manipuliator-s-kontrollerom-i-zashchitnoi-iacheikoi",
+      "url": "https://3ddd.ru/3dmodels/show/promyshlennyi-6-osevoi-robot-manipuliator-s-kontrollerom-i-zashchitnoi-iacheikoi",
+      "name": "Промышленный 6-осевой робот-манипулятор с контроллером и защитной ячейкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481898.6b30a78e7c419.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "siemens-iq700-black-kitchen-appliances-set-002": {
+      "slug": "siemens-iq700-black-kitchen-appliances-set-002",
+      "url": "https://3ddd.ru/3dmodels/show/siemens-iq700-black-kitchen-appliances-set-002",
+      "name": "Siemens iQ700 – Black Kitchen Appliances Set 002",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487852.6b324d9558080.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "miele-obsidian-black-kitchen-appliances-set": {
+      "slug": "miele-obsidian-black-kitchen-appliances-set",
+      "url": "https://3ddd.ru/3dmodels/show/miele-obsidian-black-kitchen-appliances-set",
+      "name": "Miele Obsidian Black — Kitchen Appliances Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487623.6b323c6380d47.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "samsung-front-load-washer-dryer-set-with-pedestals-brushed-black": {
+      "slug": "samsung-front-load-washer-dryer-set-with-pedestals-brushed-black",
+      "url": "https://3ddd.ru/3dmodels/show/samsung-front-load-washer-dryer-set-with-pedestals-brushed-black",
+      "name": "Samsung Front Load Washer & Dryer Set with Pedestals – Brushed Black",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487396.6b3226dbeab48.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "slim-tv-oled-ai-g6-set-3": {
+      "slug": "slim-tv-oled-ai-g6-set-3",
+      "url": "https://3ddd.ru/3dmodels/show/slim-tv-oled-ai-g6-set-3",
+      "name": "Slim TV OLED AI G6 Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487783.6b32490c6225b.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tvs",
+      "subcatName": "Телевизоры",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "xp-pen-deco-pro-medium-tablet": {
+      "slug": "xp-pen-deco-pro-medium-tablet",
+      "url": "https://3ddd.ru/3dmodels/show/xp-pen-deco-pro-medium-tablet",
+      "name": "xp pen deco pro medium tablet",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479250.6b2fcfbeaf1da.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "round-frame-socket-and-switch-set": {
+      "slug": "round-frame-socket-and-switch-set",
+      "url": "https://3ddd.ru/3dmodels/show/round-frame-socket-and-switch-set",
+      "name": "Round Frame Socket and Switch Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477522.6b2f2494c134d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "naklonnyi-panoramnyi-lift-na-relsakh": {
+      "slug": "naklonnyi-panoramnyi-lift-na-relsakh",
+      "url": "https://3ddd.ru/3dmodels/show/naklonnyi-panoramnyi-lift-na-relsakh",
+      "name": "Наклонный панорамный лифт на рельсах",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481506.6b303dc0825c1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:24:20.972Z"
     }
   },
   "sampledToday": 5

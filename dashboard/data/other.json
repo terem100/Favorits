@@ -2,11 +2,12 @@
   "id": "other",
   "name": "Другие модели",
   "icon": "📦",
-  "updatedAt": "2026-12-28T10:50:08.138Z",
-  "totalModels": 569,
-  "totalWithFavorites": 19,
+  "updatedAt": "2026-12-29T10:26:45.863Z",
+  "totalModels": 615,
+  "totalWithFavorites": 20,
   "topByFavorites": [
     "stomatologicheskie_kresla",
+    "nabor-oborudovaniia-dlia-kafe-i-restoranov-3",
     "kaustika-1",
     "sintezator_1",
     "mramornye-mebelnye-ruchki-touchstone",
@@ -31,15 +32,15 @@
       "id": "sports",
       "name": "Спорт",
       "totalFavorites": 175,
-      "modelCount": 54,
+      "modelCount": 66,
       "topFavorites": 73,
       "topSlug": "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree"
     },
     "miscellaneous-objects": {
       "id": "miscellaneous-objects",
       "name": "Разное",
-      "totalFavorites": 2209,
-      "modelCount": 90,
+      "totalFavorites": 2215,
+      "modelCount": 94,
       "topFavorites": 576,
       "topSlug": "stomatologicheskie_kresla"
     },
@@ -54,16 +55,16 @@
     "restaurants": {
       "id": "restaurants",
       "name": "Ресторан",
-      "totalFavorites": 46,
-      "modelCount": 29,
-      "topFavorites": 46,
-      "topSlug": "165-coffee-shop-set-01"
+      "totalFavorites": 611,
+      "modelCount": 33,
+      "topFavorites": 565,
+      "topSlug": "nabor-oborudovaniia-dlia-kafe-i-restoranov-3"
     },
     "doors": {
       "id": "doors",
       "name": "Двери",
       "totalFavorites": 123,
-      "modelCount": 111,
+      "modelCount": 129,
       "topFavorites": 82,
       "topSlug": "dveri-fabriki-volkhovets-praim-so-stenovymi-paneliami"
     },
@@ -79,7 +80,7 @@
       "id": "beauty-salons",
       "name": "Салон красоты",
       "totalFavorites": 84,
-      "modelCount": 11,
+      "modelCount": 13,
       "topFavorites": 84,
       "topSlug": "massage-table-jt-1237"
     },
@@ -103,7 +104,7 @@
       "id": "staircases",
       "name": "Лестницы",
       "totalFavorites": 0,
-      "modelCount": 45,
+      "modelCount": 47,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -111,7 +112,7 @@
       "id": "creatures",
       "name": "Живые существа",
       "totalFavorites": 0,
-      "modelCount": 20,
+      "modelCount": 23,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -127,7 +128,7 @@
       "id": "radiators",
       "name": "Радиатор",
       "totalFavorites": 0,
-      "modelCount": 2,
+      "modelCount": 3,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -392,8 +393,8 @@
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 294,
-      "scannedAt": "2026-12-23T09:33:20.373Z",
+      "favorites": 300,
+      "scannedAt": "2026-12-29T10:26:45.862Z",
       "favoritesHistory": [
         {
           "date": "2026-12-16T14:00:11.391Z",
@@ -406,6 +407,10 @@
         {
           "date": "2026-12-23T09:33:20.373Z",
           "value": 294
+        },
+        {
+          "date": "2026-12-29T10:26:45.862Z",
+          "value": 300
         }
       ]
     },
@@ -449,7 +454,7 @@
       "subcatName": "Ресторан",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 46,
-      "scannedAt": "2026-12-22T09:51:24.125Z",
+      "scannedAt": "2026-12-29T10:26:40.324Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:56:34.863Z",
@@ -457,6 +462,10 @@
         },
         {
           "date": "2026-12-22T09:51:24.125Z",
+          "value": 46
+        },
+        {
+          "date": "2026-12-29T10:26:40.324Z",
           "value": 46
         }
       ]
@@ -569,7 +578,7 @@
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 366,
-      "scannedAt": "2026-12-28T10:49:56.594Z",
+      "scannedAt": "2026-12-29T10:26:34.722Z",
       "favoritesHistory": [
         {
           "date": "2026-12-22T09:51:15.639Z",
@@ -593,6 +602,10 @@
         },
         {
           "date": "2026-12-28T10:49:56.594Z",
+          "value": 366
+        },
+        {
+          "date": "2026-12-29T10:26:34.722Z",
           "value": 366
         }
       ]
@@ -687,7 +700,15 @@
       "isFree": false,
       "subcat": "restaurants",
       "subcatName": "Ресторан",
-      "firstSeenAt": "2026-12-14T11:10:34.672Z"
+      "firstSeenAt": "2026-12-14T11:10:34.672Z",
+      "favorites": 565,
+      "scannedAt": "2026-12-29T10:26:43.099Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-29T10:26:43.099Z",
+          "value": 565
+        }
+      ]
     },
     "pech_erik_ot_kratki": {
       "slug": "pech_erik_ot_kratki",
@@ -1229,7 +1250,7 @@
       "subcatName": "Спорт",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 17,
-      "scannedAt": "2026-12-28T10:49:59.439Z",
+      "scannedAt": "2026-12-29T10:26:37.501Z",
       "favoritesHistory": [
         {
           "date": "2026-12-26T09:24:45.294Z",
@@ -1241,6 +1262,10 @@
         },
         {
           "date": "2026-12-28T10:49:59.439Z",
+          "value": 17
+        },
+        {
+          "date": "2026-12-29T10:26:37.501Z",
           "value": 17
         }
       ]
@@ -7304,6 +7329,558 @@
       "subcat": "shops",
       "subcatName": "Магазин",
       "firstSeenAt": "2026-12-28T10:49:53.655Z"
+    },
+    "modular-catering-restaurant-buffet-part-5-cold-buffet-salad-bar": {
+      "slug": "modular-catering-restaurant-buffet-part-5-cold-buffet-salad-bar",
+      "url": "https://3ddd.ru/3dmodels/show/modular-catering-restaurant-buffet-part-5-cold-buffet-salad-bar",
+      "name": "Modular Catering & Restaurant Buffet:Part 5(Cold Buffet & Salad Bar)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9485/9485490.6b314a9623c54.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "icoone-laser-beauty-and-spa-equipment": {
+      "slug": "icoone-laser-beauty-and-spa-equipment",
+      "url": "https://3ddd.ru/3dmodels/show/icoone-laser-beauty-and-spa-equipment",
+      "name": "Icoone Laser – Beauty and Spa Equipment",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478572.6b2f945e83d27.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "beauty-salons",
+      "subcatName": "Салон красоты",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "samogonnyi-apparat-s-mednoi-trubkoi": {
+      "slug": "samogonnyi-apparat-s-mednoi-trubkoi",
+      "url": "https://3ddd.ru/3dmodels/show/samogonnyi-apparat-s-mednoi-trubkoi",
+      "name": "Самогонный аппарат с медной трубкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477825.6b2f65c64ad58.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "kupolnaia-posudomoechnaia-mashina-s-dushem-spreerom": {
+      "slug": "kupolnaia-posudomoechnaia-mashina-s-dushem-spreerom",
+      "url": "https://3ddd.ru/3dmodels/show/kupolnaia-posudomoechnaia-mashina-s-dushem-spreerom",
+      "name": "Купольная посудомоечная машина с душем-спреером",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475089.6b2e0c210f818.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "french-firefighters-talking": {
+      "slug": "french-firefighters-talking",
+      "url": "https://3ddd.ru/3dmodels/show/french-firefighters-talking",
+      "name": "French firefighters talking",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476494.6b2e9d505bd58.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "3d-stend-skhod-razvala-s-balochnoi-stoikoi-kamer-konsoliu-i-4-misheniami": {
+      "slug": "3d-stend-skhod-razvala-s-balochnoi-stoikoi-kamer-konsoliu-i-4-misheniami",
+      "url": "https://3ddd.ru/3dmodels/show/3d-stend-skhod-razvala-s-balochnoi-stoikoi-kamer-konsoliu-i-4-misheniami",
+      "name": "3D-стенд сход-развала с балочной стойкой камер, консолью и 4 мишенями",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477690.6b2f4a704d627.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "nabor-dekorativnoi-kosmetiki": {
+      "slug": "nabor-dekorativnoi-kosmetiki",
+      "url": "https://3ddd.ru/3dmodels/show/nabor-dekorativnoi-kosmetiki",
+      "name": "Набор декоративной косметики",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9484/9484051.6b31326df31e5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "beauty-salons",
+      "subcatName": "Салон красоты",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "technogym-cable-tower": {
+      "slug": "technogym-cable-tower",
+      "url": "https://3ddd.ru/3dmodels/show/technogym-cable-tower",
+      "name": "Technogym Cable Tower",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482984.6b3120de7aa34.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "padel-set-with-arched-display-rack": {
+      "slug": "padel-set-with-arched-display-rack",
+      "url": "https://3ddd.ru/3dmodels/show/padel-set-with-arched-display-rack",
+      "name": "Padel Set with Arched Display Rack",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482655.6b3108b7a7423.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "multifunctional-power-rack-with-adjustable-bench-premium-gym-equipment": {
+      "slug": "multifunctional-power-rack-with-adjustable-bench-premium-gym-equipment",
+      "url": "https://3ddd.ru/3dmodels/show/multifunctional-power-rack-with-adjustable-bench-premium-gym-equipment",
+      "name": "Multifunctional Power Rack with Adjustable Bench – Premium Gym Equipment",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482492.6b30fd01e3288.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "technogym-pure-strength-belt-squat": {
+      "slug": "technogym-pure-strength-belt-squat",
+      "url": "https://3ddd.ru/3dmodels/show/technogym-pure-strength-belt-squat",
+      "name": "Technogym Pure Strength Belt Squat",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482979.6b3120b9c68b1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "lagree-megaformer-mini-2-and-micro": {
+      "slug": "lagree-megaformer-mini-2-and-micro",
+      "url": "https://3ddd.ru/3dmodels/show/lagree-megaformer-mini-2-and-micro",
+      "name": "Lagree Megaformer Mini 2 and Micro",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488651.6b327abf09dae.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "lagree-megaformer-mega-evo-mini-pro": {
+      "slug": "lagree-megaformer-mega-evo-mini-pro",
+      "url": "https://3ddd.ru/3dmodels/show/lagree-megaformer-mega-evo-mini-pro",
+      "name": "Lagree Megaformer Mega Evo Mini Pro",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488549.6b32758517e83.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "akvarium-s-aksolotlem-na-dubovoi-tumbe": {
+      "slug": "akvarium-s-aksolotlem-na-dubovoi-tumbe",
+      "url": "https://3ddd.ru/3dmodels/show/akvarium-s-aksolotlem-na-dubovoi-tumbe",
+      "name": "Аквариум с аксолотлем на дубовой тумбе",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487733.6b32461719e9a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "radiator-kzto-zerkalo-a40": {
+      "slug": "radiator-kzto-zerkalo-a40",
+      "url": "https://3ddd.ru/3dmodels/show/radiator-kzto-zerkalo-a40",
+      "name": "Радиатор КЗТО Зеркало А40",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476229.6b2e866ed82f6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "radiators",
+      "subcatName": "Радиатор",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-206-130": {
+      "slug": "om-mastino-city-max-206-130",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-206-130",
+      "name": "OM Mastino City Max 206 130",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488248.6b3261c2c48c6.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-205-190": {
+      "slug": "om-mastino-city-max-205-190",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-205-190",
+      "name": "OM Mastino City Max 205 190",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488163.6b3260d7b93d8.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-204-140": {
+      "slug": "om-mastino-city-max-204-140",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-204-140",
+      "name": "OM Mastino City Max 204 140",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488141.6b325fe143e05.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-203-164": {
+      "slug": "om-mastino-city-max-203-164",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-203-164",
+      "name": "OM Mastino City Max 203 164",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488108.6b325e9d8c550.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-d21-162": {
+      "slug": "om-mastino-city-max-d21-162",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-d21-162",
+      "name": "OM Mastino City Max D21 162",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488059.6b325c861b592.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-d22-163": {
+      "slug": "om-mastino-city-max-d22-163",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-d22-163",
+      "name": "OM Mastino City Max D22 163",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488072.6b325d77bfd09.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-si-11-160": {
+      "slug": "om-mastino-city-max-si-11-160",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-si-11-160",
+      "name": "OM Mastino City Max Si-11 160",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488037.6b325b4ad6cc4.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "plunge-all-in-cold-plunge-tub": {
+      "slug": "plunge-all-in-cold-plunge-tub",
+      "url": "https://3ddd.ru/3dmodels/show/plunge-all-in-cold-plunge-tub",
+      "name": "Plunge All-In Cold Plunge Tub",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490043.6b32d1ba2fb2d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "sunlighten-mpulse-believe-infrared-sauna": {
+      "slug": "sunlighten-mpulse-believe-infrared-sauna",
+      "url": "https://3ddd.ru/3dmodels/show/sunlighten-mpulse-believe-infrared-sauna",
+      "name": "Sunlighten mPulse Believe Infrared Sauna",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489950.6b32ca9f1fa3b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "trenazhior-pilates-kadillak-trapetsiia-iz-duba-s-kozhanoi-obivkoi-i-iashchikom-sitting-box": {
+      "slug": "trenazhior-pilates-kadillak-trapetsiia-iz-duba-s-kozhanoi-obivkoi-i-iashchikom-sitting-box",
+      "url": "https://3ddd.ru/3dmodels/show/trenazhior-pilates-kadillak-trapetsiia-iz-duba-s-kozhanoi-obivkoi-i-iashchikom-sitting-box",
+      "name": "Тренажёр Пилатес Кадиллак-Трапеция из дуба с кожаной обивкой и ящиком Sitting Box",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9486/9486414.6b318e58161a9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "character-girl-01": {
+      "slug": "character-girl-01",
+      "url": "https://3ddd.ru/3dmodels/show/character-girl-01",
+      "name": "Character Girl 01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490041.6b32d1ba17d5d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "modern-luxury-treadmill-premium-home-commercial-fitness-equipment": {
+      "slug": "modern-luxury-treadmill-premium-home-commercial-fitness-equipment",
+      "url": "https://3ddd.ru/3dmodels/show/modern-luxury-treadmill-premium-home-commercial-fitness-equipment",
+      "name": "Modern Luxury Treadmill – Premium Home & Commercial Fitness Equipment",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488032.6b325b42995c7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "modern-luxury-treadmill-premium-home-commercial-fitness-equipment-02": {
+      "slug": "modern-luxury-treadmill-premium-home-commercial-fitness-equipment-02",
+      "url": "https://3ddd.ru/3dmodels/show/modern-luxury-treadmill-premium-home-commercial-fitness-equipment-02",
+      "name": "Modern Luxury Treadmill – Premium Home & Commercial Fitness Equipment 02",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488055.6b325c315c9b7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "coffee-shop-counter-01": {
+      "slug": "coffee-shop-counter-01",
+      "url": "https://3ddd.ru/3dmodels/show/coffee-shop-counter-01",
+      "name": "Coffee Shop Counter 01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479311.6b2fd1872e939.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "pariashchaia-konsolnaia-lestnitsa-iz-belogo-mramora-so-stekliannym-ograzhdeniem": {
+      "slug": "pariashchaia-konsolnaia-lestnitsa-iz-belogo-mramora-so-stekliannym-ograzhdeniem",
+      "url": "https://3ddd.ru/3dmodels/show/pariashchaia-konsolnaia-lestnitsa-iz-belogo-mramora-so-stekliannym-ograzhdeniem",
+      "name": "Парящая консольная лестница из белого мрамора со стеклянным ограждением",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477201.6b2ede10925f8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "visconti-dorian": {
+      "slug": "visconti-dorian",
+      "url": "https://3ddd.ru/3dmodels/show/visconti-dorian",
+      "name": "Visconti DORIAN",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482357.6b30efd058b09.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "luxury-wooden-dual-adjustable-pulley-cable-machine": {
+      "slug": "luxury-wooden-dual-adjustable-pulley-cable-machine",
+      "url": "https://3ddd.ru/3dmodels/show/luxury-wooden-dual-adjustable-pulley-cable-machine",
+      "name": "Luxury Wooden Dual Adjustable Pulley Cable Machine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482235.6b30dc4fea123.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "modern-wall-mounted-cable-pulley-training-machine": {
+      "slug": "modern-wall-mounted-cable-pulley-training-machine",
+      "url": "https://3ddd.ru/3dmodels/show/modern-wall-mounted-cable-pulley-training-machine",
+      "name": "Modern Wall-Mounted Cable Pulley Training Machine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478865.6b2fb251a338a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "luxury-multifunctional-gym-cable-machine": {
+      "slug": "luxury-multifunctional-gym-cable-machine",
+      "url": "https://3ddd.ru/3dmodels/show/luxury-multifunctional-gym-cable-machine",
+      "name": "Luxury Multifunctional Gym Cable Machine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9478/9478325.6b2f8a7445a23.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "coffee-shop-4": {
+      "slug": "coffee-shop-4",
+      "url": "https://3ddd.ru/3dmodels/show/coffee-shop-4",
+      "name": "Coffee Shop",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9476/9476069.6b2e70a6158b6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-si-10-201": {
+      "slug": "om-mastino-city-max-si-10-201",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-si-10-201",
+      "name": "OM Mastino City Max Si-10 201",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488000.6b3259ad84ccb.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-si-9-195": {
+      "slug": "om-mastino-city-max-si-9-195",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-si-9-195",
+      "name": "OM Mastino City Max Si-9 195",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487990.6b3258bcdd778.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-si-8-197": {
+      "slug": "om-mastino-city-max-si-8-197",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-si-8-197",
+      "name": "OM Mastino City Max Si-8 197",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487973.6b3257bf138db.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-si-7-164": {
+      "slug": "om-mastino-city-max-si-7-164",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-si-7-164",
+      "name": "OM Mastino City Max Si-7 164",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487959.6b3256c126b65.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-si-6-183": {
+      "slug": "om-mastino-city-max-si-6-183",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-si-6-183",
+      "name": "OM Mastino City Max Si-6 183",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487944.6b3255c2aa007.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-201-135": {
+      "slug": "om-mastino-city-max-201-135",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-201-135",
+      "name": "OM Mastino City Max 201 135",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487884.6b32506dd89f7.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-si-5-164": {
+      "slug": "om-mastino-city-max-si-5-164",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-si-5-164",
+      "name": "OM Mastino City Max Si-5 164",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487933.6b3254ca8568c.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-404-135": {
+      "slug": "om-mastino-city-max-404-135",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-404-135",
+      "name": "OM Mastino City Max 404 135",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487924.6b32539e9d2d1.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-401-160": {
+      "slug": "om-mastino-city-max-401-160",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-401-160",
+      "name": "OM Mastino City Max 401 160",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487920.6b32527343ed4.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "om-mastino-city-max-202-130": {
+      "slug": "om-mastino-city-max-202-130",
+      "url": "https://3ddd.ru/3dmodels/show/om-mastino-city-max-202-130",
+      "name": "OM Mastino City Max 202 130",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487898.6b325190ab9a6.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "dvustoronniaia-lestnitsa-dlia-reabilitatsii": {
+      "slug": "dvustoronniaia-lestnitsa-dlia-reabilitatsii",
+      "url": "https://3ddd.ru/3dmodels/show/dvustoronniaia-lestnitsa-dlia-reabilitatsii",
+      "name": "Двусторонняя лестница для реабилитации",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481485.6b303cc789c67.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "staircases",
+      "subcatName": "Лестницы",
+      "firstSeenAt": "2026-12-29T10:26:31.845Z"
     }
   },
   "sampledToday": 5
