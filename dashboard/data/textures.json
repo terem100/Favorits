@@ -2,17 +2,17 @@
   "id": "textures",
   "name": "Текстуры",
   "icon": "🖼️",
-  "updatedAt": "2026-12-29T10:26:24.158Z",
-  "totalModels": 586,
-  "totalWithFavorites": 21,
+  "updatedAt": "2026-12-30T10:17:34.772Z",
+  "totalModels": 602,
+  "totalWithFavorites": 22,
   "topByFavorites": [
     "plitka_nastennaia_equipe_artisan",
     "parketnaia_doska_boen",
     "wow_aquarelle",
     "41zero42_spectre",
     "wow-nouvelle",
-    "kerama-marazzi-mazhorel",
     "equipe-village",
+    "kerama-marazzi-mazhorel",
     "porcelanosa_taranto",
     "kerama_marazzi_fes",
     "equipe-octagon",
@@ -22,6 +22,7 @@
     "kerama_marazzi_monparnas",
     "equipe-miyako",
     "metlakhskaia-plitka-keramark",
+    "equipe-lumina",
     "dekorativnaia-shtukaturka-shelk",
     "equipe-sabine",
     "wow-micare",
@@ -32,8 +33,8 @@
     "texture-tile": {
       "id": "texture-tile",
       "name": "Кафель, Плитка",
-      "totalFavorites": 6017,
-      "modelCount": 167,
+      "totalFavorites": 6111,
+      "modelCount": 174,
       "topFavorites": 1281,
       "topSlug": "plitka_nastennaia_equipe_artisan"
     },
@@ -41,7 +42,7 @@
       "id": "wall-covering",
       "name": "Стены, обои",
       "totalFavorites": 61,
-      "modelCount": 91,
+      "modelCount": 94,
       "topFavorites": 61,
       "topSlug": "dekorativnaia-shtukaturka-shelk"
     },
@@ -49,7 +50,7 @@
       "id": "fabric",
       "name": "Ткань",
       "totalFavorites": 12,
-      "modelCount": 128,
+      "modelCount": 131,
       "topFavorites": 12,
       "topSlug": "mebelnaia-obivka-35"
     },
@@ -57,7 +58,7 @@
       "id": "floor-covering",
       "name": "Напольные покрытия",
       "totalFavorites": 1355,
-      "modelCount": 76,
+      "modelCount": 78,
       "topFavorites": 1161,
       "topSlug": "parketnaia_doska_boen"
     },
@@ -65,7 +66,7 @@
       "id": "texture-stone",
       "name": "Камень",
       "totalFavorites": 0,
-      "modelCount": 21,
+      "modelCount": 22,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -186,8 +187,8 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 162,
-      "scannedAt": "2026-12-23T09:32:58.856Z",
+      "favorites": 163,
+      "scannedAt": "2026-12-30T10:17:28.720Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:16.306Z",
@@ -208,6 +209,10 @@
         {
           "date": "2026-12-23T09:32:58.856Z",
           "value": 162
+        },
+        {
+          "date": "2026-12-30T10:17:28.720Z",
+          "value": 163
         }
       ]
     },
@@ -222,8 +227,8 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 390,
-      "scannedAt": "2026-12-23T09:33:04.376Z",
+      "favorites": 392,
+      "scannedAt": "2026-12-30T10:17:22.775Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:19.764Z",
@@ -244,6 +249,10 @@
         {
           "date": "2026-12-23T09:33:04.376Z",
           "value": 390
+        },
+        {
+          "date": "2026-12-30T10:17:22.775Z",
+          "value": 392
         }
       ]
     },
@@ -258,8 +267,8 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 41,
-      "scannedAt": "2026-12-29T10:26:12.744Z",
+      "favorites": 42,
+      "scannedAt": "2026-12-30T10:17:25.762Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:22.888Z",
@@ -316,6 +325,10 @@
         {
           "date": "2026-12-29T10:26:12.744Z",
           "value": 41
+        },
+        {
+          "date": "2026-12-30T10:17:25.762Z",
+          "value": 42
         }
       ]
     },
@@ -590,12 +603,16 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 611,
-      "scannedAt": "2026-12-23T09:33:01.595Z",
+      "favorites": 612,
+      "scannedAt": "2026-12-30T10:17:34.771Z",
       "favoritesHistory": [
         {
           "date": "2026-12-23T09:33:01.595Z",
           "value": 611
+        },
+        {
+          "date": "2026-12-30T10:17:34.771Z",
+          "value": 612
         }
       ]
     },
@@ -733,7 +750,15 @@
       "isFree": false,
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
-      "firstSeenAt": "2026-12-14T11:10:10.204Z"
+      "firstSeenAt": "2026-12-14T11:10:10.204Z",
+      "favorites": 89,
+      "scannedAt": "2026-12-30T10:17:31.795Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-30T10:17:31.795Z",
+          "value": 89
+        }
+      ]
     },
     "wow-sabil": {
       "slug": "wow-sabil",
@@ -7530,6 +7555,198 @@
       "subcat": "fabric",
       "subcatName": "Ткань",
       "firstSeenAt": "2026-12-29T10:26:09.893Z"
+    },
+    "equipe-hikari-ying": {
+      "slug": "equipe-hikari-ying",
+      "url": "https://3ddd.ru/3dmodels/show/equipe-hikari-ying",
+      "name": "Equipe Hikari Ying",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8834/8834462.6a1d407c5d294.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-30T10:17:19.809Z"
+    },
+    "mramornaia-korichnevaia-trekhtsvetnaia-plitka-v-shakhmatnoi-raskladke": {
+      "slug": "mramornaia-korichnevaia-trekhtsvetnaia-plitka-v-shakhmatnoi-raskladke",
+      "url": "https://3ddd.ru/3dmodels/show/mramornaia-korichnevaia-trekhtsvetnaia-plitka-v-shakhmatnoi-raskladke",
+      "name": "Мраморная коричневая трехцветная плитка в шахматной раскладке",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8748/8748808.69f8c79c57fa4.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-30T10:17:19.809Z"
+    },
+    "shenill-barkhat-veliur": {
+      "slug": "shenill-barkhat-veliur",
+      "url": "https://3ddd.ru/3dmodels/show/shenill-barkhat-veliur",
+      "name": "шенилл бархат велюр",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9202/9202652.6abdbf8386936.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-30T10:17:19.809Z"
+    },
+    "equipe_lanse": {
+      "slug": "equipe_lanse",
+      "url": "https://3ddd.ru/3dmodels/show/equipe_lanse",
+      "name": "EQUIPE LANSE",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4370/4370109.62e3d885b1c67.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-30T10:17:19.809Z"
+    },
+    "equipe_vitral": {
+      "slug": "equipe_vitral",
+      "url": "https://3ddd.ru/3dmodels/show/equipe_vitral",
+      "name": "Equipe Vitral",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7748/7748429.68418cc6c4281.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-30T10:17:19.809Z"
+    },
+    "equipe_sabbia": {
+      "slug": "equipe_sabbia",
+      "url": "https://3ddd.ru/3dmodels/show/equipe_sabbia",
+      "name": "Equipe Sabbia",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7748/7748025.68416d9591699.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-30T10:17:19.809Z"
+    },
+    "odnotonnye_oboi": {
+      "slug": "odnotonnye_oboi",
+      "url": "https://3ddd.ru/3dmodels/show/odnotonnye_oboi",
+      "name": "Однотонные обои",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6584/6584468.66505a090d5ba.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-30T10:17:19.809Z"
+    },
+    "fabric-pattern-29": {
+      "slug": "fabric-pattern-29",
+      "url": "https://3ddd.ru/3dmodels/show/fabric-pattern-29",
+      "name": "Fabric-Pattern-29",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491662.6b3390f274182.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-30T10:17:19.809Z"
+    },
+    "4-textures-4k-in-wall-covering-354-seamless": {
+      "slug": "4-textures-4k-in-wall-covering-354-seamless",
+      "url": "https://3ddd.ru/3dmodels/show/4-textures-4k-in-wall-covering-354-seamless",
+      "name": "4 textures 4k in wall covering 354 seamless",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491119.6b336d2457bb1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-30T10:17:19.809Z"
+    },
+    "tile-46-8k": {
+      "slug": "tile-46-8k",
+      "url": "https://3ddd.ru/3dmodels/show/tile-46-8k",
+      "name": "Tile 46 (8K)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493417.6b340f16cc62e.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-30T10:17:19.809Z"
+    },
+    "tile-textures-213": {
+      "slug": "tile-textures-213",
+      "url": "https://3ddd.ru/3dmodels/show/tile-textures-213",
+      "name": "Tile Textures 213",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491325.6b33787d6577b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-30T10:17:19.809Z"
+    },
+    "inzhenernaia-doska-woodstock-topol-52-077": {
+      "slug": "inzhenernaia-doska-woodstock-topol-52-077",
+      "url": "https://3ddd.ru/3dmodels/show/inzhenernaia-doska-woodstock-topol-52-077",
+      "name": "Инженерная доска WOODSTOCK Тополь 52.077",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490833.6b33525ddd502.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-30T10:17:19.809Z"
+    },
+    "inzhenernaia-doska-woodstock-klion-sikomora-09-s-013": {
+      "slug": "inzhenernaia-doska-woodstock-klion-sikomora-09-s-013",
+      "url": "https://3ddd.ru/3dmodels/show/inzhenernaia-doska-woodstock-klion-sikomora-09-s-013",
+      "name": "Инженерная доска WOODSTOCK Клён Сикомора 09.S.013",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490786.6b335022ded84.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-30T10:17:19.809Z"
+    },
+    "2-striped-and-1-simple-pbr-fabric-fabric-collection-material-089": {
+      "slug": "2-striped-and-1-simple-pbr-fabric-fabric-collection-material-089",
+      "url": "https://3ddd.ru/3dmodels/show/2-striped-and-1-simple-pbr-fabric-fabric-collection-material-089",
+      "name": "2 Striped and 1 Simple PBR Fabric || Fabric Collection || Material 089",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482344.6b30ef1d39a6e.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-30T10:17:19.809Z"
+    },
+    "kerama-marazzi-pikasso-gliantsevyi-struktura-20x20": {
+      "slug": "kerama-marazzi-pikasso-gliantsevyi-struktura-20x20",
+      "url": "https://3ddd.ru/3dmodels/show/kerama-marazzi-pikasso-gliantsevyi-struktura-20x20",
+      "name": "KERAMA MARAZZI Пикассо глянцевый структура 20x20",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9485/9485763.6b315cb0e6884.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-30T10:17:19.809Z"
+    },
+    "fresc-032": {
+      "slug": "fresc-032",
+      "url": "https://3ddd.ru/3dmodels/show/fresc-032",
+      "name": "fresc 032",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9481/9481963.6b30b1d22a158.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wall-covering",
+      "subcatName": "Стены, обои",
+      "firstSeenAt": "2026-12-30T10:17:19.809Z"
     }
   },
   "sampledToday": 5

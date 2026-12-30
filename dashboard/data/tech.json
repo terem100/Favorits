@@ -2,9 +2,9 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2026-12-29T10:24:35.129Z",
-  "totalModels": 343,
-  "totalWithFavorites": 21,
+  "updatedAt": "2026-12-30T10:15:39.965Z",
+  "totalModels": 355,
+  "totalWithFavorites": 23,
   "topByFavorites": [
     "playstation_5_digital_edition_1",
     "proektory-epson",
@@ -19,12 +19,14 @@
     "nabor_proektorov_canon",
     "monitory_lg_i_kronshteiny_silverstone",
     "nabor-pylesosov-6",
+    "proigryvatel-vinila-audio-technica-at-lp60x-s-kolonkami-i-plastinkami",
     "ochistitel_vozdukha_pritochnyi_ballu_oneair_asp_100_1",
     "nabor-kassetnykh-konditsionerov",
     "nabor_domofony_ot_commax",
     "rozetki_i_vykliuchateli_donel_ceriia_s08",
     "nabor-brizerov-tion-ballu",
     "rozetki-i-vykliuchateli-systeme-electric-infinity",
+    "nabor-pylesosov-dreame-4",
     "nabor-pylesosov-dreame-2",
     "proektory-epson-1"
   ],
@@ -272,8 +274,8 @@
     "household-appliances": {
       "id": "household-appliances",
       "name": "Бытовая техника",
-      "totalFavorites": 1212,
-      "modelCount": 95,
+      "totalFavorites": 1240,
+      "modelCount": 99,
       "topFavorites": 242,
       "topSlug": "nabor-gladilnykh-sistem-miele-i-laurastar-smart"
     },
@@ -289,7 +291,7 @@
       "id": "miscellaneous-technology",
       "name": "Разное",
       "totalFavorites": 744,
-      "modelCount": 112,
+      "modelCount": 117,
       "topFavorites": 280,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
@@ -297,17 +299,17 @@
       "id": "pcs-and-electronics",
       "name": "Компьютеры, электроника",
       "totalFavorites": 1327,
-      "modelCount": 32,
+      "modelCount": 34,
       "topFavorites": 510,
       "topSlug": "playstation_5_digital_edition_1"
     },
     "audio-tech": {
       "id": "audio-tech",
       "name": "Аудиотехника",
-      "totalFavorites": 0,
-      "modelCount": 27,
-      "topFavorites": 0,
-      "topSlug": null
+      "totalFavorites": 109,
+      "modelCount": 28,
+      "topFavorites": 109,
+      "topSlug": "proigryvatel-vinila-audio-technica-at-lp60x-s-kolonkami-i-plastinkami"
     },
     "phones": {
       "id": "phones",
@@ -1170,8 +1172,8 @@
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 163,
-      "scannedAt": "2026-12-23T09:31:09.350Z",
+      "favorites": 164,
+      "scannedAt": "2026-12-30T10:15:34.055Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:13.358Z",
@@ -1200,6 +1202,10 @@
         {
           "date": "2026-12-23T09:31:09.350Z",
           "value": 163
+        },
+        {
+          "date": "2026-12-30T10:15:34.055Z",
+          "value": 164
         }
       ]
     },
@@ -1251,7 +1257,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 19,
-      "scannedAt": "2026-12-23T09:31:12.169Z",
+      "scannedAt": "2026-12-30T10:15:39.965Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:19.658Z",
@@ -1267,6 +1273,10 @@
         },
         {
           "date": "2026-12-23T09:31:12.169Z",
+          "value": 19
+        },
+        {
+          "date": "2026-12-30T10:15:39.965Z",
           "value": 19
         }
       ]
@@ -1583,7 +1593,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 242,
-      "scannedAt": "2026-12-29T10:24:23.770Z",
+      "scannedAt": "2026-12-30T10:15:28.166Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:54:09.094Z",
@@ -1623,6 +1633,10 @@
         },
         {
           "date": "2026-12-29T10:24:23.770Z",
+          "value": 242
+        },
+        {
+          "date": "2026-12-30T10:15:28.166Z",
           "value": 242
         }
       ]
@@ -1785,7 +1799,15 @@
       "isFree": false,
       "subcat": "audio-tech",
       "subcatName": "Аудиотехника",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 109,
+      "scannedAt": "2026-12-30T10:15:37.012Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-30T10:15:37.012Z",
+          "value": 109
+        }
+      ]
     },
     "stiralnaia-sushilnaia-mashina-i-parovoi-shkaf-electrolux-01": {
       "slug": "stiralnaia-sushilnaia-mashina-i-parovoi-shkaf-electrolux-01",
@@ -1809,7 +1831,15 @@
       "isFree": false,
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 27,
+      "scannedAt": "2026-12-30T10:15:31.099Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-30T10:15:31.099Z",
+          "value": 27
+        }
+      ]
     },
     "air-conditioner-ballu-boho-dc-konditsioner-split-sistema-ballu-2": {
       "slug": "air-conditioner-ballu-boho-dc-konditsioner-split-sistema-ballu-2",
@@ -4918,6 +4948,150 @@
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-29T10:24:20.972Z"
+    },
+    "rozetki_i_vykliuchateli_systeme_electric_seriia_art_gallery": {
+      "slug": "rozetki_i_vykliuchateli_systeme_electric_seriia_art_gallery",
+      "url": "https://3ddd.ru/3dmodels/show/rozetki_i_vykliuchateli_systeme_electric_seriia_art_gallery",
+      "name": "Розетки и выключатели Systeme Electric серия Art Gallery",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6653/6653697.666889f8c29e6.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:25.202Z"
+    },
+    "konstruktor_rietro_provodki_rozietki_i_vykliuchatieli_2": {
+      "slug": "konstruktor_rietro_provodki_rozietki_i_vykliuchatieli_2",
+      "url": "https://3ddd.ru/3dmodels/show/konstruktor_rietro_provodki_rozietki_i_vykliuchatieli_2",
+      "name": "Конструктор ретро проводки + розетки и выключатели",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/0898/898328.58aa7f74ceb88.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:25.202Z"
+    },
+    "stailer_parovaia_sistema_po_ukhodu_za_odezhdoi_lg_s3rerb_s3wer": {
+      "slug": "stailer_parovaia_sistema_po_ukhodu_za_odezhdoi_lg_s3rerb_s3wer",
+      "url": "https://3ddd.ru/3dmodels/show/stailer_parovaia_sistema_po_ukhodu_za_odezhdoi_lg_s3rerb_s3wer",
+      "name": "Стайлер, паровая система по уходу за одеждой LG S3RERB, S3WER",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2285/2285302.5bf78e8d1ff01.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-30T10:15:25.202Z"
+    },
+    "robot_pylesos_xiaomi_robot_vacuum_cleaner_x20": {
+      "slug": "robot_pylesos_xiaomi_robot_vacuum_cleaner_x20",
+      "url": "https://3ddd.ru/3dmodels/show/robot_pylesos_xiaomi_robot_vacuum_cleaner_x20",
+      "name": "Робот-пылесос Xiaomi Robot Vacuum Cleaner X20",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6609/6609917.6658f3c4939e0.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-30T10:15:25.202Z"
+    },
+    "bruce_q5_7": {
+      "slug": "bruce_q5_7",
+      "url": "https://3ddd.ru/3dmodels/show/bruce_q5_7",
+      "name": "Bruce Q5",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4477/4477102.6318b5ed58e4f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:25.202Z"
+    },
+    "rozetki_i_vykliuchateli_002": {
+      "slug": "rozetki_i_vykliuchateli_002",
+      "url": "https://3ddd.ru/3dmodels/show/rozetki_i_vykliuchateli_002",
+      "name": "Розетки и выключатели 002",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6543/6543330.6641c5ed6aff2.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:25.202Z"
+    },
+    "xiaomi_wanbo_projector_and_projection_screens": {
+      "slug": "xiaomi_wanbo_projector_and_projection_screens",
+      "url": "https://3ddd.ru/3dmodels/show/xiaomi_wanbo_projector_and_projection_screens",
+      "name": "Xiaomi wanbo projector and projection screens",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5749/5749029.652542f063421.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-30T10:15:25.202Z"
+    },
+    "lg_artcool": {
+      "slug": "lg_artcool",
+      "url": "https://3ddd.ru/3dmodels/show/lg_artcool",
+      "name": "LG ARTCOOL",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6043/6043599.65955c134cd8b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-30T10:15:25.202Z"
+    },
+    "iandeks_robot_kurer_r3": {
+      "slug": "iandeks_robot_kurer_r3",
+      "url": "https://3ddd.ru/3dmodels/show/iandeks_robot_kurer_r3",
+      "name": "Яндекс робот-курьер R3",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6311/6311199.65f356e4c7945.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:25.202Z"
+    },
+    "shirokoformatnyi-plotter-64-diuima-so-stoikoi-dlia-rulonov": {
+      "slug": "shirokoformatnyi-plotter-64-diuima-so-stoikoi-dlia-rulonov",
+      "url": "https://3ddd.ru/3dmodels/show/shirokoformatnyi-plotter-64-diuima-so-stoikoi-dlia-rulonov",
+      "name": "Широкоформатный плоттер 64 дюйма со стойкой для рулонов",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9486/9486387.6b318dad43c4b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2026-12-30T10:15:25.202Z"
+    },
+    "sony-fx-300-jackal-300": {
+      "slug": "sony-fx-300-jackal-300",
+      "url": "https://3ddd.ru/3dmodels/show/sony-fx-300-jackal-300",
+      "name": "Sony FX-300 Jackal 300",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492402.6b33c5b3dcb56.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2026-12-30T10:15:25.202Z"
+    },
+    "samsung-bespoke-ai-washer-gas-dryer-set-brushed-navy": {
+      "slug": "samsung-bespoke-ai-washer-gas-dryer-set-brushed-navy",
+      "url": "https://3ddd.ru/3dmodels/show/samsung-bespoke-ai-washer-gas-dryer-set-brushed-navy",
+      "name": "Samsung Bespoke AI Washer & Gas Dryer Set – Brushed Navy",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492963.6b33e8840713e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-30T10:15:25.202Z"
     }
   },
   "sampledToday": 5

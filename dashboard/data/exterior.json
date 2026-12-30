@@ -2,9 +2,9 @@
   "id": "exterior",
   "name": "Экстерьер",
   "icon": "🏠",
-  "updatedAt": "2026-12-29T10:24:57.031Z",
-  "totalModels": 492,
-  "totalWithFavorites": 22,
+  "updatedAt": "2026-12-30T10:16:03.225Z",
+  "totalModels": 524,
+  "totalWithFavorites": 24,
   "topByFavorites": [
     "landscape_furniture_stairs_set_100",
     "sections_of_road_3",
@@ -13,6 +13,7 @@
     "zona_barbekiu",
     "barbekiu_kirpichnoe_3",
     "truby_ventiliatsii_i_dymokhody_na_kryshe",
+    "mesto_dlia_otdykha_u_kostra_1",
     "paola_lenti_outdoor_ombrelloni_ombra",
     "gabion_gabion_1",
     "profilirovannyi_brus",
@@ -26,6 +27,7 @@
     "striped-outdoor-octagonal-parasol",
     "barbekiu-pech-bergen",
     "barbecue_59_1",
+    "detskaia-ploshchadka-lapa",
     "zhiloi-dom-khrushchevka-seriia-ii-14-modifikatsiia",
     "nabor-poddonov-i-kartonnykh-korobok"
   ],
@@ -217,8 +219,8 @@
     "miscellaneous-exterior-elements": {
       "id": "miscellaneous-exterior-elements",
       "name": "Разное",
-      "totalFavorites": 1380,
-      "modelCount": 80,
+      "totalFavorites": 1647,
+      "modelCount": 100,
       "topFavorites": 790,
       "topSlug": "landscape_furniture_stairs_set_100"
     },
@@ -282,7 +284,7 @@
       "id": "urban-environment",
       "name": "Городская среда",
       "totalFavorites": 2614,
-      "modelCount": 64,
+      "modelCount": 68,
       "topFavorites": 767,
       "topSlug": "sections_of_road_3"
     },
@@ -290,15 +292,15 @@
       "id": "buildings",
       "name": "Здание",
       "totalFavorites": 27,
-      "modelCount": 160,
+      "modelCount": 162,
       "topFavorites": 27,
       "topSlug": "zhiloi-dom-khrushchevka-seriia-ii-14-modifikatsiia"
     },
     "facade-elements": {
       "id": "facade-elements",
       "name": "Элемент фасада",
-      "totalFavorites": 964,
-      "modelCount": 37,
+      "totalFavorites": 965,
+      "modelCount": 38,
       "topFavorites": 362,
       "topSlug": "truby_ventiliatsii_i_dymokhody_na_kryshe"
     },
@@ -314,7 +316,7 @@
       "id": "environment-elements",
       "name": "Детали окружающей среды",
       "totalFavorites": 0,
-      "modelCount": 15,
+      "modelCount": 18,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -322,17 +324,17 @@
       "id": "paving",
       "name": "Брусчатка",
       "totalFavorites": 0,
-      "modelCount": 34,
+      "modelCount": 35,
       "topFavorites": 0,
       "topSlug": null
     },
     "playgrounds": {
       "id": "playgrounds",
       "name": "Детская площадка",
-      "totalFavorites": 0,
-      "modelCount": 13,
-      "topFavorites": 0,
-      "topSlug": null
+      "totalFavorites": 36,
+      "modelCount": 14,
+      "topFavorites": 36,
+      "topSlug": "detskaia-ploshchadka-lapa"
     }
   },
   "models": {
@@ -1324,7 +1326,7 @@
       "subcatName": "Барбекю и гриль",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
       "favorites": 424,
-      "scannedAt": "2026-12-29T10:24:45.794Z",
+      "scannedAt": "2026-12-30T10:15:51.297Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:46.702Z",
@@ -1356,6 +1358,10 @@
         },
         {
           "date": "2026-12-29T10:24:45.794Z",
+          "value": 424
+        },
+        {
+          "date": "2026-12-30T10:15:51.297Z",
           "value": 424
         }
       ]
@@ -1420,7 +1426,7 @@
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
       "favorites": 118,
-      "scannedAt": "2026-12-23T09:31:38.960Z",
+      "scannedAt": "2026-12-30T10:16:03.224Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:35:25.100Z",
@@ -1436,6 +1442,10 @@
         },
         {
           "date": "2026-12-23T09:31:38.960Z",
+          "value": 118
+        },
+        {
+          "date": "2026-12-30T10:16:03.224Z",
           "value": 118
         }
       ]
@@ -1611,12 +1621,16 @@
       "subcat": "facade-elements",
       "subcatName": "Элемент фасада",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
-      "favorites": 203,
-      "scannedAt": "2026-12-23T09:31:36.220Z",
+      "favorites": 204,
+      "scannedAt": "2026-12-30T10:15:57.199Z",
       "favoritesHistory": [
         {
           "date": "2026-12-23T09:31:36.220Z",
           "value": 203
+        },
+        {
+          "date": "2026-12-30T10:15:57.199Z",
+          "value": 204
         }
       ]
     },
@@ -1730,7 +1744,15 @@
       "isFree": false,
       "subcat": "miscellaneous-exterior-elements",
       "subcatName": "Разное",
-      "firstSeenAt": "2026-12-14T11:08:34.560Z"
+      "firstSeenAt": "2026-12-14T11:08:34.560Z",
+      "favorites": 267,
+      "scannedAt": "2026-12-30T10:16:00.162Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-30T10:16:00.162Z",
+          "value": 267
+        }
+      ]
     },
     "nabor_dlia_dorogi": {
       "slug": "nabor_dlia_dorogi",
@@ -6727,6 +6749,398 @@
       "subcat": "buildings",
       "subcatName": "Здание",
       "firstSeenAt": "2026-12-29T10:24:42.968Z"
+    },
+    "detskaia-ploshchadka-lapa": {
+      "slug": "detskaia-ploshchadka-lapa",
+      "url": "https://3ddd.ru/3dmodels/show/detskaia-ploshchadka-lapa",
+      "name": "Детская площадка Лапа",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9284/9284785.6ae0753fd74de.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "playgrounds",
+      "subcatName": "Детская площадка",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z",
+      "favorites": 36,
+      "scannedAt": "2026-12-30T10:15:54.233Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-30T10:15:54.233Z",
+          "value": 36
+        }
+      ]
+    },
+    "dom_zhiloi_seriia_1_447_khrushchevka": {
+      "slug": "dom_zhiloi_seriia_1_447_khrushchevka",
+      "url": "https://3ddd.ru/3dmodels/show/dom_zhiloi_seriia_1_447_khrushchevka",
+      "name": "Дом жилой. Серия 1-447 «Хрущевка»",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4950/4950010.63f39d5a07702.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "buildings",
+      "subcatName": "Здание",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "markiza_5_modelei": {
+      "slug": "markiza_5_modelei",
+      "url": "https://3ddd.ru/3dmodels/show/markiza_5_modelei",
+      "name": "Маркиза. 5 моделей",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7576/7576320.67f78ff3e3aa9.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "facade-elements",
+      "subcatName": "Элемент фасада",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "zont_dlia_lietnikh_vierand_i_kafie_2": {
+      "slug": "zont_dlia_lietnikh_vierand_i_kafie_2",
+      "url": "https://3ddd.ru/3dmodels/show/zont_dlia_lietnikh_vierand_i_kafie_2",
+      "name": "Зонт для летних веранд и кафе",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/0239/239091.553f4cadc3b57.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "mokraia_doroga_s_razmetkoi_osen_redaktiruemaia": {
+      "slug": "mokraia_doroga_s_razmetkoi_osen_redaktiruemaia",
+      "url": "https://3ddd.ru/3dmodels/show/mokraia_doroga_s_razmetkoi_osen_redaktiruemaia",
+      "name": "Мокрая дорога с разметкой. Осень. Редактируемая",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5609/5609544.64edcb7762eb9.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "environment-elements",
+      "subcatName": "Детали окружающей среды",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "kupel_kruglaia_elite_220_s_podogrevom_ot_woodson": {
+      "slug": "kupel_kruglaia_elite_220_s_podogrevom_ot_woodson",
+      "url": "https://3ddd.ru/3dmodels/show/kupel_kruglaia_elite_220_s_podogrevom_ot_woodson",
+      "name": "Купель круглая ELITE 220 с подогревом от Woodson",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5055/5055577.6417f35db54b3.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "dymokhod_2": {
+      "slug": "dymokhod_2",
+      "url": "https://3ddd.ru/3dmodels/show/dymokhod_2",
+      "name": "Дымоход",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3250/3250768.6017f47c216b5.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "deking_terrasnaia_doska_low_poly": {
+      "slug": "deking_terrasnaia_doska_low_poly",
+      "url": "https://3ddd.ru/3dmodels/show/deking_terrasnaia_doska_low_poly",
+      "name": "Декинг / Террасная доска / Low Poly",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7541/7541233.67e64b232e1f6.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "kruglaia_besedka": {
+      "slug": "kruglaia_besedka",
+      "url": "https://3ddd.ru/3dmodels/show/kruglaia_besedka",
+      "name": "Круглая беседка",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6680/6680724.6672c3f393d8a.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "urban-environment",
+      "subcatName": "Городская среда",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "zheleznodorozhnaia_kontaktnaia_set_pack_2": {
+      "slug": "zheleznodorozhnaia_kontaktnaia_set_pack_2",
+      "url": "https://3ddd.ru/3dmodels/show/zheleznodorozhnaia_kontaktnaia_set_pack_2",
+      "name": "Железнодорожная контактная сеть, pack №2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5253/5253198.646125888197a.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "urban-environment",
+      "subcatName": "Городская среда",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "ostanovka_avtobusa": {
+      "slug": "ostanovka_avtobusa",
+      "url": "https://3ddd.ru/3dmodels/show/ostanovka_avtobusa",
+      "name": "Остановка автобуса",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3880/3880754.61cb1e1cb938f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "urban-environment",
+      "subcatName": "Городская среда",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "gabion-n9b": {
+      "slug": "gabion-n9b",
+      "url": "https://3ddd.ru/3dmodels/show/gabion-n9b",
+      "name": "Gabion n9b",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494173.6b345b3566b4e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "environment-elements",
+      "subcatName": "Детали окружающей среды",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "bodhi-parasol": {
+      "slug": "bodhi-parasol",
+      "url": "https://3ddd.ru/3dmodels/show/bodhi-parasol",
+      "name": "bodhi parasol",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488657.6b327ae2f1b77.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "botanical-pergola-swing": {
+      "slug": "botanical-pergola-swing",
+      "url": "https://3ddd.ru/3dmodels/show/botanical-pergola-swing",
+      "name": "Botanical Pergola Swing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488560.6b3276217b772.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "akz-plus-cantilever-umbrella": {
+      "slug": "akz-plus-cantilever-umbrella",
+      "url": "https://3ddd.ru/3dmodels/show/akz-plus-cantilever-umbrella",
+      "name": "AKZ Plus Cantilever Umbrella",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491722.6b3399e998837.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "sovremennaia-toplivorazdatochnaia-kolonka-azs-na-4-pistoleta-s-ostrovkom": {
+      "slug": "sovremennaia-toplivorazdatochnaia-kolonka-azs-na-4-pistoleta-s-ostrovkom",
+      "url": "https://3ddd.ru/3dmodels/show/sovremennaia-toplivorazdatochnaia-kolonka-azs-na-4-pistoleta-s-ostrovkom",
+      "name": "Современная топливораздаточная колонка АЗС на 4 пистолета с островком",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489915.6b32c45320de6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "urban-environment",
+      "subcatName": "Городская среда",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "sovremennyi-zhiloi-dom-s-reguliarnym-kirpichnym-fasadom": {
+      "slug": "sovremennyi-zhiloi-dom-s-reguliarnym-kirpichnym-fasadom",
+      "url": "https://3ddd.ru/3dmodels/show/sovremennyi-zhiloi-dom-s-reguliarnym-kirpichnym-fasadom",
+      "name": "Современный жилой дом с регулярным кирпичным фасадом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489135.6b32924b86798.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "buildings",
+      "subcatName": "Здание",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "klassicheskii-mramornyi-fontan": {
+      "slug": "klassicheskii-mramornyi-fontan",
+      "url": "https://3ddd.ru/3dmodels/show/klassicheskii-mramornyi-fontan",
+      "name": "Классический мраморный фонтан",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489259.6b32990f4ede4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "nata-parasol-estes-sunbed": {
+      "slug": "nata-parasol-estes-sunbed",
+      "url": "https://3ddd.ru/3dmodels/show/nata-parasol-estes-sunbed",
+      "name": "nata parasol estes sunbed",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489949.6b32ca97e91f1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "paving-decor-n114": {
+      "slug": "paving-decor-n114",
+      "url": "https://3ddd.ru/3dmodels/show/paving-decor-n114",
+      "name": "Paving decor n114",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492817.6b33df9c1daa3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "paving",
+      "subcatName": "Брусчатка",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "premium-octagonal-teak-umbrella": {
+      "slug": "premium-octagonal-teak-umbrella",
+      "url": "https://3ddd.ru/3dmodels/show/premium-octagonal-teak-umbrella",
+      "name": "Premium Octagonal Teak Umbrella",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492620.6b33d3ebef5cc.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "rh-premium-rectangular-teak-umbrella": {
+      "slug": "rh-premium-rectangular-teak-umbrella",
+      "url": "https://3ddd.ru/3dmodels/show/rh-premium-rectangular-teak-umbrella",
+      "name": "RH Premium Rectangular Teak Umbrella",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492572.6b33d12b2f557.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "tuuci-ocean-master-max-zero-horizon-umbrella": {
+      "slug": "tuuci-ocean-master-max-zero-horizon-umbrella",
+      "url": "https://3ddd.ru/3dmodels/show/tuuci-ocean-master-max-zero-horizon-umbrella",
+      "name": "TUUCI Ocean Master Max Zero Horizon Umbrella",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492429.6b33c8bb72f96.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "environment-elements",
+      "subcatName": "Детали окружающей среды",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "tuuci-ocean-master-max-f-1-umbrella": {
+      "slug": "tuuci-ocean-master-max-f-1-umbrella",
+      "url": "https://3ddd.ru/3dmodels/show/tuuci-ocean-master-max-f-1-umbrella",
+      "name": "TUUCI Ocean Master Max F-1 Umbrella",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492397.6b33c568336bd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "tuuci-ocean-master-cupola-umbrella": {
+      "slug": "tuuci-ocean-master-cupola-umbrella",
+      "url": "https://3ddd.ru/3dmodels/show/tuuci-ocean-master-cupola-umbrella",
+      "name": "TUUCI Ocean Master Cupola Umbrella",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492298.6b33c18e29ca1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "ocean-master-bolero-umbrella": {
+      "slug": "ocean-master-bolero-umbrella",
+      "url": "https://3ddd.ru/3dmodels/show/ocean-master-bolero-umbrella",
+      "name": "Ocean Master Bolero Umbrella",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492124.6b33bb01b8805.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "tuuci-ocean-master-max-cupola-cantilever-umbrella": {
+      "slug": "tuuci-ocean-master-max-cupola-cantilever-umbrella",
+      "url": "https://3ddd.ru/3dmodels/show/tuuci-ocean-master-max-cupola-cantilever-umbrella",
+      "name": "TUUCI Ocean Master Max Cupola Cantilever Umbrella",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492043.6b33b4bf59c02.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "tuuci-ocean-master-max-cantilever-umbrella": {
+      "slug": "tuuci-ocean-master-max-cantilever-umbrella",
+      "url": "https://3ddd.ru/3dmodels/show/tuuci-ocean-master-max-cantilever-umbrella",
+      "name": "TUUCI Ocean Master Max Cantilever Umbrella",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492027.6b33b3fce43ca.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "klassiker-parasol": {
+      "slug": "klassiker-parasol",
+      "url": "https://3ddd.ru/3dmodels/show/klassiker-parasol",
+      "name": "Klassiker Parasol",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491944.6b33abb0eb549.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "bay-master-max-classic-octagon": {
+      "slug": "bay-master-max-classic-octagon",
+      "url": "https://3ddd.ru/3dmodels/show/bay-master-max-classic-octagon",
+      "name": "Bay Master MAX Classic Octagon",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491859.6b33a421675c8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "bay-master-max-classic": {
+      "slug": "bay-master-max-classic",
+      "url": "https://3ddd.ru/3dmodels/show/bay-master-max-classic",
+      "name": "Bay Master MAX Classic",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491787.6b339f940cbd7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "oazz-parasol-3m": {
+      "slug": "oazz-parasol-3m",
+      "url": "https://3ddd.ru/3dmodels/show/oazz-parasol-3m",
+      "name": "Oazz parasol 3m",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491750.6b339bf8bf2b0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:15:48.197Z"
     }
   },
   "sampledToday": 5

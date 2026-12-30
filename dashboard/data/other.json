@@ -2,9 +2,9 @@
   "id": "other",
   "name": "Другие модели",
   "icon": "📦",
-  "updatedAt": "2026-12-29T10:26:45.863Z",
-  "totalModels": 615,
-  "totalWithFavorites": 20,
+  "updatedAt": "2026-12-30T10:17:58.584Z",
+  "totalModels": 638,
+  "totalWithFavorites": 22,
   "topByFavorites": [
     "stomatologicheskie_kresla",
     "nabor-oborudovaniia-dlia-kafe-i-restoranov-3",
@@ -12,10 +12,12 @@
     "sintezator_1",
     "mramornye-mebelnye-ruchki-touchstone",
     "mebelnye-ruchki-s-aliexpress",
+    "arched-wooden-sliding-door-with-fluted-glass-panels",
     "panoramnye-okna",
     "stsena-sbornaia-s-oborudovaniem",
     "nabor-gladilnykh-dosok",
     "nabor_okhranno_pozharnoi_signalizatsii_3",
+    "pech_erik_ot_kratki",
     "elevator-and-stair-no26",
     "pech-kamin-ceramicadecor-s-topkoi-kawmet",
     "massage-table-jt-1237",
@@ -32,15 +34,15 @@
       "id": "sports",
       "name": "Спорт",
       "totalFavorites": 175,
-      "modelCount": 66,
+      "modelCount": 74,
       "topFavorites": 73,
       "topSlug": "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree"
     },
     "miscellaneous-objects": {
       "id": "miscellaneous-objects",
       "name": "Разное",
-      "totalFavorites": 2215,
-      "modelCount": 94,
+      "totalFavorites": 2219,
+      "modelCount": 97,
       "topFavorites": 576,
       "topSlug": "stomatologicheskie_kresla"
     },
@@ -56,17 +58,17 @@
       "id": "restaurants",
       "name": "Ресторан",
       "totalFavorites": 611,
-      "modelCount": 33,
+      "modelCount": 35,
       "topFavorites": 565,
       "topSlug": "nabor-oborudovaniia-dlia-kafe-i-restoranov-3"
     },
     "doors": {
       "id": "doors",
       "name": "Двери",
-      "totalFavorites": 123,
-      "modelCount": 129,
-      "topFavorites": 82,
-      "topSlug": "dveri-fabriki-volkhovets-praim-so-stenovymi-paneliami"
+      "totalFavorites": 390,
+      "modelCount": 134,
+      "topFavorites": 267,
+      "topSlug": "arched-wooden-sliding-door-with-fluted-glass-panels"
     },
     "musical-instruments": {
       "id": "musical-instruments",
@@ -87,16 +89,16 @@
     "fireplaces": {
       "id": "fireplaces",
       "name": "Камин",
-      "totalFavorites": 85,
-      "modelCount": 19,
-      "topFavorites": 85,
-      "topSlug": "pech-kamin-ceramicadecor-s-topkoi-kawmet"
+      "totalFavorites": 217,
+      "modelCount": 20,
+      "topFavorites": 132,
+      "topSlug": "pech_erik_ot_kratki"
     },
     "shops": {
       "id": "shops",
       "name": "Магазин",
       "totalFavorites": 0,
-      "modelCount": 127,
+      "modelCount": 129,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -112,7 +114,7 @@
       "id": "creatures",
       "name": "Живые существа",
       "totalFavorites": 0,
-      "modelCount": 23,
+      "modelCount": 25,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -285,8 +287,8 @@
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 233,
-      "scannedAt": "2026-12-23T09:33:25.984Z",
+      "favorites": 234,
+      "scannedAt": "2026-12-30T10:17:58.584Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:46.777Z",
@@ -311,6 +313,10 @@
         {
           "date": "2026-12-23T09:33:25.984Z",
           "value": 233
+        },
+        {
+          "date": "2026-12-30T10:17:58.584Z",
+          "value": 234
         }
       ]
     },
@@ -558,10 +564,14 @@
       "subcatName": "Музыкальные инструменты",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 335,
-      "scannedAt": "2026-12-23T09:33:23.143Z",
+      "scannedAt": "2026-12-30T10:17:52.639Z",
       "favoritesHistory": [
         {
           "date": "2026-12-23T09:33:23.143Z",
+          "value": 335
+        },
+        {
+          "date": "2026-12-30T10:17:52.639Z",
           "value": 335
         }
       ]
@@ -577,8 +587,8 @@
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 366,
-      "scannedAt": "2026-12-29T10:26:34.722Z",
+      "favorites": 369,
+      "scannedAt": "2026-12-30T10:17:49.690Z",
       "favoritesHistory": [
         {
           "date": "2026-12-22T09:51:15.639Z",
@@ -607,6 +617,10 @@
         {
           "date": "2026-12-29T10:26:34.722Z",
           "value": 366
+        },
+        {
+          "date": "2026-12-30T10:17:49.690Z",
+          "value": 369
         }
       ]
     },
@@ -720,7 +734,15 @@
       "isFree": false,
       "subcat": "fireplaces",
       "subcatName": "Камин",
-      "firstSeenAt": "2026-12-14T11:10:34.672Z"
+      "firstSeenAt": "2026-12-14T11:10:34.672Z",
+      "favorites": 132,
+      "scannedAt": "2026-12-30T10:17:55.639Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-30T10:17:55.639Z",
+          "value": 132
+        }
+      ]
     },
     "home_gym_wall_rack_with_equipment_04": {
       "slug": "home_gym_wall_rack_with_equipment_04",
@@ -2732,7 +2754,15 @@
       "isFree": false,
       "subcat": "doors",
       "subcatName": "Двери",
-      "firstSeenAt": "2026-12-16T13:59:58.070Z"
+      "firstSeenAt": "2026-12-16T13:59:58.070Z",
+      "favorites": 267,
+      "scannedAt": "2026-12-30T10:17:45.833Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-30T10:17:45.833Z",
+          "value": 267
+        }
+      ]
     },
     "modern-aluminum-glass-entrance-system": {
       "slug": "modern-aluminum-glass-entrance-system",
@@ -7881,6 +7911,282 @@
       "subcat": "staircases",
       "subcatName": "Лестницы",
       "firstSeenAt": "2026-12-29T10:26:31.845Z"
+    },
+    "modular-catering-restaurant-buffet-part-3-continental-breakfast": {
+      "slug": "modular-catering-restaurant-buffet-part-3-continental-breakfast",
+      "url": "https://3ddd.ru/3dmodels/show/modular-catering-restaurant-buffet-part-3-continental-breakfast",
+      "name": "Modular Catering & Restaurant Buffet:Part 3.Continental Breakfast",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9382/9382822.6b0c7ae314c7f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "nabor_plastikovykh_balkonnykh_dverei": {
+      "slug": "nabor_plastikovykh_balkonnykh_dverei",
+      "url": "https://3ddd.ru/3dmodels/show/nabor_plastikovykh_balkonnykh_dverei",
+      "name": "Набор пластиковых балконных дверей",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/1384/1384062.59d7365da5cfc.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "pech-kamin-k5-ot-kratki": {
+      "slug": "pech-kamin-k5-ot-kratki",
+      "url": "https://3ddd.ru/3dmodels/show/pech-kamin-k5-ot-kratki",
+      "name": "Печь-камин К5 от Kratki",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8210/8210068.690f0ae3f08cd.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fireplaces",
+      "subcatName": "Камин",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "technogym-half-rack-pure": {
+      "slug": "technogym-half-rack-pure",
+      "url": "https://3ddd.ru/3dmodels/show/technogym-half-rack-pure",
+      "name": "Technogym Half Rack Pure",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8346/8346712.6949508ac626b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "slassic_shutters_door_2_positions": {
+      "slug": "slassic_shutters_door_2_positions",
+      "url": "https://3ddd.ru/3dmodels/show/slassic_shutters_door_2_positions",
+      "name": "Сlassic shutters door (2 positions)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7978/7978597.68ac391a611d0.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "prime-interior-doors-by-volhovec-6-models-3-colors-single-door-classic-door": {
+      "slug": "prime-interior-doors-by-volhovec-6-models-3-colors-single-door-classic-door",
+      "url": "https://3ddd.ru/3dmodels/show/prime-interior-doors-by-volhovec-6-models-3-colors-single-door-classic-door",
+      "name": "Prime Interior Doors by Volhovec – 6 Models & 3 Colors - single door - classic door",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9175/9175710.6ab256e5a60a4.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "volhovec-prime-interior-doors-6-models-3-colors-single-door-classic-door": {
+      "slug": "volhovec-prime-interior-doors-6-models-3-colors-single-door-classic-door",
+      "url": "https://3ddd.ru/3dmodels/show/volhovec-prime-interior-doors-6-models-3-colors-single-door-classic-door",
+      "name": "Volhovec Prime Interior Doors – 6 Models & 3 Colors - single door - classic door",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9188/9188979.6ab8a5a1c584e.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "textured-glass-sliding-door": {
+      "slug": "textured-glass-sliding-door",
+      "url": "https://3ddd.ru/3dmodels/show/textured-glass-sliding-door",
+      "name": "Textured Glass Sliding Door",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8959/8959706.6a522f1580b8f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "nabor-gladilnoi-doski-4": {
+      "slug": "nabor-gladilnoi-doski-4",
+      "url": "https://3ddd.ru/3dmodels/show/nabor-gladilnoi-doski-4",
+      "name": "Набор гладильной доски",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8549/8549378.699dd94e7a08f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "modular-catering-restaurant-buffet-part-4-hot-breakfast": {
+      "slug": "modular-catering-restaurant-buffet-part-4-hot-breakfast",
+      "url": "https://3ddd.ru/3dmodels/show/modular-catering-restaurant-buffet-part-4-hot-breakfast",
+      "name": "Modular Catering & Restaurant Buffet: Part 4 (Hot Breakfast)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9398/9398830.6b1293eaf15c3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "balanced-body-allegro-2-reformer-with-tower-1": {
+      "slug": "balanced-body-allegro-2-reformer-with-tower-1",
+      "url": "https://3ddd.ru/3dmodels/show/balanced-body-allegro-2-reformer-with-tower-1",
+      "name": "Balanced Body Allegro 2 Reformer with Tower",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492786.6b33de166a3fc.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "the-girl-with-a-balloon": {
+      "slug": "the-girl-with-a-balloon",
+      "url": "https://3ddd.ru/3dmodels/show/the-girl-with-a-balloon",
+      "name": "The Girl with a Balloon",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492681.6b33d7fa54d6c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "technogym-cable-station-8-with-cable-tower": {
+      "slug": "technogym-cable-station-8-with-cable-tower",
+      "url": "https://3ddd.ru/3dmodels/show/technogym-cable-station-8-with-cable-tower",
+      "name": "Technogym Cable Station 8 with Cable Tower",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490979.6b335ce57f8de.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "technogym-cable-station-4-evolution": {
+      "slug": "technogym-cable-station-4-evolution",
+      "url": "https://3ddd.ru/3dmodels/show/technogym-cable-station-4-evolution",
+      "name": "Technogym Cable Station 4 Evolution",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490963.6b335c879ff58.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "modern-luxury-indoor-cycling-bike-premium-fitness-exercise-bicycle": {
+      "slug": "modern-luxury-indoor-cycling-bike-premium-fitness-exercise-bicycle",
+      "url": "https://3ddd.ru/3dmodels/show/modern-luxury-indoor-cycling-bike-premium-fitness-exercise-bicycle",
+      "name": "Modern Luxury Indoor Cycling Bike – Premium Fitness Exercise Bicycle",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488017.6b3259efde090.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "maneken-v-gornolyzhnoi-ekipirovke": {
+      "slug": "maneken-v-gornolyzhnoi-ekipirovke",
+      "url": "https://3ddd.ru/3dmodels/show/maneken-v-gornolyzhnoi-ekipirovke",
+      "name": "Манекен в горнолыжной экипировке",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489337.6b32a3290fac8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "wooden-pilates-reformer-professional-fitness-equipment-3d-model": {
+      "slug": "wooden-pilates-reformer-professional-fitness-equipment-3d-model",
+      "url": "https://3ddd.ru/3dmodels/show/wooden-pilates-reformer-professional-fitness-equipment-3d-model",
+      "name": "Wooden Pilates Reformer – Professional Fitness Equipment 3D Model",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489938.6b32c7669b5b0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "stoika-s-avtomobilnoi-vinilovoi-plenkoi-dlia-okleiki-avto": {
+      "slug": "stoika-s-avtomobilnoi-vinilovoi-plenkoi-dlia-okleiki-avto",
+      "url": "https://3ddd.ru/3dmodels/show/stoika-s-avtomobilnoi-vinilovoi-plenkoi-dlia-okleiki-avto",
+      "name": "Стойка с автомобильной виниловой пленкой для оклейки авто",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490185.6b32e041c4a3b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "photographer-girl": {
+      "slug": "photographer-girl",
+      "url": "https://3ddd.ru/3dmodels/show/photographer-girl",
+      "name": "photographer girl",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492957.6b33e7c388794.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "commercial-indoor-cycling-bike": {
+      "slug": "commercial-indoor-cycling-bike",
+      "url": "https://3ddd.ru/3dmodels/show/commercial-indoor-cycling-bike",
+      "name": "Commercial Indoor Cycling Bike",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490717.6b333f5ecfa60.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "merrithew-spx-max-reformer-vertical-frame": {
+      "slug": "merrithew-spx-max-reformer-vertical-frame",
+      "url": "https://3ddd.ru/3dmodels/show/merrithew-spx-max-reformer-vertical-frame",
+      "name": "Merrithew SPX Max Reformer Vertical Frame",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488252.6b3261ca9a40a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "napolnaia-veshalka-s-polkoi-1": {
+      "slug": "napolnaia-veshalka-s-polkoi-1",
+      "url": "https://3ddd.ru/3dmodels/show/napolnaia-veshalka-s-polkoi-1",
+      "name": "Напольная вешалка с полкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488273.6b3261d056505.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
+    },
+    "mebelnye-ruchki-proizvoditelia-giusti-italiia-3": {
+      "slug": "mebelnye-ruchki-proizvoditelia-giusti-italiia-3",
+      "url": "https://3ddd.ru/3dmodels/show/mebelnye-ruchki-proizvoditelia-giusti-italiia-3",
+      "name": "Мебельные ручки производителя Giusti (Италия)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9485/9485402.6b31452c9f511.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-30T10:17:42.884Z"
     }
   },
   "sampledToday": 5

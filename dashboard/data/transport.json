@@ -2,9 +2,9 @@
   "id": "transport",
   "name": "Транспорт",
   "icon": "🚗",
-  "updatedAt": "2026-12-29T10:25:40.716Z",
-  "totalModels": 243,
-  "totalWithFavorites": 23,
+  "updatedAt": "2026-12-30T10:16:48.968Z",
+  "totalModels": 257,
+  "totalWithFavorites": 24,
   "topByFavorites": [
     "cat_forklift_manual_loader_and_warehouse_carts_kit",
     "kamaz_54901_1",
@@ -28,14 +28,15 @@
     "quad-bike-motorcycle-04",
     "cupra-formentor-vz5-2026",
     "lada-granta-fl-2023",
-    "volkswagen-t-roc-r-2027"
+    "volkswagen-t-roc-r-2027",
+    "dacia-striker-2026"
   ],
   "subcatStats": {
     "ground-transport": {
       "id": "ground-transport",
       "name": "Наземный транспорт",
-      "totalFavorites": 2642,
-      "modelCount": 218,
+      "totalFavorites": 2644,
+      "modelCount": 230,
       "topFavorites": 668,
       "topSlug": "cat_forklift_manual_loader_and_warehouse_carts_kit"
     },
@@ -43,7 +44,7 @@
       "id": "water-transport",
       "name": "Водный транспорт",
       "totalFavorites": 63,
-      "modelCount": 18,
+      "modelCount": 20,
       "topFavorites": 63,
       "topSlug": "iakhta_4_1"
     },
@@ -241,7 +242,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 351,
-      "scannedAt": "2026-12-22T09:50:18.164Z",
+      "scannedAt": "2026-12-30T10:16:43.093Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:36:14.791Z",
@@ -253,6 +254,10 @@
         },
         {
           "date": "2026-12-22T09:50:18.164Z",
+          "value": 351
+        },
+        {
+          "date": "2026-12-30T10:16:43.093Z",
           "value": 351
         }
       ]
@@ -297,7 +302,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 35,
-      "scannedAt": "2026-12-29T10:25:31.842Z",
+      "scannedAt": "2026-12-30T10:16:39.912Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:14:34.786Z",
@@ -325,6 +330,10 @@
         },
         {
           "date": "2026-12-29T10:25:31.842Z",
+          "value": 35
+        },
+        {
+          "date": "2026-12-30T10:16:39.912Z",
           "value": 35
         }
       ]
@@ -635,7 +644,15 @@
       "isFree": false,
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
-      "firstSeenAt": "2026-12-14T11:09:21.920Z"
+      "firstSeenAt": "2026-12-14T11:09:21.920Z",
+      "favorites": 2,
+      "scannedAt": "2026-12-30T10:16:46.021Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-30T10:16:46.021Z",
+          "value": 2
+        }
+      ]
     },
     "riva_aquariva_super_2": {
       "slug": "riva_aquariva_super_2",
@@ -2185,7 +2202,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-19T08:55:14.272Z",
       "favorites": 27,
-      "scannedAt": "2026-12-29T10:25:28.894Z",
+      "scannedAt": "2026-12-30T10:16:36.869Z",
       "favoritesHistory": [
         {
           "date": "2026-12-25T09:51:44.927Z",
@@ -2205,6 +2222,10 @@
         },
         {
           "date": "2026-12-29T10:25:28.894Z",
+          "value": 27
+        },
+        {
+          "date": "2026-12-30T10:16:36.869Z",
           "value": 27
         }
       ]
@@ -2509,10 +2530,14 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-21T10:03:08.947Z",
       "favorites": 6,
-      "scannedAt": "2026-12-23T09:32:09.867Z",
+      "scannedAt": "2026-12-30T10:16:48.968Z",
       "favoritesHistory": [
         {
           "date": "2026-12-23T09:32:09.867Z",
+          "value": 6
+        },
+        {
+          "date": "2026-12-30T10:16:48.968Z",
           "value": 6
         }
       ]
@@ -3344,6 +3369,174 @@
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-29T10:25:26.090Z"
+    },
+    "haval_m6": {
+      "slug": "haval_m6",
+      "url": "https://3ddd.ru/3dmodels/show/haval_m6",
+      "name": "Haval M6",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6258/6258502.65e08fe622470.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-30T10:16:33.894Z"
+    },
+    "geely-cityray-2023": {
+      "slug": "geely-cityray-2023",
+      "url": "https://3ddd.ru/3dmodels/show/geely-cityray-2023",
+      "name": "Geely Cityray 2023",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9136/9136523.6aa17604e49ea.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-30T10:16:33.894Z"
+    },
+    "toyota_camry_2018_4": {
+      "slug": "toyota_camry_2018_4",
+      "url": "https://3ddd.ru/3dmodels/show/toyota_camry_2018_4",
+      "name": "Toyota Camry 2018",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2652/2652212.5e0235d228d21.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-30T10:16:33.894Z"
+    },
+    "hydrocycle_sea_doo_gtr_230": {
+      "slug": "hydrocycle_sea_doo_gtr_230",
+      "url": "https://3ddd.ru/3dmodels/show/hydrocycle_sea_doo_gtr_230",
+      "name": "Hydrocycle Sea Doo GTR_230",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3440/3440832.60a63f4de31c7.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "water-transport",
+      "subcatName": "Водный транспорт",
+      "firstSeenAt": "2026-12-30T10:16:33.894Z"
+    },
+    "kart_rimo_sinus_ion": {
+      "slug": "kart_rimo_sinus_ion",
+      "url": "https://3ddd.ru/3dmodels/show/kart_rimo_sinus_ion",
+      "name": "Карт - RiMO SiNUS iON",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2900/2900485.5ee7cc062a500.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-30T10:16:33.894Z"
+    },
+    "moskvich_402": {
+      "slug": "moskvich_402",
+      "url": "https://3ddd.ru/3dmodels/show/moskvich_402",
+      "name": "Москвич 402",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2002/2002287.5b3286b63f3e1.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-30T10:16:33.894Z"
+    },
+    "uaz_469_1": {
+      "slug": "uaz_469_1",
+      "url": "https://3ddd.ru/3dmodels/show/uaz_469_1",
+      "name": "УАЗ 469",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4840/4840504.63ccc8955ae86.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-30T10:16:33.894Z"
+    },
+    "zil_130_ats_40_pozharnyi_1978": {
+      "slug": "zil_130_ats_40_pozharnyi_1978",
+      "url": "https://3ddd.ru/3dmodels/show/zil_130_ats_40_pozharnyi_1978",
+      "name": "ЗиЛ 130 АЦ-40 пожарный 1978",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4787/4787093.63b45deeba960.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-30T10:16:33.894Z"
+    },
+    "izh_56": {
+      "slug": "izh_56",
+      "url": "https://3ddd.ru/3dmodels/show/izh_56",
+      "name": "Иж 56",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4841/4841705.63cd52dbc0046.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-30T10:16:33.894Z"
+    },
+    "porsche_911_992_2_carrera_gts_2025_1": {
+      "slug": "porsche_911_992_2_carrera_gts_2025_1",
+      "url": "https://3ddd.ru/3dmodels/show/porsche_911_992_2_carrera_gts_2025_1",
+      "name": "Porsche 911 992.2 Carrera GTS 2025",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6692/6692898.66778c012235e.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-30T10:16:33.894Z"
+    },
+    "toyota-landcruiser-70": {
+      "slug": "toyota-landcruiser-70",
+      "url": "https://3ddd.ru/3dmodels/show/toyota-landcruiser-70",
+      "name": "toyota landCruiser 70",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492111.6b33babf29968.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-30T10:16:33.894Z"
+    },
+    "fiat-argo-x-2027": {
+      "slug": "fiat-argo-x-2027",
+      "url": "https://3ddd.ru/3dmodels/show/fiat-argo-x-2027",
+      "name": "Fiat Argo X 2027",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494451.6b347e624729c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-30T10:16:33.894Z"
+    },
+    "car-carrier-rail-wagon-with-4-suvs": {
+      "slug": "car-carrier-rail-wagon-with-4-suvs",
+      "url": "https://3ddd.ru/3dmodels/show/car-carrier-rail-wagon-with-4-suvs",
+      "name": "Car Carrier Rail Wagon with 4 SUVs",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489311.6b32a12fea4f7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-30T10:16:33.894Z"
+    },
+    "northwind-cargo-container-ship-low-poly": {
+      "slug": "northwind-cargo-container-ship-low-poly",
+      "url": "https://3ddd.ru/3dmodels/show/northwind-cargo-container-ship-low-poly",
+      "name": "Northwind Cargo Container Ship – Low Poly",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489026.6b328c5106d72.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "water-transport",
+      "subcatName": "Водный транспорт",
+      "firstSeenAt": "2026-12-30T10:16:33.894Z"
     }
   },
   "sampledToday": 5

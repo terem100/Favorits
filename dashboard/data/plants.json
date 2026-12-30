@@ -2,10 +2,11 @@
   "id": "plants",
   "name": "Растения",
   "icon": "🌿",
-  "updatedAt": "2026-12-29T10:24:13.175Z",
-  "totalModels": 567,
-  "totalWithFavorites": 20,
+  "updatedAt": "2026-12-30T10:15:17.222Z",
+  "totalModels": 599,
+  "totalWithFavorites": 21,
   "topByFavorites": [
+    "plants_bouquets_07",
     "luxury-floral-arrangement62",
     "komnatnye_rasteniia_01",
     "pine_26",
@@ -31,16 +32,16 @@
     "bouquets": {
       "id": "bouquets",
       "name": "Букеты",
-      "totalFavorites": 1350,
-      "modelCount": 181,
-      "topFavorites": 477,
-      "topSlug": "luxury-floral-arrangement62"
+      "totalFavorites": 1886,
+      "modelCount": 194,
+      "topFavorites": 534,
+      "topSlug": "plants_bouquets_07"
     },
     "bushes": {
       "id": "bushes",
       "name": "Кусты",
       "totalFavorites": 470,
-      "modelCount": 47,
+      "modelCount": 49,
       "topFavorites": 247,
       "topSlug": "timian_obyknovennyi_thymus_vulgaris"
     },
@@ -48,7 +49,7 @@
       "id": "trees",
       "name": "Деревья",
       "totalFavorites": 406,
-      "modelCount": 73,
+      "modelCount": 76,
       "topFavorites": 325,
       "topSlug": "pine_26"
     },
@@ -56,7 +57,7 @@
       "id": "indoor-plants",
       "name": "Комнатные",
       "totalFavorites": 739,
-      "modelCount": 197,
+      "modelCount": 205,
       "topFavorites": 471,
       "topSlug": "komnatnye_rasteniia_01"
     },
@@ -64,7 +65,7 @@
       "id": "grass",
       "name": "Трава",
       "totalFavorites": 0,
-      "modelCount": 20,
+      "modelCount": 22,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -72,7 +73,7 @@
       "id": "outdoor-plants",
       "name": "Уличные",
       "totalFavorites": 0,
-      "modelCount": 47,
+      "modelCount": 51,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -97,8 +98,8 @@
       "subcat": "bouquets",
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
-      "favorites": 477,
-      "scannedAt": "2026-12-29T10:24:01.853Z",
+      "favorites": 478,
+      "scannedAt": "2026-12-30T10:15:05.098Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:49.636Z",
@@ -155,6 +156,10 @@
         {
           "date": "2026-12-29T10:24:01.853Z",
           "value": 477
+        },
+        {
+          "date": "2026-12-30T10:15:05.098Z",
+          "value": 478
         }
       ]
     },
@@ -169,8 +174,8 @@
       "subcat": "bouquets",
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
-      "favorites": 79,
-      "scannedAt": "2026-12-29T10:24:04.706Z",
+      "favorites": 80,
+      "scannedAt": "2026-12-30T10:15:08.072Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:52.635Z",
@@ -211,6 +216,10 @@
         {
           "date": "2026-12-29T10:24:04.706Z",
           "value": 79
+        },
+        {
+          "date": "2026-12-30T10:15:08.072Z",
+          "value": 80
         }
       ]
     },
@@ -262,7 +271,7 @@
       "subcatName": "Кусты",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
       "favorites": 182,
-      "scannedAt": "2026-12-23T09:30:50.463Z",
+      "scannedAt": "2026-12-30T10:15:11.119Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:58.861Z",
@@ -278,6 +287,10 @@
         },
         {
           "date": "2026-12-23T09:30:50.463Z",
+          "value": 182
+        },
+        {
+          "date": "2026-12-30T10:15:11.119Z",
           "value": 182
         }
       ]
@@ -554,10 +567,14 @@
       "subcatName": "Комнатные",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
       "favorites": 8,
-      "scannedAt": "2026-12-23T09:30:53.208Z",
+      "scannedAt": "2026-12-30T10:15:17.221Z",
       "favoritesHistory": [
         {
           "date": "2026-12-23T09:30:53.208Z",
+          "value": 8
+        },
+        {
+          "date": "2026-12-30T10:15:17.221Z",
           "value": 8
         }
       ]
@@ -672,7 +689,15 @@
       "isFree": false,
       "subcat": "bouquets",
       "subcatName": "Букеты",
-      "firstSeenAt": "2026-12-14T11:07:46.423Z"
+      "firstSeenAt": "2026-12-14T11:07:46.423Z",
+      "favorites": 534,
+      "scannedAt": "2026-12-30T10:15:14.178Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-30T10:15:14.178Z",
+          "value": 534
+        }
+      ]
     },
     "evkalipt_v_glinianoi_vaze": {
       "slug": "evkalipt_v_glinianoi_vaze",
@@ -7249,6 +7274,390 @@
       "subcat": "bouquets",
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-29T10:23:58.898Z"
+    },
+    "stephanandra_1": {
+      "slug": "stephanandra_1",
+      "url": "https://3ddd.ru/3dmodels/show/stephanandra_1",
+      "name": "Stephanandra #1",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2993/2993621.5f3d9d8ae5a65.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "outdoor-plants",
+      "subcatName": "Уличные",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "ochitok-vidnyi-vesna-leto-sedum-spectabile": {
+      "slug": "ochitok-vidnyi-vesna-leto-sedum-spectabile",
+      "url": "https://3ddd.ru/3dmodels/show/ochitok-vidnyi-vesna-leto-sedum-spectabile",
+      "name": "Очиток видный весна-лето | Sedum spectabile",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9399/9399798.6b12e28e83d17.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bushes",
+      "subcatName": "Кусты",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "geran_krovavo_krasnaia_kusty_geranium_sanguineum_alba": {
+      "slug": "geran_krovavo_krasnaia_kusty_geranium_sanguineum_alba",
+      "url": "https://3ddd.ru/3dmodels/show/geran_krovavo_krasnaia_kusty_geranium_sanguineum_alba",
+      "name": "Герань кроваво-красная кусты | Geranium sanguineum `Alba`",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5849/5849465.654a35d439a19.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "outdoor-plants",
+      "subcatName": "Уличные",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "spiraea-grefsheim": {
+      "slug": "spiraea-grefsheim",
+      "url": "https://3ddd.ru/3dmodels/show/spiraea-grefsheim",
+      "name": "Spiraea Grefsheim",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8783/8783056.6a06daeb0e345.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bushes",
+      "subcatName": "Кусты",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "veinik-ostrotsvetkovyi-karl-forster-calamagrostis-acutiflora-karl-foerster-001": {
+      "slug": "veinik-ostrotsvetkovyi-karl-forster-calamagrostis-acutiflora-karl-foerster-001",
+      "url": "https://3ddd.ru/3dmodels/show/veinik-ostrotsvetkovyi-karl-forster-calamagrostis-acutiflora-karl-foerster-001",
+      "name": "Вейник остроцветковый Карл Форстер Calamagrostis acutiflora Karl Foerster 001",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9144/9144664.6aa582593ca60.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "grass",
+      "subcatName": "Трава",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "sorbus-flowering-6": {
+      "slug": "sorbus-flowering-6",
+      "url": "https://3ddd.ru/3dmodels/show/sorbus-flowering-6",
+      "name": "Sorbus flowering #6",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8860/8860136.6a27d94b23dd5.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "trees",
+      "subcatName": "Деревья",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "moliniia-golubaia-molinia-caerulea-001": {
+      "slug": "moliniia-golubaia-molinia-caerulea-001",
+      "url": "https://3ddd.ru/3dmodels/show/moliniia-golubaia-molinia-caerulea-001",
+      "name": "Молиния голубая Molinia caerulea 001",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9208/9208929.6ac0f35dc64cf.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "grass",
+      "subcatName": "Трава",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "vaza-s-vetkami-3": {
+      "slug": "vaza-s-vetkami-3",
+      "url": "https://3ddd.ru/3dmodels/show/vaza-s-vetkami-3",
+      "name": "Ваза с ветками 3",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9020/9020531.6a6c540465b33.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "indoor-bonsai-plant-281": {
+      "slug": "indoor-bonsai-plant-281",
+      "url": "https://3ddd.ru/3dmodels/show/indoor-bonsai-plant-281",
+      "name": "Indoor Bonsai Plant 281",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9425/9425493.6b1e532dca02f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "white-tulip-bouquet": {
+      "slug": "white-tulip-bouquet",
+      "url": "https://3ddd.ru/3dmodels/show/white-tulip-bouquet",
+      "name": "White Tulip Bouquet",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9408/9408835.6b171a9b321f0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "plants-bouquet-vase-141": {
+      "slug": "plants-bouquet-vase-141",
+      "url": "https://3ddd.ru/3dmodels/show/plants-bouquet-vase-141",
+      "name": "plants bouquet vase 141",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9405/9405846.6b15ee21e6056.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "outdoor-plants-pine-bush-tree-set-5152": {
+      "slug": "outdoor-plants-pine-bush-tree-set-5152",
+      "url": "https://3ddd.ru/3dmodels/show/outdoor-plants-pine-bush-tree-set-5152",
+      "name": "Outdoor Plants Pine Bush Tree_Set 5152",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9377/9377710.6b09e9b6b53b6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "outdoor-plants",
+      "subcatName": "Уличные",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "bouquet-plants-set-559": {
+      "slug": "bouquet-plants-set-559",
+      "url": "https://3ddd.ru/3dmodels/show/bouquet-plants-set-559",
+      "name": "Bouquet Plants Set 559",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492473.6b33cb008780a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "tree-set-306": {
+      "slug": "tree-set-306",
+      "url": "https://3ddd.ru/3dmodels/show/tree-set-306",
+      "name": "Tree Set.306",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491212.6b337335938fe.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "trees",
+      "subcatName": "Деревья",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "spring-magnolia-in-a-ceramic-bowl-1": {
+      "slug": "spring-magnolia-in-a-ceramic-bowl-1",
+      "url": "https://3ddd.ru/3dmodels/show/spring-magnolia-in-a-ceramic-bowl-1",
+      "name": "Spring Magnolia in a Ceramic Bowl",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475907.6b2e5918a7a18.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "bouquet-plants-set-556": {
+      "slug": "bouquet-plants-set-556",
+      "url": "https://3ddd.ru/3dmodels/show/bouquet-plants-set-556",
+      "name": "Bouquet Plants Set 556",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488766.6b3281987052f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "outdoor-bush-plants-2932": {
+      "slug": "outdoor-bush-plants-2932",
+      "url": "https://3ddd.ru/3dmodels/show/outdoor-bush-plants-2932",
+      "name": "outdoor bush plants 2932",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493504.6b3414b234e29.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "outdoor-plants",
+      "subcatName": "Уличные",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "indoor-plant-set-banana-01": {
+      "slug": "indoor-plant-set-banana-01",
+      "url": "https://3ddd.ru/3dmodels/show/indoor-plant-set-banana-01",
+      "name": "indoor plant Set banana 01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487273.6b321717c8f2f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "ravenala-plant-in-a-ceramic-pot-indoor-plant-923": {
+      "slug": "ravenala-plant-in-a-ceramic-pot-indoor-plant-923",
+      "url": "https://3ddd.ru/3dmodels/show/ravenala-plant-in-a-ceramic-pot-indoor-plant-923",
+      "name": "Ravenala Plant in a Ceramic Pot - Indoor Plant 923",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494793.6b34b8cc01e9c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "cream-flower-bouquet-in-ceramic-vase": {
+      "slug": "cream-flower-bouquet-in-ceramic-vase",
+      "url": "https://3ddd.ru/3dmodels/show/cream-flower-bouquet-in-ceramic-vase",
+      "name": "Cream Flower Bouquet in Ceramic Vase",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492951.6b33e7a786bfe.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "bouquet-plants-set-561": {
+      "slug": "bouquet-plants-set-561",
+      "url": "https://3ddd.ru/3dmodels/show/bouquet-plants-set-561",
+      "name": "Bouquet Plants Set 561",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492911.6b33e58a48fdd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "bouquet-plants-set-558-1": {
+      "slug": "bouquet-plants-set-558-1",
+      "url": "https://3ddd.ru/3dmodels/show/bouquet-plants-set-558-1",
+      "name": "Bouquet Plants Set 558",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491469.6b337c7b32445.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "ficus-benjamina-indoor-plants-set092": {
+      "slug": "ficus-benjamina-indoor-plants-set092",
+      "url": "https://3ddd.ru/3dmodels/show/ficus-benjamina-indoor-plants-set092",
+      "name": "ficus Benjamina- indoor-Plants-set092",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491085.6b33662fbbd18.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "hydrangea-and-altar-side-table": {
+      "slug": "hydrangea-and-altar-side-table",
+      "url": "https://3ddd.ru/3dmodels/show/hydrangea-and-altar-side-table",
+      "name": "Hydrangea and Altar Side Table",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490655.6b33366a7fad6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "bouquet-h150": {
+      "slug": "bouquet-h150",
+      "url": "https://3ddd.ru/3dmodels/show/bouquet-h150",
+      "name": "Bouquet H150",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493537.6b34171710eef.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "white-apple-tree": {
+      "slug": "white-apple-tree",
+      "url": "https://3ddd.ru/3dmodels/show/white-apple-tree",
+      "name": "White apple tree",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489008.6b328b106d3eb.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "trees",
+      "subcatName": "Деревья",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "bouquet-plants-set-557": {
+      "slug": "bouquet-plants-set-557",
+      "url": "https://3ddd.ru/3dmodels/show/bouquet-plants-set-557",
+      "name": "Bouquet Plants Set 557",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488834.6b32841fce4b3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "bazilik-v-terrakotovom-iashchike": {
+      "slug": "bazilik-v-terrakotovom-iashchike",
+      "url": "https://3ddd.ru/3dmodels/show/bazilik-v-terrakotovom-iashchike",
+      "name": "Базилик в терракотовом ящике",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488120.6b325f3e7f3ed.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "bouquet-plants-set-554": {
+      "slug": "bouquet-plants-set-554",
+      "url": "https://3ddd.ru/3dmodels/show/bouquet-plants-set-554",
+      "name": "Bouquet Plants Set 554",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487350.6b3222d3c135f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "indoor-plants-collection-2931": {
+      "slug": "indoor-plants-collection-2931",
+      "url": "https://3ddd.ru/3dmodels/show/indoor-plants-collection-2931",
+      "name": "indoor Plants Collection 2931",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493011.6b33ed910b76e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "av-indoor-plant-set-737-ficus-retusa-bonsai-pinus-decorative-ficus": {
+      "slug": "av-indoor-plant-set-737-ficus-retusa-bonsai-pinus-decorative-ficus",
+      "url": "https://3ddd.ru/3dmodels/show/av-indoor-plant-set-737-ficus-retusa-bonsai-pinus-decorative-ficus",
+      "name": "AV Indoor Plant set 737 Ficus Retusa Bonsai Pinus Decorative Ficus",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9486/9486967.6b31f03c53bec.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "bnana-in-pot-indoor-plant-set-090": {
+      "slug": "bnana-in-pot-indoor-plant-set-090",
+      "url": "https://3ddd.ru/3dmodels/show/bnana-in-pot-indoor-plant-set-090",
+      "name": "bnana-in pot-indoor-plant set 090",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482253.6b30de5a793db.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-30T10:15:02.030Z"
     }
   },
   "sampledToday": 5

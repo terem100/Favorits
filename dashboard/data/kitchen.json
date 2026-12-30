@@ -2,24 +2,26 @@
   "id": "kitchen",
   "name": "Кухня",
   "icon": "🍳",
-  "updatedAt": "2026-12-29T10:23:51.423Z",
-  "totalModels": 380,
-  "totalWithFavorites": 19,
+  "updatedAt": "2026-12-30T10:14:54.326Z",
+  "totalModels": 396,
+  "totalWithFavorites": 21,
   "topByFavorites": [
     "cookware-set-ng14",
     "set_of_kitchen_appliances_smeg",
     "grapes-in-bowls",
     "cookware-set-ng15",
+    "uglovaia-kukhnia-04",
     "nabor_varochnykh_panelei_so_vstroennoi_vytiazhkoi_03",
     "tableware-vintage-luxe-set31",
     "servirovka-prazdnichnogo-stola",
-    "kitchen_set27",
     "iabloki-v-chashakh-krasnye-zelionye-nabor-stv024",
+    "kitchen_set27",
     "nabor_varochnykh_panelei_01",
     "kukhnia-43",
     "vstraivaemaia-kukhonnaia-tekhnika-miele-02",
     "nabor-varochnykh-panelei-so-vstroennoi-vytiazhkoi-06",
     "vinnye-shkafy-miele-01-4",
+    "vstraivaemaia-kukhonnaia-tekhnika-korting-01",
     "kitchen-06-4",
     "uglovaia-kukhnia-iz-temnogo-duba",
     "angliiskaia-seraia-kukhnia-s-ostrovom-v-stile-sheiker",
@@ -31,14 +33,14 @@
       "id": "miscellaneous-kitchen-accessories",
       "name": "Мелочь для кухни",
       "totalFavorites": 279,
-      "modelCount": 42,
+      "modelCount": 44,
       "topFavorites": 279,
       "topSlug": "cookware-set-ng15"
     },
     "food-and-drinks": {
       "id": "food-and-drinks",
       "name": "Еда и напитки",
-      "totalFavorites": 480,
+      "totalFavorites": 483,
       "modelCount": 39,
       "topFavorites": 316,
       "topSlug": "grapes-in-bowls"
@@ -46,16 +48,16 @@
     "kitchen-furniture-sets": {
       "id": "kitchen-furniture-sets",
       "name": "Кухни",
-      "totalFavorites": 297,
-      "modelCount": 128,
-      "topFavorites": 120,
-      "topSlug": "kukhnia-43"
+      "totalFavorites": 574,
+      "modelCount": 133,
+      "topFavorites": 272,
+      "topSlug": "uglovaia-kukhnia-04"
     },
     "kitchen-appliances": {
       "id": "kitchen-appliances",
       "name": "Техника",
-      "totalFavorites": 978,
-      "modelCount": 104,
+      "totalFavorites": 1034,
+      "modelCount": 106,
       "topFavorites": 420,
       "topSlug": "set_of_kitchen_appliances_smeg"
     },
@@ -63,7 +65,7 @@
       "id": "tableware",
       "name": "Посуда",
       "totalFavorites": 1040,
-      "modelCount": 36,
+      "modelCount": 39,
       "topFavorites": 507,
       "topSlug": "cookware-set-ng14"
     },
@@ -71,7 +73,7 @@
       "id": "kitchen-faucets",
       "name": "Смеситель",
       "totalFavorites": 0,
-      "modelCount": 25,
+      "modelCount": 27,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -79,7 +81,7 @@
       "id": "sinks",
       "name": "Мойка",
       "totalFavorites": 0,
-      "modelCount": 6,
+      "modelCount": 8,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -144,8 +146,8 @@
       "subcat": "food-and-drinks",
       "subcatName": "Еда и напитки",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
-      "favorites": 164,
-      "scannedAt": "2026-12-29T10:23:40.176Z",
+      "favorites": 167,
+      "scannedAt": "2026-12-30T10:14:42.495Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:28.773Z",
@@ -202,6 +204,10 @@
         {
           "date": "2026-12-29T10:23:40.176Z",
           "value": 164
+        },
+        {
+          "date": "2026-12-30T10:14:42.495Z",
+          "value": 167
         }
       ]
     },
@@ -216,8 +222,8 @@
       "subcat": "kitchen-furniture-sets",
       "subcatName": "Кухни",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
-      "favorites": 50,
-      "scannedAt": "2026-12-23T09:30:34.023Z",
+      "favorites": 55,
+      "scannedAt": "2026-12-30T10:14:54.326Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:31.899Z",
@@ -238,6 +244,10 @@
         {
           "date": "2026-12-23T09:30:34.023Z",
           "value": 50
+        },
+        {
+          "date": "2026-12-30T10:14:54.326Z",
+          "value": 55
         }
       ]
     },
@@ -517,10 +527,14 @@
       "subcatName": "Техника",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
       "favorites": 203,
-      "scannedAt": "2026-12-23T09:30:31.290Z",
+      "scannedAt": "2026-12-30T10:14:48.375Z",
       "favoritesHistory": [
         {
           "date": "2026-12-23T09:30:31.290Z",
+          "value": 203
+        },
+        {
+          "date": "2026-12-30T10:14:48.375Z",
           "value": 203
         }
       ]
@@ -679,7 +693,15 @@
       "isFree": false,
       "subcat": "kitchen-appliances",
       "subcatName": "Техника",
-      "firstSeenAt": "2026-12-14T11:07:22.775Z"
+      "firstSeenAt": "2026-12-14T11:07:22.775Z",
+      "favorites": 56,
+      "scannedAt": "2026-12-30T10:14:51.326Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-30T10:14:51.326Z",
+          "value": 56
+        }
+      ]
     },
     "wolf-kitchen-appliance-set": {
       "slug": "wolf-kitchen-appliance-set",
@@ -871,7 +893,15 @@
       "isFree": false,
       "subcat": "kitchen-furniture-sets",
       "subcatName": "Кухни",
-      "firstSeenAt": "2026-12-14T11:07:22.775Z"
+      "firstSeenAt": "2026-12-14T11:07:22.775Z",
+      "favorites": 272,
+      "scannedAt": "2026-12-30T10:14:45.435Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-30T10:14:45.435Z",
+          "value": 272
+        }
+      ]
     },
     "gaggenau-minimalistic-series-set": {
       "slug": "gaggenau-minimalistic-series-set",
@@ -5000,6 +5030,198 @@
       "subcat": "tableware",
       "subcatName": "Посуда",
       "firstSeenAt": "2026-12-29T10:23:37.291Z"
+    },
+    "kukhnia-24-1": {
+      "slug": "kukhnia-24-1",
+      "url": "https://3ddd.ru/3dmodels/show/kukhnia-24-1",
+      "name": "Кухня 24",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9044/9044265.6a7711f1d3d3a.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-furniture-sets",
+      "subcatName": "Кухни",
+      "firstSeenAt": "2026-12-30T10:14:39.538Z"
+    },
+    "kitchen-decor-07": {
+      "slug": "kitchen-decor-07",
+      "url": "https://3ddd.ru/3dmodels/show/kitchen-decor-07",
+      "name": "Kitchen decor 07",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9311/9311026.6aebb20a0a46c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tableware",
+      "subcatName": "Посуда",
+      "firstSeenAt": "2026-12-30T10:14:39.538Z"
+    },
+    "omoikiri-moika-bosen-54u-i-smesitel-kanto": {
+      "slug": "omoikiri-moika-bosen-54u-i-smesitel-kanto",
+      "url": "https://3ddd.ru/3dmodels/show/omoikiri-moika-bosen-54u-i-smesitel-kanto",
+      "name": "OMOIKIRI - мойка (Bosen 54U) и смеситель(Kanto)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9174/9174626.6ab1c331c3223.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sinks",
+      "subcatName": "Мойка",
+      "firstSeenAt": "2026-12-30T10:14:39.538Z"
+    },
+    "gefest_pvg_2100_01": {
+      "slug": "gefest_pvg_2100_01",
+      "url": "https://3ddd.ru/3dmodels/show/gefest_pvg_2100_01",
+      "name": "GEFEST ПВГ 2100-01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5550/5550305.64d2a92d9d505.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-30T10:14:39.538Z"
+    },
+    "smeg_appliance_collection_2": {
+      "slug": "smeg_appliance_collection_2",
+      "url": "https://3ddd.ru/3dmodels/show/smeg_appliance_collection_2",
+      "name": "smeg-appliance-collection",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6764/6764645.66916c90a4530.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2026-12-30T10:14:39.538Z"
+    },
+    "novogodniaia_servirovka_4_1": {
+      "slug": "novogodniaia_servirovka_4_1",
+      "url": "https://3ddd.ru/3dmodels/show/novogodniaia_servirovka_4_1",
+      "name": "Новогодняя сервировка 4",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7215/7215244.6749618034987.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tableware",
+      "subcatName": "Посуда",
+      "firstSeenAt": "2026-12-30T10:14:39.538Z"
+    },
+    "141-kitchen-decor-09-vintage-06": {
+      "slug": "141-kitchen-decor-09-vintage-06",
+      "url": "https://3ddd.ru/3dmodels/show/141-kitchen-decor-09-vintage-06",
+      "name": "141 Kitchen Decor 09 Vintage_06",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8656/8656929.69cda305ab9e6.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-kitchen-accessories",
+      "subcatName": "Мелочь для кухни",
+      "firstSeenAt": "2026-12-30T10:14:39.538Z"
+    },
+    "home-bar-e1": {
+      "slug": "home-bar-e1",
+      "url": "https://3ddd.ru/3dmodels/show/home-bar-e1",
+      "name": "Home Bar e1",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8164/8164408.68fa3514f1503.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-kitchen-accessories",
+      "subcatName": "Мелочь для кухни",
+      "firstSeenAt": "2026-12-30T10:14:39.538Z"
+    },
+    "kukhnia-v-stile-neoklassika-105-1": {
+      "slug": "kukhnia-v-stile-neoklassika-105-1",
+      "url": "https://3ddd.ru/3dmodels/show/kukhnia-v-stile-neoklassika-105-1",
+      "name": "Кухня в стиле неоклассика 105",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8732/8732638.69f1b654bb188.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-furniture-sets",
+      "subcatName": "Кухни",
+      "firstSeenAt": "2026-12-30T10:14:39.538Z"
+    },
+    "kitchen_modern304neff_set_1": {
+      "slug": "kitchen_modern304neff_set_1",
+      "url": "https://3ddd.ru/3dmodels/show/kitchen_modern304neff_set_1",
+      "name": "kitchen modern304neff set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6207/6207351.65cf451c0dd4c.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-furniture-sets",
+      "subcatName": "Кухни",
+      "firstSeenAt": "2026-12-30T10:14:39.538Z"
+    },
+    "kitchen-appliance-bosch-kitchen-380-corona": {
+      "slug": "kitchen-appliance-bosch-kitchen-380-corona",
+      "url": "https://3ddd.ru/3dmodels/show/kitchen-appliance-bosch-kitchen-380-corona",
+      "name": "Kitchen Appliance Bosch Kitchen 380 corona",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488113.6b325f3b86422.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-furniture-sets",
+      "subcatName": "Кухни",
+      "firstSeenAt": "2026-12-30T10:14:39.538Z"
+    },
+    "elleci-baron-smith-kitchen-taps": {
+      "slug": "elleci-baron-smith-kitchen-taps",
+      "url": "https://3ddd.ru/3dmodels/show/elleci-baron-smith-kitchen-taps",
+      "name": "Elleci Baron Smith Kitchen Taps",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492644.6b33d5fda38ba.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2026-12-30T10:14:39.538Z"
+    },
+    "thg-paris-jaipur-satin-crystal": {
+      "slug": "thg-paris-jaipur-satin-crystal",
+      "url": "https://3ddd.ru/3dmodels/show/thg-paris-jaipur-satin-crystal",
+      "name": "THG Paris Jaipur Satin Crystal",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490636.6b33333626812.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2026-12-30T10:14:39.538Z"
+    },
+    "ruvati-04-urbana-kitchen-sink-12": {
+      "slug": "ruvati-04-urbana-kitchen-sink-12",
+      "url": "https://3ddd.ru/3dmodels/show/ruvati-04-urbana-kitchen-sink-12",
+      "name": "RUVATI 04 Urbana - Kitchen Sink 12",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493164.6b33f7bde67b6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sinks",
+      "subcatName": "Мойка",
+      "firstSeenAt": "2026-12-30T10:14:39.538Z"
+    },
+    "kitchen-appliance-bosch-kitchen-381-corona": {
+      "slug": "kitchen-appliance-bosch-kitchen-381-corona",
+      "url": "https://3ddd.ru/3dmodels/show/kitchen-appliance-bosch-kitchen-381-corona",
+      "name": "Kitchen Appliance Bosch Kitchen 381 corona",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488087.6b325e029947a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-furniture-sets",
+      "subcatName": "Кухни",
+      "firstSeenAt": "2026-12-30T10:14:39.538Z"
+    },
+    "premialnyi-nabor-dlia-servirovki-iz-keramiki-i-dereva": {
+      "slug": "premialnyi-nabor-dlia-servirovki-iz-keramiki-i-dereva",
+      "url": "https://3ddd.ru/3dmodels/show/premialnyi-nabor-dlia-servirovki-iz-keramiki-i-dereva",
+      "name": "«Премиальный набор для сервировки из керамики и дерева»",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9468/9468770.6b2bbfebb653f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tableware",
+      "subcatName": "Посуда",
+      "firstSeenAt": "2026-12-30T10:14:39.538Z"
     }
   },
   "sampledToday": 5
