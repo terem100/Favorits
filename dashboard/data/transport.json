@@ -2,11 +2,12 @@
   "id": "transport",
   "name": "Транспорт",
   "icon": "🚗",
-  "updatedAt": "2026-12-30T10:16:48.968Z",
-  "totalModels": 257,
-  "totalWithFavorites": 24,
+  "updatedAt": "2026-12-31T10:08:35.569Z",
+  "totalModels": 262,
+  "totalWithFavorites": 25,
   "topByFavorites": [
     "cat_forklift_manual_loader_and_warehouse_carts_kit",
+    "riva_aquariva_super_2",
     "kamaz_54901_1",
     "electrobus_kamaz_6282",
     "lions_coach_efficient_line_silver",
@@ -36,17 +37,17 @@
       "id": "ground-transport",
       "name": "Наземный транспорт",
       "totalFavorites": 2644,
-      "modelCount": 230,
+      "modelCount": 235,
       "topFavorites": 668,
       "topSlug": "cat_forklift_manual_loader_and_warehouse_carts_kit"
     },
     "water-transport": {
       "id": "water-transport",
       "name": "Водный транспорт",
-      "totalFavorites": 63,
+      "totalFavorites": 709,
       "modelCount": 20,
-      "topFavorites": 63,
-      "topSlug": "iakhta_4_1"
+      "topFavorites": 646,
+      "topSlug": "riva_aquariva_super_2"
     },
     "air-transport": {
       "id": "air-transport",
@@ -146,7 +147,7 @@
       "subcatName": "Водный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 63,
-      "scannedAt": "2026-12-23T09:32:15.495Z",
+      "scannedAt": "2026-12-31T10:08:35.569Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:09:31.134Z",
@@ -162,6 +163,10 @@
         },
         {
           "date": "2026-12-23T09:32:15.495Z",
+          "value": 63
+        },
+        {
+          "date": "2026-12-31T10:08:35.569Z",
           "value": 63
         }
       ]
@@ -302,7 +307,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 35,
-      "scannedAt": "2026-12-30T10:16:39.912Z",
+      "scannedAt": "2026-12-31T10:08:25.494Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:14:34.786Z",
@@ -334,6 +339,10 @@
         },
         {
           "date": "2026-12-30T10:16:39.912Z",
+          "value": 35
+        },
+        {
+          "date": "2026-12-31T10:08:25.494Z",
           "value": 35
         }
       ]
@@ -664,7 +673,15 @@
       "isFree": false,
       "subcat": "water-transport",
       "subcatName": "Водный транспорт",
-      "firstSeenAt": "2026-12-14T11:09:21.920Z"
+      "firstSeenAt": "2026-12-14T11:09:21.920Z",
+      "favorites": 646,
+      "scannedAt": "2026-12-31T10:08:32.632Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-31T10:08:32.632Z",
+          "value": 646
+        }
+      ]
     },
     "velosiped": {
       "slug": "velosiped",
@@ -930,7 +947,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 90,
-      "scannedAt": "2026-12-23T09:32:12.672Z",
+      "scannedAt": "2026-12-31T10:08:28.327Z",
       "favoritesHistory": [
         {
           "date": "2026-12-22T09:50:06.754Z",
@@ -938,6 +955,10 @@
         },
         {
           "date": "2026-12-23T09:32:12.672Z",
+          "value": 90
+        },
+        {
+          "date": "2026-12-31T10:08:28.327Z",
           "value": 90
         }
       ]
@@ -2202,7 +2223,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-19T08:55:14.272Z",
       "favorites": 27,
-      "scannedAt": "2026-12-30T10:16:36.869Z",
+      "scannedAt": "2026-12-31T10:08:22.644Z",
       "favoritesHistory": [
         {
           "date": "2026-12-25T09:51:44.927Z",
@@ -2226,6 +2247,10 @@
         },
         {
           "date": "2026-12-30T10:16:36.869Z",
+          "value": 27
+        },
+        {
+          "date": "2026-12-31T10:08:22.644Z",
           "value": 27
         }
       ]
@@ -3537,6 +3562,66 @@
       "subcat": "water-transport",
       "subcatName": "Водный транспорт",
       "firstSeenAt": "2026-12-30T10:16:33.894Z"
+    },
+    "voyah_free_2024": {
+      "slug": "voyah_free_2024",
+      "url": "https://3ddd.ru/3dmodels/show/voyah_free_2024",
+      "name": "Voyah Free 2024",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7976/7976908.68ab5dc2bbdbb.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-31T10:08:19.793Z"
+    },
+    "ducati_streetfighter_1": {
+      "slug": "ducati_streetfighter_1",
+      "url": "https://3ddd.ru/3dmodels/show/ducati_streetfighter_1",
+      "name": "Ducati StreetFighter",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4176/4176442.627625e3134e0.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-31T10:08:19.793Z"
+    },
+    "mercedes-benz-glc-53-amg-eq-2027": {
+      "slug": "mercedes-benz-glc-53-amg-eq-2027",
+      "url": "https://3ddd.ru/3dmodels/show/mercedes-benz-glc-53-amg-eq-2027",
+      "name": "Mercedes-Benz GLC 53 AMG EQ 2027",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9498/9498095.6b35d4372a184.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-31T10:08:19.793Z"
+    },
+    "scania-p500-crewcab-fire-truck-2025": {
+      "slug": "scania-p500-crewcab-fire-truck-2025",
+      "url": "https://3ddd.ru/3dmodels/show/scania-p500-crewcab-fire-truck-2025",
+      "name": "Scania P500 CrewCab fire truck 2025",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497197.6b356fef7bf8c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-31T10:08:19.793Z"
+    },
+    "kompaktnyi-triokhopornyi-elektropogruzchik-s-dupleksnoi-machtoi": {
+      "slug": "kompaktnyi-triokhopornyi-elektropogruzchik-s-dupleksnoi-machtoi",
+      "url": "https://3ddd.ru/3dmodels/show/kompaktnyi-triokhopornyi-elektropogruzchik-s-dupleksnoi-machtoi",
+      "name": "Компактный трёхопорный электропогрузчик с дуплексной мачтой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491523.6b33812746a38.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2026-12-31T10:08:19.793Z"
     }
   },
   "sampledToday": 5

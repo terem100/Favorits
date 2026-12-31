@@ -2,9 +2,9 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2026-12-30T10:15:39.965Z",
-  "totalModels": 355,
-  "totalWithFavorites": 23,
+  "updatedAt": "2026-12-31T10:07:28.262Z",
+  "totalModels": 365,
+  "totalWithFavorites": 24,
   "topByFavorites": [
     "playstation_5_digital_edition_1",
     "proektory-epson",
@@ -25,6 +25,7 @@
     "nabor_domofony_ot_commax",
     "rozetki_i_vykliuchateli_donel_ceriia_s08",
     "nabor-brizerov-tion-ballu",
+    "stiralnaia-sushilnaia-mashina-i-parovoi-shkaf-electrolux-01",
     "rozetki-i-vykliuchateli-systeme-electric-infinity",
     "nabor-pylesosov-dreame-4",
     "nabor-pylesosov-dreame-2",
@@ -274,24 +275,24 @@
     "household-appliances": {
       "id": "household-appliances",
       "name": "Бытовая техника",
-      "totalFavorites": 1240,
-      "modelCount": 99,
-      "topFavorites": 242,
+      "totalFavorites": 1304,
+      "modelCount": 104,
+      "topFavorites": 243,
       "topSlug": "nabor-gladilnykh-sistem-miele-i-laurastar-smart"
     },
     "tvs": {
       "id": "tvs",
       "name": "Телевизоры",
       "totalFavorites": 648,
-      "modelCount": 15,
+      "modelCount": 16,
       "topFavorites": 460,
       "topSlug": "televizor_samsung_qled_the_frame_4k_ls03b"
     },
     "miscellaneous-technology": {
       "id": "miscellaneous-technology",
       "name": "Разное",
-      "totalFavorites": 744,
-      "modelCount": 117,
+      "totalFavorites": 745,
+      "modelCount": 121,
       "topFavorites": 280,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
@@ -1452,8 +1453,8 @@
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 61,
-      "scannedAt": "2026-12-23T09:31:17.695Z",
+      "favorites": 62,
+      "scannedAt": "2026-12-31T10:07:28.262Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:54:17.727Z",
@@ -1462,6 +1463,10 @@
         {
           "date": "2026-12-23T09:31:17.695Z",
           "value": 61
+        },
+        {
+          "date": "2026-12-31T10:07:28.262Z",
+          "value": 62
         }
       ]
     },
@@ -1592,8 +1597,8 @@
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 242,
-      "scannedAt": "2026-12-30T10:15:28.166Z",
+      "favorites": 243,
+      "scannedAt": "2026-12-31T10:07:16.738Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:54:09.094Z",
@@ -1638,6 +1643,10 @@
         {
           "date": "2026-12-30T10:15:28.166Z",
           "value": 242
+        },
+        {
+          "date": "2026-12-31T10:07:16.738Z",
+          "value": 243
         }
       ]
     },
@@ -1653,10 +1662,14 @@
       "subcatName": "Компьютеры, электроника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 156,
-      "scannedAt": "2026-12-23T09:31:14.960Z",
+      "scannedAt": "2026-12-31T10:07:22.486Z",
       "favoritesHistory": [
         {
           "date": "2026-12-23T09:31:14.960Z",
+          "value": 156
+        },
+        {
+          "date": "2026-12-31T10:07:22.486Z",
           "value": 156
         }
       ]
@@ -1819,7 +1832,15 @@
       "isFree": false,
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 63,
+      "scannedAt": "2026-12-31T10:07:25.337Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-31T10:07:25.337Z",
+          "value": 63
+        }
+      ]
     },
     "nabor-pylesosov-dreame-4": {
       "slug": "nabor-pylesosov-dreame-4",
@@ -1833,10 +1854,14 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 27,
-      "scannedAt": "2026-12-30T10:15:31.099Z",
+      "scannedAt": "2026-12-31T10:07:19.625Z",
       "favoritesHistory": [
         {
           "date": "2026-12-30T10:15:31.099Z",
+          "value": 27
+        },
+        {
+          "date": "2026-12-31T10:07:19.625Z",
           "value": 27
         }
       ]
@@ -5092,6 +5117,126 @@
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-30T10:15:25.202Z"
+    },
+    "haier-x5": {
+      "slug": "haier-x5",
+      "url": "https://3ddd.ru/3dmodels/show/haier-x5",
+      "name": "Haier X5",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9201/9201500.6abd3e283b03b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-31T10:07:13.900Z"
+    },
+    "stiralnaia-sushilnaia-mashina-i-parovoi-shkaf-asko-style": {
+      "slug": "stiralnaia-sushilnaia-mashina-i-parovoi-shkaf-asko-style",
+      "url": "https://3ddd.ru/3dmodels/show/stiralnaia-sushilnaia-mashina-i-parovoi-shkaf-asko-style",
+      "name": "Стиральная, сушильная машина и паровой шкаф Asko Style+",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8217/8217270.6911fa01ded75.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-31T10:07:13.900Z"
+    },
+    "pedestal-tv-stand-set-2": {
+      "slug": "pedestal-tv-stand-set-2",
+      "url": "https://3ddd.ru/3dmodels/show/pedestal-tv-stand-set-2",
+      "name": "Pedestal TV Stand - Set 2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8345/8345676.6949105137b07.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tvs",
+      "subcatName": "Телевизоры",
+      "firstSeenAt": "2026-12-31T10:07:13.900Z"
+    },
+    "dreame-x60-max-ultra-complete-robot-vacuum": {
+      "slug": "dreame-x60-max-ultra-complete-robot-vacuum",
+      "url": "https://3ddd.ru/3dmodels/show/dreame-x60-max-ultra-complete-robot-vacuum",
+      "name": "Dreame X60 Max Ultra Complete Robot Vacuum",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8683/8683033.69da8be879e3a.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-31T10:07:13.900Z"
+    },
+    "formatno-raskroechnyi-stanok-po-derevu-s-karetkoi-i-aspiratsiei": {
+      "slug": "formatno-raskroechnyi-stanok-po-derevu-s-karetkoi-i-aspiratsiei",
+      "url": "https://3ddd.ru/3dmodels/show/formatno-raskroechnyi-stanok-po-derevu-s-karetkoi-i-aspiratsiei",
+      "name": "Форматно-раскроечный станок по дереву с кареткой и аспирацией",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490123.6b32db28a0e03.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-31T10:07:13.900Z"
+    },
+    "vodorodnyi-pem-elektrolizior-na-rame-skid-ustanovka": {
+      "slug": "vodorodnyi-pem-elektrolizior-na-rame-skid-ustanovka",
+      "url": "https://3ddd.ru/3dmodels/show/vodorodnyi-pem-elektrolizior-na-rame-skid-ustanovka",
+      "name": "Водородный PEM-электролизёр на раме (скид-установка)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477632.6b2f3efa47dce.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-31T10:07:13.900Z"
+    },
+    "modulnyi-shkaf-nizkovoltnogo-raspredelitelnogo-ustroistva-grshch-2500a": {
+      "slug": "modulnyi-shkaf-nizkovoltnogo-raspredelitelnogo-ustroistva-grshch-2500a",
+      "url": "https://3ddd.ru/3dmodels/show/modulnyi-shkaf-nizkovoltnogo-raspredelitelnogo-ustroistva-grshch-2500a",
+      "name": "Модульный шкаф низковольтного распределительного устройства ГРЩ 2500А",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9477/9477626.6b2f3e9e8cd8f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-31T10:07:13.900Z"
+    },
+    "nabor-pylesosov-10": {
+      "slug": "nabor-pylesosov-10",
+      "url": "https://3ddd.ru/3dmodels/show/nabor-pylesosov-10",
+      "name": "Набор пылесосов 10",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9498/9498642.6b3626f3528ea.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-31T10:07:13.900Z"
+    },
+    "kommercheskaia-stiralno-sushilnaia-kolonna-s-telezhkoi": {
+      "slug": "kommercheskaia-stiralno-sushilnaia-kolonna-s-telezhkoi",
+      "url": "https://3ddd.ru/3dmodels/show/kommercheskaia-stiralno-sushilnaia-kolonna-s-telezhkoi",
+      "name": "Коммерческая стирально-сушильная колонна с тележкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489895.6b32c353a14e1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2026-12-31T10:07:13.900Z"
+    },
+    "meditsinskii-diagnosticheskii-uzi-skaner-na-telezhke-s-4-datchikami": {
+      "slug": "meditsinskii-diagnosticheskii-uzi-skaner-na-telezhke-s-4-datchikami",
+      "url": "https://3ddd.ru/3dmodels/show/meditsinskii-diagnosticheskii-uzi-skaner-na-telezhke-s-4-datchikami",
+      "name": "Медицинский диагностический УЗИ-сканер на тележке с 4 датчиками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489889.6b32c2e724ff4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-31T10:07:13.900Z"
     }
   },
   "sampledToday": 5

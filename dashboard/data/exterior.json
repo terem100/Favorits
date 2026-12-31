@@ -2,9 +2,9 @@
   "id": "exterior",
   "name": "Экстерьер",
   "icon": "🏠",
-  "updatedAt": "2026-12-30T10:16:03.225Z",
-  "totalModels": 524,
-  "totalWithFavorites": 24,
+  "updatedAt": "2026-12-31T10:07:50.468Z",
+  "totalModels": 549,
+  "totalWithFavorites": 25,
   "topByFavorites": [
     "landscape_furniture_stairs_set_100",
     "sections_of_road_3",
@@ -24,6 +24,7 @@
     "elementy-krovli-i-6-vidov-metallocherepitsy",
     "rh-ulichnaia-chast-5-pliazhnyi-nabor",
     "vysokovoltnaia_opora_lep_u35_2t",
+    "nabor_dlia_dorogi",
     "striped-outdoor-octagonal-parasol",
     "barbekiu-pech-bergen",
     "barbecue_59_1",
@@ -220,7 +221,7 @@
       "id": "miscellaneous-exterior-elements",
       "name": "Разное",
       "totalFavorites": 1647,
-      "modelCount": 100,
+      "modelCount": 105,
       "topFavorites": 790,
       "topSlug": "landscape_furniture_stairs_set_100"
     },
@@ -283,8 +284,8 @@
     "urban-environment": {
       "id": "urban-environment",
       "name": "Городская среда",
-      "totalFavorites": 2614,
-      "modelCount": 68,
+      "totalFavorites": 2709,
+      "modelCount": 71,
       "topFavorites": 767,
       "topSlug": "sections_of_road_3"
     },
@@ -292,7 +293,7 @@
       "id": "buildings",
       "name": "Здание",
       "totalFavorites": 27,
-      "modelCount": 162,
+      "modelCount": 163,
       "topFavorites": 27,
       "topSlug": "zhiloi-dom-khrushchevka-seriia-ii-14-modifikatsiia"
     },
@@ -300,7 +301,7 @@
       "id": "facade-elements",
       "name": "Элемент фасада",
       "totalFavorites": 965,
-      "modelCount": 38,
+      "modelCount": 39,
       "topFavorites": 362,
       "topSlug": "truby_ventiliatsii_i_dymokhody_na_kryshe"
     },
@@ -308,7 +309,7 @@
       "id": "fences",
       "name": "Ограждение",
       "totalFavorites": 246,
-      "modelCount": 14,
+      "modelCount": 24,
       "topFavorites": 246,
       "topSlug": "gabion_gabion_1"
     },
@@ -316,7 +317,7 @@
       "id": "environment-elements",
       "name": "Детали окружающей среды",
       "totalFavorites": 0,
-      "modelCount": 18,
+      "modelCount": 21,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -324,7 +325,7 @@
       "id": "paving",
       "name": "Брусчатка",
       "totalFavorites": 0,
-      "modelCount": 35,
+      "modelCount": 36,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -332,7 +333,7 @@
       "id": "playgrounds",
       "name": "Детская площадка",
       "totalFavorites": 36,
-      "modelCount": 14,
+      "modelCount": 15,
       "topFavorites": 36,
       "topSlug": "detskaia-ploshchadka-lapa"
     }
@@ -1326,7 +1327,7 @@
       "subcatName": "Барбекю и гриль",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
       "favorites": 424,
-      "scannedAt": "2026-12-30T10:15:51.297Z",
+      "scannedAt": "2026-12-31T10:07:39.064Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:46.702Z",
@@ -1363,6 +1364,10 @@
         {
           "date": "2026-12-30T10:15:51.297Z",
           "value": 424
+        },
+        {
+          "date": "2026-12-31T10:07:39.064Z",
+          "value": 424
         }
       ]
     },
@@ -1377,8 +1382,8 @@
       "subcat": "urban-environment",
       "subcatName": "Городская среда",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
-      "favorites": 637,
-      "scannedAt": "2026-12-25T09:50:57.649Z",
+      "favorites": 638,
+      "scannedAt": "2026-12-31T10:07:44.771Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:49.681Z",
@@ -1411,6 +1416,10 @@
         {
           "date": "2026-12-25T09:50:57.649Z",
           "value": 637
+        },
+        {
+          "date": "2026-12-31T10:07:44.771Z",
+          "value": 638
         }
       ]
     },
@@ -1764,7 +1773,15 @@
       "isFree": false,
       "subcat": "urban-environment",
       "subcatName": "Городская среда",
-      "firstSeenAt": "2026-12-14T11:08:34.560Z"
+      "firstSeenAt": "2026-12-14T11:08:34.560Z",
+      "favorites": 94,
+      "scannedAt": "2026-12-31T10:07:47.614Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-31T10:07:47.614Z",
+          "value": 94
+        }
+      ]
     },
     "chetyrekhetazhnyi_zhiloi_dom_khrushchevka": {
       "slug": "chetyrekhetazhnyi_zhiloi_dom_khrushchevka",
@@ -3278,10 +3295,14 @@
       "subcatName": "Барбекю и гриль",
       "firstSeenAt": "2026-12-16T13:57:50.557Z",
       "favorites": 41,
-      "scannedAt": "2026-12-25T09:51:00.605Z",
+      "scannedAt": "2026-12-31T10:07:50.467Z",
       "favoritesHistory": [
         {
           "date": "2026-12-25T09:51:00.605Z",
+          "value": 41
+        },
+        {
+          "date": "2026-12-31T10:07:50.467Z",
           "value": 41
         }
       ]
@@ -6762,10 +6783,14 @@
       "subcatName": "Детская площадка",
       "firstSeenAt": "2026-12-30T10:15:48.197Z",
       "favorites": 36,
-      "scannedAt": "2026-12-30T10:15:54.233Z",
+      "scannedAt": "2026-12-31T10:07:41.889Z",
       "favoritesHistory": [
         {
           "date": "2026-12-30T10:15:54.233Z",
+          "value": 36
+        },
+        {
+          "date": "2026-12-31T10:07:41.889Z",
           "value": 36
         }
       ]
@@ -7141,6 +7166,306 @@
       "subcat": "miscellaneous-exterior-elements",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-30T10:15:48.197Z"
+    },
+    "stekliannoe-ograzhdenie-balkonov-i-krovli": {
+      "slug": "stekliannoe-ograzhdenie-balkonov-i-krovli",
+      "url": "https://3ddd.ru/3dmodels/show/stekliannoe-ograzhdenie-balkonov-i-krovli",
+      "name": "Стеклянное ограждение балконов и кровли",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8187/8187806.690509b09448f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "moss-on-stones-20": {
+      "slug": "moss-on-stones-20",
+      "url": "https://3ddd.ru/3dmodels/show/moss-on-stones-20",
+      "name": "Moss on Stones 20",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8840/8840734.6a1f810754ea8.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "environment-elements",
+      "subcatName": "Детали окружающей среды",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "outdoor_sitting_area_2_mesto_otdykha_2_1": {
+      "slug": "outdoor_sitting_area_2_mesto_otdykha_2_1",
+      "url": "https://3ddd.ru/3dmodels/show/outdoor_sitting_area_2_mesto_otdykha_2_1",
+      "name": "Outdoor Sitting Area 2 / Место Отдыха 2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7301/7301038.677793ea2cbc9.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "naves_dlia_avtomobilei_s_khoziaistvennym_blokom": {
+      "slug": "naves_dlia_avtomobilei_s_khoziaistvennym_blokom",
+      "url": "https://3ddd.ru/3dmodels/show/naves_dlia_avtomobilei_s_khoziaistvennym_blokom",
+      "name": "Навес для автомобилей с хозяйственным блоком",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7858/7858299.68750e5c88fd5.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "khram_sobor": {
+      "slug": "khram_sobor",
+      "url": "https://3ddd.ru/3dmodels/show/khram_sobor",
+      "name": "Храм Собор",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6434/6434524.661e0ea38df05.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "buildings",
+      "subcatName": "Здание",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "shlagbaumy_i_parkovochnye_sistemy_doorhan": {
+      "slug": "shlagbaumy_i_parkovochnye_sistemy_doorhan",
+      "url": "https://3ddd.ru/3dmodels/show/shlagbaumy_i_parkovochnye_sistemy_doorhan",
+      "name": "Шлагбаумы и парковочные системы DoorHan",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7718/7718957.68356cdf0570c.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "urban-environment",
+      "subcatName": "Городская среда",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "otsilindrovannoe_brevno_2": {
+      "slug": "otsilindrovannoe_brevno_2",
+      "url": "https://3ddd.ru/3dmodels/show/otsilindrovannoe_brevno_2",
+      "name": "Оцилиндрованное Бревно",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7144/7144652.672956db215c5.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "facade-elements",
+      "subcatName": "Элемент фасада",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "granenyi_srednii_bannyi_chan_ot_sibach": {
+      "slug": "granenyi_srednii_bannyi_chan_ot_sibach",
+      "url": "https://3ddd.ru/3dmodels/show/granenyi_srednii_bannyi_chan_ot_sibach",
+      "name": "Граненый Средний банный чан от Sibach",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7370/7370323.67978716f0665.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "forms_surfaces": {
+      "slug": "forms_surfaces",
+      "url": "https://3ddd.ru/3dmodels/show/forms_surfaces",
+      "name": "forms surfaces",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7601/7601131.68026b301a859.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "urban-environment",
+      "subcatName": "Городская среда",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "zabor_v_vostochnom_stile_s_kovannym_ograzhdeniem_fence_in_oriental_style_entrance_driveway_iron_gates": {
+      "slug": "zabor_v_vostochnom_stile_s_kovannym_ograzhdeniem_fence_in_oriental_style_entrance_driveway_iron_gates",
+      "url": "https://3ddd.ru/3dmodels/show/zabor_v_vostochnom_stile_s_kovannym_ograzhdeniem_fence_in_oriental_style_entrance_driveway_iron_gates",
+      "name": "Забор в восточном стиле с кованным ограждением. Fence in oriental style.Entrance Driveway Iron Gates",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4672/4672916.637cea0c219ce.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "pergola_s_podsvetkoi_snohetta_8": {
+      "slug": "pergola_s_podsvetkoi_snohetta_8",
+      "url": "https://3ddd.ru/3dmodels/show/pergola_s_podsvetkoi_snohetta_8",
+      "name": "Пергола с подсветкой Snohetta 8",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7767/7767018.6849eddcd3114.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "urban-environment",
+      "subcatName": "Городская среда",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "detskie-ploshchadki-dzhek-rassel-i-volk": {
+      "slug": "detskie-ploshchadki-dzhek-rassel-i-volk",
+      "url": "https://3ddd.ru/3dmodels/show/detskie-ploshchadki-dzhek-rassel-i-volk",
+      "name": "Детские площадки Джек Рассел и Волк",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492701.6b33d8a7ab1c2.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "playgrounds",
+      "subcatName": "Детская площадка",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "stone-decor-n305": {
+      "slug": "stone-decor-n305",
+      "url": "https://3ddd.ru/3dmodels/show/stone-decor-n305",
+      "name": "Stone decor n305",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497402.6b3585b84b951.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "environment-elements",
+      "subcatName": "Детали окружающей среды",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "paving-decor-n115": {
+      "slug": "paving-decor-n115",
+      "url": "https://3ddd.ru/3dmodels/show/paving-decor-n115",
+      "name": "Paving decor n115",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497110.6b356d208024c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "paving",
+      "subcatName": "Брусчатка",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "medallion-brass-sunburst-balustrade": {
+      "slug": "medallion-brass-sunburst-balustrade",
+      "url": "https://3ddd.ru/3dmodels/show/medallion-brass-sunburst-balustrade",
+      "name": "Medallion Brass Sunburst Balustrade",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495559.6b34ec81ceb58.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "regency-walnut-handrail-and-turned-balusters": {
+      "slug": "regency-walnut-handrail-and-turned-balusters",
+      "url": "https://3ddd.ru/3dmodels/show/regency-walnut-handrail-and-turned-balusters",
+      "name": "Regency Walnut Handrail and Turned Balusters",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495544.6b34ec787cdeb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "tendril-bronze-leaf-and-scroll-railing": {
+      "slug": "tendril-bronze-leaf-and-scroll-railing",
+      "url": "https://3ddd.ru/3dmodels/show/tendril-bronze-leaf-and-scroll-railing",
+      "name": "Tendril Bronze Leaf and Scroll Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495534.6b34ec75738f1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "triptych-geometric-brass-balustrade": {
+      "slug": "triptych-geometric-brass-balustrade",
+      "url": "https://3ddd.ru/3dmodels/show/triptych-geometric-brass-balustrade",
+      "name": "Triptych Geometric Brass Balustrade",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495504.6b34ec57d7c87.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "knuckle-brass-and-bronze-railing": {
+      "slug": "knuckle-brass-and-bronze-railing",
+      "url": "https://3ddd.ru/3dmodels/show/knuckle-brass-and-bronze-railing",
+      "name": "Knuckle Brass and Bronze Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495499.6b34ec554d4b7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "satellite-steel-ring-balustrade": {
+      "slug": "satellite-steel-ring-balustrade",
+      "url": "https://3ddd.ru/3dmodels/show/satellite-steel-ring-balustrade",
+      "name": "Satellite Steel Ring Balustrade",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495478.6b34ec42dc338.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "facet-brass-diamond-corner-railing": {
+      "slug": "facet-brass-diamond-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/facet-brass-diamond-corner-railing",
+      "name": "Facet Brass Diamond Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495473.6b34ec3f3630d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "diptych-brass-frame-balustrade": {
+      "slug": "diptych-brass-frame-balustrade",
+      "url": "https://3ddd.ru/3dmodels/show/diptych-brass-frame-balustrade",
+      "name": "Diptych Brass Frame Balustrade",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495468.6b34ec3b28fa7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "naves-dlia-avto": {
+      "slug": "naves-dlia-avto",
+      "url": "https://3ddd.ru/3dmodels/show/naves-dlia-avto",
+      "name": "Навес для авто",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495414.6b34eb88b4553.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "gabion-n10": {
+      "slug": "gabion-n10",
+      "url": "https://3ddd.ru/3dmodels/show/gabion-n10",
+      "name": "Gabion n10",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496446.6b3547f72c95c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "environment-elements",
+      "subcatName": "Детали окружающей среды",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
+    },
+    "verna-parasol-and-lounger": {
+      "slug": "verna-parasol-and-lounger",
+      "url": "https://3ddd.ru/3dmodels/show/verna-parasol-and-lounger",
+      "name": "verna parasol and lounger",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492765.6b33dd3e7c623.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-31T10:07:36.179Z"
     }
   },
   "sampledToday": 5

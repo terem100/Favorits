@@ -2,9 +2,9 @@
   "id": "textures",
   "name": "Текстуры",
   "icon": "🖼️",
-  "updatedAt": "2026-12-30T10:17:34.772Z",
-  "totalModels": 602,
-  "totalWithFavorites": 22,
+  "updatedAt": "2026-12-31T10:09:19.484Z",
+  "totalModels": 642,
+  "totalWithFavorites": 23,
   "topByFavorites": [
     "plitka_nastennaia_equipe_artisan",
     "parketnaia_doska_boen",
@@ -22,6 +22,7 @@
     "kerama_marazzi_monparnas",
     "equipe-miyako",
     "metlakhskaia-plitka-keramark",
+    "wow-sabil",
     "equipe-lumina",
     "dekorativnaia-shtukaturka-shelk",
     "equipe-sabine",
@@ -33,8 +34,8 @@
     "texture-tile": {
       "id": "texture-tile",
       "name": "Кафель, Плитка",
-      "totalFavorites": 6111,
-      "modelCount": 174,
+      "totalFavorites": 6235,
+      "modelCount": 182,
       "topFavorites": 1281,
       "topSlug": "plitka_nastennaia_equipe_artisan"
     },
@@ -50,7 +51,7 @@
       "id": "fabric",
       "name": "Ткань",
       "totalFavorites": 12,
-      "modelCount": 131,
+      "modelCount": 133,
       "topFavorites": 12,
       "topSlug": "mebelnaia-obivka-35"
     },
@@ -58,7 +59,7 @@
       "id": "floor-covering",
       "name": "Напольные покрытия",
       "totalFavorites": 1355,
-      "modelCount": 78,
+      "modelCount": 84,
       "topFavorites": 1161,
       "topSlug": "parketnaia_doska_boen"
     },
@@ -66,7 +67,7 @@
       "id": "texture-stone",
       "name": "Камень",
       "totalFavorites": 0,
-      "modelCount": 22,
+      "modelCount": 24,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -74,7 +75,7 @@
       "id": "texture-wood",
       "name": "Дерево",
       "totalFavorites": 0,
-      "modelCount": 16,
+      "modelCount": 18,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -82,7 +83,7 @@
       "id": "miscellaneous-textures",
       "name": "Разное",
       "totalFavorites": 0,
-      "modelCount": 1,
+      "modelCount": 2,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -114,7 +115,7 @@
       "id": "brick",
       "name": "Кирпич",
       "totalFavorites": 0,
-      "modelCount": 16,
+      "modelCount": 18,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -122,7 +123,7 @@
       "id": "natural-materials",
       "name": "Органика",
       "totalFavorites": 0,
-      "modelCount": 11,
+      "modelCount": 28,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -227,8 +228,8 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 392,
-      "scannedAt": "2026-12-30T10:17:22.775Z",
+      "favorites": 393,
+      "scannedAt": "2026-12-31T10:09:10.851Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:19.764Z",
@@ -253,6 +254,10 @@
         {
           "date": "2026-12-30T10:17:22.775Z",
           "value": 392
+        },
+        {
+          "date": "2026-12-31T10:09:10.851Z",
+          "value": 393
         }
       ]
     },
@@ -268,7 +273,7 @@
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
       "favorites": 42,
-      "scannedAt": "2026-12-30T10:17:25.762Z",
+      "scannedAt": "2026-12-31T10:09:08.032Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:22.888Z",
@@ -328,6 +333,10 @@
         },
         {
           "date": "2026-12-30T10:17:25.762Z",
+          "value": 42
+        },
+        {
+          "date": "2026-12-31T10:09:08.032Z",
           "value": 42
         }
       ]
@@ -504,7 +513,7 @@
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
       "favorites": 392,
-      "scannedAt": "2026-12-25T09:52:36.172Z",
+      "scannedAt": "2026-12-31T10:09:13.717Z",
       "favoritesHistory": [
         {
           "date": "2026-12-20T09:01:39.453Z",
@@ -512,6 +521,10 @@
         },
         {
           "date": "2026-12-25T09:52:36.172Z",
+          "value": 392
+        },
+        {
+          "date": "2026-12-31T10:09:13.717Z",
           "value": 392
         }
       ]
@@ -652,10 +665,14 @@
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
       "favorites": 781,
-      "scannedAt": "2026-12-25T09:52:39.137Z",
+      "scannedAt": "2026-12-31T10:09:19.483Z",
       "favoritesHistory": [
         {
           "date": "2026-12-25T09:52:39.137Z",
+          "value": 781
+        },
+        {
+          "date": "2026-12-31T10:09:19.483Z",
           "value": 781
         }
       ]
@@ -770,7 +787,15 @@
       "isFree": false,
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
-      "firstSeenAt": "2026-12-14T11:10:10.204Z"
+      "firstSeenAt": "2026-12-14T11:10:10.204Z",
+      "favorites": 123,
+      "scannedAt": "2026-12-31T10:09:16.632Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-31T10:09:16.632Z",
+          "value": 123
+        }
+      ]
     },
     "barkhat-mikroveliur-veliur-1": {
       "slug": "barkhat-mikroveliur-veliur-1",
@@ -7747,6 +7772,486 @@
       "subcat": "wall-covering",
       "subcatName": "Стены, обои",
       "firstSeenAt": "2026-12-30T10:17:19.809Z"
+    },
+    "kerama_marazzi_ifran_1": {
+      "slug": "kerama_marazzi_ifran_1",
+      "url": "https://3ddd.ru/3dmodels/show/kerama_marazzi_ifran_1",
+      "name": "Kerama Marazzi IFRAN",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7763/7763056.6848500a3b401.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "kirpich-1": {
+      "slug": "kirpich-1",
+      "url": "https://3ddd.ru/3dmodels/show/kirpich-1",
+      "name": "Кирпич",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8384/8384673.695e7c5f13354.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "brick",
+      "subcatName": "Кирпич",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "porcelanosa_coral_decor": {
+      "slug": "porcelanosa_coral_decor",
+      "url": "https://3ddd.ru/3dmodels/show/porcelanosa_coral_decor",
+      "name": "Porcelanosa Coral Decor",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7802/7802564.685b26b839148.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "parket_petalii_by_foglie_doro": {
+      "slug": "parket_petalii_by_foglie_doro",
+      "url": "https://3ddd.ru/3dmodels/show/parket_petalii_by_foglie_doro",
+      "name": "Паркет Petalii By Foglie D'Oro",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6770/6770155.66937f9b67a2b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "kovrovaia_plitka_alpine_floor_astoria": {
+      "slug": "kovrovaia_plitka_alpine_floor_astoria",
+      "url": "https://3ddd.ru/3dmodels/show/kovrovaia_plitka_alpine_floor_astoria",
+      "name": "Ковровая плитка Alpine Floor | ASTORIA",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7114/7114612.671a114be86ec.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "velvet-corduroy-1": {
+      "slug": "velvet-corduroy-1",
+      "url": "https://3ddd.ru/3dmodels/show/velvet-corduroy-1",
+      "name": "вельвет corduroy",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8945/8945261.6a4bebd20104d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "tkan-bukle-4": {
+      "slug": "tkan-bukle-4",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-bukle-4",
+      "name": "ткань букле",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495643.6b34f2ad10447.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "red-brick-paving-stones-herringbone-material": {
+      "slug": "red-brick-paving-stones-herringbone-material",
+      "url": "https://3ddd.ru/3dmodels/show/red-brick-paving-stones-herringbone-material",
+      "name": "Red Brick Paving Stones | Herringbone Material",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489614.6b32b0c1149f3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "brick",
+      "subcatName": "Кирпич",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "shou-sugi-ban-charred-wood-cladding-12-in-1-4k-pbr": {
+      "slug": "shou-sugi-ban-charred-wood-cladding-12-in-1-4k-pbr",
+      "url": "https://3ddd.ru/3dmodels/show/shou-sugi-ban-charred-wood-cladding-12-in-1-4k-pbr",
+      "name": "Shou Sugi Ban Charred Wood Cladding - 12 in 1 4K PBR",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494728.6b34b35a310fb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "zasnezhennye-dubovye-listia": {
+      "slug": "zasnezhennye-dubovye-listia",
+      "url": "https://3ddd.ru/3dmodels/show/zasnezhennye-dubovye-listia",
+      "name": "Заснеженные дубовые листья",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494640.6b34a5dfa56fd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "potreskavshaiasia-glina": {
+      "slug": "potreskavshaiasia-glina",
+      "url": "https://3ddd.ru/3dmodels/show/potreskavshaiasia-glina",
+      "name": "Потрескавшаяся глина",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494596.6b349c8beb82d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "sukhaia-zheltaia-trava": {
+      "slug": "sukhaia-zheltaia-trava",
+      "url": "https://3ddd.ru/3dmodels/show/sukhaia-zheltaia-trava",
+      "name": "Сухая желтая трава",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494547.6b349679f1c77.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "temno-zelenaia-gazonnaia-trava": {
+      "slug": "temno-zelenaia-gazonnaia-trava",
+      "url": "https://3ddd.ru/3dmodels/show/temno-zelenaia-gazonnaia-trava",
+      "name": "Темно зеленая газонная трава",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493124.6b33f3528fbf1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "pesok-s-volnami-i-riabiu": {
+      "slug": "pesok-s-volnami-i-riabiu",
+      "url": "https://3ddd.ru/3dmodels/show/pesok-s-volnami-i-riabiu",
+      "name": "Песок с волнами и рябью",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492960.6b33e8663d073.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "svetlaia-drevesnaia-shchepa-mulcha": {
+      "slug": "svetlaia-drevesnaia-shchepa-mulcha",
+      "url": "https://3ddd.ru/3dmodels/show/svetlaia-drevesnaia-shchepa-mulcha",
+      "name": "Светлая древесная щепа мульча",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492945.6b33e790c8b43.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "listia-zhivoi-izgorodi-samshit": {
+      "slug": "listia-zhivoi-izgorodi-samshit",
+      "url": "https://3ddd.ru/3dmodels/show/listia-zhivoi-izgorodi-samshit",
+      "name": "Листья живой изгороди самшит",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492757.6b33dccc41141.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "belyi-pliazhnyi-pesok": {
+      "slug": "belyi-pliazhnyi-pesok",
+      "url": "https://3ddd.ru/3dmodels/show/belyi-pliazhnyi-pesok",
+      "name": "Белый пляжный песок",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492610.6b33d3d116d84.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "temnaia-drevesnaia-mulcha": {
+      "slug": "temnaia-drevesnaia-mulcha",
+      "url": "https://3ddd.ru/3dmodels/show/temnaia-drevesnaia-mulcha",
+      "name": "Темная древесная мульча",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492593.6b33d254705af.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "polosatyi-gazon": {
+      "slug": "polosatyi-gazon",
+      "url": "https://3ddd.ru/3dmodels/show/polosatyi-gazon",
+      "name": "Полосатый газон",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492569.6b33d0fdb0fc2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "trava-pod-snegom": {
+      "slug": "trava-pod-snegom",
+      "url": "https://3ddd.ru/3dmodels/show/trava-pod-snegom",
+      "name": "Трава под снегом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492547.6b33cea04d7ec.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "seryi-shcheben-s-gruntom": {
+      "slug": "seryi-shcheben-s-gruntom",
+      "url": "https://3ddd.ru/3dmodels/show/seryi-shcheben-s-gruntom",
+      "name": "Серый щебень с грунтом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492234.6b33bddf0f832.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "graviinaia-gruntovaia-doroga": {
+      "slug": "graviinaia-gruntovaia-doroga",
+      "url": "https://3ddd.ru/3dmodels/show/graviinaia-gruntovaia-doroga",
+      "name": "Гравийная грунтовая дорога",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492132.6b33bb38be554.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "abk-wide-style-mini": {
+      "slug": "abk-wide-style-mini",
+      "url": "https://3ddd.ru/3dmodels/show/abk-wide-style-mini",
+      "name": "ABK Wide&Style Mini",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491838.6b33a28401db0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "khvoia-so-snegom": {
+      "slug": "khvoia-so-snegom",
+      "url": "https://3ddd.ru/3dmodels/show/khvoia-so-snegom",
+      "name": "Хвоя со снегом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487225.6b3211c799cbe.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "set-marble-neolith-09": {
+      "slug": "set-marble-neolith-09",
+      "url": "https://3ddd.ru/3dmodels/show/set-marble-neolith-09",
+      "name": "Set Marble Neolith 09",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488821.6b3283ea4eacd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "set-marble-neolith-07": {
+      "slug": "set-marble-neolith-07",
+      "url": "https://3ddd.ru/3dmodels/show/set-marble-neolith-07",
+      "name": "Set Marble Neolith 07",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488809.6b328372b9439.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "equipe-village-ceramic-tiles-1": {
+      "slug": "equipe-village-ceramic-tiles-1",
+      "url": "https://3ddd.ru/3dmodels/show/equipe-village-ceramic-tiles-1",
+      "name": "Equipe Village Ceramic Tiles",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488486.6b3271e5ca920.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "chernaia-rechnaia-galka": {
+      "slug": "chernaia-rechnaia-galka",
+      "url": "https://3ddd.ru/3dmodels/show/chernaia-rechnaia-galka",
+      "name": "Черная речная галька",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492702.6b33d8cde1bae.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "belyi-gravii-i-shcheben": {
+      "slug": "belyi-gravii-i-shcheben",
+      "url": "https://3ddd.ru/3dmodels/show/belyi-gravii-i-shcheben",
+      "name": "Белый гравий и щебень",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492083.6b33b85bed0ad.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "tile-textures-214": {
+      "slug": "tile-textures-214",
+      "url": "https://3ddd.ru/3dmodels/show/tile-textures-214",
+      "name": "Tile Textures   214",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491334.6b3378f10931b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "belyi-mekh-volka": {
+      "slug": "belyi-mekh-volka",
+      "url": "https://3ddd.ru/3dmodels/show/belyi-mekh-volka",
+      "name": "Белый мех волка",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491036.6b335f4ff39d4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-textures",
+      "subcatName": "Разное",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "kolotyi-led-so-snegom": {
+      "slug": "kolotyi-led-so-snegom",
+      "url": "https://3ddd.ru/3dmodels/show/kolotyi-led-so-snegom",
+      "name": "Колотый лед со снегом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491017.6b335e3675c6b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "inzhenernaia-doska-woodstock-bianche-notti-102q": {
+      "slug": "inzhenernaia-doska-woodstock-bianche-notti-102q",
+      "url": "https://3ddd.ru/3dmodels/show/inzhenernaia-doska-woodstock-bianche-notti-102q",
+      "name": "Инженерная доска WOODSTOCK Bianche Notti 102Q",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495158.6b34dcd9d8abc.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "inzhenernaia-doska-woodstock-iasen-26-072": {
+      "slug": "inzhenernaia-doska-woodstock-iasen-26-072",
+      "url": "https://3ddd.ru/3dmodels/show/inzhenernaia-doska-woodstock-iasen-26-072",
+      "name": "Инженерная доска WOODSTOCK Ясень 26.072",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495127.6b34da5864d0d.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "inzhenernaia-doska-woodstock-bianche-notti-771m": {
+      "slug": "inzhenernaia-doska-woodstock-bianche-notti-771m",
+      "url": "https://3ddd.ru/3dmodels/show/inzhenernaia-doska-woodstock-bianche-notti-771m",
+      "name": "Инженерная доска WOODSTOCK Bianche Notti 771M",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495197.6b34deb052b42.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "texture-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "inzhenernaia-doska-woodstock-orekh-canaletto-51-028": {
+      "slug": "inzhenernaia-doska-woodstock-orekh-canaletto-51-028",
+      "url": "https://3ddd.ru/3dmodels/show/inzhenernaia-doska-woodstock-orekh-canaletto-51-028",
+      "name": "Инженерная доска WOODSTOCK Орех Canaletto 51.028",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495054.6b34d10910ff8.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "inzhenernaia-doska-woodstock-klion-ptichii-glaz-05-058": {
+      "slug": "inzhenernaia-doska-woodstock-klion-ptichii-glaz-05-058",
+      "url": "https://3ddd.ru/3dmodels/show/inzhenernaia-doska-woodstock-klion-ptichii-glaz-05-058",
+      "name": "Инженерная доска WOODSTOCK Клён Птичий глаз 05.058",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495008.6b34c96a87e08.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "kora-dereva-so-snegom": {
+      "slug": "kora-dereva-so-snegom",
+      "url": "https://3ddd.ru/3dmodels/show/kora-dereva-so-snegom",
+      "name": "Кора дерева со снегом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490958.6b335c5bbeec7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "sukhaia-trava-v-inee": {
+      "slug": "sukhaia-trava-v-inee",
+      "url": "https://3ddd.ru/3dmodels/show/sukhaia-trava-v-inee",
+      "name": "Сухая трава в инее",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490929.6b3359a6f06b5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "kerama-marazzi-dekor-valloris-1-bezhevyi-svetlyi-matovyi-20x20": {
+      "slug": "kerama-marazzi-dekor-valloris-1-bezhevyi-svetlyi-matovyi-20x20",
+      "url": "https://3ddd.ru/3dmodels/show/kerama-marazzi-dekor-valloris-1-bezhevyi-svetlyi-matovyi-20x20",
+      "name": "KERAMA MARAZZI Декор Валлорис 1 бежевый светлый матовый 20x20",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490368.6b32f57fe10cd.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2026-12-31T10:09:05.110Z"
     }
   },
   "sampledToday": 5

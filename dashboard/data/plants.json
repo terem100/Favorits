@@ -2,11 +2,12 @@
   "id": "plants",
   "name": "Растения",
   "icon": "🌿",
-  "updatedAt": "2026-12-30T10:15:17.222Z",
-  "totalModels": 599,
-  "totalWithFavorites": 21,
+  "updatedAt": "2026-12-31T10:07:06.210Z",
+  "totalModels": 618,
+  "totalWithFavorites": 22,
   "topByFavorites": [
     "plants_bouquets_07",
+    "evkalipt_v_glinianoi_vaze",
     "luxury-floral-arrangement62",
     "komnatnye_rasteniia_01",
     "pine_26",
@@ -20,8 +21,8 @@
     "bouquet-051",
     "buket-belykh-tsvetov-kompozitsiia-ikebana-anturium-kalla-v-keramicheskoi-vaze-12",
     "flower-bouquet-79-vintage-by-saji3d",
-    "klion-ostrolistnyi",
     "bouquet-plants-set-485",
+    "klion-ostrolistnyi",
     "hydrangea-paniculata-1",
     "pinus-sylvestris-38",
     "av-indoor-plants-set-673-paradisebird-areca-majesty-cat-reed-palm-chemlali-olive",
@@ -32,8 +33,8 @@
     "bouquets": {
       "id": "bouquets",
       "name": "Букеты",
-      "totalFavorites": 1886,
-      "modelCount": 194,
+      "totalFavorites": 2413,
+      "modelCount": 197,
       "topFavorites": 534,
       "topSlug": "plants_bouquets_07"
     },
@@ -41,7 +42,7 @@
       "id": "bushes",
       "name": "Кусты",
       "totalFavorites": 470,
-      "modelCount": 49,
+      "modelCount": 55,
       "topFavorites": 247,
       "topSlug": "timian_obyknovennyi_thymus_vulgaris"
     },
@@ -49,7 +50,7 @@
       "id": "trees",
       "name": "Деревья",
       "totalFavorites": 406,
-      "modelCount": 76,
+      "modelCount": 79,
       "topFavorites": 325,
       "topSlug": "pine_26"
     },
@@ -57,7 +58,7 @@
       "id": "indoor-plants",
       "name": "Комнатные",
       "totalFavorites": 739,
-      "modelCount": 205,
+      "modelCount": 211,
       "topFavorites": 471,
       "topSlug": "komnatnye_rasteniia_01"
     },
@@ -73,7 +74,7 @@
       "id": "outdoor-plants",
       "name": "Уличные",
       "totalFavorites": 0,
-      "modelCount": 51,
+      "modelCount": 52,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -98,8 +99,8 @@
       "subcat": "bouquets",
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
-      "favorites": 478,
-      "scannedAt": "2026-12-30T10:15:05.098Z",
+      "favorites": 479,
+      "scannedAt": "2026-12-31T10:06:54.855Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:49.636Z",
@@ -160,6 +161,10 @@
         {
           "date": "2026-12-30T10:15:05.098Z",
           "value": 478
+        },
+        {
+          "date": "2026-12-31T10:06:54.855Z",
+          "value": 479
         }
       ]
     },
@@ -174,8 +179,8 @@
       "subcat": "bouquets",
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
-      "favorites": 80,
-      "scannedAt": "2026-12-30T10:15:08.072Z",
+      "favorites": 81,
+      "scannedAt": "2026-12-31T10:06:57.698Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:52.635Z",
@@ -220,6 +225,10 @@
         {
           "date": "2026-12-30T10:15:08.072Z",
           "value": 80
+        },
+        {
+          "date": "2026-12-31T10:06:57.698Z",
+          "value": 81
         }
       ]
     },
@@ -471,7 +480,7 @@
       "subcatName": "Кусты",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
       "favorites": 247,
-      "scannedAt": "2026-12-23T09:30:55.979Z",
+      "scannedAt": "2026-12-31T10:07:00.533Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:53:55.159Z",
@@ -479,6 +488,10 @@
         },
         {
           "date": "2026-12-23T09:30:55.979Z",
+          "value": 247
+        },
+        {
+          "date": "2026-12-31T10:07:00.533Z",
           "value": 247
         }
       ]
@@ -709,7 +722,15 @@
       "isFree": false,
       "subcat": "bouquets",
       "subcatName": "Букеты",
-      "firstSeenAt": "2026-12-14T11:07:46.423Z"
+      "firstSeenAt": "2026-12-14T11:07:46.423Z",
+      "favorites": 523,
+      "scannedAt": "2026-12-31T10:07:03.385Z",
+      "favoritesHistory": [
+        {
+          "date": "2026-12-31T10:07:03.385Z",
+          "value": 523
+        }
+      ]
     },
     "buket_siren_v_stekliannoi_vaze": {
       "slug": "buket_siren_v_stekliannoi_vaze",
@@ -1910,8 +1931,8 @@
       "subcat": "bouquets",
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-15T22:34:21.945Z",
-      "favorites": 45,
-      "scannedAt": "2026-12-25T09:50:17.439Z",
+      "favorites": 47,
+      "scannedAt": "2026-12-31T10:07:06.210Z",
       "favoritesHistory": [
         {
           "date": "2026-12-20T08:59:15.058Z",
@@ -1920,6 +1941,10 @@
         {
           "date": "2026-12-25T09:50:17.439Z",
           "value": 45
+        },
+        {
+          "date": "2026-12-31T10:07:06.210Z",
+          "value": 47
         }
       ]
     },
@@ -7658,6 +7683,234 @@
       "subcat": "indoor-plants",
       "subcatName": "Комнатные",
       "firstSeenAt": "2026-12-30T10:15:02.030Z"
+    },
+    "kust_krasnoi_smorodiny": {
+      "slug": "kust_krasnoi_smorodiny",
+      "url": "https://3ddd.ru/3dmodels/show/kust_krasnoi_smorodiny",
+      "name": "Куст красной смородины",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7909/7909899.688c560aa47c1.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bushes",
+      "subcatName": "Кусты",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "bouquet-of-pine-branches-with-needles": {
+      "slug": "bouquet-of-pine-branches-with-needles",
+      "url": "https://3ddd.ru/3dmodels/show/bouquet-of-pine-branches-with-needles",
+      "name": "Bouquet of Pine Branches with Needles",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9402/9402984.6b148e02bfe9e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "nabor_tsvietushchikh_kustov_4": {
+      "slug": "nabor_tsvietushchikh_kustov_4",
+      "url": "https://3ddd.ru/3dmodels/show/nabor_tsvietushchikh_kustov_4",
+      "name": "Набор цветущих кустов 4",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/1010/1010518.58ee1a27e4412.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bushes",
+      "subcatName": "Кусты",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "pine_36": {
+      "slug": "pine_36",
+      "url": "https://3ddd.ru/3dmodels/show/pine_36",
+      "name": "Pine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2482/2482450.5d223b0f686af.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "trees",
+      "subcatName": "Деревья",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "berioza_6_14_5m": {
+      "slug": "berioza_6_14_5m",
+      "url": "https://3ddd.ru/3dmodels/show/berioza_6_14_5m",
+      "name": "Берёза #6 (14.5м)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2260/2260586.5be92a93ee5fb.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "trees",
+      "subcatName": "Деревья",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "alpine_hill_2": {
+      "slug": "alpine_hill_2",
+      "url": "https://3ddd.ru/3dmodels/show/alpine_hill_2",
+      "name": "Alpine hill",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3387/3387974.607d37c6085cd.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "outdoor-plants",
+      "subcatName": "Уличные",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "rowan_10": {
+      "slug": "rowan_10",
+      "url": "https://3ddd.ru/3dmodels/show/rowan_10",
+      "name": "Rowan",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/1399/1399979.59e05ee173de2.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bushes",
+      "subcatName": "Кусты",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "shipovnik_kust_1_rosa_majalis_herrm": {
+      "slug": "shipovnik_kust_1_rosa_majalis_herrm",
+      "url": "https://3ddd.ru/3dmodels/show/shipovnik_kust_1_rosa_majalis_herrm",
+      "name": "Шиповник куст #1 (Rosa Majalis Herrm)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2012/2012794.5b394238356ee.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bushes",
+      "subcatName": "Кусты",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "kollektsiia_rastenii_1401": {
+      "slug": "kollektsiia_rastenii_1401",
+      "url": "https://3ddd.ru/3dmodels/show/kollektsiia_rastenii_1401",
+      "name": "Коллекция растений 1401",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5678/5678562.65096851a0dc3.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "natural-ornamental-tree-set008": {
+      "slug": "natural-ornamental-tree-set008",
+      "url": "https://3ddd.ru/3dmodels/show/natural-ornamental-tree-set008",
+      "name": "natural Ornamental Tree set008",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491258.6b3375cc5216c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "trees",
+      "subcatName": "Деревья",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "101-copenhagen-dekorativnyi-nabor-minimalizm-buket-tsvetov-iz-vetki-belaia-tsvetushchaia-magnoliia-v-minimalistichnoi-malenkoi-chernoi-vaze-nabor-935": {
+      "slug": "101-copenhagen-dekorativnyi-nabor-minimalizm-buket-tsvetov-iz-vetki-belaia-tsvetushchaia-magnoliia-v-minimalistichnoi-malenkoi-chernoi-vaze-nabor-935",
+      "url": "https://3ddd.ru/3dmodels/show/101-copenhagen-dekorativnyi-nabor-minimalizm-buket-tsvetov-iz-vetki-belaia-tsvetushchaia-magnoliia-v-minimalistichnoi-malenkoi-chernoi-vaze-nabor-935",
+      "name": "101 Copenhagen Декоративный набор минимализм букет цветов из ветки белая цветущая магнолия в минималистичной маленькой черной вазе . Набор 935.",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495355.6b34e87dde274.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "av-houseplants-fruit-lemon-huge-ficus-set-900": {
+      "slug": "av-houseplants-fruit-lemon-huge-ficus-set-900",
+      "url": "https://3ddd.ru/3dmodels/show/av-houseplants-fruit-lemon-huge-ficus-set-900",
+      "name": "AV HousePlants Fruit Lemon Huge Ficus Set 900",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494966.6b34c5ab49989.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "olive-tree-in-pot-indoor-plant-012": {
+      "slug": "olive-tree-in-pot-indoor-plant-012",
+      "url": "https://3ddd.ru/3dmodels/show/olive-tree-in-pot-indoor-plant-012",
+      "name": "Olive Tree in Pot indoor plant 012",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491107.6b336b0d7bbe6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "bouquet-plants-set-560": {
+      "slug": "bouquet-plants-set-560",
+      "url": "https://3ddd.ru/3dmodels/show/bouquet-plants-set-560",
+      "name": "Bouquet Plants Set 560",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492729.6b33db6566e04.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "indoor-plants-collection-2934": {
+      "slug": "indoor-plants-collection-2934",
+      "url": "https://3ddd.ru/3dmodels/show/indoor-plants-collection-2934",
+      "name": "indoor Plants Collection 2934",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496356.6b3539e5a381b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "bolgarskii-perets-v-terrakotovom-gorshke": {
+      "slug": "bolgarskii-perets-v-terrakotovom-gorshke",
+      "url": "https://3ddd.ru/3dmodels/show/bolgarskii-perets-v-terrakotovom-gorshke",
+      "name": "Болгарский перец в терракотовом горшке",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490951.6b335bcb00a1c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "malina-s-rozovymi-iagodami-rubus": {
+      "slug": "malina-s-rozovymi-iagodami-rubus",
+      "url": "https://3ddd.ru/3dmodels/show/malina-s-rozovymi-iagodami-rubus",
+      "name": "Малина с розовыми ягодами (Rubus)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490527.6b331409b193c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bushes",
+      "subcatName": "Кусты",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "malina-bez-iagod-rubus-1": {
+      "slug": "malina-bez-iagod-rubus-1",
+      "url": "https://3ddd.ru/3dmodels/show/malina-bez-iagod-rubus-1",
+      "name": "Малина без ягод (Rubus)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490516.6b33139134ea3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bushes",
+      "subcatName": "Кусты",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "standing-metal-of-plants-and-hanging-plants-924": {
+      "slug": "standing-metal-of-plants-and-hanging-plants-924",
+      "url": "https://3ddd.ru/3dmodels/show/standing-metal-of-plants-and-hanging-plants-924",
+      "name": "Standing Metal of Plants and Hanging Plants 924",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495217.6b34df1aab368.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2026-12-31T10:06:51.959Z"
     }
   },
   "sampledToday": 5
