@@ -2,9 +2,9 @@
   "id": "decor",
   "name": "Декор",
   "icon": "🖼️",
-  "updatedAt": "2026-12-31T10:06:00.724Z",
-  "totalModels": 935,
-  "totalWithFavorites": 23,
+  "updatedAt": "2027-01-01T10:36:42.685Z",
+  "totalModels": 989,
+  "totalWithFavorites": 24,
   "topByFavorites": [
     "novogodniaia_elka_s_kaminom_5",
     "bronzovoe-arkhitekturnoe-steklo",
@@ -16,6 +16,7 @@
     "decorative-set166",
     "roman-curtain-01-rimskaia-shtora",
     "curtain-190-shtory-s-podkhvatom-i-kistiu",
+    "vintage-decorative-set-25-1",
     "modern-picture-set-06",
     "set-of-cotton-curtains-w-tulle-and-roller-blind",
     "roman-curtains-set-017-rimskaia-shtora-1",
@@ -35,31 +36,31 @@
       "id": "other-decorative-objects",
       "name": "Другие предметы интерьера",
       "totalFavorites": 1373,
-      "modelCount": 206,
+      "modelCount": 218,
       "topFavorites": 574,
       "topSlug": "novogodniaia_elka_s_kaminom_5"
     },
     "decorative-sets": {
       "id": "decorative-sets",
       "name": "Декоративный набор",
-      "totalFavorites": 1525,
-      "modelCount": 116,
+      "totalFavorites": 1672,
+      "modelCount": 122,
       "topFavorites": 467,
       "topSlug": "dekorativnyi-nabor-dlia-zhurnalnogo-stolika-04"
     },
     "carpets": {
       "id": "carpets",
       "name": "Ковры",
-      "totalFavorites": 298,
-      "modelCount": 185,
+      "totalFavorites": 299,
+      "modelCount": 189,
       "topFavorites": 231,
       "topSlug": "nela-rectangular-rug"
     },
     "curtains": {
       "id": "curtains",
       "name": "Шторы",
-      "totalFavorites": 732,
-      "modelCount": 122,
+      "totalFavorites": 733,
+      "modelCount": 125,
       "topFavorites": 155,
       "topSlug": "roman-curtain-01-rimskaia-shtora"
     },
@@ -67,7 +68,7 @@
       "id": "frames",
       "name": "Багеты",
       "totalFavorites": 507,
-      "modelCount": 93,
+      "modelCount": 98,
       "topFavorites": 364,
       "topSlug": "kartiny-new-chinese-na-dekorativnykh-derzhateliakh-s-podsvetkoi-01"
     },
@@ -83,7 +84,7 @@
       "id": "clothing-and-footwear",
       "name": "Одежда и обувь",
       "totalFavorites": 0,
-      "modelCount": 15,
+      "modelCount": 17,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -91,7 +92,7 @@
       "id": "mirrors",
       "name": "Зеркала",
       "totalFavorites": 0,
-      "modelCount": 56,
+      "modelCount": 60,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -99,7 +100,7 @@
       "id": "pillows",
       "name": "Подушки",
       "totalFavorites": 0,
-      "modelCount": 27,
+      "modelCount": 32,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -107,7 +108,7 @@
       "id": "sculptures",
       "name": "Скульптуры",
       "totalFavorites": 0,
-      "modelCount": 67,
+      "modelCount": 72,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -115,7 +116,7 @@
       "id": "vases",
       "name": "Вазы",
       "totalFavorites": 0,
-      "modelCount": 17,
+      "modelCount": 19,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -123,7 +124,7 @@
       "id": "3d-panels",
       "name": "3D панель",
       "totalFavorites": 0,
-      "modelCount": 3,
+      "modelCount": 4,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -131,7 +132,7 @@
       "id": "decorative-plaster",
       "name": "Лепнина",
       "totalFavorites": 0,
-      "modelCount": 16,
+      "modelCount": 19,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -139,7 +140,7 @@
       "id": "watches",
       "name": "Часы",
       "totalFavorites": 0,
-      "modelCount": 1,
+      "modelCount": 3,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -316,8 +317,8 @@
       "subcat": "decorative-sets",
       "subcatName": "Декоративный набор",
       "firstSeenAt": "2026-12-14T11:06:32.581Z",
-      "favorites": 65,
-      "scannedAt": "2026-12-25T09:49:13.169Z",
+      "favorites": 67,
+      "scannedAt": "2027-01-01T10:36:37.119Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:06:50.506Z",
@@ -338,6 +339,10 @@
         {
           "date": "2026-12-25T09:49:13.169Z",
           "value": 65
+        },
+        {
+          "date": "2027-01-01T10:36:37.119Z",
+          "value": 67
         }
       ]
     },
@@ -440,8 +445,8 @@
       "subcat": "curtains",
       "subcatName": "Шторы",
       "firstSeenAt": "2026-12-14T11:06:32.581Z",
-      "favorites": 70,
-      "scannedAt": "2026-12-26T09:21:18.099Z",
+      "favorites": 71,
+      "scannedAt": "2027-01-01T10:36:42.685Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:11:44.922Z",
@@ -454,6 +459,10 @@
         {
           "date": "2026-12-26T09:21:18.099Z",
           "value": 70
+        },
+        {
+          "date": "2027-01-01T10:36:42.685Z",
+          "value": 71
         }
       ]
     },
@@ -747,7 +756,15 @@
       "isFree": false,
       "subcat": "decorative-sets",
       "subcatName": "Декоративный набор",
-      "firstSeenAt": "2026-12-14T11:06:32.581Z"
+      "firstSeenAt": "2026-12-14T11:06:32.581Z",
+      "favorites": 145,
+      "scannedAt": "2027-01-01T10:36:39.914Z",
+      "favoritesHistory": [
+        {
+          "date": "2027-01-01T10:36:39.914Z",
+          "value": 145
+        }
+      ]
     },
     "neutral-books-collection": {
       "slug": "neutral-books-collection",
@@ -988,8 +1005,8 @@
       "subcat": "carpets",
       "subcatName": "Ковры",
       "firstSeenAt": "2026-12-14T11:06:32.581Z",
-      "favorites": 67,
-      "scannedAt": "2026-12-31T10:05:49.305Z",
+      "favorites": 68,
+      "scannedAt": "2027-01-01T10:36:34.334Z",
       "favoritesHistory": [
         {
           "date": "2026-12-25T09:49:01.537Z",
@@ -1018,6 +1035,10 @@
         {
           "date": "2026-12-31T10:05:49.305Z",
           "value": 67
+        },
+        {
+          "date": "2027-01-01T10:36:34.334Z",
+          "value": 68
         }
       ]
     },
@@ -1165,10 +1186,14 @@
       "subcatName": "Другие предметы интерьера",
       "firstSeenAt": "2026-12-14T11:06:32.581Z",
       "favorites": 574,
-      "scannedAt": "2026-12-31T10:05:52.184Z",
+      "scannedAt": "2027-01-01T10:36:31.570Z",
       "favoritesHistory": [
         {
           "date": "2026-12-31T10:05:52.184Z",
+          "value": 574
+        },
+        {
+          "date": "2027-01-01T10:36:31.570Z",
           "value": 574
         }
       ]
@@ -11776,6 +11801,654 @@
       "subcat": "mirrors",
       "subcatName": "Зеркала",
       "firstSeenAt": "2026-12-31T10:05:46.427Z"
+    },
+    "curtains-166-shtory-len-s-temnym-kantom": {
+      "slug": "curtains-166-shtory-len-s-temnym-kantom",
+      "url": "https://3ddd.ru/3dmodels/show/curtains-166-shtory-len-s-temnym-kantom",
+      "name": "Curtains 166/ Шторы лен с темным кантом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9090/9090901.6a8c87ea999b8.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "curtains",
+      "subcatName": "Шторы",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "white-hydrangea-with-elephant-set-57": {
+      "slug": "white-hydrangea-with-elephant-set-57",
+      "url": "https://3ddd.ru/3dmodels/show/white-hydrangea-with-elephant-set-57",
+      "name": "White Hydrangea with Elephant Set 57",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495814.6b3508866649c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "decorative-sets",
+      "subcatName": "Декоративный набор",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "decorative-set-12-11": {
+      "slug": "decorative-set-12-11",
+      "url": "https://3ddd.ru/3dmodels/show/decorative-set-12-11",
+      "name": "decorative-set-12",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495981.6b35162b10f5b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "decorative-sets",
+      "subcatName": "Декоративный набор",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "3d-wall-panel-05": {
+      "slug": "3d-wall-panel-05",
+      "url": "https://3ddd.ru/3dmodels/show/3d-wall-panel-05",
+      "name": "3d Wall Panel 05",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499671.6b36a58f8cf23.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "3d-panels",
+      "subcatName": "3D панель",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "nastennye-tarelki-morskie-obitateli": {
+      "slug": "nastennye-tarelki-morskie-obitateli",
+      "url": "https://3ddd.ru/3dmodels/show/nastennye-tarelki-morskie-obitateli",
+      "name": "Настенные тарелки «Морские обитатели»",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494746.6b34b53eb02af.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "other-decorative-objects",
+      "subcatName": "Другие предметы интерьера",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "dekorativnye-kisti-podkhvaty": {
+      "slug": "dekorativnye-kisti-podkhvaty",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnye-kisti-podkhvaty",
+      "name": "Декоративные кисти-подхваты",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496848.6b35616cb4e97.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "other-decorative-objects",
+      "subcatName": "Другие предметы интерьера",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "nastennye-tarelki-pliazh": {
+      "slug": "nastennye-tarelki-pliazh",
+      "url": "https://3ddd.ru/3dmodels/show/nastennye-tarelki-pliazh",
+      "name": "Настенные тарелки «Пляж»",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495392.6b34ea6d4352d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "other-decorative-objects",
+      "subcatName": "Другие предметы интерьера",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "shakhmaty-lobjet-malakhit-i-chiornyi-mramor": {
+      "slug": "shakhmaty-lobjet-malakhit-i-chiornyi-mramor",
+      "url": "https://3ddd.ru/3dmodels/show/shakhmaty-lobjet-malakhit-i-chiornyi-mramor",
+      "name": "Шахматы L'Objet, малахит и чёрный мрамор",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9487/9487052.6b31ffce7f2fa.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "other-decorative-objects",
+      "subcatName": "Другие предметы интерьера",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "nastennye-tarelki-s-geometriei": {
+      "slug": "nastennye-tarelki-s-geometriei",
+      "url": "https://3ddd.ru/3dmodels/show/nastennye-tarelki-s-geometriei",
+      "name": "Настенные тарелки с геометрией",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495334.6b34e79c996ae.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "other-decorative-objects",
+      "subcatName": "Другие предметы интерьера",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "tropicheskie-nastennye-tarelki": {
+      "slug": "tropicheskie-nastennye-tarelki",
+      "url": "https://3ddd.ru/3dmodels/show/tropicheskie-nastennye-tarelki",
+      "name": "Тропические настенные тарелки",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495382.6b34ea641418b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "other-decorative-objects",
+      "subcatName": "Другие предметы интерьера",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "luxury-shoes-boutique-rack-set": {
+      "slug": "luxury-shoes-boutique-rack-set",
+      "url": "https://3ddd.ru/3dmodels/show/luxury-shoes-boutique-rack-set",
+      "name": "Luxury Shoes Boutique Rack Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482815.6b31157dd9bb7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "clothing-and-footwear",
+      "subcatName": "Одежда и обувь",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "cats-sculpture-069-1": {
+      "slug": "cats-sculpture-069-1",
+      "url": "https://3ddd.ru/3dmodels/show/cats-sculpture-069-1",
+      "name": "Cats sculpture 069",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493117.6b33f30c62416.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sculptures",
+      "subcatName": "Скульптуры",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "skulptury-dekor-ryby-2": {
+      "slug": "skulptury-dekor-ryby-2",
+      "url": "https://3ddd.ru/3dmodels/show/skulptury-dekor-ryby-2",
+      "name": "Скульптуры декор \"Рыбы 2\"",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491565.6b3387743b88d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sculptures",
+      "subcatName": "Скульптуры",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "nastennye-volnistye-tarelki": {
+      "slug": "nastennye-volnistye-tarelki",
+      "url": "https://3ddd.ru/3dmodels/show/nastennye-volnistye-tarelki",
+      "name": "Настенные волнистые тарелки",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9498/9498306.6b35fab11941e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "other-decorative-objects",
+      "subcatName": "Другие предметы интерьера",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "nastennye-tarelki-kokteili": {
+      "slug": "nastennye-tarelki-kokteili",
+      "url": "https://3ddd.ru/3dmodels/show/nastennye-tarelki-kokteili",
+      "name": "Настенные тарелки «Коктейли»",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9498/9498292.6b35fa57e5bbe.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "other-decorative-objects",
+      "subcatName": "Другие предметы интерьера",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "glinianye-panno-leopard-i-solntse": {
+      "slug": "glinianye-panno-leopard-i-solntse",
+      "url": "https://3ddd.ru/3dmodels/show/glinianye-panno-leopard-i-solntse",
+      "name": "Глиняные панно «Леопард и солнце»",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9498/9498277.6b35fa4d4ae3d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "other-decorative-objects",
+      "subcatName": "Другие предметы интерьера",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "podvesnaia-dekorativnaia-kompozitsiia-lc0643-vargov-r-design-9": {
+      "slug": "podvesnaia-dekorativnaia-kompozitsiia-lc0643-vargov-r-design-9",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnaia-dekorativnaia-kompozitsiia-lc0643-vargov-r-design-9",
+      "name": "Подвесная декоративная композиция LC0643 — Vargov®Design",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9459/9459866.6b2951d386884.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "other-decorative-objects",
+      "subcatName": "Другие предметы интерьера",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "podushki-050": {
+      "slug": "podushki-050",
+      "url": "https://3ddd.ru/3dmodels/show/podushki-050",
+      "name": "Подушки 050",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500539.6b3767b6e778d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pillows",
+      "subcatName": "Подушки",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "podushki-009": {
+      "slug": "podushki-009",
+      "url": "https://3ddd.ru/3dmodels/show/podushki-009",
+      "name": "Подушки 009",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500533.6b376694ec454.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pillows",
+      "subcatName": "Подушки",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "podushki-008": {
+      "slug": "podushki-008",
+      "url": "https://3ddd.ru/3dmodels/show/podushki-008",
+      "name": "Подушки 008",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500527.6b376556e94b8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pillows",
+      "subcatName": "Подушки",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "nastennye-chasy-punta-oj-nomon": {
+      "slug": "nastennye-chasy-punta-oj-nomon",
+      "url": "https://3ddd.ru/3dmodels/show/nastennye-chasy-punta-oj-nomon",
+      "name": "Настенные часы Punta OJ NOMON",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500500.6b37637364768.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "watches",
+      "subcatName": "Часы",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "podushki-006": {
+      "slug": "podushki-006",
+      "url": "https://3ddd.ru/3dmodels/show/podushki-006",
+      "name": "Подушки 006",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500501.6b3763a893514.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pillows",
+      "subcatName": "Подушки",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "dekorativnyi-nabor-tioplyi-lion": {
+      "slug": "dekorativnyi-nabor-tioplyi-lion",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnyi-nabor-tioplyi-lion",
+      "name": "Декоративный набор «Тёплый лён»",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496215.6b352995ae4cb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "decorative-sets",
+      "subcatName": "Декоративный набор",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "sculptures-01-1": {
+      "slug": "sculptures-01-1",
+      "url": "https://3ddd.ru/3dmodels/show/sculptures-01-1",
+      "name": "sculptures 01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496074.6b351dfba6ec3.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sculptures",
+      "subcatName": "Скульптуры",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "4k-carpet-47": {
+      "slug": "4k-carpet-47",
+      "url": "https://3ddd.ru/3dmodels/show/4k-carpet-47",
+      "name": "4k Carpet 47",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495939.6b3511264c628.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "carpets",
+      "subcatName": "Ковры",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "4k-carpet-46": {
+      "slug": "4k-carpet-46",
+      "url": "https://3ddd.ru/3dmodels/show/4k-carpet-46",
+      "name": "4k Carpet 46",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495861.6b350c5159dc9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "carpets",
+      "subcatName": "Ковры",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "decor-wall-art-45": {
+      "slug": "decor-wall-art-45",
+      "url": "https://3ddd.ru/3dmodels/show/decor-wall-art-45",
+      "name": "Decor Wall art 45",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489540.6b32abd02375a.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "frames",
+      "subcatName": "Багеты",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "decor-wall-art-47": {
+      "slug": "decor-wall-art-47",
+      "url": "https://3ddd.ru/3dmodels/show/decor-wall-art-47",
+      "name": "Decor Wall art 47",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9489/9489454.6b32aa0945fd5.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "frames",
+      "subcatName": "Багеты",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "decor-wall-art-12-1": {
+      "slug": "decor-wall-art-12-1",
+      "url": "https://3ddd.ru/3dmodels/show/decor-wall-art-12-1",
+      "name": "Decor Wall art 12",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9474/9474517.6b2db08b3954e.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "frames",
+      "subcatName": "Багеты",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "carpet-341": {
+      "slug": "carpet-341",
+      "url": "https://3ddd.ru/3dmodels/show/carpet-341",
+      "name": "Carpet 341",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9466/9466866.6b2b0445d94da.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "carpets",
+      "subcatName": "Ковры",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "komplekt-shtor-s-cherno-golubym-kantom": {
+      "slug": "komplekt-shtor-s-cherno-golubym-kantom",
+      "url": "https://3ddd.ru/3dmodels/show/komplekt-shtor-s-cherno-golubym-kantom",
+      "name": "Комплект штор с черно-голубым кантом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495430.6b34ebb98530d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "curtains",
+      "subcatName": "Шторы",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "pink-gladiolus-flower-decorative-set-103": {
+      "slug": "pink-gladiolus-flower-decorative-set-103",
+      "url": "https://3ddd.ru/3dmodels/show/pink-gladiolus-flower-decorative-set-103",
+      "name": "Pink Gladiolus Flower Decorative Set 103",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495833.6b350a0980777.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "decorative-sets",
+      "subcatName": "Декоративный набор",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "curtains-02-1": {
+      "slug": "curtains-02-1",
+      "url": "https://3ddd.ru/3dmodels/show/curtains-02-1",
+      "name": "Curtains 02",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495372.6b34e8bb56fea.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "curtains",
+      "subcatName": "Шторы",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "nastennye-tarelki-s-ruchnoi-rospisiu": {
+      "slug": "nastennye-tarelki-s-ruchnoi-rospisiu",
+      "url": "https://3ddd.ru/3dmodels/show/nastennye-tarelki-s-ruchnoi-rospisiu",
+      "name": "Настенные тарелки с ручной росписью",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494739.6b34b53677f3b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "other-decorative-objects",
+      "subcatName": "Другие предметы интерьера",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "keramicheskie-vazy-154": {
+      "slug": "keramicheskie-vazy-154",
+      "url": "https://3ddd.ru/3dmodels/show/keramicheskie-vazy-154",
+      "name": "Керамические вазы 154",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494110.6b344e0417930.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "vases",
+      "subcatName": "Вазы",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "karmannye-chasy-i-instrumenty-chasovshchika-kalibr-041-1": {
+      "slug": "karmannye-chasy-i-instrumenty-chasovshchika-kalibr-041-1",
+      "url": "https://3ddd.ru/3dmodels/show/karmannye-chasy-i-instrumenty-chasovshchika-kalibr-041-1",
+      "name": "Карманные часы и инструменты часовщика «Калибр № 041»",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493450.6b34115c6b32d.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "watches",
+      "subcatName": "Часы",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "divan-ru-kaibo-set-zerkal": {
+      "slug": "divan-ru-kaibo-set-zerkal",
+      "url": "https://3ddd.ru/3dmodels/show/divan-ru-kaibo-set-zerkal",
+      "name": "Диван.ру Кайбо сет зеркал",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493363.6b340cbf70818.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "mirrors",
+      "subcatName": "Зеркала",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "nakladka-reznaia-tsentralnaia": {
+      "slug": "nakladka-reznaia-tsentralnaia",
+      "url": "https://3ddd.ru/3dmodels/show/nakladka-reznaia-tsentralnaia",
+      "name": "Накладка резная центральная",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495361.6b34e8b81e9ec.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "decorative-plaster",
+      "subcatName": "Лепнина",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "wave-wall-54": {
+      "slug": "wave-wall-54",
+      "url": "https://3ddd.ru/3dmodels/show/wave-wall-54",
+      "name": "wave wall 54",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496020.6b351aa92c31e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "decorative-plaster",
+      "subcatName": "Лепнина",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "pillow-7": {
+      "slug": "pillow-7",
+      "url": "https://3ddd.ru/3dmodels/show/pillow-7",
+      "name": "Pillow",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495956.6b3513ad431ef.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pillows",
+      "subcatName": "Подушки",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "antique-victorian-dress-distressed-silver-mirror": {
+      "slug": "antique-victorian-dress-distressed-silver-mirror",
+      "url": "https://3ddd.ru/3dmodels/show/antique-victorian-dress-distressed-silver-mirror",
+      "name": "Antique victorian dress distressed silver mirror",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495887.6b350d5c36580.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "frames",
+      "subcatName": "Багеты",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "zerkalo-espelho-para-banheiro": {
+      "slug": "zerkalo-espelho-para-banheiro",
+      "url": "https://3ddd.ru/3dmodels/show/zerkalo-espelho-para-banheiro",
+      "name": "Зеркало Espelho Para Banheiro",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499514.6b368b64aea87.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "mirrors",
+      "subcatName": "Зеркала",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "panel-set-33": {
+      "slug": "panel-set-33",
+      "url": "https://3ddd.ru/3dmodels/show/panel-set-33",
+      "name": "Panel set 33",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494956.6b34c4ece89c0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "decorative-plaster",
+      "subcatName": "Лепнина",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "dekorativnoe-novogodnee-panno-v-dereviannoi-rame-zima-na-otdykhe": {
+      "slug": "dekorativnoe-novogodnee-panno-v-dereviannoi-rame-zima-na-otdykhe",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnoe-novogodnee-panno-v-dereviannoi-rame-zima-na-otdykhe",
+      "name": "Декоративное новогоднее панно в деревянной раме — Зима на отдыхе",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494940.6b34c2fc57147.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "frames",
+      "subcatName": "Багеты",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "womens-heel-shoes-collection": {
+      "slug": "womens-heel-shoes-collection",
+      "url": "https://3ddd.ru/3dmodels/show/womens-heel-shoes-collection",
+      "name": "Women's Heel Shoes Collection",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9485/9485999.6b317419aca21.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "clothing-and-footwear",
+      "subcatName": "Одежда и обувь",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "lily-flower-decorative-set-56": {
+      "slug": "lily-flower-decorative-set-56",
+      "url": "https://3ddd.ru/3dmodels/show/lily-flower-decorative-set-56",
+      "name": "Lily Flower Decorative Set 56",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482465.6b30fbb42e12d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "decorative-sets",
+      "subcatName": "Декоративный набор",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "mushlia-sculptural-sea-vase-set": {
+      "slug": "mushlia-sculptural-sea-vase-set",
+      "url": "https://3ddd.ru/3dmodels/show/mushlia-sculptural-sea-vase-set",
+      "name": "Mushlia Sculptural Sea Vase Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492304.6b33c1ab41973.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "vases",
+      "subcatName": "Вазы",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "rooster-french-symbol-chesade": {
+      "slug": "rooster-french-symbol-chesade",
+      "url": "https://3ddd.ru/3dmodels/show/rooster-french-symbol-chesade",
+      "name": "Rooster French Symbol Chesade",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492718.6b33da2edad4c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sculptures",
+      "subcatName": "Скульптуры",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "modern-lines-carpet-vol6": {
+      "slug": "modern-lines-carpet-vol6",
+      "url": "https://3ddd.ru/3dmodels/show/modern-lines-carpet-vol6",
+      "name": "Modern Lines Carpet _Vol6",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492012.6b33b3065f1bd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "carpets",
+      "subcatName": "Ковры",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "lillian-round-wall-mirror": {
+      "slug": "lillian-round-wall-mirror",
+      "url": "https://3ddd.ru/3dmodels/show/lillian-round-wall-mirror",
+      "name": "Lillian Round Wall Mirror",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491677.6b339533cf23a.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "mirrors",
+      "subcatName": "Зеркала",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "gentlemans-study-decor-set": {
+      "slug": "gentlemans-study-decor-set",
+      "url": "https://3ddd.ru/3dmodels/show/gentlemans-study-decor-set",
+      "name": "Gentleman’s Study Decor Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491181.6b3370417a727.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "decorative-sets",
+      "subcatName": "Декоративный набор",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "nastennyi-dekor-iz-bakhromy-1": {
+      "slug": "nastennyi-dekor-iz-bakhromy-1",
+      "url": "https://3ddd.ru/3dmodels/show/nastennyi-dekor-iz-bakhromy-1",
+      "name": "Настенный декор из бахромы",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479149.6b2fc8af4364e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "other-decorative-objects",
+      "subcatName": "Другие предметы интерьера",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "katib-mamedov-symphony-abstract-sculpture": {
+      "slug": "katib-mamedov-symphony-abstract-sculpture",
+      "url": "https://3ddd.ru/3dmodels/show/katib-mamedov-symphony-abstract-sculpture",
+      "name": "Katib Mamedov Symphony abstract sculpture",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9475/9475653.6b2e3b8dc9780.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sculptures",
+      "subcatName": "Скульптуры",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
+    },
+    "walnut-mirror-by-esty": {
+      "slug": "walnut-mirror-by-esty",
+      "url": "https://3ddd.ru/3dmodels/show/walnut-mirror-by-esty",
+      "name": "Walnut Mirror by Esty",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499412.6b3677be5b1f6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "mirrors",
+      "subcatName": "Зеркала",
+      "firstSeenAt": "2027-01-01T10:36:28.758Z"
     }
   },
   "sampledToday": 5

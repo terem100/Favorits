@@ -2,9 +2,9 @@
   "id": "bathroom",
   "name": "Санузел",
   "icon": "🚿",
-  "updatedAt": "2026-12-31T10:06:22.512Z",
-  "totalModels": 509,
-  "totalWithFavorites": 23,
+  "updatedAt": "2027-01-01T10:37:03.922Z",
+  "totalModels": 539,
+  "totalWithFavorites": 24,
   "topByFavorites": [
     "mebel_dlia_vannoi_komnaty_34_v_stile_neoklassika",
     "vstraivaemye-aksessuary-dlia-sanuzla-ess-hansgrohe-antonio-lupi-sesamo",
@@ -24,6 +24,7 @@
     "gessi-pelle-laccetto-bathroom-faucet-collection",
     "decorative-bathroom-set-33-1",
     "whitecross-y-s-2-vidami-ruchnogo-dusha-i-redaktiruemymi-shlangami",
+    "dushevaia-sistema-raglo-r20-27-vstraivaemaia-skrytogo-montazha",
     "bathroom-accessories-set-021",
     "gessi-venti20-aksessuary-dlia-sanuzla",
     "gigienicheskii-dush-hansgrohe-bidette",
@@ -34,8 +35,8 @@
     "faucets": {
       "id": "faucets",
       "name": "Смеситель",
-      "totalFavorites": 399,
-      "modelCount": 93,
+      "totalFavorites": 428,
+      "modelCount": 101,
       "topFavorites": 119,
       "topSlug": "637-boheme-eterna-mixer-collection"
     },
@@ -43,15 +44,15 @@
       "id": "bathroom-accessories",
       "name": "Декор для санузла",
       "totalFavorites": 1678,
-      "modelCount": 139,
+      "modelCount": 143,
       "topFavorites": 351,
       "topSlug": "vstraivaemye-aksessuary-dlia-sanuzla-ess-hansgrohe-antonio-lupi-sesamo"
     },
     "bathroom-furniture": {
       "id": "bathroom-furniture",
       "name": "Мебель",
-      "totalFavorites": 940,
-      "modelCount": 120,
+      "totalFavorites": 944,
+      "modelCount": 132,
       "topFavorites": 431,
       "topSlug": "mebel_dlia_vannoi_komnaty_34_v_stile_neoklassika"
     },
@@ -59,7 +60,7 @@
       "id": "towel-rails",
       "name": "Полотенцесушитель",
       "totalFavorites": 0,
-      "modelCount": 21,
+      "modelCount": 23,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -67,7 +68,7 @@
       "id": "toilet-and-bidet",
       "name": "Унитаз и Биде",
       "totalFavorites": 0,
-      "modelCount": 29,
+      "modelCount": 30,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -83,7 +84,7 @@
       "id": "bathtubs",
       "name": "Ванна",
       "totalFavorites": 0,
-      "modelCount": 19,
+      "modelCount": 21,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -91,7 +92,7 @@
       "id": "wash-basins",
       "name": "Умывальники",
       "totalFavorites": 0,
-      "modelCount": 65,
+      "modelCount": 66,
       "topFavorites": 0,
       "topSlug": null
     }
@@ -149,7 +150,7 @@
       "subcatName": "Декор для санузла",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
       "favorites": 351,
-      "scannedAt": "2026-12-31T10:06:11.129Z",
+      "scannedAt": "2027-01-01T10:36:55.544Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:05.102Z",
@@ -190,6 +191,10 @@
         {
           "date": "2026-12-31T10:06:11.129Z",
           "value": 351
+        },
+        {
+          "date": "2027-01-01T10:36:55.544Z",
+          "value": 351
         }
       ]
     },
@@ -205,7 +210,7 @@
       "subcatName": "Смеситель",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
       "favorites": 16,
-      "scannedAt": "2026-12-26T09:21:38.917Z",
+      "scannedAt": "2027-01-01T10:37:03.921Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:08.090Z",
@@ -233,6 +238,10 @@
         },
         {
           "date": "2026-12-26T09:21:38.917Z",
+          "value": 16
+        },
+        {
+          "date": "2027-01-01T10:37:03.921Z",
           "value": 16
         }
       ]
@@ -356,8 +365,8 @@
       "subcat": "bathroom-furniture",
       "subcatName": "Мебель",
       "firstSeenAt": "2026-12-14T11:06:59.023Z",
-      "favorites": 195,
-      "scannedAt": "2026-12-25T09:49:35.645Z",
+      "favorites": 199,
+      "scannedAt": "2027-01-01T10:36:58.363Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:33:45.923Z",
@@ -374,6 +383,10 @@
         {
           "date": "2026-12-25T09:49:35.645Z",
           "value": 195
+        },
+        {
+          "date": "2027-01-01T10:36:58.363Z",
+          "value": 199
         }
       ]
     },
@@ -747,7 +760,15 @@
       "isFree": false,
       "subcat": "faucets",
       "subcatName": "Смеситель",
-      "firstSeenAt": "2026-12-14T11:06:59.023Z"
+      "firstSeenAt": "2026-12-14T11:06:59.023Z",
+      "favorites": 29,
+      "scannedAt": "2027-01-01T10:37:01.133Z",
+      "favoritesHistory": [
+        {
+          "date": "2027-01-01T10:37:01.133Z",
+          "value": 29
+        }
+      ]
     },
     "gessi-inciso-s-redaktiruemymi-shlngami-4": {
       "slug": "gessi-inciso-s-redaktiruemymi-shlngami-4",
@@ -3401,7 +3422,7 @@
       "subcatName": "Декор для санузла",
       "firstSeenAt": "2026-12-20T08:58:24.379Z",
       "favorites": 43,
-      "scannedAt": "2026-12-31T10:06:13.967Z",
+      "scannedAt": "2027-01-01T10:36:52.758Z",
       "favoritesHistory": [
         {
           "date": "2026-12-30T10:14:22.791Z",
@@ -3409,6 +3430,10 @@
         },
         {
           "date": "2026-12-31T10:06:13.967Z",
+          "value": 43
+        },
+        {
+          "date": "2027-01-01T10:36:52.758Z",
           "value": 43
         }
       ]
@@ -6616,6 +6641,366 @@
       "subcat": "bathroom-furniture",
       "subcatName": "Мебель",
       "firstSeenAt": "2026-12-31T10:06:08.308Z"
+    },
+    "aksessuary-dlia-obshchestvennykh-sanuzlov": {
+      "slug": "aksessuary-dlia-obshchestvennykh-sanuzlov",
+      "url": "https://3ddd.ru/3dmodels/show/aksessuary-dlia-obshchestvennykh-sanuzlov",
+      "name": "Аксессуары для общественных санузлов",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9157/9157569.6aaa831dedc7b.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "polotentsesushiteli-elektricheskie-s-termoreguliatorom-set-2-by-raglo": {
+      "slug": "polotentsesushiteli-elektricheskie-s-termoreguliatorom-set-2-by-raglo",
+      "url": "https://3ddd.ru/3dmodels/show/polotentsesushiteli-elektricheskie-s-termoreguliatorom-set-2-by-raglo",
+      "name": "Полотенцесушители электрические с терморегулятором Set 2 by Raglo",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9225/9225804.6ac7b45508fb8.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "towel-rails",
+      "subcatName": "Полотенцесушитель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "polotentsesushitel-s-verkhnei-polkoi-pettine": {
+      "slug": "polotentsesushitel-s-verkhnei-polkoi-pettine",
+      "url": "https://3ddd.ru/3dmodels/show/polotentsesushitel-s-verkhnei-polkoi-pettine",
+      "name": "Полотенцесушитель с верхней полкой Pettine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497844.6b359fa02e298.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "towel-rails",
+      "subcatName": "Полотенцесушитель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "nakladnaia-asimmetrichnaia-rakovina-nacre": {
+      "slug": "nakladnaia-asimmetrichnaia-rakovina-nacre",
+      "url": "https://3ddd.ru/3dmodels/show/nakladnaia-asimmetrichnaia-rakovina-nacre",
+      "name": "Накладная асимметричная раковина Nacre",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497744.6b359d8d242cf.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "wash-basins",
+      "subcatName": "Умывальники",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "radomonte-dun-mixer-and-shower-set": {
+      "slug": "radomonte-dun-mixer-and-shower-set",
+      "url": "https://3ddd.ru/3dmodels/show/radomonte-dun-mixer-and-shower-set",
+      "name": "Radomonte Dun Mixer and Shower Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493257.6b3402c38247c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "bathroom-furniture-no17": {
+      "slug": "bathroom-furniture-no17",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-no17",
+      "name": "Bathroom furniture no17",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492517.6b33cc2ea28ca.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "podvesnaia-tumba-s-rakovinoi-onda": {
+      "slug": "podvesnaia-tumba-s-rakovinoi-onda",
+      "url": "https://3ddd.ru/3dmodels/show/podvesnaia-tumba-s-rakovinoi-onda",
+      "name": "Подвесная тумба с раковиной Onda",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497309.6b35777de33d7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "vanna-akrilovaia-vento-italy-metida-170x70-sm-s-nozhkami": {
+      "slug": "vanna-akrilovaia-vento-italy-metida-170x70-sm-s-nozhkami",
+      "url": "https://3ddd.ru/3dmodels/show/vanna-akrilovaia-vento-italy-metida-170x70-sm-s-nozhkami",
+      "name": "Ванна акриловая Vento Italy Metida 170x70 см с ножками",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493635.6b3422077d2a2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathtubs",
+      "subcatName": "Ванна",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "nobili-sole-bathroom-faucet-set": {
+      "slug": "nobili-sole-bathroom-faucet-set",
+      "url": "https://3ddd.ru/3dmodels/show/nobili-sole-bathroom-faucet-set",
+      "name": "Nobili Sole Bathroom Faucet Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495098.6b34d4826bcf0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "bathroom-furniture-25-7": {
+      "slug": "bathroom-furniture-25-7",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-25-7",
+      "name": "Bathroom furniture-25",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495025.6b34cc1d87afc.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "modern-whirlpool-bathtub004": {
+      "slug": "modern-whirlpool-bathtub004",
+      "url": "https://3ddd.ru/3dmodels/show/modern-whirlpool-bathtub004",
+      "name": "Modern Whirlpool Bathtub004",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494837.6b34bdd903a14.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathtubs",
+      "subcatName": "Ванна",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "bathroom-furniture-no85": {
+      "slug": "bathroom-furniture-no85",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-no85",
+      "name": "Bathroom Furniture No85",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497014.6b356ae6169f2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "toto-neorest-nx": {
+      "slug": "toto-neorest-nx",
+      "url": "https://3ddd.ru/3dmodels/show/toto-neorest-nx",
+      "name": "TOTO Neorest NX",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496902.6b35667468526.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "toilet-and-bidet",
+      "subcatName": "Унитаз и Биде",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "olive-bathroom-accessories-set": {
+      "slug": "olive-bathroom-accessories-set",
+      "url": "https://3ddd.ru/3dmodels/show/olive-bathroom-accessories-set",
+      "name": "Olive Bathroom Accessories Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494419.6b34739eb240a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "rubinetterie-treemme-bliss-faucet-set": {
+      "slug": "rubinetterie-treemme-bliss-faucet-set",
+      "url": "https://3ddd.ru/3dmodels/show/rubinetterie-treemme-bliss-faucet-set",
+      "name": "Rubinetterie Treemme Bliss Faucet Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493670.6b342575614dd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "bathroom-furniture-no15": {
+      "slug": "bathroom-furniture-no15",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-no15",
+      "name": "Bathroom furniture no15",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488442.6b326e7fa8e52.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "bathroom-furniture-no14": {
+      "slug": "bathroom-furniture-no14",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-no14",
+      "name": "Bathroom furniture no14",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9488/9488079.6b325d843e771.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "mebel-dlia-postirochnoi-s-gladilnoi-doskoi-1": {
+      "slug": "mebel-dlia-postirochnoi-s-gladilnoi-doskoi-1",
+      "url": "https://3ddd.ru/3dmodels/show/mebel-dlia-postirochnoi-s-gladilnoi-doskoi-1",
+      "name": "Мебель для постирочной с гладильной доской",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496291.6b3534b72e81d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "soho-home-harrison-36": {
+      "slug": "soho-home-harrison-36",
+      "url": "https://3ddd.ru/3dmodels/show/soho-home-harrison-36",
+      "name": "Soho Home Harrison 36″",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495091.6b34d422c2d0b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "bathroom-furniture-no16": {
+      "slug": "bathroom-furniture-no16",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-no16",
+      "name": "Bathroom furniture no16",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492392.6b33c4e580f3b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "zucchetti-gill-mixer-and-shower-set": {
+      "slug": "zucchetti-gill-mixer-and-shower-set",
+      "url": "https://3ddd.ru/3dmodels/show/zucchetti-gill-mixer-and-shower-set",
+      "name": "Zucchetti Gill Mixer and Shower Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492835.6b33e07cade85.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "radomonte-aico-mixer-and-shower-set": {
+      "slug": "radomonte-aico-mixer-and-shower-set",
+      "url": "https://3ddd.ru/3dmodels/show/radomonte-aico-mixer-and-shower-set",
+      "name": "Radomonte Aico Mixer and Shower Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493367.6b340d57a406d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "bathroom-furniture-63-1": {
+      "slug": "bathroom-furniture-63-1",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-63-1",
+      "name": "Bathroom furniture 63",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493578.6b3418c763045.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "dushevaia-sistema-s-termostat-finoris-hansgrohe": {
+      "slug": "dushevaia-sistema-s-termostat-finoris-hansgrohe",
+      "url": "https://3ddd.ru/3dmodels/show/dushevaia-sistema-s-termostat-finoris-hansgrohe",
+      "name": "Душевая система с термостат Finoris – Hansgrohe",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494126.6b345486586c2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "travertine-vanity-set": {
+      "slug": "travertine-vanity-set",
+      "url": "https://3ddd.ru/3dmodels/show/travertine-vanity-set",
+      "name": "Travertine Vanity Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491350.6b33793084979.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "nobili-live-bathroom-faucet-set": {
+      "slug": "nobili-live-bathroom-faucet-set",
+      "url": "https://3ddd.ru/3dmodels/show/nobili-live-bathroom-faucet-set",
+      "name": "Nobili Live Bathroom Faucet Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490814.6b335103aa165.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "bathroom-furniture-no19": {
+      "slug": "bathroom-furniture-no19",
+      "url": "https://3ddd.ru/3dmodels/show/bathroom-furniture-no19",
+      "name": "Bathroom furniture no19",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495156.6b34dcb7dcbae.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-furniture",
+      "subcatName": "Мебель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "nobili-respiro-bathroom-faucet-set": {
+      "slug": "nobili-respiro-bathroom-faucet-set",
+      "url": "https://3ddd.ru/3dmodels/show/nobili-respiro-bathroom-faucet-set",
+      "name": "Nobili Respiro Bathroom Faucet Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495060.6b34d2251870f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "faucets",
+      "subcatName": "Смеситель",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "amber-bathroom-accessories-set": {
+      "slug": "amber-bathroom-accessories-set",
+      "url": "https://3ddd.ru/3dmodels/show/amber-bathroom-accessories-set",
+      "name": "Amber Bathroom Accessories Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494457.6b347ffa702d7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
+    },
+    "nabor-dlia-vannoi-s-zerkalom-ametist": {
+      "slug": "nabor-dlia-vannoi-s-zerkalom-ametist",
+      "url": "https://3ddd.ru/3dmodels/show/nabor-dlia-vannoi-s-zerkalom-ametist",
+      "name": "Набор для ванной с зеркалом «Аметист»",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493187.6b33fb7db339e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bathroom-accessories",
+      "subcatName": "Декор для санузла",
+      "firstSeenAt": "2027-01-01T10:36:49.962Z"
     }
   },
   "sampledToday": 5

@@ -2,14 +2,15 @@
   "id": "plants",
   "name": "Растения",
   "icon": "🌿",
-  "updatedAt": "2026-12-31T10:07:06.210Z",
-  "totalModels": 618,
-  "totalWithFavorites": 22,
+  "updatedAt": "2027-01-01T10:37:47.200Z",
+  "totalModels": 634,
+  "totalWithFavorites": 23,
   "topByFavorites": [
     "plants_bouquets_07",
     "evkalipt_v_glinianoi_vaze",
     "luxury-floral-arrangement62",
     "komnatnye_rasteniia_01",
+    "buket_siren_v_stekliannoi_vaze",
     "pine_26",
     "signature-hydrangea-and-anthurium-floral",
     "timian_obyknovennyi_thymus_vulgaris",
@@ -33,8 +34,8 @@
     "bouquets": {
       "id": "bouquets",
       "name": "Букеты",
-      "totalFavorites": 2413,
-      "modelCount": 197,
+      "totalFavorites": 2835,
+      "modelCount": 201,
       "topFavorites": 534,
       "topSlug": "plants_bouquets_07"
     },
@@ -42,7 +43,7 @@
       "id": "bushes",
       "name": "Кусты",
       "totalFavorites": 470,
-      "modelCount": 55,
+      "modelCount": 59,
       "topFavorites": 247,
       "topSlug": "timian_obyknovennyi_thymus_vulgaris"
     },
@@ -58,7 +59,7 @@
       "id": "indoor-plants",
       "name": "Комнатные",
       "totalFavorites": 739,
-      "modelCount": 211,
+      "modelCount": 217,
       "topFavorites": 471,
       "topSlug": "komnatnye_rasteniia_01"
     },
@@ -66,7 +67,7 @@
       "id": "grass",
       "name": "Трава",
       "totalFavorites": 0,
-      "modelCount": 22,
+      "modelCount": 24,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -100,7 +101,7 @@
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
       "favorites": 479,
-      "scannedAt": "2026-12-31T10:06:54.855Z",
+      "scannedAt": "2027-01-01T10:37:35.999Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:49.636Z",
@@ -165,6 +166,10 @@
         {
           "date": "2026-12-31T10:06:54.855Z",
           "value": 479
+        },
+        {
+          "date": "2027-01-01T10:37:35.999Z",
+          "value": 479
         }
       ]
     },
@@ -180,7 +185,7 @@
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
       "favorites": 81,
-      "scannedAt": "2026-12-31T10:06:57.698Z",
+      "scannedAt": "2027-01-01T10:37:38.773Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:52.635Z",
@@ -228,6 +233,10 @@
         },
         {
           "date": "2026-12-31T10:06:57.698Z",
+          "value": 81
+        },
+        {
+          "date": "2027-01-01T10:37:38.773Z",
           "value": 81
         }
       ]
@@ -315,8 +324,8 @@
       "subcat": "bouquets",
       "subcatName": "Букеты",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
-      "favorites": 248,
-      "scannedAt": "2026-12-25T09:50:23.290Z",
+      "favorites": 249,
+      "scannedAt": "2027-01-01T10:37:47.199Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:01.885Z",
@@ -333,6 +342,10 @@
         {
           "date": "2026-12-25T09:50:23.290Z",
           "value": 248
+        },
+        {
+          "date": "2027-01-01T10:37:47.199Z",
+          "value": 249
         }
       ]
     },
@@ -604,10 +617,14 @@
       "subcatName": "Комнатные",
       "firstSeenAt": "2026-12-14T11:07:46.423Z",
       "favorites": 11,
-      "scannedAt": "2026-12-25T09:50:20.413Z",
+      "scannedAt": "2027-01-01T10:37:41.591Z",
       "favoritesHistory": [
         {
           "date": "2026-12-25T09:50:20.413Z",
+          "value": 11
+        },
+        {
+          "date": "2027-01-01T10:37:41.591Z",
           "value": 11
         }
       ]
@@ -742,7 +759,15 @@
       "isFree": false,
       "subcat": "bouquets",
       "subcatName": "Букеты",
-      "firstSeenAt": "2026-12-14T11:07:46.423Z"
+      "firstSeenAt": "2026-12-14T11:07:46.423Z",
+      "favorites": 421,
+      "scannedAt": "2027-01-01T10:37:44.391Z",
+      "favoritesHistory": [
+        {
+          "date": "2027-01-01T10:37:44.391Z",
+          "value": 421
+        }
+      ]
     },
     "vetki_sosny_v_glinianoi_vaze_novogodnii_buket": {
       "slug": "vetki_sosny_v_glinianoi_vaze_novogodnii_buket",
@@ -7911,6 +7936,198 @@
       "subcat": "indoor-plants",
       "subcatName": "Комнатные",
       "firstSeenAt": "2026-12-31T10:06:51.959Z"
+    },
+    "kollektsiia_derevev_malenkaia_oliva_v_rzhavom_metallicheskom_gorshke_i_vazone_nabor_968": {
+      "slug": "kollektsiia_derevev_malenkaia_oliva_v_rzhavom_metallicheskom_gorshke_i_vazone_nabor_968",
+      "url": "https://3ddd.ru/3dmodels/show/kollektsiia_derevev_malenkaia_oliva_v_rzhavom_metallicheskom_gorshke_i_vazone_nabor_968",
+      "name": "Коллекция деревьев маленькая Олива в ржавом металлическом горшке и вазоне. Набор 968.",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3429/3429736.609d2a25c11c1.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2027-01-01T10:37:33.213Z"
+    },
+    "hydrangea_02_3": {
+      "slug": "hydrangea_02_3",
+      "url": "https://3ddd.ru/3dmodels/show/hydrangea_02_3",
+      "name": "Hydrangea 02",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4493/4493287.632096e6172f1.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bushes",
+      "subcatName": "Кусты",
+      "firstSeenAt": "2027-01-01T10:37:33.213Z"
+    },
+    "krasivoe_malenkoe_derevo_dekorativnaia_oliva_v_belom_gorshke_s_ruchkami_nabor_645": {
+      "slug": "krasivoe_malenkoe_derevo_dekorativnaia_oliva_v_belom_gorshke_s_ruchkami_nabor_645",
+      "url": "https://3ddd.ru/3dmodels/show/krasivoe_malenkoe_derevo_dekorativnaia_oliva_v_belom_gorshke_s_ruchkami_nabor_645",
+      "name": "Красивое маленькое дерево декоративная олива в белом горшке с ручками. Набор 645.",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2953/2953717.5f1824f49f26f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2027-01-01T10:37:33.213Z"
+    },
+    "kollektsiia_kukhonnyi_ogorod_pomidory_ovoshchi_zelen_bazilik_mini_ogorod_latuk_sad_na_kukhne_griadka_nabor_526": {
+      "slug": "kollektsiia_kukhonnyi_ogorod_pomidory_ovoshchi_zelen_bazilik_mini_ogorod_latuk_sad_na_kukhne_griadka_nabor_526",
+      "url": "https://3ddd.ru/3dmodels/show/kollektsiia_kukhonnyi_ogorod_pomidory_ovoshchi_zelen_bazilik_mini_ogorod_latuk_sad_na_kukhne_griadka_nabor_526",
+      "name": "Коллекция кухонный огород помидоры, овощи, зелень, базилик, мини-огород, Латук, сад на кухне, грядка. Набор 526.",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2822/2822697.5ea828a7d9add.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2027-01-01T10:37:33.213Z"
+    },
+    "trava_v_parke_park_grass_3": {
+      "slug": "trava_v_parke_park_grass_3",
+      "url": "https://3ddd.ru/3dmodels/show/trava_v_parke_park_grass_3",
+      "name": "Трава в парке / Park Grass #3",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4645/4645897.636e97d5528c2.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "grass",
+      "subcatName": "Трава",
+      "firstSeenAt": "2027-01-01T10:37:33.213Z"
+    },
+    "a_bouquet_of_hydrangea_2_1": {
+      "slug": "a_bouquet_of_hydrangea_2_1",
+      "url": "https://3ddd.ru/3dmodels/show/a_bouquet_of_hydrangea_2_1",
+      "name": "A bouquet of hydrangea 2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3788/3788062.6193d826427dc.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2027-01-01T10:37:33.213Z"
+    },
+    "veronikastrum_virginskii_tsvety_veronicastrum_virginicum_erica": {
+      "slug": "veronikastrum_virginskii_tsvety_veronicastrum_virginicum_erica",
+      "url": "https://3ddd.ru/3dmodels/show/veronikastrum_virginskii_tsvety_veronicastrum_virginicum_erica",
+      "name": "Вероникаструм виргинский цветы | Veronicastrum virginicum Erica",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3228/3228596.60077cb3136e4.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bushes",
+      "subcatName": "Кусты",
+      "firstSeenAt": "2027-01-01T10:37:33.213Z"
+    },
+    "indoor-monstera-plant-set-204": {
+      "slug": "indoor-monstera-plant-set-204",
+      "url": "https://3ddd.ru/3dmodels/show/indoor-monstera-plant-set-204",
+      "name": "Indoor Monstera Plant_Set 204",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496367.6b353c05215be.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2027-01-01T10:37:33.213Z"
+    },
+    "buket-ikebana-kompozitsiia-papirus-v-vaze-03": {
+      "slug": "buket-ikebana-kompozitsiia-papirus-v-vaze-03",
+      "url": "https://3ddd.ru/3dmodels/show/buket-ikebana-kompozitsiia-papirus-v-vaze-03",
+      "name": "Букет икебана композиция Папирус в вазе 03",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496840.6b355ff55bed5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2027-01-01T10:37:33.213Z"
+    },
+    "ficus-benjamina-indoor-plant-set-095": {
+      "slug": "ficus-benjamina-indoor-plant-set-095",
+      "url": "https://3ddd.ru/3dmodels/show/ficus-benjamina-indoor-plant-set-095",
+      "name": "Ficus Benjamina Indoor Plant set 095",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9498/9498249.6b35f4e3eecb0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2027-01-01T10:37:33.213Z"
+    },
+    "kizilnik-ivolistnyi-bez-iagod-cotoneaster-salicifolius-1": {
+      "slug": "kizilnik-ivolistnyi-bez-iagod-cotoneaster-salicifolius-1",
+      "url": "https://3ddd.ru/3dmodels/show/kizilnik-ivolistnyi-bez-iagod-cotoneaster-salicifolius-1",
+      "name": "Кизильник иволистный без ягод (Cotoneaster salicifolius)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496924.6b3566dbcca9c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bushes",
+      "subcatName": "Кусты",
+      "firstSeenAt": "2027-01-01T10:37:33.213Z"
+    },
+    "lomandra-longifolia-tanika": {
+      "slug": "lomandra-longifolia-tanika",
+      "url": "https://3ddd.ru/3dmodels/show/lomandra-longifolia-tanika",
+      "name": "Lomandra longifolia Tanika",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499239.6b3658261c196.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "grass",
+      "subcatName": "Трава",
+      "firstSeenAt": "2027-01-01T10:37:33.213Z"
+    },
+    "oranzhevye-maki-v-keramicheskoi-vaze": {
+      "slug": "oranzhevye-maki-v-keramicheskoi-vaze",
+      "url": "https://3ddd.ru/3dmodels/show/oranzhevye-maki-v-keramicheskoi-vaze",
+      "name": "Оранжевые маки в керамической вазе",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495365.6b34e8b9535e4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2027-01-01T10:37:33.213Z"
+    },
+    "ficus-benjamina-indoor-plant-set-005-1": {
+      "slug": "ficus-benjamina-indoor-plant-set-005-1",
+      "url": "https://3ddd.ru/3dmodels/show/ficus-benjamina-indoor-plant-set-005-1",
+      "name": "Ficus Benjamina - Indoor Plant Set 005",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491516.6b33800bb7eb6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "indoor-plants",
+      "subcatName": "Комнатные",
+      "firstSeenAt": "2027-01-01T10:37:33.213Z"
+    },
+    "vetki-s-iagodami-v-tiomnoi-vaze": {
+      "slug": "vetki-s-iagodami-v-tiomnoi-vaze",
+      "url": "https://3ddd.ru/3dmodels/show/vetki-s-iagodami-v-tiomnoi-vaze",
+      "name": "Ветки с ягодами в тёмной вазе",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494672.6b34a8933eb17.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bouquets",
+      "subcatName": "Букеты",
+      "firstSeenAt": "2027-01-01T10:37:33.213Z"
+    },
+    "kizilnik-ivolistnyi-s-iagodami-cotoneaster-salicifolius": {
+      "slug": "kizilnik-ivolistnyi-s-iagodami-cotoneaster-salicifolius",
+      "url": "https://3ddd.ru/3dmodels/show/kizilnik-ivolistnyi-s-iagodami-cotoneaster-salicifolius",
+      "name": "Кизильник иволистный с ягодами (Cotoneaster salicifolius)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496889.6b356615c82c8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "bushes",
+      "subcatName": "Кусты",
+      "firstSeenAt": "2027-01-01T10:37:33.213Z"
     }
   },
   "sampledToday": 5

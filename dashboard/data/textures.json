@@ -2,9 +2,9 @@
   "id": "textures",
   "name": "Текстуры",
   "icon": "🖼️",
-  "updatedAt": "2026-12-31T10:09:19.484Z",
-  "totalModels": 642,
-  "totalWithFavorites": 23,
+  "updatedAt": "2027-01-01T10:39:56.930Z",
+  "totalModels": 658,
+  "totalWithFavorites": 24,
   "topByFavorites": [
     "plitka_nastennaia_equipe_artisan",
     "parketnaia_doska_boen",
@@ -22,6 +22,7 @@
     "kerama_marazzi_monparnas",
     "equipe-miyako",
     "metlakhskaia-plitka-keramark",
+    "barkhat-mikroveliur-veliur-1",
     "wow-sabil",
     "equipe-lumina",
     "dekorativnaia-shtukaturka-shelk",
@@ -34,9 +35,9 @@
     "texture-tile": {
       "id": "texture-tile",
       "name": "Кафель, Плитка",
-      "totalFavorites": 6235,
-      "modelCount": 182,
-      "topFavorites": 1281,
+      "totalFavorites": 6239,
+      "modelCount": 183,
+      "topFavorites": 1283,
       "topSlug": "plitka_nastennaia_equipe_artisan"
     },
     "wall-covering": {
@@ -50,10 +51,10 @@
     "fabric": {
       "id": "fabric",
       "name": "Ткань",
-      "totalFavorites": 12,
-      "modelCount": 133,
-      "topFavorites": 12,
-      "topSlug": "mebelnaia-obivka-35"
+      "totalFavorites": 136,
+      "modelCount": 141,
+      "topFavorites": 124,
+      "topSlug": "barkhat-mikroveliur-veliur-1"
     },
     "floor-covering": {
       "id": "floor-covering",
@@ -75,7 +76,7 @@
       "id": "texture-wood",
       "name": "Дерево",
       "totalFavorites": 0,
-      "modelCount": 18,
+      "modelCount": 19,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -107,7 +108,7 @@
       "id": "rug",
       "name": "Ковры",
       "totalFavorites": 0,
-      "modelCount": 3,
+      "modelCount": 4,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -123,7 +124,7 @@
       "id": "natural-materials",
       "name": "Органика",
       "totalFavorites": 0,
-      "modelCount": 28,
+      "modelCount": 33,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -148,8 +149,8 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 301,
-      "scannedAt": "2026-12-27T09:49:01.213Z",
+      "favorites": 303,
+      "scannedAt": "2027-01-01T10:39:48.508Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:13.275Z",
@@ -174,6 +175,10 @@
         {
           "date": "2026-12-27T09:49:01.213Z",
           "value": 301
+        },
+        {
+          "date": "2027-01-01T10:39:48.508Z",
+          "value": 303
         }
       ]
     },
@@ -273,7 +278,7 @@
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
       "favorites": 42,
-      "scannedAt": "2026-12-31T10:09:08.032Z",
+      "scannedAt": "2027-01-01T10:39:45.673Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:22.888Z",
@@ -338,6 +343,10 @@
         {
           "date": "2026-12-31T10:09:08.032Z",
           "value": 42
+        },
+        {
+          "date": "2027-01-01T10:39:45.673Z",
+          "value": 42
         }
       ]
     },
@@ -393,7 +402,7 @@
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
       "favorites": 406,
-      "scannedAt": "2026-12-25T09:52:42.031Z",
+      "scannedAt": "2027-01-01T10:39:51.322Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:37:04.135Z",
@@ -409,6 +418,10 @@
         },
         {
           "date": "2026-12-25T09:52:42.031Z",
+          "value": 406
+        },
+        {
+          "date": "2027-01-01T10:39:51.322Z",
           "value": 406
         }
       ]
@@ -588,8 +601,8 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 1281,
-      "scannedAt": "2026-12-26T09:24:24.109Z",
+      "favorites": 1283,
+      "scannedAt": "2027-01-01T10:39:56.929Z",
       "favoritesHistory": [
         {
           "date": "2026-12-22T09:50:53.727Z",
@@ -602,6 +615,10 @@
         {
           "date": "2026-12-26T09:24:24.109Z",
           "value": 1281
+        },
+        {
+          "date": "2027-01-01T10:39:56.929Z",
+          "value": 1283
         }
       ]
     },
@@ -807,7 +824,15 @@
       "isFree": false,
       "subcat": "fabric",
       "subcatName": "Ткань",
-      "firstSeenAt": "2026-12-14T11:10:10.204Z"
+      "firstSeenAt": "2026-12-14T11:10:10.204Z",
+      "favorites": 124,
+      "scannedAt": "2027-01-01T10:39:54.109Z",
+      "favoritesHistory": [
+        {
+          "date": "2027-01-01T10:39:54.109Z",
+          "value": 124
+        }
+      ]
     },
     "equipe-tribeca": {
       "slug": "equipe-tribeca",
@@ -8252,6 +8277,198 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-31T10:09:05.110Z"
+    },
+    "wow-bits": {
+      "slug": "wow-bits",
+      "url": "https://3ddd.ru/3dmodels/show/wow-bits",
+      "name": "WOW Bits",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8267/8267375.6926cad6be69d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2027-01-01T10:39:42.826Z"
+    },
+    "sfagnovyi-mokh": {
+      "slug": "sfagnovyi-mokh",
+      "url": "https://3ddd.ru/3dmodels/show/sfagnovyi-mokh",
+      "name": "Сфагновый мох",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9498/9498213.6b35f2621b5de.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2027-01-01T10:39:42.826Z"
+    },
+    "tkan-besshovnaia-105": {
+      "slug": "tkan-besshovnaia-105",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-besshovnaia-105",
+      "name": "Ткань бесшовная 105",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500594.6b376d1dcd6a1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2027-01-01T10:39:42.826Z"
+    },
+    "tkan-besshovnaia-102": {
+      "slug": "tkan-besshovnaia-102",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-besshovnaia-102",
+      "name": "Ткань бесшовная 102",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500565.6b376c6669b51.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2027-01-01T10:39:42.826Z"
+    },
+    "tkan-besshovnaia-100": {
+      "slug": "tkan-besshovnaia-100",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-besshovnaia-100",
+      "name": "Ткань бесшовная 100",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500550.6b376a1daebd8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2027-01-01T10:39:42.826Z"
+    },
+    "tkan-besshovnaia-006-slon": {
+      "slug": "tkan-besshovnaia-006-slon",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-besshovnaia-006-slon",
+      "name": "Ткань бесшовная 006 Слон",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500545.6b376964db29d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2027-01-01T10:39:42.826Z"
+    },
+    "tkan-besshovnaia-099": {
+      "slug": "tkan-besshovnaia-099",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-besshovnaia-099",
+      "name": "Ткань бесшовная 099",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500493.6b3761f4e0499.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2027-01-01T10:39:42.826Z"
+    },
+    "tkan-besshovnaia-098": {
+      "slug": "tkan-besshovnaia-098",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-besshovnaia-098",
+      "name": "Ткань бесшовная 098",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500479.6b3760f1889ae.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2027-01-01T10:39:42.826Z"
+    },
+    "tkan-besshovnaia-097": {
+      "slug": "tkan-besshovnaia-097",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-besshovnaia-097",
+      "name": "Ткань бесшовная 097",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500473.6b376053eb059.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2027-01-01T10:39:42.826Z"
+    },
+    "tkan-besshovnaia-096": {
+      "slug": "tkan-besshovnaia-096",
+      "url": "https://3ddd.ru/3dmodels/show/tkan-besshovnaia-096",
+      "name": "Ткань бесшовная 096",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500467.6b375fcf70023.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2027-01-01T10:39:42.826Z"
+    },
+    "zelenaia-gazonnaia-trava": {
+      "slug": "zelenaia-gazonnaia-trava",
+      "url": "https://3ddd.ru/3dmodels/show/zelenaia-gazonnaia-trava",
+      "name": "Зеленая газонная трава",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492068.6b33b6c678a4c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2027-01-01T10:39:42.826Z"
+    },
+    "volnistyi-sneg": {
+      "slug": "volnistyi-sneg",
+      "url": "https://3ddd.ru/3dmodels/show/volnistyi-sneg",
+      "name": "Волнистый снег",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494619.6b34a20feda09.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2027-01-01T10:39:42.826Z"
+    },
+    "korichnevaia-mulcha": {
+      "slug": "korichnevaia-mulcha",
+      "url": "https://3ddd.ru/3dmodels/show/korichnevaia-mulcha",
+      "name": "Коричневая мульча",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494580.6b3498f536aae.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2027-01-01T10:39:42.826Z"
+    },
+    "lulu-and-georgia-kohta-flatweave-wool-rug": {
+      "slug": "lulu-and-georgia-kohta-flatweave-wool-rug",
+      "url": "https://3ddd.ru/3dmodels/show/lulu-and-georgia-kohta-flatweave-wool-rug",
+      "name": "Lulu and Georgia Kohta Flatweave Wool Rug",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494492.6b348e32243ba.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "rug",
+      "subcatName": "Ковры",
+      "firstSeenAt": "2027-01-01T10:39:42.826Z"
+    },
+    "gazon-s-belym-kleverom": {
+      "slug": "gazon-s-belym-kleverom",
+      "url": "https://3ddd.ru/3dmodels/show/gazon-s-belym-kleverom",
+      "name": "Газон с белым клевером",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492800.6b33de8528fad.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2027-01-01T10:39:42.826Z"
+    },
+    "obozhzhennoe-derevo-shou-sugi-ban-yakisugi-12-v-1-4k-pbr": {
+      "slug": "obozhzhennoe-derevo-shou-sugi-ban-yakisugi-12-v-1-4k-pbr",
+      "url": "https://3ddd.ru/3dmodels/show/obozhzhennoe-derevo-shou-sugi-ban-yakisugi-12-v-1-4k-pbr",
+      "name": "Обожженное дерево Shou Sugi Ban / Yakisugi - 12 в 1 4K PBR",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494728.6b34b35a310fb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2027-01-01T10:39:42.826Z"
     }
   },
   "sampledToday": 5

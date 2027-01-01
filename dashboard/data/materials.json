@@ -2,12 +2,13 @@
   "id": "materials",
   "name": "Материалы",
   "icon": "🎨",
-  "updatedAt": "2026-12-31T10:08:57.394Z",
-  "totalModels": 381,
-  "totalWithFavorites": 23,
+  "updatedAt": "2027-01-01T10:39:35.242Z",
+  "totalModels": 397,
+  "totalWithFavorites": 24,
   "topByFavorites": [
     "equipe_wadi",
     "ribbed_glass_set_1_riflenoe_steklo",
+    "wooden_plank_and_beam_vol_02",
     "plitka_medina_kerama_maratstsi",
     "seamless-wood-materials-02-exotica-02",
     "plitka_akva_alta_ot_kerama_marazzi",
@@ -34,32 +35,32 @@
     "material-tile": {
       "id": "material-tile",
       "name": "Кафель, плитка",
-      "totalFavorites": 3424,
-      "modelCount": 170,
+      "totalFavorites": 3427,
+      "modelCount": 175,
       "topFavorites": 665,
       "topSlug": "equipe_wadi"
     },
     "material-wood": {
       "id": "material-wood",
       "name": "Дерево",
-      "totalFavorites": 878,
-      "modelCount": 42,
-      "topFavorites": 336,
-      "topSlug": "seamless-wood-materials-02-exotica-02"
+      "totalFavorites": 1236,
+      "modelCount": 44,
+      "topFavorites": 358,
+      "topSlug": "wooden_plank_and_beam_vol_02"
     },
     "material-metal": {
       "id": "material-metal",
       "name": "Металл",
-      "totalFavorites": 118,
+      "totalFavorites": 122,
       "modelCount": 41,
-      "topFavorites": 118,
+      "topFavorites": 122,
       "topSlug": "brushed-metal-materials-01"
     },
     "material-stone": {
       "id": "material-stone",
       "name": "Камень",
       "totalFavorites": 230,
-      "modelCount": 94,
+      "modelCount": 101,
       "topFavorites": 212,
       "topSlug": "gimalaiskaia_sol_s_podsvetkoi_besshovnaia"
     },
@@ -75,7 +76,7 @@
       "id": "miscellaneous-materials",
       "name": "Разное",
       "totalFavorites": 0,
-      "modelCount": 24,
+      "modelCount": 25,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -91,7 +92,7 @@
       "id": "material-leather",
       "name": "Кожа",
       "totalFavorites": 0,
-      "modelCount": 2,
+      "modelCount": 3,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -293,7 +294,7 @@
       "subcatName": "Кафель, плитка",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
       "favorites": 298,
-      "scannedAt": "2026-12-31T10:08:45.972Z",
+      "scannedAt": "2027-01-01T10:39:24.047Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:01.153Z",
@@ -350,6 +351,10 @@
         {
           "date": "2026-12-31T10:08:45.972Z",
           "value": 298
+        },
+        {
+          "date": "2027-01-01T10:39:24.047Z",
+          "value": 298
         }
       ]
     },
@@ -364,8 +369,8 @@
       "subcat": "material-metal",
       "subcatName": "Металл",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
-      "favorites": 118,
-      "scannedAt": "2026-12-26T09:24:03.053Z",
+      "favorites": 122,
+      "scannedAt": "2027-01-01T10:39:29.676Z",
       "favoritesHistory": [
         {
           "date": "2026-12-15T22:36:39.504Z",
@@ -390,6 +395,10 @@
         {
           "date": "2026-12-26T09:24:03.053Z",
           "value": 118
+        },
+        {
+          "date": "2027-01-01T10:39:29.676Z",
+          "value": 122
         }
       ]
     },
@@ -436,8 +445,8 @@
       "subcat": "material-tile",
       "subcatName": "Кафель, плитка",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
-      "favorites": 183,
-      "scannedAt": "2026-12-26T09:24:05.761Z",
+      "favorites": 185,
+      "scannedAt": "2027-01-01T10:39:26.855Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:14:59.161Z",
@@ -450,6 +459,10 @@
         {
           "date": "2026-12-26T09:24:05.761Z",
           "value": 183
+        },
+        {
+          "date": "2027-01-01T10:39:26.855Z",
+          "value": 185
         }
       ]
     },
@@ -616,12 +629,16 @@
       "subcat": "material-tile",
       "subcatName": "Кафель, плитка",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
-      "favorites": 149,
-      "scannedAt": "2026-12-26T09:24:08.614Z",
+      "favorites": 150,
+      "scannedAt": "2027-01-01T10:39:35.242Z",
       "favoritesHistory": [
         {
           "date": "2026-12-26T09:24:08.614Z",
           "value": 149
+        },
+        {
+          "date": "2027-01-01T10:39:35.242Z",
+          "value": 150
         }
       ]
     },
@@ -755,7 +772,15 @@
       "isFree": false,
       "subcat": "material-wood",
       "subcatName": "Дерево",
-      "firstSeenAt": "2026-12-14T11:09:45.898Z"
+      "firstSeenAt": "2026-12-14T11:09:45.898Z",
+      "favorites": 358,
+      "scannedAt": "2027-01-01T10:39:32.472Z",
+      "favoritesHistory": [
+        {
+          "date": "2027-01-01T10:39:32.472Z",
+          "value": 358
+        }
+      ]
     },
     "plitka_kabanchik_3x9_stack_bond": {
       "slug": "plitka_kabanchik_3x9_stack_bond",
@@ -5088,6 +5113,198 @@
       "subcat": "material-stone",
       "subcatName": "Камень",
       "firstSeenAt": "2026-12-31T10:08:43.137Z"
+    },
+    "material-keramicheskaia-plitka-besshovnyi-13": {
+      "slug": "material-keramicheskaia-plitka-besshovnyi-13",
+      "url": "https://3ddd.ru/3dmodels/show/material-keramicheskaia-plitka-besshovnyi-13",
+      "name": "Материал керамическая плитка бесшовный 13",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8990/8990399.6a5f527c92635.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2027-01-01T10:39:21.267Z"
+    },
+    "image_mirage_by_venis": {
+      "slug": "image_mirage_by_venis",
+      "url": "https://3ddd.ru/3dmodels/show/image_mirage_by_venis",
+      "name": "Image (Mirage) by Venis",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3674/3674336.61526a9489d85.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2027-01-01T10:39:21.267Z"
+    },
+    "equipe_manacor_s1": {
+      "slug": "equipe_manacor_s1",
+      "url": "https://3ddd.ru/3dmodels/show/equipe_manacor_s1",
+      "name": "Equipe MANACOR s1",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5067/5067132.641c34fff399e.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2027-01-01T10:39:21.267Z"
+    },
+    "parket_dub_rocky": {
+      "slug": "parket_dub_rocky",
+      "url": "https://3ddd.ru/3dmodels/show/parket_dub_rocky",
+      "name": "Паркет дуб Rocky",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2309/2309052.5c0994ce1ad9f.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2027-01-01T10:39:21.267Z"
+    },
+    "material_besshovnyi_kamen_travertin_set_111": {
+      "slug": "material_besshovnyi_kamen_travertin_set_111",
+      "url": "https://3ddd.ru/3dmodels/show/material_besshovnyi_kamen_travertin_set_111",
+      "name": "Материал (бесшовный) - камень, травертин set 111",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2510/2510759.5d483f4cd0b4d.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2027-01-01T10:39:21.267Z"
+    },
+    "parket_dub_coswick_inspire_seryi_velvet_parket_laminat_pol": {
+      "slug": "parket_dub_coswick_inspire_seryi_velvet_parket_laminat_pol",
+      "url": "https://3ddd.ru/3dmodels/show/parket_dub_coswick_inspire_seryi_velvet_parket_laminat_pol",
+      "name": "Паркет дуб Coswick. Inspire СЕРЫЙ ВЕЛЬВЕТ Паркет ламинат пол",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2764/2764386.5e7c997955c25.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2027-01-01T10:39:21.267Z"
+    },
+    "ribbed_concrete_wall_04_seamless": {
+      "slug": "ribbed_concrete_wall_04_seamless",
+      "url": "https://3ddd.ru/3dmodels/show/ribbed_concrete_wall_04_seamless",
+      "name": "Ribbed Concrete wall 04 (Seamless)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6591/6591995.66532d6b707b9.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2027-01-01T10:39:21.267Z"
+    },
+    "dekorativnaia_shtukaturka_33_1": {
+      "slug": "dekorativnaia_shtukaturka_33_1",
+      "url": "https://3ddd.ru/3dmodels/show/dekorativnaia_shtukaturka_33_1",
+      "name": "Декоративная штукатурка 33",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4986/4986843.63ffd4202bd55.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2027-01-01T10:39:21.267Z"
+    },
+    "tekstury_dlia_sozdaniia_molnii": {
+      "slug": "tekstury_dlia_sozdaniia_molnii",
+      "url": "https://3ddd.ru/3dmodels/show/tekstury_dlia_sozdaniia_molnii",
+      "name": "Текстуры для создания молнии",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/3901/3901707.61db3916be09c.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-materials",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-01T10:39:21.267Z"
+    },
+    "marble-tiles-vahista-corona-renderer": {
+      "slug": "marble-tiles-vahista-corona-renderer",
+      "url": "https://3ddd.ru/3dmodels/show/marble-tiles-vahista-corona-renderer",
+      "name": "Marble Tiles Vahista – Corona Renderer",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496726.6b3557b9b2760.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2027-01-01T10:39:21.267Z"
+    },
+    "marble-cliff-natural-marble-material": {
+      "slug": "marble-cliff-natural-marble-material",
+      "url": "https://3ddd.ru/3dmodels/show/marble-cliff-natural-marble-material",
+      "name": "Marble Cliff – Natural Marble Material",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496634.6b355014dc41e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2027-01-01T10:39:21.267Z"
+    },
+    "tile-with-comb-pattern": {
+      "slug": "tile-with-comb-pattern",
+      "url": "https://3ddd.ru/3dmodels/show/tile-with-comb-pattern",
+      "name": "Tile with comb pattern",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496477.6b354ae543307.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2027-01-01T10:39:21.267Z"
+    },
+    "fb1288-rustic-natural-stone-wall-panels-red-brown-cream-limestone-dark-grey-slate-3-materials-seamless-pbr-4k": {
+      "slug": "fb1288-rustic-natural-stone-wall-panels-red-brown-cream-limestone-dark-grey-slate-3-materials-seamless-pbr-4k",
+      "url": "https://3ddd.ru/3dmodels/show/fb1288-rustic-natural-stone-wall-panels-red-brown-cream-limestone-dark-grey-slate-3-materials-seamless-pbr-4k",
+      "name": "FB1288 Rustic Natural Stone Wall Panels | Red-Brown, Cream Limestone & Dark Grey Slate | 3 Materials | Seamless PBR 4K",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496714.6b3557406acfc.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2027-01-01T10:39:21.267Z"
+    },
+    "stone-tile-with-cross-pattern": {
+      "slug": "stone-tile-with-cross-pattern",
+      "url": "https://3ddd.ru/3dmodels/show/stone-tile-with-cross-pattern",
+      "name": "Stone tile with cross pattern",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491915.6b33a9eab5bfc.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2027-01-01T10:39:21.267Z"
+    },
+    "decorative-plaster-014": {
+      "slug": "decorative-plaster-014",
+      "url": "https://3ddd.ru/3dmodels/show/decorative-plaster-014",
+      "name": "Decorative plaster 014",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493142.6b33f4d17fc14.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2027-01-01T10:39:21.267Z"
+    },
+    "leather-with-leaves-pattern": {
+      "slug": "leather-with-leaves-pattern",
+      "url": "https://3ddd.ru/3dmodels/show/leather-with-leaves-pattern",
+      "name": "Leather with leaves pattern",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9492/9492969.6b33e92654265.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-leather",
+      "subcatName": "Кожа",
+      "firstSeenAt": "2027-01-01T10:39:21.267Z"
     }
   },
   "sampledToday": 5

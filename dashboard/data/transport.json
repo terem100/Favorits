@@ -2,14 +2,15 @@
   "id": "transport",
   "name": "Транспорт",
   "icon": "🚗",
-  "updatedAt": "2026-12-31T10:08:35.569Z",
-  "totalModels": 262,
-  "totalWithFavorites": 25,
+  "updatedAt": "2027-01-01T10:39:13.767Z",
+  "totalModels": 266,
+  "totalWithFavorites": 26,
   "topByFavorites": [
     "cat_forklift_manual_loader_and_warehouse_carts_kit",
     "riva_aquariva_super_2",
     "kamaz_54901_1",
     "electrobus_kamaz_6282",
+    "velosiped",
     "lions_coach_efficient_line_silver",
     "rolls_royce_ghost_ewb",
     "porsche_taycan_1",
@@ -36,8 +37,8 @@
     "ground-transport": {
       "id": "ground-transport",
       "name": "Наземный транспорт",
-      "totalFavorites": 2644,
-      "modelCount": 235,
+      "totalFavorites": 2946,
+      "modelCount": 239,
       "topFavorites": 668,
       "topSlug": "cat_forklift_manual_loader_and_warehouse_carts_kit"
     },
@@ -307,7 +308,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 35,
-      "scannedAt": "2026-12-31T10:08:25.494Z",
+      "scannedAt": "2027-01-01T10:39:02.439Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:14:34.786Z",
@@ -343,6 +344,10 @@
         },
         {
           "date": "2026-12-31T10:08:25.494Z",
+          "value": 35
+        },
+        {
+          "date": "2027-01-01T10:39:02.439Z",
           "value": 35
         }
       ]
@@ -438,8 +443,8 @@
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
-      "favorites": 199,
-      "scannedAt": "2026-12-23T09:32:20.998Z",
+      "favorites": 198,
+      "scannedAt": "2027-01-01T10:39:13.767Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:55:26.411Z",
@@ -448,6 +453,10 @@
         {
           "date": "2026-12-23T09:32:20.998Z",
           "value": 199
+        },
+        {
+          "date": "2027-01-01T10:39:13.767Z",
+          "value": 198
         }
       ]
     },
@@ -535,10 +544,14 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-14T11:09:21.920Z",
       "favorites": 36,
-      "scannedAt": "2026-12-23T09:32:18.292Z",
+      "scannedAt": "2027-01-01T10:39:08.019Z",
       "favoritesHistory": [
         {
           "date": "2026-12-23T09:32:18.292Z",
+          "value": 36
+        },
+        {
+          "date": "2027-01-01T10:39:08.019Z",
           "value": 36
         }
       ]
@@ -693,7 +706,15 @@
       "isFree": false,
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
-      "firstSeenAt": "2026-12-14T11:09:21.920Z"
+      "firstSeenAt": "2026-12-14T11:09:21.920Z",
+      "favorites": 303,
+      "scannedAt": "2027-01-01T10:39:10.808Z",
+      "favoritesHistory": [
+        {
+          "date": "2027-01-01T10:39:10.808Z",
+          "value": 303
+        }
+      ]
     },
     "porsche_911_turbo_s": {
       "slug": "porsche_911_turbo_s",
@@ -2223,7 +2244,7 @@
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-19T08:55:14.272Z",
       "favorites": 27,
-      "scannedAt": "2026-12-31T10:08:22.644Z",
+      "scannedAt": "2027-01-01T10:39:05.227Z",
       "favoritesHistory": [
         {
           "date": "2026-12-25T09:51:44.927Z",
@@ -2251,6 +2272,10 @@
         },
         {
           "date": "2026-12-31T10:08:22.644Z",
+          "value": 27
+        },
+        {
+          "date": "2027-01-01T10:39:05.227Z",
           "value": 27
         }
       ]
@@ -3622,6 +3647,54 @@
       "subcat": "ground-transport",
       "subcatName": "Наземный транспорт",
       "firstSeenAt": "2026-12-31T10:08:19.793Z"
+    },
+    "haval_jolion_2023": {
+      "slug": "haval_jolion_2023",
+      "url": "https://3ddd.ru/3dmodels/show/haval_jolion_2023",
+      "name": "Haval Jolion 2023",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6180/6180356.65c520f00d1db.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2027-01-01T10:38:59.640Z"
+    },
+    "mercedes_benz_arocs_4142_tipper_2021": {
+      "slug": "mercedes_benz_arocs_4142_tipper_2021",
+      "url": "https://3ddd.ru/3dmodels/show/mercedes_benz_arocs_4142_tipper_2021",
+      "name": "Mercedes-Benz Arocs 4142 tipper 2021",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5099/5099256.64282debee23a.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2027-01-01T10:38:59.640Z"
+    },
+    "geely_preface": {
+      "slug": "geely_preface",
+      "url": "https://3ddd.ru/3dmodels/show/geely_preface",
+      "name": "Geely Preface",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6189/6189518.65c8c19904530.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2027-01-01T10:38:59.640Z"
+    },
+    "kia-tasman-cab-chassis-2026": {
+      "slug": "kia-tasman-cab-chassis-2026",
+      "url": "https://3ddd.ru/3dmodels/show/kia-tasman-cab-chassis-2026",
+      "name": "Kia Tasman Cab Chassis 2026",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500225.6b36fea343d74.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "ground-transport",
+      "subcatName": "Наземный транспорт",
+      "firstSeenAt": "2027-01-01T10:38:59.640Z"
     }
   },
   "sampledToday": 5

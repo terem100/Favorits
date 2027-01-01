@@ -1,6 +1,6 @@
 {
   "startedAt": "2025-01-15T03:00:00.000Z",
-  "finishedAt": "2026-12-31T10:09:41.590Z",
+  "finishedAt": "2027-01-01T10:40:18.970Z",
   "sections_list": [
     {
       "id": "furniture",
@@ -72,19 +72,19 @@
     "furniture": {
       "name": "Мебель",
       "icon": "🛋️",
-      "totalModels": 1015,
-      "totalFavorites": 4266,
-      "updatedAt": "2026-12-31T10:05:17.589Z",
+      "totalModels": 1074,
+      "totalFavorites": 4375,
+      "updatedAt": "2027-01-01T10:36:00.141Z",
       "sampledToday": 5,
       "topModel": "Гардеробная 28",
-      "topFavorites": 916
+      "topFavorites": 917
     },
     "lighting": {
       "name": "Освещение",
       "icon": "💡",
-      "totalModels": 1062,
-      "totalFavorites": 2605,
-      "updatedAt": "2026-12-31T10:05:39.036Z",
+      "totalModels": 1123,
+      "totalFavorites": 2860,
+      "updatedAt": "2027-01-01T10:36:21.321Z",
       "sampledToday": 5,
       "topModel": "Eichholtz Pulsar",
       "topFavorites": 638
@@ -92,9 +92,9 @@
     "decor": {
       "name": "Декор",
       "icon": "🖼️",
-      "totalModels": 935,
-      "totalFavorites": 4435,
-      "updatedAt": "2026-12-31T10:06:00.724Z",
+      "totalModels": 989,
+      "totalFavorites": 4584,
+      "updatedAt": "2027-01-01T10:36:42.685Z",
       "sampledToday": 5,
       "topModel": "Новогодняя елка с камином 5",
       "topFavorites": 574
@@ -102,9 +102,9 @@
     "bathroom": {
       "name": "Санузел",
       "icon": "🚿",
-      "totalModels": 509,
-      "totalFavorites": 3017,
-      "updatedAt": "2026-12-31T10:06:22.512Z",
+      "totalModels": 539,
+      "totalFavorites": 3050,
+      "updatedAt": "2027-01-01T10:37:03.922Z",
       "sampledToday": 5,
       "topModel": "Мебель для ванной комнаты 34 в стиле неоклассика",
       "topFavorites": 431
@@ -112,19 +112,19 @@
     "kitchen": {
       "name": "Кухня",
       "icon": "🍳",
-      "totalModels": 406,
-      "totalFavorites": 3428,
-      "updatedAt": "2026-12-31T10:06:44.463Z",
+      "totalModels": 423,
+      "totalFavorites": 3576,
+      "updatedAt": "2027-01-01T10:37:25.543Z",
       "sampledToday": 5,
       "topModel": "Cookware set NG14",
-      "topFavorites": 507
+      "topFavorites": 509
     },
     "plants": {
       "name": "Растения",
       "icon": "🌿",
-      "totalModels": 618,
-      "totalFavorites": 4028,
-      "updatedAt": "2026-12-31T10:07:06.210Z",
+      "totalModels": 634,
+      "totalFavorites": 4450,
+      "updatedAt": "2027-01-01T10:37:47.200Z",
       "sampledToday": 5,
       "topModel": "Plants Bouquets  07",
       "topFavorites": 534
@@ -132,9 +132,9 @@
     "tech": {
       "name": "Техника",
       "icon": "📱",
-      "totalModels": 365,
-      "totalFavorites": 4133,
-      "updatedAt": "2026-12-31T10:07:28.262Z",
+      "totalModels": 380,
+      "totalFavorites": 4164,
+      "updatedAt": "2027-01-01T10:38:08.886Z",
       "sampledToday": 5,
       "topModel": "Playstation 5 Digital Edition",
       "topFavorites": 510
@@ -142,9 +142,9 @@
     "exterior": {
       "name": "Экстерьер",
       "icon": "🏠",
-      "totalModels": 549,
-      "totalFavorites": 6573,
-      "updatedAt": "2026-12-31T10:07:50.468Z",
+      "totalModels": 574,
+      "totalFavorites": 6712,
+      "updatedAt": "2027-01-01T10:38:30.785Z",
       "sampledToday": 5,
       "topModel": "Landscape Furniture stairs - Set 100",
       "topFavorites": 790
@@ -152,9 +152,9 @@
     "other": {
       "name": "Другие модели",
       "icon": "📦",
-      "totalModels": 664,
-      "totalFavorites": 4573,
-      "updatedAt": "2026-12-31T10:09:41.589Z",
+      "totalModels": 702,
+      "totalFavorites": 4806,
+      "updatedAt": "2027-01-01T10:40:18.970Z",
       "sampledToday": 5,
       "topModel": "Стоматологические кресла",
       "topFavorites": 576
@@ -162,19 +162,19 @@
     "children": {
       "name": "Детская",
       "icon": "🧸",
-      "totalModels": 399,
-      "totalFavorites": 2742,
-      "updatedAt": "2026-12-31T10:08:12.275Z",
+      "totalModels": 407,
+      "totalFavorites": 3085,
+      "updatedAt": "2027-01-01T10:38:52.230Z",
       "sampledToday": 5,
       "topModel": "Interactive panel for children room",
-      "topFavorites": 944
+      "topFavorites": 945
     },
     "transport": {
       "name": "Транспорт",
       "icon": "🚗",
-      "totalModels": 262,
-      "totalFavorites": 3353,
-      "updatedAt": "2026-12-31T10:08:35.569Z",
+      "totalModels": 266,
+      "totalFavorites": 3655,
+      "updatedAt": "2027-01-01T10:39:13.767Z",
       "sampledToday": 5,
       "topModel": "CAT Forklift, Manual Loader and Warehouse Carts Kit",
       "topFavorites": 668
@@ -182,9 +182,9 @@
     "materials": {
       "name": "Материалы",
       "icon": "🎨",
-      "totalModels": 381,
-      "totalFavorites": 5065,
-      "updatedAt": "2026-12-31T10:08:57.394Z",
+      "totalModels": 397,
+      "totalFavorites": 5430,
+      "updatedAt": "2027-01-01T10:39:35.242Z",
       "sampledToday": 5,
       "topModel": "Equipe Wadi",
       "topFavorites": 665
@@ -192,12 +192,12 @@
     "textures": {
       "name": "Текстуры",
       "icon": "🖼️",
-      "totalModels": 642,
-      "totalFavorites": 7663,
-      "updatedAt": "2026-12-31T10:09:19.484Z",
+      "totalModels": 658,
+      "totalFavorites": 7791,
+      "updatedAt": "2027-01-01T10:39:56.930Z",
       "sampledToday": 5,
       "topModel": "Плитка настенная Equipe Artisan",
-      "topFavorites": 1281
+      "topFavorites": 1283
     }
   },
   "currentGroup": 4,

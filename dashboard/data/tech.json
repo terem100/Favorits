@@ -2,9 +2,9 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2026-12-31T10:07:28.262Z",
-  "totalModels": 365,
-  "totalWithFavorites": 24,
+  "updatedAt": "2027-01-01T10:38:08.886Z",
+  "totalModels": 380,
+  "totalWithFavorites": 25,
   "topByFavorites": [
     "playstation_5_digital_edition_1",
     "proektory-epson",
@@ -27,6 +27,7 @@
     "nabor-brizerov-tion-ballu",
     "stiralnaia-sushilnaia-mashina-i-parovoi-shkaf-electrolux-01",
     "rozetki-i-vykliuchateli-systeme-electric-infinity",
+    "air-conditioner-ballu-boho-dc-konditsioner-split-sistema-ballu-2",
     "nabor-pylesosov-dreame-4",
     "nabor-pylesosov-dreame-2",
     "proektory-epson-1"
@@ -275,8 +276,8 @@
     "household-appliances": {
       "id": "household-appliances",
       "name": "Бытовая техника",
-      "totalFavorites": 1304,
-      "modelCount": 104,
+      "totalFavorites": 1335,
+      "modelCount": 111,
       "topFavorites": 243,
       "topSlug": "nabor-gladilnykh-sistem-miele-i-laurastar-smart"
     },
@@ -292,7 +293,7 @@
       "id": "miscellaneous-technology",
       "name": "Разное",
       "totalFavorites": 745,
-      "modelCount": 121,
+      "modelCount": 127,
       "topFavorites": 280,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
@@ -300,7 +301,7 @@
       "id": "pcs-and-electronics",
       "name": "Компьютеры, электроника",
       "totalFavorites": 1327,
-      "modelCount": 34,
+      "modelCount": 35,
       "topFavorites": 510,
       "topSlug": "playstation_5_digital_edition_1"
     },
@@ -308,7 +309,7 @@
       "id": "audio-tech",
       "name": "Аудиотехника",
       "totalFavorites": 109,
-      "modelCount": 28,
+      "modelCount": 29,
       "topFavorites": 109,
       "topSlug": "proigryvatel-vinila-audio-technica-at-lp60x-s-kolonkami-i-plastinkami"
     },
@@ -1294,7 +1295,7 @@
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 280,
-      "scannedAt": "2026-12-25T09:50:39.864Z",
+      "scannedAt": "2027-01-01T10:38:03.257Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:22.707Z",
@@ -1310,6 +1311,10 @@
         },
         {
           "date": "2026-12-25T09:50:39.864Z",
+          "value": 280
+        },
+        {
+          "date": "2027-01-01T10:38:03.257Z",
           "value": 280
         }
       ]
@@ -1598,7 +1603,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 243,
-      "scannedAt": "2026-12-31T10:07:16.738Z",
+      "scannedAt": "2027-01-01T10:37:57.641Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:54:09.094Z",
@@ -1646,6 +1651,10 @@
         },
         {
           "date": "2026-12-31T10:07:16.738Z",
+          "value": 243
+        },
+        {
+          "date": "2027-01-01T10:37:57.641Z",
           "value": 243
         }
       ]
@@ -1714,10 +1723,14 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 218,
-      "scannedAt": "2026-12-25T09:50:42.729Z",
+      "scannedAt": "2027-01-01T10:38:08.886Z",
       "favoritesHistory": [
         {
           "date": "2026-12-25T09:50:42.729Z",
+          "value": 218
+        },
+        {
+          "date": "2027-01-01T10:38:08.886Z",
           "value": 218
         }
       ]
@@ -1854,7 +1867,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 27,
-      "scannedAt": "2026-12-31T10:07:19.625Z",
+      "scannedAt": "2027-01-01T10:38:00.404Z",
       "favoritesHistory": [
         {
           "date": "2026-12-30T10:15:31.099Z",
@@ -1862,6 +1875,10 @@
         },
         {
           "date": "2026-12-31T10:07:19.625Z",
+          "value": 27
+        },
+        {
+          "date": "2027-01-01T10:38:00.404Z",
           "value": 27
         }
       ]
@@ -1876,7 +1893,15 @@
       "isFree": false,
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 31,
+      "scannedAt": "2027-01-01T10:38:06.073Z",
+      "favoritesHistory": [
+        {
+          "date": "2027-01-01T10:38:06.073Z",
+          "value": 31
+        }
+      ]
     },
     "thermal_curtain_ballu": {
       "slug": "thermal_curtain_ballu",
@@ -5237,6 +5262,186 @@
       "subcat": "miscellaneous-technology",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-31T10:07:13.900Z"
+    },
+    "mfu_canon_image_runner": {
+      "slug": "mfu_canon_image_runner",
+      "url": "https://3ddd.ru/3dmodels/show/mfu_canon_image_runner",
+      "name": "МФУ Canon image RUNNER.",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7314/7314691.677ed57639f69.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2027-01-01T10:37:54.823Z"
+    },
+    "wharfedale-evo-kolonki": {
+      "slug": "wharfedale-evo-kolonki",
+      "url": "https://3ddd.ru/3dmodels/show/wharfedale-evo-kolonki",
+      "name": "Wharfedale EVO Колонки",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8668/8668572.69d390076b78c.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2027-01-01T10:37:54.823Z"
+    },
+    "kassovyi-terminal-3": {
+      "slug": "kassovyi-terminal-3",
+      "url": "https://3ddd.ru/3dmodels/show/kassovyi-terminal-3",
+      "name": "Кассовый терминал",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8454/8454755.697b6952f1b89.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-01T10:37:54.823Z"
+    },
+    "nabor-kassovogo-oborudovaniia-5": {
+      "slug": "nabor-kassovogo-oborudovaniia-5",
+      "url": "https://3ddd.ru/3dmodels/show/nabor-kassovogo-oborudovaniia-5",
+      "name": "Набор кассового оборудования",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8646/8646311.69c930430ebcf.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-01T10:37:54.823Z"
+    },
+    "robot-gazonokosilka-s-zariadnoi-stantsiei": {
+      "slug": "robot-gazonokosilka-s-zariadnoi-stantsiei",
+      "url": "https://3ddd.ru/3dmodels/show/robot-gazonokosilka-s-zariadnoi-stantsiei",
+      "name": "Робот-газонокосилка с зарядной станцией",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496332.6b3537a9d22a0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-01T10:37:54.823Z"
+    },
+    "stiralnaia-mashina-s-frontalnoi-zagruzkoi-chiornaia-2": {
+      "slug": "stiralnaia-mashina-s-frontalnoi-zagruzkoi-chiornaia-2",
+      "url": "https://3ddd.ru/3dmodels/show/stiralnaia-mashina-s-frontalnoi-zagruzkoi-chiornaia-2",
+      "name": "Стиральная машина с фронтальной загрузкой, чёрная",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496298.6b353557d6637.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-01T10:37:54.823Z"
+    },
+    "samsung-smart-top-load-washer-and-dryer-set": {
+      "slug": "samsung-smart-top-load-washer-and-dryer-set",
+      "url": "https://3ddd.ru/3dmodels/show/samsung-smart-top-load-washer-and-dryer-set",
+      "name": "Samsung Smart Top Load Washer and Dryer Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495881.6b350d2fcd3b0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-01T10:37:54.823Z"
+    },
+    "miele-laurastar-go-plus-ironing-set": {
+      "slug": "miele-laurastar-go-plus-ironing-set",
+      "url": "https://3ddd.ru/3dmodels/show/miele-laurastar-go-plus-ironing-set",
+      "name": "Miele, Laurastar GO Plus Ironing Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497204.6b35704c2e3cf.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-01T10:37:54.823Z"
+    },
+    "roborock-vacuum-cleaner-set-f25-ultra": {
+      "slug": "roborock-vacuum-cleaner-set-f25-ultra",
+      "url": "https://3ddd.ru/3dmodels/show/roborock-vacuum-cleaner-set-f25-ultra",
+      "name": "Roborock Vacuum Cleaner Set F25 Ultra",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497046.6b356b6c0b0a0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-01T10:37:54.823Z"
+    },
+    "air-purifier-ballu-ap-135": {
+      "slug": "air-purifier-ballu-ap-135",
+      "url": "https://3ddd.ru/3dmodels/show/air-purifier-ballu-ap-135",
+      "name": "Air Purifier Ballu AP-135",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491683.6b33960551a18.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-01T10:37:54.823Z"
+    },
+    "systeme-electric-atlasdesign-switches-and-sockets": {
+      "slug": "systeme-electric-atlasdesign-switches-and-sockets",
+      "url": "https://3ddd.ru/3dmodels/show/systeme-electric-atlasdesign-switches-and-sockets",
+      "name": "Systeme Electric AtlasDesign Switches and Sockets",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497216.6b3570c269cda.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-01T10:37:54.823Z"
+    },
+    "simon-82-concept-switches-and-sockets": {
+      "slug": "simon-82-concept-switches-and-sockets",
+      "url": "https://3ddd.ru/3dmodels/show/simon-82-concept-switches-and-sockets",
+      "name": "Simon 82 Concept Switches and Sockets",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497179.6b356f13434b9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-01T10:37:54.823Z"
+    },
+    "merten-d-life-switches-and-sockets": {
+      "slug": "merten-d-life-switches-and-sockets",
+      "url": "https://3ddd.ru/3dmodels/show/merten-d-life-switches-and-sockets",
+      "name": "Merten D-Life Switches and Sockets",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497102.6b356cdb58dc5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-01T10:37:54.823Z"
+    },
+    "gira-e2-switches-and-sockets": {
+      "slug": "gira-e2-switches-and-sockets",
+      "url": "https://3ddd.ru/3dmodels/show/gira-e2-switches-and-sockets",
+      "name": "Gira E2 Switches and Sockets",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497003.6b356ac8b9a55.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-01T10:37:54.823Z"
+    },
+    "konditsionery-tuvio": {
+      "slug": "konditsionery-tuvio",
+      "url": "https://3ddd.ru/3dmodels/show/konditsionery-tuvio",
+      "name": "Кондиционеры Tuvio",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495074.6b34d2f9f2a22.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-01T10:37:54.823Z"
     }
   },
   "sampledToday": 5

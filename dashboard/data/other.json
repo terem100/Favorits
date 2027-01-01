@@ -2,9 +2,9 @@
   "id": "other",
   "name": "Другие модели",
   "icon": "📦",
-  "updatedAt": "2026-12-31T10:09:41.589Z",
-  "totalModels": 664,
-  "totalWithFavorites": 23,
+  "updatedAt": "2027-01-01T10:40:18.970Z",
+  "totalModels": 702,
+  "totalWithFavorites": 24,
   "topByFavorites": [
     "stomatologicheskie_kresla",
     "nabor-oborudovaniia-dlia-kafe-i-restoranov-3",
@@ -16,13 +16,14 @@
     "arched-wooden-sliding-door-with-fluted-glass-panels",
     "panoramnye-okna",
     "stsena-sbornaia-s-oborudovaniem",
+    "a-wall-with-a-rack-for-gym-equipment-4",
     "nabor-gladilnykh-dosok",
     "nabor_okhranno_pozharnoi_signalizatsii_3",
     "pech_erik_ot_kratki",
     "elevator-and-stair-no26",
     "dveri-fabriki-volkhovets-praim-so-stenovymi-paneliami",
-    "pech-kamin-ceramicadecor-s-topkoi-kawmet",
     "massage-table-jt-1237",
+    "pech-kamin-ceramicadecor-s-topkoi-kawmet",
     "technogym-home-gym-set-part-2-myrun-bike-olympic-bench-plate-tree",
     "technogym-sandstone-gym-collection-set-artis-bike-synchro-run",
     "165-coffee-shop-set-01",
@@ -34,16 +35,16 @@
     "sports": {
       "id": "sports",
       "name": "Спорт",
-      "totalFavorites": 465,
-      "modelCount": 86,
+      "totalFavorites": 692,
+      "modelCount": 96,
       "topFavorites": 290,
       "topSlug": "home_gym_wall_rack_with_equipment_04"
     },
     "miscellaneous-objects": {
       "id": "miscellaneous-objects",
       "name": "Разное",
-      "totalFavorites": 2219,
-      "modelCount": 100,
+      "totalFavorites": 2221,
+      "modelCount": 105,
       "topFavorites": 576,
       "topSlug": "stomatologicheskie_kresla"
     },
@@ -59,16 +60,16 @@
       "id": "restaurants",
       "name": "Ресторан",
       "totalFavorites": 611,
-      "modelCount": 36,
+      "modelCount": 37,
       "topFavorites": 565,
       "topSlug": "nabor-oborudovaniia-dlia-kafe-i-restoranov-3"
     },
     "doors": {
       "id": "doors",
       "name": "Двери",
-      "totalFavorites": 396,
-      "modelCount": 136,
-      "topFavorites": 268,
+      "totalFavorites": 398,
+      "modelCount": 145,
+      "topFavorites": 270,
       "topSlug": "arched-wooden-sliding-door-with-fluted-glass-panels"
     },
     "musical-instruments": {
@@ -82,16 +83,16 @@
     "beauty-salons": {
       "id": "beauty-salons",
       "name": "Салон красоты",
-      "totalFavorites": 84,
+      "totalFavorites": 86,
       "modelCount": 14,
-      "topFavorites": 84,
+      "topFavorites": 86,
       "topSlug": "massage-table-jt-1237"
     },
     "fireplaces": {
       "id": "fireplaces",
       "name": "Камин",
       "totalFavorites": 217,
-      "modelCount": 20,
+      "modelCount": 22,
       "topFavorites": 132,
       "topSlug": "pech_erik_ot_kratki"
     },
@@ -99,7 +100,7 @@
       "id": "shops",
       "name": "Магазин",
       "totalFavorites": 0,
-      "modelCount": 131,
+      "modelCount": 137,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -115,7 +116,7 @@
       "id": "creatures",
       "name": "Живые существа",
       "totalFavorites": 0,
-      "modelCount": 28,
+      "modelCount": 33,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -253,7 +254,7 @@
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
       "favorites": 184,
-      "scannedAt": "2026-12-25T09:53:06.486Z",
+      "scannedAt": "2027-01-01T10:40:18.969Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:43.685Z",
@@ -273,6 +274,10 @@
         },
         {
           "date": "2026-12-25T09:53:06.486Z",
+          "value": 184
+        },
+        {
+          "date": "2027-01-01T10:40:18.969Z",
           "value": 184
         }
       ]
@@ -400,8 +405,8 @@
       "subcat": "miscellaneous-objects",
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 300,
-      "scannedAt": "2026-12-29T10:26:45.862Z",
+      "favorites": 302,
+      "scannedAt": "2027-01-01T10:40:10.401Z",
       "favoritesHistory": [
         {
           "date": "2026-12-16T14:00:11.391Z",
@@ -418,6 +423,10 @@
         {
           "date": "2026-12-29T10:26:45.862Z",
           "value": 300
+        },
+        {
+          "date": "2027-01-01T10:40:10.401Z",
+          "value": 302
         }
       ]
     },
@@ -648,12 +657,16 @@
       "subcat": "beauty-salons",
       "subcatName": "Салон красоты",
       "firstSeenAt": "2026-12-14T11:10:34.672Z",
-      "favorites": 84,
-      "scannedAt": "2026-12-25T09:53:03.541Z",
+      "favorites": 86,
+      "scannedAt": "2027-01-01T10:40:13.189Z",
       "favoritesHistory": [
         {
           "date": "2026-12-25T09:53:03.541Z",
           "value": 84
+        },
+        {
+          "date": "2027-01-01T10:40:13.189Z",
+          "value": 86
         }
       ]
     },
@@ -787,7 +800,15 @@
       "isFree": false,
       "subcat": "sports",
       "subcatName": "Спорт",
-      "firstSeenAt": "2026-12-14T11:10:34.672Z"
+      "firstSeenAt": "2026-12-14T11:10:34.672Z",
+      "favorites": 227,
+      "scannedAt": "2027-01-01T10:40:16.087Z",
+      "favoritesHistory": [
+        {
+          "date": "2027-01-01T10:40:16.087Z",
+          "value": 227
+        }
+      ]
     },
     "meditsinskoe-oborudovanie-3": {
       "slug": "meditsinskoe-oborudovanie-3",
@@ -2776,8 +2797,8 @@
       "subcat": "doors",
       "subcatName": "Двери",
       "firstSeenAt": "2026-12-16T13:59:58.070Z",
-      "favorites": 268,
-      "scannedAt": "2026-12-31T10:09:30.162Z",
+      "favorites": 270,
+      "scannedAt": "2027-01-01T10:40:07.576Z",
       "favoritesHistory": [
         {
           "date": "2026-12-30T10:17:45.833Z",
@@ -2786,6 +2807,10 @@
         {
           "date": "2026-12-31T10:09:30.162Z",
           "value": 268
+        },
+        {
+          "date": "2027-01-01T10:40:07.576Z",
+          "value": 270
         }
       ]
     },
@@ -8524,6 +8549,462 @@
       "subcat": "beauty-salons",
       "subcatName": "Салон красоты",
       "firstSeenAt": "2026-12-31T10:09:27.321Z"
+    },
+    "cosmetics-stand-2": {
+      "slug": "cosmetics-stand-2",
+      "url": "https://3ddd.ru/3dmodels/show/cosmetics-stand-2",
+      "name": "Cosmetics stand 2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8893/8893139.6a352f42c8564.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "kamin_focus_gyrofocus": {
+      "slug": "kamin_focus_gyrofocus",
+      "url": "https://3ddd.ru/3dmodels/show/kamin_focus_gyrofocus",
+      "name": "Камин Focus GyroFocus",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/4161/4161246.626c0446bee64.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fireplaces",
+      "subcatName": "Камин",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "nabor_reshiotok_dlia_ventiliatsii": {
+      "slug": "nabor_reshiotok_dlia_ventiliatsii",
+      "url": "https://3ddd.ru/3dmodels/show/nabor_reshiotok_dlia_ventiliatsii",
+      "name": "Набор решёток для вентиляции",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7428/7428456.67b17f51c94ae.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "vitrina_049_sportivnoe_pitanie": {
+      "slug": "vitrina_049_sportivnoe_pitanie",
+      "url": "https://3ddd.ru/3dmodels/show/vitrina_049_sportivnoe_pitanie",
+      "name": "Витрина 049 Спортивное питание",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5747/5747912.6524e2bac0330.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "vkhodnaia_dver_staleks_classic_16": {
+      "slug": "vkhodnaia_dver_staleks_classic_16",
+      "url": "https://3ddd.ru/3dmodels/show/vkhodnaia_dver_staleks_classic_16",
+      "name": "Входная дверь staleks classic 16",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7307/7307912.677bd8d23f697.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "technogym_selection_700_dual_add_abductor": {
+      "slug": "technogym_selection_700_dual_add_abductor",
+      "url": "https://3ddd.ru/3dmodels/show/technogym_selection_700_dual_add_abductor",
+      "name": "Technogym Selection 700 - Dual Add-Abductor",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/5963/5963770.6575215b210c8.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "cafe_light_1": {
+      "slug": "cafe_light_1",
+      "url": "https://3ddd.ru/3dmodels/show/cafe_light_1",
+      "name": "Cafe Light",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7050/7050435.66fba00d63fb7.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "restaurants",
+      "subcatName": "Ресторан",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "old-money-winter-outfits-on-mannequin-set01-1": {
+      "slug": "old-money-winter-outfits-on-mannequin-set01-1",
+      "url": "https://3ddd.ru/3dmodels/show/old-money-winter-outfits-on-mannequin-set01-1",
+      "name": "Old money winter outfits on Mannequin set01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496852.6b3561c82f5db.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "chernyi-nabor-ruchnykh-instrumentov-dlia-garazha-i-masterskoi": {
+      "slug": "chernyi-nabor-ruchnykh-instrumentov-dlia-garazha-i-masterskoi",
+      "url": "https://3ddd.ru/3dmodels/show/chernyi-nabor-ruchnykh-instrumentov-dlia-garazha-i-masterskoi",
+      "name": "Черный набор ручных инструментов для гаража и мастерской",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496439.6b3547798a47f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "reebok-life-fitness-home-gym-set": {
+      "slug": "reebok-life-fitness-home-gym-set",
+      "url": "https://3ddd.ru/3dmodels/show/reebok-life-fitness-home-gym-set",
+      "name": "Reebok Life Fitness Home Gym Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497209.6b357082180fb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "peloton-life-fitness-home-gym-set": {
+      "slug": "peloton-life-fitness-home-gym-set",
+      "url": "https://3ddd.ru/3dmodels/show/peloton-life-fitness-home-gym-set",
+      "name": "Peloton Life Fitness Home Gym Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497170.6b356edb8bcbc.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "a-little-girl-with-an-ice-cream": {
+      "slug": "a-little-girl-with-an-ice-cream",
+      "url": "https://3ddd.ru/3dmodels/show/a-little-girl-with-an-ice-cream",
+      "name": "A little girl with an ice cream",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495237.6b34df70cbe89.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "kletka-dlia-sobak": {
+      "slug": "kletka-dlia-sobak",
+      "url": "https://3ddd.ru/3dmodels/show/kletka-dlia-sobak",
+      "name": "Клетка для собак",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494616.6b34a0e0384fe.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "woman-character-3": {
+      "slug": "woman-character-3",
+      "url": "https://3ddd.ru/3dmodels/show/woman-character-3",
+      "name": "woman character 3",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9493/9493646.6b3422d5b01c9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "snoubordist-na-kreselnom-podemnike": {
+      "slug": "snoubordist-na-kreselnom-podemnike",
+      "url": "https://3ddd.ru/3dmodels/show/snoubordist-na-kreselnom-podemnike",
+      "name": "Сноубордист на кресельном подъемнике",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499548.6b3692efbf927.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "muzhskoi-maneken-v-zelionom-dvubortnom-pidzhake": {
+      "slug": "muzhskoi-maneken-v-zelionom-dvubortnom-pidzhake",
+      "url": "https://3ddd.ru/3dmodels/show/muzhskoi-maneken-v-zelionom-dvubortnom-pidzhake",
+      "name": "Мужской манекен в зелёном двубортном пиджаке",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494812.6b34ba95c965d.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "apex-pure-luxe-lat-pulldown-cable-gym-machine": {
+      "slug": "apex-pure-luxe-lat-pulldown-cable-gym-machine",
+      "url": "https://3ddd.ru/3dmodels/show/apex-pure-luxe-lat-pulldown-cable-gym-machine",
+      "name": "APEX Pure Luxe Lat Pulldown Cable Gym Machine",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495312.6b34e69e73d84.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "technogym-pure-strength-pullover": {
+      "slug": "technogym-pure-strength-pullover",
+      "url": "https://3ddd.ru/3dmodels/show/technogym-pure-strength-pullover",
+      "name": "Technogym Pure Strength Pullover",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491004.6b335d108adf5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "interior-door-10-1": {
+      "slug": "interior-door-10-1",
+      "url": "https://3ddd.ru/3dmodels/show/interior-door-10-1",
+      "name": "Interior Door 10",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9498/9498469.6b36143f5fe96.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "kofeinyi-i-snekovyi-avtomaty-v-obshchei-nishe": {
+      "slug": "kofeinyi-i-snekovyi-avtomaty-v-obshchei-nishe",
+      "url": "https://3ddd.ru/3dmodels/show/kofeinyi-i-snekovyi-avtomaty-v-obshchei-nishe",
+      "name": "Кофейный и снековый автоматы в общей нише",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500234.6b3701b349de9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "koleso-begovoe-dlia-koshek-s-kogtetochkoi-1": {
+      "slug": "koleso-begovoe-dlia-koshek-s-kogtetochkoi-1",
+      "url": "https://3ddd.ru/3dmodels/show/koleso-begovoe-dlia-koshek-s-kogtetochkoi-1",
+      "name": "Колесо беговое для кошек с когтеточкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496312.6b3536f4305fb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "reebok-hammer-strength-home-gym-set": {
+      "slug": "reebok-hammer-strength-home-gym-set",
+      "url": "https://3ddd.ru/3dmodels/show/reebok-hammer-strength-home-gym-set",
+      "name": "Reebok Hammer Strength Home Gym Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497187.6b356f7a74338.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "kettler-body-solid-home-gym-set": {
+      "slug": "kettler-body-solid-home-gym-set",
+      "url": "https://3ddd.ru/3dmodels/show/kettler-body-solid-home-gym-set",
+      "name": "Kettler Body-Solid Home Gym Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497053.6b356b8a78ebd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "peloton-tread-vision-treadmill": {
+      "slug": "peloton-tread-vision-treadmill",
+      "url": "https://3ddd.ru/3dmodels/show/peloton-tread-vision-treadmill",
+      "name": "Peloton Tread+ Vision Treadmill",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495656.6b34f6081b53c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "hammer-matrix-cybex-home-gym-set": {
+      "slug": "hammer-matrix-cybex-home-gym-set",
+      "url": "https://3ddd.ru/3dmodels/show/hammer-matrix-cybex-home-gym-set",
+      "name": "Hammer Matrix Cybex Home Gym Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497025.6b356b11c97a0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "marble-and-wood-fireplace-04": {
+      "slug": "marble-and-wood-fireplace-04",
+      "url": "https://3ddd.ru/3dmodels/show/marble-and-wood-fireplace-04",
+      "name": "Marble and Wood Fireplace 04",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494497.6b348ef3cce6a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fireplaces",
+      "subcatName": "Камин",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "door-modern02": {
+      "slug": "door-modern02",
+      "url": "https://3ddd.ru/3dmodels/show/door-modern02",
+      "name": "door modern02",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494438.6b3476c0735d4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "door-7-2": {
+      "slug": "door-7-2",
+      "url": "https://3ddd.ru/3dmodels/show/door-7-2",
+      "name": "Door 7",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494048.6b343ea8e2001.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "arabian-muscular-man-traditional-middle-eastern-male-3d-character": {
+      "slug": "arabian-muscular-man-traditional-middle-eastern-male-3d-character",
+      "url": "https://3ddd.ru/3dmodels/show/arabian-muscular-man-traditional-middle-eastern-male-3d-character",
+      "name": "Arabian Muscular Man _ Traditional Middle Eastern Male 3D Character",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496197.6b35284288960.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "standing-woman-in-pink-leggings": {
+      "slug": "standing-woman-in-pink-leggings",
+      "url": "https://3ddd.ru/3dmodels/show/standing-woman-in-pink-leggings",
+      "name": "Standing Woman in Pink Leggings",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496014.6b351a9883305.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "creatures",
+      "subcatName": "Живые существа",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "balanced-body-trapeze-table-cadillac-1": {
+      "slug": "balanced-body-trapeze-table-cadillac-1",
+      "url": "https://3ddd.ru/3dmodels/show/balanced-body-trapeze-table-cadillac-1",
+      "name": "Balanced Body Trapeze Table Cadillac",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495707.6b34fd550f652.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "sports",
+      "subcatName": "Спорт",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "door-6-2": {
+      "slug": "door-6-2",
+      "url": "https://3ddd.ru/3dmodels/show/door-6-2",
+      "name": "Door 6",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494051.6b343ee033840.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "modern-door01": {
+      "slug": "modern-door01",
+      "url": "https://3ddd.ru/3dmodels/show/modern-door01",
+      "name": "modern door01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494425.6b34754617e66.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "kholodilnik-vitrina-s-pastoi": {
+      "slug": "kholodilnik-vitrina-s-pastoi",
+      "url": "https://3ddd.ru/3dmodels/show/kholodilnik-vitrina-s-pastoi",
+      "name": "Холодильник-витрина с пастой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491494.6b337e13b9a68.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "shops",
+      "subcatName": "Магазин",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "infrakrasnaia-i-solianaia-sauna": {
+      "slug": "infrakrasnaia-i-solianaia-sauna",
+      "url": "https://3ddd.ru/3dmodels/show/infrakrasnaia-i-solianaia-sauna",
+      "name": "Инфракрасная и соляная сауна",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9491/9491100.6b33699899ae0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-objects",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "classical-arched-double-doors-set-of-6": {
+      "slug": "classical-arched-double-doors-set-of-6",
+      "url": "https://3ddd.ru/3dmodels/show/classical-arched-double-doors-set-of-6",
+      "name": "Classical Arched Double Doors Set of 6",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490812.6b3350f283afa.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "door-56": {
+      "slug": "door-56",
+      "url": "https://3ddd.ru/3dmodels/show/door-56",
+      "name": "door 56",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490614.6b3330955aad6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
+    },
+    "classical-arched-doors-stone-frame-set": {
+      "slug": "classical-arched-doors-stone-frame-set",
+      "url": "https://3ddd.ru/3dmodels/show/classical-arched-doors-stone-frame-set",
+      "name": "Classical Arched Doors Stone Frame Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9490/9490839.6b3352e392381.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "doors",
+      "subcatName": "Двери",
+      "firstSeenAt": "2027-01-01T10:40:04.808Z"
     }
   },
   "sampledToday": 5
