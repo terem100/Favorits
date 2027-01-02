@@ -2,9 +2,9 @@
   "id": "exterior",
   "name": "Экстерьер",
   "icon": "🏠",
-  "updatedAt": "2027-01-01T10:38:30.785Z",
-  "totalModels": 574,
-  "totalWithFavorites": 26,
+  "updatedAt": "2027-01-02T09:53:16.868Z",
+  "totalModels": 626,
+  "totalWithFavorites": 27,
   "topByFavorites": [
     "landscape_furniture_stairs_set_100",
     "sections_of_road_3",
@@ -30,6 +30,7 @@
     "barbekiu-pech-bergen",
     "barbecue_59_1",
     "detskaia-ploshchadka-lapa",
+    "profnastil-3",
     "zhiloi-dom-khrushchevka-seriia-ii-14-modifikatsiia",
     "nabor-poddonov-i-kartonnykh-korobok"
   ],
@@ -222,7 +223,7 @@
       "id": "miscellaneous-exterior-elements",
       "name": "Разное",
       "totalFavorites": 1647,
-      "modelCount": 109,
+      "modelCount": 112,
       "topFavorites": 790,
       "topSlug": "landscape_furniture_stairs_set_100"
     },
@@ -278,7 +279,7 @@
       "id": "barbecue-and-grill",
       "name": "Барбекю и гриль",
       "totalFavorites": 943,
-      "modelCount": 18,
+      "modelCount": 19,
       "topFavorites": 432,
       "topSlug": "zona_barbekiu"
     },
@@ -286,7 +287,7 @@
       "id": "urban-environment",
       "name": "Городская среда",
       "totalFavorites": 2709,
-      "modelCount": 74,
+      "modelCount": 78,
       "topFavorites": 767,
       "topSlug": "sections_of_road_3"
     },
@@ -294,15 +295,15 @@
       "id": "buildings",
       "name": "Здание",
       "totalFavorites": 166,
-      "modelCount": 167,
+      "modelCount": 170,
       "topFavorites": 139,
       "topSlug": "chetyrekhetazhnyi_zhiloi_dom_khrushchevka"
     },
     "facade-elements": {
       "id": "facade-elements",
       "name": "Элемент фасада",
-      "totalFavorites": 965,
-      "modelCount": 40,
+      "totalFavorites": 996,
+      "modelCount": 42,
       "topFavorites": 362,
       "topSlug": "truby_ventiliatsii_i_dymokhody_na_kryshe"
     },
@@ -310,7 +311,7 @@
       "id": "fences",
       "name": "Ограждение",
       "totalFavorites": 246,
-      "modelCount": 33,
+      "modelCount": 70,
       "topFavorites": 246,
       "topSlug": "gabion_gabion_1"
     },
@@ -318,7 +319,7 @@
       "id": "environment-elements",
       "name": "Детали окружающей среды",
       "totalFavorites": 0,
-      "modelCount": 23,
+      "modelCount": 24,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -326,7 +327,7 @@
       "id": "paving",
       "name": "Брусчатка",
       "totalFavorites": 0,
-      "modelCount": 37,
+      "modelCount": 38,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -1328,7 +1329,7 @@
       "subcatName": "Барбекю и гриль",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
       "favorites": 424,
-      "scannedAt": "2027-01-01T10:38:19.615Z",
+      "scannedAt": "2027-01-02T09:53:05.780Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:08:46.702Z",
@@ -1372,6 +1373,10 @@
         },
         {
           "date": "2027-01-01T10:38:19.615Z",
+          "value": 424
+        },
+        {
+          "date": "2027-01-02T09:53:05.780Z",
           "value": 424
         }
       ]
@@ -1508,7 +1513,7 @@
       "subcatName": "Городская среда",
       "firstSeenAt": "2026-12-14T11:08:34.560Z",
       "favorites": 767,
-      "scannedAt": "2026-12-25T09:51:09.836Z",
+      "scannedAt": "2027-01-02T09:53:11.401Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:13:46.251Z",
@@ -1520,6 +1525,10 @@
         },
         {
           "date": "2026-12-25T09:51:09.836Z",
+          "value": 767
+        },
+        {
+          "date": "2027-01-02T09:53:11.401Z",
           "value": 767
         }
       ]
@@ -1826,7 +1835,15 @@
       "isFree": false,
       "subcat": "facade-elements",
       "subcatName": "Элемент фасада",
-      "firstSeenAt": "2026-12-14T11:08:34.560Z"
+      "firstSeenAt": "2026-12-14T11:08:34.560Z",
+      "favorites": 31,
+      "scannedAt": "2027-01-02T09:53:14.115Z",
+      "favoritesHistory": [
+        {
+          "date": "2027-01-02T09:53:14.115Z",
+          "value": 31
+        }
+      ]
     },
     "weber_genesis_ex_435": {
       "slug": "weber_genesis_ex_435",
@@ -5500,10 +5517,14 @@
       "subcatName": "Разное",
       "firstSeenAt": "2026-12-25T09:50:54.724Z",
       "favorites": 21,
-      "scannedAt": "2026-12-26T09:22:57.116Z",
+      "scannedAt": "2027-01-02T09:53:16.867Z",
       "favoritesHistory": [
         {
           "date": "2026-12-26T09:22:57.116Z",
+          "value": 21
+        },
+        {
+          "date": "2027-01-02T09:53:16.867Z",
           "value": 21
         }
       ]
@@ -6804,7 +6825,7 @@
       "subcatName": "Детская площадка",
       "firstSeenAt": "2026-12-30T10:15:48.197Z",
       "favorites": 36,
-      "scannedAt": "2027-01-01T10:38:22.406Z",
+      "scannedAt": "2027-01-02T09:53:08.477Z",
       "favoritesHistory": [
         {
           "date": "2026-12-30T10:15:54.233Z",
@@ -6816,6 +6837,10 @@
         },
         {
           "date": "2027-01-01T10:38:22.406Z",
+          "value": 36
+        },
+        {
+          "date": "2027-01-02T09:53:08.477Z",
           "value": 36
         }
       ]
@@ -7791,6 +7816,630 @@
       "subcat": "fences",
       "subcatName": "Ограждение",
       "firstSeenAt": "2027-01-01T10:38:16.835Z"
+    },
+    "zashchitno_okhrannye_ograzhdeniia_stroitelnykh_ploshchadok_zabor": {
+      "slug": "zashchitno_okhrannye_ograzhdeniia_stroitelnykh_ploshchadok_zabor",
+      "url": "https://3ddd.ru/3dmodels/show/zashchitno_okhrannye_ograzhdeniia_stroitelnykh_ploshchadok_zabor",
+      "name": "Защитно охранные ограждения строительных площадок, забор",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2463/2463737.5d0162153e337.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "urban-environment",
+      "subcatName": "Городская среда",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "khoziaistvennyi_blok_sarai": {
+      "slug": "khoziaistvennyi_blok_sarai",
+      "url": "https://3ddd.ru/3dmodels/show/khoziaistvennyi_blok_sarai",
+      "name": "Хозяйственный блок (сарай)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7913/7913930.688e359367100.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "weber-spirit-epx-425-smart-gas-grill": {
+      "slug": "weber-spirit-epx-425-smart-gas-grill",
+      "url": "https://3ddd.ru/3dmodels/show/weber-spirit-epx-425-smart-gas-grill",
+      "name": "weber spirit EPX-425 smart gas grill",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8887/8887414.6a32bef2300d9.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "barbecue-and-grill",
+      "subcatName": "Барбекю и гриль",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "arka_s_gabionov": {
+      "slug": "arka_s_gabionov",
+      "url": "https://3ddd.ru/3dmodels/show/arka_s_gabionov",
+      "name": "Арка с габионов",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7696/7696890.682c3b9f11bdb.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "environment-elements",
+      "subcatName": "Детали окружающей среды",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "nabor-eksterernykh-vyvesok": {
+      "slug": "nabor-eksterernykh-vyvesok",
+      "url": "https://3ddd.ru/3dmodels/show/nabor-eksterernykh-vyvesok",
+      "name": "Набор экстерьерных вывесок",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9059/9059349.6a7dc59e84130.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "facade-elements",
+      "subcatName": "Элемент фасада",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "betonnyi-dorozhnyi-blok": {
+      "slug": "betonnyi-dorozhnyi-blok",
+      "url": "https://3ddd.ru/3dmodels/show/betonnyi-dorozhnyi-blok",
+      "name": "Бетонный дорожный блок",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9501/9501708.6b37f1e684d5a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "urban-environment",
+      "subcatName": "Городская среда",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "starye-dorozhnye-konusy": {
+      "slug": "starye-dorozhnye-konusy",
+      "url": "https://3ddd.ru/3dmodels/show/starye-dorozhnye-konusy",
+      "name": "Старые дорожные конусы",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9501/9501547.6b37e1670e617.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "shlagbaum-s-parkovochnym-terminalom": {
+      "slug": "shlagbaum-s-parkovochnym-terminalom",
+      "url": "https://3ddd.ru/3dmodels/show/shlagbaum-s-parkovochnym-terminalom",
+      "name": "Шлагбаум с парковочным терминалом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495135.6b34db01b2120.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "urban-environment",
+      "subcatName": "Городская среда",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "stalinskaia-vysotka-na-kudrinskoi-ploshchadi": {
+      "slug": "stalinskaia-vysotka-na-kudrinskoi-ploshchadi",
+      "url": "https://3ddd.ru/3dmodels/show/stalinskaia-vysotka-na-kudrinskoi-ploshchadi",
+      "name": "Сталинская высотка на Кудринской площади",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9479/9479756.6b2fe5c5683a3.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "buildings",
+      "subcatName": "Здание",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "oculus-point-fixed-glass-railing": {
+      "slug": "oculus-point-fixed-glass-railing",
+      "url": "https://3ddd.ru/3dmodels/show/oculus-point-fixed-glass-railing",
+      "name": "Oculus Point Fixed Glass Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497668.6b359466b7a2f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "portal-graphite-cable-corner-railing": {
+      "slug": "portal-graphite-cable-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/portal-graphite-cable-corner-railing",
+      "name": "Portal Graphite Cable Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497678.6b35946fe3b4b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "dillon-bronze-grid-corner-railing": {
+      "slug": "dillon-bronze-grid-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/dillon-bronze-grid-corner-railing",
+      "name": "Dillon Bronze Grid Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497663.6b35945fe601a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "cherry-wood-and-cable-railing": {
+      "slug": "cherry-wood-and-cable-railing",
+      "url": "https://3ddd.ru/3dmodels/show/cherry-wood-and-cable-railing",
+      "name": "Cherry Wood and Cable Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497653.6b35945751f36.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "barn-oak-mesh-corner-railing": {
+      "slug": "barn-oak-mesh-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/barn-oak-mesh-corner-railing",
+      "name": "Barn Oak Mesh Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497658.6b35945c7b992.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "reed-turned-walnut-spindle-railing": {
+      "slug": "reed-turned-walnut-spindle-railing",
+      "url": "https://3ddd.ru/3dmodels/show/reed-turned-walnut-spindle-railing",
+      "name": "Reed Turned Walnut Spindle Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497628.6b359413b9b60.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "craftsman-olive-and-brass-railing": {
+      "slug": "craftsman-olive-and-brass-railing",
+      "url": "https://3ddd.ru/3dmodels/show/craftsman-olive-and-brass-railing",
+      "name": "Craftsman Olive and Brass Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497618.6b3594059c099.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "dawn-walnut-sunburst-corner-railing": {
+      "slug": "dawn-walnut-sunburst-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/dawn-walnut-sunburst-corner-railing",
+      "name": "Dawn Walnut Sunburst Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497613.6b3593fcd6408.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "lancet-ivory-scroll-corner-railing": {
+      "slug": "lancet-ivory-scroll-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/lancet-ivory-scroll-corner-railing",
+      "name": "Lancet Ivory Scroll Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497603.6b3593df26d24.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "lattice-walnut-diamond-corner-railing": {
+      "slug": "lattice-walnut-diamond-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/lattice-walnut-diamond-corner-railing",
+      "name": "Lattice Walnut Diamond Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497598.6b3593d6de93d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "building-5": {
+      "slug": "building-5",
+      "url": "https://3ddd.ru/3dmodels/show/building-5",
+      "name": "Building",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499335.6b3664d73d4a8.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "buildings",
+      "subcatName": "Здание",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "dizelnyi-generator-150-kva-v-shumozashchitnom-vsepogodnom-kozhukhe": {
+      "slug": "dizelnyi-generator-150-kva-v-shumozashchitnom-vsepogodnom-kozhukhe",
+      "url": "https://3ddd.ru/3dmodels/show/dizelnyi-generator-150-kva-v-shumozashchitnom-vsepogodnom-kozhukhe",
+      "name": "Дизельный генератор 150 кВА в шумозащитном всепогодном кожухе",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9498/9498231.6b35f35f2142e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-exterior-elements",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "novogodniaia-koza-iz-girliand": {
+      "slug": "novogodniaia-koza-iz-girliand",
+      "url": "https://3ddd.ru/3dmodels/show/novogodniaia-koza-iz-girliand",
+      "name": "Новогодняя Коза из гирлянд",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497920.6b35a94fb8d91.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "urban-environment",
+      "subcatName": "Городская среда",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "scallop-ivory-and-walnut-corner-railing": {
+      "slug": "scallop-ivory-and-walnut-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/scallop-ivory-and-walnut-corner-railing",
+      "name": "Scallop Ivory and Walnut Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500178.6b36f64d87528.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "trellis-crossed-oak-corner-railing": {
+      "slug": "trellis-crossed-oak-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/trellis-crossed-oak-corner-railing",
+      "name": "Trellis Crossed Oak Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500183.6b36f65771f45.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "bridge-burgundy-arch-corner-railing": {
+      "slug": "bridge-burgundy-arch-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/bridge-burgundy-arch-corner-railing",
+      "name": "Bridge Burgundy Arch Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500173.6b36f649824c5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "delta-ochre-diamond-corner-railing": {
+      "slug": "delta-ochre-diamond-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/delta-ochre-diamond-corner-railing",
+      "name": "Delta Ochre Diamond Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500153.6b36f6338d305.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "halo-brass-ring-corner-railing": {
+      "slug": "halo-brass-ring-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/halo-brass-ring-corner-railing",
+      "name": "Halo Brass Ring Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500143.6b36f628521ef.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "axis-oak-and-graphite-corner-railing": {
+      "slug": "axis-oak-and-graphite-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/axis-oak-and-graphite-corner-railing",
+      "name": "Axis Oak and Graphite Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500118.6b36f5db6325f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "brigade-building-10-1": {
+      "slug": "brigade-building-10-1",
+      "url": "https://3ddd.ru/3dmodels/show/brigade-building-10-1",
+      "name": "Brigade building 10",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9501/9501123.6b37c50c83417.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "buildings",
+      "subcatName": "Здание",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "perforated-metal-facade-cladding-system-4": {
+      "slug": "perforated-metal-facade-cladding-system-4",
+      "url": "https://3ddd.ru/3dmodels/show/perforated-metal-facade-cladding-system-4",
+      "name": "Perforated Metal Facade Cladding System",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496001.6b35179194084.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "facade-elements",
+      "subcatName": "Элемент фасада",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "dowel-oak-sleeve-corner-railing": {
+      "slug": "dowel-oak-sleeve-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/dowel-oak-sleeve-corner-railing",
+      "name": "Dowel Oak Sleeve Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500208.6b36f67d604f7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "fret-walnut-diamond-corner-railing": {
+      "slug": "fret-walnut-diamond-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/fret-walnut-diamond-corner-railing",
+      "name": "Fret Walnut Diamond Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500203.6b36f673e9ffd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "flare-tapered-oak-corner-railing": {
+      "slug": "flare-tapered-oak-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/flare-tapered-oak-corner-railing",
+      "name": "Flare Tapered Oak Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500198.6b36f66e0af0d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "comb-olive-slat-corner-railing": {
+      "slug": "comb-olive-slat-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/comb-olive-slat-corner-railing",
+      "name": "Comb Olive Slat Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500193.6b36f66abab3e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "spool-turned-walnut-corner-railing": {
+      "slug": "spool-turned-walnut-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/spool-turned-walnut-corner-railing",
+      "name": "Spool Turned Walnut Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500188.6b36f666cdc25.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "pleat-oak-slat-corner-railing": {
+      "slug": "pleat-oak-slat-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/pleat-oak-slat-corner-railing",
+      "name": "Pleat Oak Slat Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500168.6b36f64646544.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "cascade-bronze-arch-corner-railing": {
+      "slug": "cascade-bronze-arch-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/cascade-bronze-arch-corner-railing",
+      "name": "Cascade Bronze Arch Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500158.6b36f639901a4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "vela-blue-steel-corner-railing": {
+      "slug": "vela-blue-steel-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/vela-blue-steel-corner-railing",
+      "name": "Vela Blue Steel Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500128.6b36f60c46a04.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "offset-bronze-cable-corner-railing": {
+      "slug": "offset-bronze-cable-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/offset-bronze-cable-corner-railing",
+      "name": "Offset Bronze Cable Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500123.6b36f5ffcc612.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "paving-decor-n112a": {
+      "slug": "paving-decor-n112a",
+      "url": "https://3ddd.ru/3dmodels/show/paving-decor-n112a",
+      "name": "Paving decor n112a",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9501/9501790.6b37fd3b18c72.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "paving",
+      "subcatName": "Брусчатка",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "cobalt-blue-mesh-corner-railing": {
+      "slug": "cobalt-blue-mesh-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/cobalt-blue-mesh-corner-railing",
+      "name": "Cobalt Blue Mesh Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497688.6b35949111c54.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "coast-curved-steel-cable-railing": {
+      "slug": "coast-curved-steel-cable-railing",
+      "url": "https://3ddd.ru/3dmodels/show/coast-curved-steel-cable-railing",
+      "name": "Coast Curved Steel Cable Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497683.6b3594744efa6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "line-steel-cable-corner-railing": {
+      "slug": "line-steel-cable-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/line-steel-cable-corner-railing",
+      "name": "Line Steel Cable Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497648.6b35942cc5a2a.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "cord-twisted-walnut-corner-railing": {
+      "slug": "cord-twisted-walnut-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/cord-twisted-walnut-corner-railing",
+      "name": "Cord Twisted Walnut Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497638.6b35942053197.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "flute-brass-ring-walnut-railing": {
+      "slug": "flute-brass-ring-walnut-railing",
+      "url": "https://3ddd.ru/3dmodels/show/flute-brass-ring-walnut-railing",
+      "name": "Flute Brass Ring Walnut Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497633.6b35941b053ba.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "nave-ivory-arch-corner-railing": {
+      "slug": "nave-ivory-arch-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/nave-ivory-arch-corner-railing",
+      "name": "Nave Ivory Arch Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497623.6b35940d9b3fb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "finial-teardrop-walnut-corner-railing": {
+      "slug": "finial-teardrop-walnut-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/finial-teardrop-walnut-corner-railing",
+      "name": "Finial Teardrop Walnut Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497643.6b359426179bc.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "cloister-pointed-arch-walnut-railing": {
+      "slug": "cloister-pointed-arch-walnut-railing",
+      "url": "https://3ddd.ru/3dmodels/show/cloister-pointed-arch-walnut-railing",
+      "name": "Cloister Pointed Arch Walnut Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497608.6b3593ed4fa90.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "forge-oak-and-twisted-metal-balustrade": {
+      "slug": "forge-oak-and-twisted-metal-balustrade",
+      "url": "https://3ddd.ru/3dmodels/show/forge-oak-and-twisted-metal-balustrade",
+      "name": "Forge Oak and Twisted Metal Balustrade",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495574.6b34ec962e32c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "return-curved-steel-and-oak-railing": {
+      "slug": "return-curved-steel-and-oak-railing",
+      "url": "https://3ddd.ru/3dmodels/show/return-curved-steel-and-oak-railing",
+      "name": "Return Curved Steel and Oak Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495569.6b34ec91e29a0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "compass-brass-and-graphite-corner-railing": {
+      "slug": "compass-brass-and-graphite-corner-railing",
+      "url": "https://3ddd.ru/3dmodels/show/compass-brass-and-graphite-corner-railing",
+      "name": "Compass Brass and Graphite Corner Railing",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495519.6b34ec65a2bad.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
+    },
+    "spindle-twisted-brass-balustrade": {
+      "slug": "spindle-twisted-brass-balustrade",
+      "url": "https://3ddd.ru/3dmodels/show/spindle-twisted-brass-balustrade",
+      "name": "Spindle Twisted Brass Balustrade",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495514.6b34ec6195818.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fences",
+      "subcatName": "Ограждение",
+      "firstSeenAt": "2027-01-02T09:53:03.047Z"
     }
   },
   "sampledToday": 5

@@ -2,9 +2,9 @@
   "id": "textures",
   "name": "Текстуры",
   "icon": "🖼️",
-  "updatedAt": "2027-01-01T10:39:56.930Z",
-  "totalModels": 658,
-  "totalWithFavorites": 24,
+  "updatedAt": "2027-01-02T09:54:40.787Z",
+  "totalModels": 682,
+  "totalWithFavorites": 25,
   "topByFavorites": [
     "plitka_nastennaia_equipe_artisan",
     "parketnaia_doska_boen",
@@ -25,6 +25,7 @@
     "barkhat-mikroveliur-veliur-1",
     "wow-sabil",
     "equipe-lumina",
+    "equipe-tribeca",
     "dekorativnaia-shtukaturka-shelk",
     "equipe-sabine",
     "wow-micare",
@@ -35,8 +36,8 @@
     "texture-tile": {
       "id": "texture-tile",
       "name": "Кафель, Плитка",
-      "totalFavorites": 6239,
-      "modelCount": 183,
+      "totalFavorites": 6315,
+      "modelCount": 184,
       "topFavorites": 1283,
       "topSlug": "plitka_nastennaia_equipe_artisan"
     },
@@ -52,23 +53,23 @@
       "id": "fabric",
       "name": "Ткань",
       "totalFavorites": 136,
-      "modelCount": 141,
+      "modelCount": 144,
       "topFavorites": 124,
       "topSlug": "barkhat-mikroveliur-veliur-1"
     },
     "floor-covering": {
       "id": "floor-covering",
       "name": "Напольные покрытия",
-      "totalFavorites": 1355,
-      "modelCount": 84,
-      "topFavorites": 1161,
+      "totalFavorites": 1356,
+      "modelCount": 88,
+      "topFavorites": 1162,
       "topSlug": "parketnaia_doska_boen"
     },
     "texture-stone": {
       "id": "texture-stone",
       "name": "Камень",
       "totalFavorites": 0,
-      "modelCount": 24,
+      "modelCount": 26,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -76,7 +77,7 @@
       "id": "texture-wood",
       "name": "Дерево",
       "totalFavorites": 0,
-      "modelCount": 19,
+      "modelCount": 20,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -84,7 +85,7 @@
       "id": "miscellaneous-textures",
       "name": "Разное",
       "totalFavorites": 0,
-      "modelCount": 2,
+      "modelCount": 5,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -108,7 +109,7 @@
       "id": "rug",
       "name": "Ковры",
       "totalFavorites": 0,
-      "modelCount": 4,
+      "modelCount": 6,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -124,7 +125,7 @@
       "id": "natural-materials",
       "name": "Органика",
       "totalFavorites": 0,
-      "modelCount": 33,
+      "modelCount": 41,
       "topFavorites": 0,
       "topSlug": null
     },
@@ -233,8 +234,8 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 393,
-      "scannedAt": "2026-12-31T10:09:10.851Z",
+      "favorites": 394,
+      "scannedAt": "2027-01-02T09:54:32.515Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:19.764Z",
@@ -263,6 +264,10 @@
         {
           "date": "2026-12-31T10:09:10.851Z",
           "value": 393
+        },
+        {
+          "date": "2027-01-02T09:54:32.515Z",
+          "value": 394
         }
       ]
     },
@@ -277,8 +282,8 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 42,
-      "scannedAt": "2027-01-01T10:39:45.673Z",
+      "favorites": 43,
+      "scannedAt": "2027-01-02T09:54:29.780Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:22.888Z",
@@ -347,6 +352,10 @@
         {
           "date": "2027-01-01T10:39:45.673Z",
           "value": 42
+        },
+        {
+          "date": "2027-01-02T09:54:29.780Z",
+          "value": 43
         }
       ]
     },
@@ -361,8 +370,8 @@
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 25,
-      "scannedAt": "2026-12-26T09:24:26.862Z",
+      "favorites": 26,
+      "scannedAt": "2027-01-02T09:54:35.294Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:26.033Z",
@@ -387,6 +396,10 @@
         {
           "date": "2026-12-26T09:24:26.862Z",
           "value": 25
+        },
+        {
+          "date": "2027-01-02T09:54:35.294Z",
+          "value": 26
         }
       ]
     },
@@ -705,12 +718,16 @@
       "subcat": "floor-covering",
       "subcatName": "Напольные покрытия",
       "firstSeenAt": "2026-12-14T11:10:10.204Z",
-      "favorites": 1161,
-      "scannedAt": "2026-12-26T09:24:29.594Z",
+      "favorites": 1162,
+      "scannedAt": "2027-01-02T09:54:40.786Z",
       "favoritesHistory": [
         {
           "date": "2026-12-26T09:24:29.594Z",
           "value": 1161
+        },
+        {
+          "date": "2027-01-02T09:54:40.786Z",
+          "value": 1162
         }
       ]
     },
@@ -844,7 +861,15 @@
       "isFree": false,
       "subcat": "texture-tile",
       "subcatName": "Кафель, Плитка",
-      "firstSeenAt": "2026-12-14T11:10:10.204Z"
+      "firstSeenAt": "2026-12-14T11:10:10.204Z",
+      "favorites": 73,
+      "scannedAt": "2027-01-02T09:54:38.053Z",
+      "favoritesHistory": [
+        {
+          "date": "2027-01-02T09:54:38.053Z",
+          "value": 73
+        }
+      ]
     },
     "beige-seamless-marble": {
       "slug": "beige-seamless-marble",
@@ -8469,6 +8494,294 @@
       "subcat": "texture-wood",
       "subcatName": "Дерево",
       "firstSeenAt": "2027-01-01T10:39:42.826Z"
+    },
+    "parket_foglie_doro_azalea": {
+      "slug": "parket_foglie_doro_azalea",
+      "url": "https://3ddd.ru/3dmodels/show/parket_foglie_doro_azalea",
+      "name": "Паркет Foglie d'Oro, Azalea",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/2421/2421988.5cb917a2a8b22.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "mramor-calacatta-viola": {
+      "slug": "mramor-calacatta-viola",
+      "url": "https://3ddd.ru/3dmodels/show/mramor-calacatta-viola",
+      "name": "Мрамор Calacatta Viola",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/8773/8773782.6a03290b76003.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "kamen_dlia_krupnoformatnykh_slebov_florim_design_les_bijoux": {
+      "slug": "kamen_dlia_krupnoformatnykh_slebov_florim_design_les_bijoux",
+      "url": "https://3ddd.ru/3dmodels/show/kamen_dlia_krupnoformatnykh_slebov_florim_design_les_bijoux",
+      "name": "Камень для крупноформатных слэбов Florim Design Les Bijoux",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7563/7563032.67f1f0e60ba32.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "italon-status": {
+      "slug": "italon-status",
+      "url": "https://3ddd.ru/3dmodels/show/italon-status",
+      "name": "Italon Status",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9116/9116849.6a98431d1a324.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-tile",
+      "subcatName": "Кафель, Плитка",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "smoked-burl-wood-veneer-material-pack": {
+      "slug": "smoked-burl-wood-veneer-material-pack",
+      "url": "https://3ddd.ru/3dmodels/show/smoked-burl-wood-veneer-material-pack",
+      "name": "Smoked Burl Wood Veneer Material Pack",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9502/9502340.6b38393148407.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "texture-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "mebelnaia-obivka-43": {
+      "slug": "mebelnaia-obivka-43",
+      "url": "https://3ddd.ru/3dmodels/show/mebelnaia-obivka-43",
+      "name": "мебельная обивка",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9501/9501829.6b3803fe137f1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "boucle-upholstery-fabric-pack-2": {
+      "slug": "boucle-upholstery-fabric-pack-2",
+      "url": "https://3ddd.ru/3dmodels/show/boucle-upholstery-fabric-pack-2",
+      "name": "Boucle Upholstery Fabric Pack",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497347.6b357f733180b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "zasnezhennyi-asfalt": {
+      "slug": "zasnezhennyi-asfalt",
+      "url": "https://3ddd.ru/3dmodels/show/zasnezhennyi-asfalt",
+      "name": "Заснеженный асфальт",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499324.6b3663a6cae73.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "makeda-hand-knotted-wool-rug": {
+      "slug": "makeda-hand-knotted-wool-rug",
+      "url": "https://3ddd.ru/3dmodels/show/makeda-hand-knotted-wool-rug",
+      "name": "Makeda Hand-Knotted Wool Rug",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500509.6b376470d4b3e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "rug",
+      "subcatName": "Ковры",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "krupnoe-pletenie-bambuka": {
+      "slug": "krupnoe-pletenie-bambuka",
+      "url": "https://3ddd.ru/3dmodels/show/krupnoe-pletenie-bambuka",
+      "name": "Крупное плетение бамбука",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9501/9501075.6b37be29d12d5.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-textures",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "pletenaia-loza": {
+      "slug": "pletenaia-loza",
+      "url": "https://3ddd.ru/3dmodels/show/pletenaia-loza",
+      "name": "Плетеная лоза",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9501/9501065.6b37bd0a66074.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-textures",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "rock-tile-floor-texture": {
+      "slug": "rock-tile-floor-texture",
+      "url": "https://3ddd.ru/3dmodels/show/rock-tile-floor-texture",
+      "name": "Rock Tile Floor Texture",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499764.6b36bc49dab97.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "herringbone-concrete-paving-tiles-weathered-gray-cobblestone": {
+      "slug": "herringbone-concrete-paving-tiles-weathered-gray-cobblestone",
+      "url": "https://3ddd.ru/3dmodels/show/herringbone-concrete-paving-tiles-weathered-gray-cobblestone",
+      "name": "Herringbone Concrete Paving Tiles – Weathered Gray Cobblestone",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499721.6b36af85240ed.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "inzhenernaia-doska-woodstock-duna-607m": {
+      "slug": "inzhenernaia-doska-woodstock-duna-607m",
+      "url": "https://3ddd.ru/3dmodels/show/inzhenernaia-doska-woodstock-duna-607m",
+      "name": "Инженерная доска WOODSTOCK Duna 607M",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495688.6b34fc42c3cb9.jpg",
+      "price": 0,
+      "isPro": false,
+      "isFree": true,
+      "subcat": "floor-covering",
+      "subcatName": "Напольные покрытия",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "persian-carpet-02": {
+      "slug": "persian-carpet-02",
+      "url": "https://3ddd.ru/3dmodels/show/persian-carpet-02",
+      "name": "Persian Carpet 02",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495826.6b3509ed0b84e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "rug",
+      "subcatName": "Ковры",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "morskoe-steklo-na-peske": {
+      "slug": "morskoe-steklo-na-peske",
+      "url": "https://3ddd.ru/3dmodels/show/morskoe-steklo-na-peske",
+      "name": "Морское стекло на песке",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9498/9498246.6b35f43211e10.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "zasnezhennaia-mulcha": {
+      "slug": "zasnezhennaia-mulcha",
+      "url": "https://3ddd.ru/3dmodels/show/zasnezhennaia-mulcha",
+      "name": "Заснеженная мульча",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9498/9498178.6b35f0d3569ce.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "zamerzshaia-zemlia-so-snegom": {
+      "slug": "zamerzshaia-zemlia-so-snegom",
+      "url": "https://3ddd.ru/3dmodels/show/zamerzshaia-zemlia-so-snegom",
+      "name": "Замерзшая земля со снегом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9498/9498159.6b35efffcba94.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "zasnezhennyi-mokh": {
+      "slug": "zasnezhennyi-mokh",
+      "url": "https://3ddd.ru/3dmodels/show/zasnezhennyi-mokh",
+      "name": "Заснеженный мох",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494626.6b34a457cb4fb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "grey-woven-fabric": {
+      "slug": "grey-woven-fabric",
+      "url": "https://3ddd.ru/3dmodels/show/grey-woven-fabric",
+      "name": "Grey Woven Fabric",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9482/9482300.6b30e69ea8a80.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "fabric",
+      "subcatName": "Ткань",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "terrakotovaia-cherepitsa": {
+      "slug": "terrakotovaia-cherepitsa",
+      "url": "https://3ddd.ru/3dmodels/show/terrakotovaia-cherepitsa",
+      "name": "Терракотовая черепица",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499358.6b366ad0a1192.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-textures",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "kristallicheskii-inei": {
+      "slug": "kristallicheskii-inei",
+      "url": "https://3ddd.ru/3dmodels/show/kristallicheskii-inei",
+      "name": "Кристаллический иней",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499311.6b36628ccbb13.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "zernistyi-sneg": {
+      "slug": "zernistyi-sneg",
+      "url": "https://3ddd.ru/3dmodels/show/zernistyi-sneg",
+      "name": "Зернистый снег",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499308.6b3661060a040.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
+    },
+    "sledy-shin-na-snegu": {
+      "slug": "sledy-shin-na-snegu",
+      "url": "https://3ddd.ru/3dmodels/show/sledy-shin-na-snegu",
+      "name": "Следы шин на снегу",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499281.6b365f1c9a4f1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "natural-materials",
+      "subcatName": "Органика",
+      "firstSeenAt": "2027-01-02T09:54:27.023Z"
     }
   },
   "sampledToday": 5

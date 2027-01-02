@@ -2,9 +2,9 @@
   "id": "materials",
   "name": "Материалы",
   "icon": "🎨",
-  "updatedAt": "2027-01-01T10:39:35.242Z",
-  "totalModels": 397,
-  "totalWithFavorites": 24,
+  "updatedAt": "2027-01-02T09:54:19.625Z",
+  "totalModels": 411,
+  "totalWithFavorites": 26,
   "topByFavorites": [
     "equipe_wadi",
     "ribbed_glass_set_1_riflenoe_steklo",
@@ -18,8 +18,10 @@
     "41zero42_nok_fullcollections",
     "kit_kat_tiles_vincent",
     "kollektsiia-plitki-mazhorel-ot-kerama-marazzi",
+    "seamless-sarpet-material-2-8k-and-4k",
     "gimalaiskaia_sol_s_podsvetkoi_besshovnaia",
     "marble-chess-tile",
+    "plitka_kabanchik_3x9_stack_bond",
     "plitka-vanitas-arcus",
     "dub-kazella-egger",
     "adex-pavimento",
@@ -35,8 +37,8 @@
     "material-tile": {
       "id": "material-tile",
       "name": "Кафель, плитка",
-      "totalFavorites": 3427,
-      "modelCount": 175,
+      "totalFavorites": 3600,
+      "modelCount": 179,
       "topFavorites": 665,
       "topSlug": "equipe_wadi"
     },
@@ -44,7 +46,7 @@
       "id": "material-wood",
       "name": "Дерево",
       "totalFavorites": 1236,
-      "modelCount": 44,
+      "modelCount": 49,
       "topFavorites": 358,
       "topSlug": "wooden_plank_and_beam_vol_02"
     },
@@ -60,7 +62,7 @@
       "id": "material-stone",
       "name": "Камень",
       "totalFavorites": 230,
-      "modelCount": 101,
+      "modelCount": 104,
       "topFavorites": 212,
       "topSlug": "gimalaiskaia_sol_s_podsvetkoi_besshovnaia"
     },
@@ -75,10 +77,10 @@
     "miscellaneous-materials": {
       "id": "miscellaneous-materials",
       "name": "Разное",
-      "totalFavorites": 0,
-      "modelCount": 25,
-      "topFavorites": 0,
-      "topSlug": null
+      "totalFavorites": 231,
+      "modelCount": 27,
+      "topFavorites": 231,
+      "topSlug": "seamless-sarpet-material-2-8k-and-4k"
     },
     "liquid": {
       "id": "liquid",
@@ -294,7 +296,7 @@
       "subcatName": "Кафель, плитка",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
       "favorites": 298,
-      "scannedAt": "2027-01-01T10:39:24.047Z",
+      "scannedAt": "2027-01-02T09:54:08.624Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:10:01.153Z",
@@ -354,6 +356,10 @@
         },
         {
           "date": "2027-01-01T10:39:24.047Z",
+          "value": 298
+        },
+        {
+          "date": "2027-01-02T09:54:08.624Z",
           "value": 298
         }
       ]
@@ -534,7 +540,7 @@
       "subcatName": "Камень",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
       "favorites": 18,
-      "scannedAt": "2026-12-26T09:24:11.327Z",
+      "scannedAt": "2027-01-02T09:54:14.130Z",
       "favoritesHistory": [
         {
           "date": "2026-12-21T10:03:41.132Z",
@@ -542,6 +548,10 @@
         },
         {
           "date": "2026-12-26T09:24:11.327Z",
+          "value": 18
+        },
+        {
+          "date": "2027-01-02T09:54:14.130Z",
           "value": 18
         }
       ]
@@ -754,10 +764,14 @@
       "subcatName": "Камень",
       "firstSeenAt": "2026-12-14T11:09:45.898Z",
       "favorites": 212,
-      "scannedAt": "2026-12-27T09:48:31.660Z",
+      "scannedAt": "2027-01-02T09:54:19.624Z",
       "favoritesHistory": [
         {
           "date": "2026-12-27T09:48:31.660Z",
+          "value": 212
+        },
+        {
+          "date": "2027-01-02T09:54:19.624Z",
           "value": 212
         }
       ]
@@ -792,7 +806,15 @@
       "isFree": false,
       "subcat": "material-tile",
       "subcatName": "Кафель, плитка",
-      "firstSeenAt": "2026-12-14T11:09:45.898Z"
+      "firstSeenAt": "2026-12-14T11:09:45.898Z",
+      "favorites": 173,
+      "scannedAt": "2027-01-02T09:54:16.846Z",
+      "favoritesHistory": [
+        {
+          "date": "2027-01-02T09:54:16.846Z",
+          "value": 173
+        }
+      ]
     },
     "plitka_kerama_marazzi_morocco_fes": {
       "slug": "plitka_kerama_marazzi_morocco_fes",
@@ -936,7 +958,15 @@
       "isFree": false,
       "subcat": "miscellaneous-materials",
       "subcatName": "Разное",
-      "firstSeenAt": "2026-12-14T11:09:45.898Z"
+      "firstSeenAt": "2026-12-14T11:09:45.898Z",
+      "favorites": 231,
+      "scannedAt": "2027-01-02T09:54:11.385Z",
+      "favoritesHistory": [
+        {
+          "date": "2027-01-02T09:54:11.385Z",
+          "value": 231
+        }
+      ]
     },
     "hammered-metal-surface-pack": {
       "slug": "hammered-metal-surface-pack",
@@ -5305,6 +5335,174 @@
       "subcat": "material-leather",
       "subcatName": "Кожа",
       "firstSeenAt": "2027-01-01T10:39:21.267Z"
+    },
+    "keramogranit_wow_b_w": {
+      "slug": "keramogranit_wow_b_w",
+      "url": "https://3ddd.ru/3dmodels/show/keramogranit_wow_b_w",
+      "name": "Керамогранит Wow B&W",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6722/6722363.6682c86b16dd4.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2027-01-02T09:54:05.895Z"
+    },
+    "spc_laminat_alpine_floor_grand_sequoia_makadamiia_eso_13_10_poly_floorgenerator": {
+      "slug": "spc_laminat_alpine_floor_grand_sequoia_makadamiia_eso_13_10_poly_floorgenerator",
+      "url": "https://3ddd.ru/3dmodels/show/spc_laminat_alpine_floor_grand_sequoia_makadamiia_eso_13_10_poly_floorgenerator",
+      "name": "SPC ламинат Alpine Floor Grand Sequoia МАКАДАМИЯ ЕСО 13-10 (Poly + FloorGenerator)",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/6235/6235772.65d8c0a952618.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2027-01-02T09:54:05.895Z"
+    },
+    "dark-grey-granite-tile-material": {
+      "slug": "dark-grey-granite-tile-material",
+      "url": "https://3ddd.ru/3dmodels/show/dark-grey-granite-tile-material",
+      "name": "Dark Grey Granite Tile Material",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499742.6b36b62cb4768.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2027-01-02T09:54:05.895Z"
+    },
+    "snezhnyi-nast": {
+      "slug": "snezhnyi-nast",
+      "url": "https://3ddd.ru/3dmodels/show/snezhnyi-nast",
+      "name": "Снежный наст",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499249.6b365ae9b8116.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-materials",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:54:05.895Z"
+    },
+    "sledy-na-snegu": {
+      "slug": "sledy-na-snegu",
+      "url": "https://3ddd.ru/3dmodels/show/sledy-na-snegu",
+      "name": "Следы на снегу",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499240.6b36586902cfc.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-materials",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:54:05.895Z"
+    },
+    "kollektsiia-duba": {
+      "slug": "kollektsiia-duba",
+      "url": "https://3ddd.ru/3dmodels/show/kollektsiia-duba",
+      "name": "Коллекция дуба",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9498/9498547.6b361b77c55ae.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2027-01-02T09:54:05.895Z"
+    },
+    "kerama-marazzi-dekor-valloris-2-bezhevyi-svetlyi-matovyi-20x20": {
+      "slug": "kerama-marazzi-dekor-valloris-2-bezhevyi-svetlyi-matovyi-20x20",
+      "url": "https://3ddd.ru/3dmodels/show/kerama-marazzi-dekor-valloris-2-bezhevyi-svetlyi-matovyi-20x20",
+      "name": "KERAMA MARAZZI Декор Валлорис 2 бежевый светлый матовый 20x20",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496465.6b35498f51e4b.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2027-01-02T09:54:05.895Z"
+    },
+    "wood-material-013": {
+      "slug": "wood-material-013",
+      "url": "https://3ddd.ru/3dmodels/show/wood-material-013",
+      "name": "Wood material 013",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496413.6b354366012ba.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2027-01-02T09:54:05.895Z"
+    },
+    "wood-with-wave-carving": {
+      "slug": "wood-with-wave-carving",
+      "url": "https://3ddd.ru/3dmodels/show/wood-with-wave-carving",
+      "name": "Wood with wave carving",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495338.6b34e7a79b442.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2027-01-02T09:54:05.895Z"
+    },
+    "marble-stone-material-06": {
+      "slug": "marble-stone-material-06",
+      "url": "https://3ddd.ru/3dmodels/show/marble-stone-material-06",
+      "name": "Marble Stone Material 06",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494921.6b34c215db77e.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2027-01-02T09:54:05.895Z"
+    },
+    "wood-material-cherry-2-color": {
+      "slug": "wood-material-cherry-2-color",
+      "url": "https://3ddd.ru/3dmodels/show/wood-material-cherry-2-color",
+      "name": "Wood material cherry 2 color",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494788.6b34b863bac13.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-wood",
+      "subcatName": "Дерево",
+      "firstSeenAt": "2027-01-02T09:54:05.895Z"
+    },
+    "zasnezhennaia-galka": {
+      "slug": "zasnezhennaia-galka",
+      "url": "https://3ddd.ru/3dmodels/show/zasnezhennaia-galka",
+      "name": "Заснеженная галька",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494675.6b34a8ef88bf6.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2027-01-02T09:54:05.895Z"
+    },
+    "belyi-mramornyi-shcheben": {
+      "slug": "belyi-mramornyi-shcheben",
+      "url": "https://3ddd.ru/3dmodels/show/belyi-mramornyi-shcheben",
+      "name": "Белый мраморный щебень",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9494/9494556.6b3497cfcfc4b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-stone",
+      "subcatName": "Камень",
+      "firstSeenAt": "2027-01-02T09:54:05.895Z"
+    },
+    "paving-tiles-with-a-spool-pattern": {
+      "slug": "paving-tiles-with-a-spool-pattern",
+      "url": "https://3ddd.ru/3dmodels/show/paving-tiles-with-a-spool-pattern",
+      "name": "Paving tiles with a spool pattern",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499188.6b36513fa3293.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "material-tile",
+      "subcatName": "Кафель, плитка",
+      "firstSeenAt": "2027-01-02T09:54:05.895Z"
     }
   },
   "sampledToday": 5

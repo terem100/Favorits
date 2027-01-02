@@ -2,9 +2,9 @@
   "id": "kitchen",
   "name": "Кухня",
   "icon": "🍳",
-  "updatedAt": "2027-01-01T10:37:25.543Z",
-  "totalModels": 423,
-  "totalWithFavorites": 23,
+  "updatedAt": "2027-01-02T09:52:13.244Z",
+  "totalModels": 437,
+  "totalWithFavorites": 24,
   "topByFavorites": [
     "cookware-set-ng14",
     "set_of_kitchen_appliances_smeg",
@@ -28,6 +28,7 @@
     "angliiskaia-seraia-kukhnia-s-ostrovom-v-stile-sheiker",
     "kitchen-modern-108",
     "uglovaia-sovremennaia-kukhnia-iz-orekha",
+    "gaggenau-appliance-collection-set-02",
     "wolf-kitchen-appliance-set"
   ],
   "subcatStats": {
@@ -35,7 +36,7 @@
       "id": "miscellaneous-kitchen-accessories",
       "name": "Мелочь для кухни",
       "totalFavorites": 424,
-      "modelCount": 47,
+      "modelCount": 48,
       "topFavorites": 283,
       "topSlug": "cookware-set-ng15"
     },
@@ -43,7 +44,7 @@
       "id": "food-and-drinks",
       "name": "Еда и напитки",
       "totalFavorites": 484,
-      "modelCount": 42,
+      "modelCount": 44,
       "topFavorites": 317,
       "topSlug": "grapes-in-bowls"
     },
@@ -51,15 +52,15 @@
       "id": "kitchen-furniture-sets",
       "name": "Кухни",
       "totalFavorites": 575,
-      "modelCount": 140,
+      "modelCount": 142,
       "topFavorites": 272,
       "topSlug": "uglovaia-kukhnia-04"
     },
     "kitchen-appliances": {
       "id": "kitchen-appliances",
       "name": "Техника",
-      "totalFavorites": 1051,
-      "modelCount": 111,
+      "totalFavorites": 1073,
+      "modelCount": 119,
       "topFavorites": 420,
       "topSlug": "set_of_kitchen_appliances_smeg"
     },
@@ -67,7 +68,7 @@
       "id": "tableware",
       "name": "Посуда",
       "totalFavorites": 1042,
-      "modelCount": 42,
+      "modelCount": 43,
       "topFavorites": 509,
       "topSlug": "cookware-set-ng14"
     },
@@ -153,7 +154,7 @@
       "subcatName": "Еда и напитки",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
       "favorites": 167,
-      "scannedAt": "2027-01-01T10:37:14.133Z",
+      "scannedAt": "2027-01-02T09:52:02.293Z",
       "favoritesHistory": [
         {
           "date": "2026-12-14T11:07:28.773Z",
@@ -221,6 +222,10 @@
         },
         {
           "date": "2027-01-01T10:37:14.133Z",
+          "value": 167
+        },
+        {
+          "date": "2027-01-02T09:52:02.293Z",
           "value": 167
         }
       ]
@@ -417,7 +422,7 @@
       "subcatName": "Кухни",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
       "favorites": 24,
-      "scannedAt": "2026-12-26T09:22:05.166Z",
+      "scannedAt": "2027-01-02T09:52:13.243Z",
       "favoritesHistory": [
         {
           "date": "2026-12-17T09:12:33.108Z",
@@ -429,6 +434,10 @@
         },
         {
           "date": "2026-12-26T09:22:05.166Z",
+          "value": 24
+        },
+        {
+          "date": "2027-01-02T09:52:13.243Z",
           "value": 24
         }
       ]
@@ -597,10 +606,14 @@
       "subcatName": "Техника",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
       "favorites": 75,
-      "scannedAt": "2026-12-26T09:22:02.456Z",
+      "scannedAt": "2027-01-02T09:52:07.745Z",
       "favoritesHistory": [
         {
           "date": "2026-12-26T09:22:02.456Z",
+          "value": 75
+        },
+        {
+          "date": "2027-01-02T09:52:07.745Z",
           "value": 75
         }
       ]
@@ -783,7 +796,15 @@
       "isFree": false,
       "subcat": "kitchen-appliances",
       "subcatName": "Техника",
-      "firstSeenAt": "2026-12-14T11:07:22.775Z"
+      "firstSeenAt": "2026-12-14T11:07:22.775Z",
+      "favorites": 22,
+      "scannedAt": "2027-01-02T09:52:10.474Z",
+      "favoritesHistory": [
+        {
+          "date": "2027-01-02T09:52:10.474Z",
+          "value": 22
+        }
+      ]
     },
     "nabor-banok-dlia-khraneniia-produktov": {
       "slug": "nabor-banok-dlia-khraneniia-produktov",
@@ -941,7 +962,7 @@
       "subcatName": "Кухни",
       "firstSeenAt": "2026-12-14T11:07:22.775Z",
       "favorites": 272,
-      "scannedAt": "2026-12-31T10:06:35.910Z",
+      "scannedAt": "2027-01-02T09:52:05.008Z",
       "favoritesHistory": [
         {
           "date": "2026-12-30T10:14:45.435Z",
@@ -949,6 +970,10 @@
         },
         {
           "date": "2026-12-31T10:06:35.910Z",
+          "value": 272
+        },
+        {
+          "date": "2027-01-02T09:52:05.008Z",
           "value": 272
         }
       ]
@@ -5596,6 +5621,174 @@
       "subcat": "kitchen-furniture-sets",
       "subcatName": "Кухни",
       "firstSeenAt": "2027-01-01T10:37:11.342Z"
+    },
+    "shampanskoe_novogodnee_2": {
+      "slug": "shampanskoe_novogodnee_2",
+      "url": "https://3ddd.ru/3dmodels/show/shampanskoe_novogodnee_2",
+      "name": "Шампанское новогоднее_2",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7236/7236963.675416d06d91c.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "food-and-drinks",
+      "subcatName": "Еда и напитки",
+      "firstSeenAt": "2027-01-02T09:51:59.567Z"
+    },
+    "kitchen-set-h87": {
+      "slug": "kitchen-set-h87",
+      "url": "https://3ddd.ru/3dmodels/show/kitchen-set-h87",
+      "name": "kitchen set H87",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499645.6b36a3c88c492.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-kitchen-accessories",
+      "subcatName": "Мелочь для кухни",
+      "firstSeenAt": "2027-01-02T09:51:59.567Z"
+    },
+    "christmas-penguin-mug-decoration": {
+      "slug": "christmas-penguin-mug-decoration",
+      "url": "https://3ddd.ru/3dmodels/show/christmas-penguin-mug-decoration",
+      "name": "Christmas Penguin Mug Decoration",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9501/9501542.6b37dfeedd2de.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "tableware",
+      "subcatName": "Посуда",
+      "firstSeenAt": "2027-01-02T09:51:59.567Z"
+    },
+    "vinograd-i-vino-ev-109": {
+      "slug": "vinograd-i-vino-ev-109",
+      "url": "https://3ddd.ru/3dmodels/show/vinograd-i-vino-ev-109",
+      "name": "Виноград и вино EV 109",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497577.6b3590b18a00e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "food-and-drinks",
+      "subcatName": "Еда и напитки",
+      "firstSeenAt": "2027-01-02T09:51:59.567Z"
+    },
+    "pro-glass-door-refrigerator": {
+      "slug": "pro-glass-door-refrigerator",
+      "url": "https://3ddd.ru/3dmodels/show/pro-glass-door-refrigerator",
+      "name": "PRO Glass Door Refrigerator",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500848.6b37ab2775535.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2027-01-02T09:51:59.567Z"
+    },
+    "classic-cabinet-door-front-3d-model-with-classic-handles": {
+      "slug": "classic-cabinet-door-front-3d-model-with-classic-handles",
+      "url": "https://3ddd.ru/3dmodels/show/classic-cabinet-door-front-3d-model-with-classic-handles",
+      "name": "Classic Cabinet Door Front 3D Model with Classic Handles",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499457.6b367d27e25bb.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-furniture-sets",
+      "subcatName": "Кухни",
+      "firstSeenAt": "2027-01-02T09:51:59.567Z"
+    },
+    "dingyxin-thermoelectric-wine-fridge": {
+      "slug": "dingyxin-thermoelectric-wine-fridge",
+      "url": "https://3ddd.ru/3dmodels/show/dingyxin-thermoelectric-wine-fridge",
+      "name": "DINGYXIN Thermoelectric Wine Fridge",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499035.6b363fcc11057.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2027-01-02T09:51:59.567Z"
+    },
+    "le-chateau-150": {
+      "slug": "le-chateau-150",
+      "url": "https://3ddd.ru/3dmodels/show/le-chateau-150",
+      "name": "Le Chateau 150",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9502/9502400.6b384b194c53b.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2027-01-02T09:51:59.567Z"
+    },
+    "grand-palais-180-range": {
+      "slug": "grand-palais-180-range",
+      "url": "https://3ddd.ru/3dmodels/show/grand-palais-180-range",
+      "name": "Grand Palais 180 Range",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9502/9502335.6b3838e7b74e0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2027-01-02T09:51:59.567Z"
+    },
+    "samsung-bespoke-ai-french-door-refrigerator-with-autoview": {
+      "slug": "samsung-bespoke-ai-french-door-refrigerator-with-autoview",
+      "url": "https://3ddd.ru/3dmodels/show/samsung-bespoke-ai-french-door-refrigerator-with-autoview",
+      "name": "Samsung Bespoke AI French Door Refrigerator with AutoView",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497329.6b357801b0743.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2027-01-02T09:51:59.567Z"
+    },
+    "kitchen-93": {
+      "slug": "kitchen-93",
+      "url": "https://3ddd.ru/3dmodels/show/kitchen-93",
+      "name": "Kitchen 93",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495822.6b3509ccd1150.png",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-furniture-sets",
+      "subcatName": "Кухни",
+      "firstSeenAt": "2027-01-02T09:51:59.567Z"
+    },
+    "48-professional-induction-range": {
+      "slug": "48-professional-induction-range",
+      "url": "https://3ddd.ru/3dmodels/show/48-professional-induction-range",
+      "name": "48 Professional Induction Range",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9501/9501394.6b37d86c417c9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2027-01-02T09:51:59.567Z"
+    },
+    "30-professional-induction-range": {
+      "slug": "30-professional-induction-range",
+      "url": "https://3ddd.ru/3dmodels/show/30-professional-induction-range",
+      "name": "30 Professional Induction Range",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9501/9501191.6b37c954cc99f.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2027-01-02T09:51:59.567Z"
+    },
+    "36-pro-refrigerator-freezer": {
+      "slug": "36-pro-refrigerator-freezer",
+      "url": "https://3ddd.ru/3dmodels/show/36-pro-refrigerator-freezer",
+      "name": "36 PRO Refrigerator Freezer",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500703.6b378c458bd8e.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "kitchen-appliances",
+      "subcatName": "Техника",
+      "firstSeenAt": "2027-01-02T09:51:59.567Z"
     }
   },
   "sampledToday": 5

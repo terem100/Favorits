@@ -2,14 +2,15 @@
   "id": "tech",
   "name": "Техника",
   "icon": "📱",
-  "updatedAt": "2027-01-01T10:38:08.886Z",
-  "totalModels": 380,
-  "totalWithFavorites": 25,
+  "updatedAt": "2027-01-02T09:52:55.311Z",
+  "totalModels": 409,
+  "totalWithFavorites": 26,
   "topByFavorites": [
     "playstation_5_digital_edition_1",
     "proektory-epson",
     "televizor_samsung_qled_the_frame_4k_ls03b",
     "rozetki_i_vykliuchateli_voltum_seriia_s70",
+    "thermal_curtain_ballu",
     "nabor-gladilnykh-sistem-miele-i-laurastar-smart",
     "kotelnaia-polnyi-komplekt",
     "stiralnaia_sushilnaia_mashina_i_sushilnyi_shkaf_asko_02",
@@ -276,10 +277,10 @@
     "household-appliances": {
       "id": "household-appliances",
       "name": "Бытовая техника",
-      "totalFavorites": 1335,
-      "modelCount": 111,
-      "topFavorites": 243,
-      "topSlug": "nabor-gladilnykh-sistem-miele-i-laurastar-smart"
+      "totalFavorites": 1600,
+      "modelCount": 127,
+      "topFavorites": 265,
+      "topSlug": "thermal_curtain_ballu"
     },
     "tvs": {
       "id": "tvs",
@@ -293,15 +294,15 @@
       "id": "miscellaneous-technology",
       "name": "Разное",
       "totalFavorites": 745,
-      "modelCount": 127,
+      "modelCount": 138,
       "topFavorites": 280,
       "topSlug": "rozetki_i_vykliuchateli_voltum_seriia_s70"
     },
     "pcs-and-electronics": {
       "id": "pcs-and-electronics",
       "name": "Компьютеры, электроника",
-      "totalFavorites": 1327,
-      "modelCount": 35,
+      "totalFavorites": 1328,
+      "modelCount": 36,
       "topFavorites": 510,
       "topSlug": "playstation_5_digital_edition_1"
     },
@@ -309,7 +310,7 @@
       "id": "audio-tech",
       "name": "Аудиотехника",
       "totalFavorites": 109,
-      "modelCount": 29,
+      "modelCount": 30,
       "topFavorites": 109,
       "topSlug": "proigryvatel-vinila-audio-technica-at-lp60x-s-kolonkami-i-plastinkami"
     },
@@ -1403,7 +1404,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 99,
-      "scannedAt": "2026-12-25T09:50:45.613Z",
+      "scannedAt": "2027-01-02T09:52:49.872Z",
       "favoritesHistory": [
         {
           "date": "2026-12-16T13:57:36.779Z",
@@ -1415,6 +1416,10 @@
         },
         {
           "date": "2026-12-25T09:50:45.613Z",
+          "value": 99
+        },
+        {
+          "date": "2027-01-02T09:52:49.872Z",
           "value": 99
         }
       ]
@@ -1530,8 +1535,8 @@
       "subcat": "pcs-and-electronics",
       "subcatName": "Компьютеры, электроника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
-      "favorites": 12,
-      "scannedAt": "2026-12-26T09:22:41.302Z",
+      "favorites": 13,
+      "scannedAt": "2027-01-02T09:52:55.311Z",
       "favoritesHistory": [
         {
           "date": "2026-12-20T08:59:43.043Z",
@@ -1540,6 +1545,10 @@
         {
           "date": "2026-12-26T09:22:41.302Z",
           "value": 12
+        },
+        {
+          "date": "2027-01-02T09:52:55.311Z",
+          "value": 13
         }
       ]
     },
@@ -1603,7 +1612,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 243,
-      "scannedAt": "2027-01-01T10:37:57.641Z",
+      "scannedAt": "2027-01-02T09:52:47.143Z",
       "favoritesHistory": [
         {
           "date": "2026-12-19T08:54:09.094Z",
@@ -1655,6 +1664,10 @@
         },
         {
           "date": "2027-01-01T10:37:57.641Z",
+          "value": 243
+        },
+        {
+          "date": "2027-01-02T09:52:47.143Z",
           "value": 243
         }
       ]
@@ -1867,7 +1880,7 @@
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2026-12-14T11:08:10.333Z",
       "favorites": 27,
-      "scannedAt": "2027-01-01T10:38:00.404Z",
+      "scannedAt": "2027-01-02T09:52:44.400Z",
       "favoritesHistory": [
         {
           "date": "2026-12-30T10:15:31.099Z",
@@ -1879,6 +1892,10 @@
         },
         {
           "date": "2027-01-01T10:38:00.404Z",
+          "value": 27
+        },
+        {
+          "date": "2027-01-02T09:52:44.400Z",
           "value": 27
         }
       ]
@@ -1913,7 +1930,15 @@
       "isFree": false,
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
-      "firstSeenAt": "2026-12-14T11:08:10.333Z"
+      "firstSeenAt": "2026-12-14T11:08:10.333Z",
+      "favorites": 265,
+      "scannedAt": "2027-01-02T09:52:52.609Z",
+      "favoritesHistory": [
+        {
+          "date": "2027-01-02T09:52:52.609Z",
+          "value": 265
+        }
+      ]
     },
     "nabor_elektrooborudovaniia_1": {
       "slug": "nabor_elektrooborudovaniia_1",
@@ -5442,6 +5467,354 @@
       "subcat": "household-appliances",
       "subcatName": "Бытовая техника",
       "firstSeenAt": "2027-01-01T10:37:54.823Z"
+    },
+    "arcade_machine_pack_01": {
+      "slug": "arcade_machine_pack_01",
+      "url": "https://3ddd.ru/3dmodels/show/arcade_machine_pack_01",
+      "name": "Arcade Machine Pack 01",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/7853/7853506.6872d294589f5.jpeg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "lg-washcombo-and-styler-steam-closet": {
+      "slug": "lg-washcombo-and-styler-steam-closet",
+      "url": "https://3ddd.ru/3dmodels/show/lg-washcombo-and-styler-steam-closet",
+      "name": "LG WashCombo and Styler Steam Closet",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500058.6b36d29fd416c.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "servernye-shkafy-42u-i-18u-s-patch-paneliami-1": {
+      "slug": "servernye-shkafy-42u-i-18u-s-patch-paneliami-1",
+      "url": "https://3ddd.ru/3dmodels/show/servernye-shkafy-42u-i-18u-s-patch-paneliami-1",
+      "name": "Серверные шкафы 42U и 18U с патч-панелями",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9502/9502194.6b3816c5d62d1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "pcs-and-electronics",
+      "subcatName": "Компьютеры, электроника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "shinomontazhnyi-i-balansirovochnyi-stanki-1": {
+      "slug": "shinomontazhnyi-i-balansirovochnyi-stanki-1",
+      "url": "https://3ddd.ru/3dmodels/show/shinomontazhnyi-i-balansirovochnyi-stanki-1",
+      "name": "Шиномонтажный и балансировочный станки",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9502/9502179.6b381653a64f2.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "kassetnyi-magnitofon-f-62-s-naushnikami-m-62": {
+      "slug": "kassetnyi-magnitofon-f-62-s-naushnikami-m-62",
+      "url": "https://3ddd.ru/3dmodels/show/kassetnyi-magnitofon-f-62-s-naushnikami-m-62",
+      "name": "Кассетный магнитофон F-62 с наушниками M-62",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9502/9502158.6b3815c425249.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "audio-tech",
+      "subcatName": "Аудиотехника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "raspredelitelnyi-shkaf-i-shchit-upravleniia": {
+      "slug": "raspredelitelnyi-shkaf-i-shchit-upravleniia",
+      "url": "https://3ddd.ru/3dmodels/show/raspredelitelnyi-shkaf-i-shchit-upravleniia",
+      "name": "Распределительный шкаф и щит управления",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499439.6b367a42ae6bc.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "laurastar-go-plus-mie-milano-set": {
+      "slug": "laurastar-go-plus-mie-milano-set",
+      "url": "https://3ddd.ru/3dmodels/show/laurastar-go-plus-mie-milano-set",
+      "name": "Laurastar GO Plus, MIE Milano Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497098.6b356ca113552.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "tefal-ixeo-metalnova-duetto-ironing-set": {
+      "slug": "tefal-ixeo-metalnova-duetto-ironing-set",
+      "url": "https://3ddd.ru/3dmodels/show/tefal-ixeo-metalnova-duetto-ironing-set",
+      "name": "Tefal Ixeo, Metalnova Duetto Ironing Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497117.6b356d2c4b4dd.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "tefal-ixeo-laurastar-pure-ironing-set": {
+      "slug": "tefal-ixeo-laurastar-pure-ironing-set",
+      "url": "https://3ddd.ru/3dmodels/show/tefal-ixeo-laurastar-pure-ironing-set",
+      "name": "Tefal Ixeo, Laurastar Pure Ironing Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497142.6b356e11295c9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "mova-vacuum-cleaner-set-k30-mix": {
+      "slug": "mova-vacuum-cleaner-set-k30-mix",
+      "url": "https://3ddd.ru/3dmodels/show/mova-vacuum-cleaner-set-k30-mix",
+      "name": "MOVA Vacuum Cleaner Set K30 Mix",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497007.6b356ad0cf156.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "dreame-vacuum-cleaner-set-h15-pro": {
+      "slug": "dreame-vacuum-cleaner-set-h15-pro",
+      "url": "https://3ddd.ru/3dmodels/show/dreame-vacuum-cleaner-set-h15-pro",
+      "name": "Dreame Vacuum Cleaner Set H15 Pro",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496984.6b356a3d15eba.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "dreame-vacuum-cleaner-set-h14-pro": {
+      "slug": "dreame-vacuum-cleaner-set-h14-pro",
+      "url": "https://3ddd.ru/3dmodels/show/dreame-vacuum-cleaner-set-h14-pro",
+      "name": "Dreame Vacuum Cleaner Set H14 Pro",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9496/9496908.6b35667c1f4a4.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "podkatnoi-domkrat-s-pnevmogaikoviortom-i-telezhkoi": {
+      "slug": "podkatnoi-domkrat-s-pnevmogaikoviortom-i-telezhkoi",
+      "url": "https://3ddd.ru/3dmodels/show/podkatnoi-domkrat-s-pnevmogaikoviortom-i-telezhkoi",
+      "name": "Подкатной домкрат с пневмогайковёртом и тележкой",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9500/9500328.6b373243f1462.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "werkel-stark-switches-and-sockets": {
+      "slug": "werkel-stark-switches-and-sockets",
+      "url": "https://3ddd.ru/3dmodels/show/werkel-stark-switches-and-sockets",
+      "name": "Werkel Stark Switches and Sockets",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497265.6b35725fcf63d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "seven-zilver-metalnova-genius-ironing-set": {
+      "slug": "seven-zilver-metalnova-genius-ironing-set",
+      "url": "https://3ddd.ru/3dmodels/show/seven-zilver-metalnova-genius-ironing-set",
+      "name": "Seven Zilver, Metalnova Genius Ironing Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497242.6b3571d8dbef7.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "voltum-s70-switches-and-sockets": {
+      "slug": "voltum-s70-switches-and-sockets",
+      "url": "https://3ddd.ru/3dmodels/show/voltum-s70-switches-and-sockets",
+      "name": "Voltum S70 Switches and Sockets",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497232.6b35718fec322.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "miele-and-laurastar-ironing-systems": {
+      "slug": "miele-and-laurastar-ironing-systems",
+      "url": "https://3ddd.ru/3dmodels/show/miele-and-laurastar-ironing-systems",
+      "name": "Miele and Laurastar Ironing Systems",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497221.6b357107f0986.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "speed-queen-ff7-washer-df7-dryer": {
+      "slug": "speed-queen-ff7-washer-df7-dryer",
+      "url": "https://3ddd.ru/3dmodels/show/speed-queen-ff7-washer-df7-dryer",
+      "name": "Speed Queen FF7 Washer DF7 Dryer",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9499/9499395.6b36751651a84.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "stantsiia-samoobsluzhivaniia-dlia-moiki-sobak-iz-nerzhaveiki-s-pandusom": {
+      "slug": "stantsiia-samoobsluzhivaniia-dlia-moiki-sobak-iz-nerzhaveiki-s-pandusom",
+      "url": "https://3ddd.ru/3dmodels/show/stantsiia-samoobsluzhivaniia-dlia-moiki-sobak-iz-nerzhaveiki-s-pandusom",
+      "name": "Станция самообслуживания для мойки собак из нержавейки с пандусом",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9498/9498221.6b35f2be99cfc.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "punkt-dosmotra-v-aeroportu-so-skanerom-bagazha-1": {
+      "slug": "punkt-dosmotra-v-aeroportu-so-skanerom-bagazha-1",
+      "url": "https://3ddd.ru/3dmodels/show/punkt-dosmotra-v-aeroportu-so-skanerom-bagazha-1",
+      "name": "Пункт досмотра в аэропорту со сканером багажа",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9502/9502184.6b38169a6bb13.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "kholodilnik-dlia-shub": {
+      "slug": "kholodilnik-dlia-shub",
+      "url": "https://3ddd.ru/3dmodels/show/kholodilnik-dlia-shub",
+      "name": "Холодильник для шуб",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9495/9495742.6b350250d84e1.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "seven-zilver-karcher-ironing-set": {
+      "slug": "seven-zilver-karcher-ironing-set",
+      "url": "https://3ddd.ru/3dmodels/show/seven-zilver-karcher-ironing-set",
+      "name": "Seven Zilver, Karcher Ironing Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497277.6b3572a2d2a36.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "roborock-vacuum-set-f25-ace-pro": {
+      "slug": "roborock-vacuum-set-f25-ace-pro",
+      "url": "https://3ddd.ru/3dmodels/show/roborock-vacuum-set-f25-ace-pro",
+      "name": "Roborock Vacuum Set F25 Ace Pro",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497032.6b356b2364a9d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "mie-classico-metalnova-genius-ironing-set": {
+      "slug": "mie-classico-metalnova-genius-ironing-set",
+      "url": "https://3ddd.ru/3dmodels/show/mie-classico-metalnova-genius-ironing-set",
+      "name": "MIE Classico, Metalnova Genius Ironing Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497066.6b356bc24266d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "duetto-laurastar-magic-ironing-set": {
+      "slug": "duetto-laurastar-magic-ironing-set",
+      "url": "https://3ddd.ru/3dmodels/show/duetto-laurastar-magic-ironing-set",
+      "name": "Duetto, Laurastar Magic Ironing Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497080.6b356c38a06d9.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "karcher-laurastar-pure-ironing-set": {
+      "slug": "karcher-laurastar-pure-ironing-set",
+      "url": "https://3ddd.ru/3dmodels/show/karcher-laurastar-pure-ironing-set",
+      "name": "Karcher, Laurastar Pure Ironing Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497162.6b356eab69075.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "jung-ls-990-switches-and-sockets": {
+      "slug": "jung-ls-990-switches-and-sockets",
+      "url": "https://3ddd.ru/3dmodels/show/jung-ls-990-switches-and-sockets",
+      "name": "Jung LS 990 Switches and Sockets",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497072.6b356bfb8fe0d.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "iek-brite-switches-and-sockets": {
+      "slug": "iek-brite-switches-and-sockets",
+      "url": "https://3ddd.ru/3dmodels/show/iek-brite-switches-and-sockets",
+      "name": "IEK BRITE Switches and Sockets",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497042.6b356b4c20583.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "miscellaneous-technology",
+      "subcatName": "Разное",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
+    },
+    "laurastar-magic-mie-milano-ironing-set": {
+      "slug": "laurastar-magic-mie-milano-ironing-set",
+      "url": "https://3ddd.ru/3dmodels/show/laurastar-magic-mie-milano-ironing-set",
+      "name": "Laurastar Magic, MIE Milano Ironing Set",
+      "preview": "https://b6.3ddd.ru/media/cache/models-list-webp/model_images/0000/0000/9497/9497183.6b356f49d8cb0.jpg",
+      "price": 225,
+      "isPro": true,
+      "isFree": false,
+      "subcat": "household-appliances",
+      "subcatName": "Бытовая техника",
+      "firstSeenAt": "2027-01-02T09:52:41.688Z"
     }
   },
   "sampledToday": 5
